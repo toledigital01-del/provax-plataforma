@@ -1,0 +1,1315 @@
+{
+ "id": "aula-01",
+ "numero": 1,
+ "titulo": "Princípios do Direito Penal",
+ "resumoAula": "Legalidade, irretroatividade, garantias da pena, presunção de inocência, princípios implícitos, insignificância e as regras penais da Constituição.",
+ "edital": "Direito Penal, item 1: Princípios básicos (edital PRF/Cebraspe 2021).",
+ "tempoEstimadoMin": 90,
+ "radar": {
+  "baseadoEm": "Programa do edital, texto da Constituição e do Código Penal e entendimentos do STF e do STJ conferidos em dezembro de 2026.",
+  "peso": "É a porta de entrada da matéria. Insignificância, legalidade e lei no tempo concentram boa parte das questões de princípios. Avaliação do curso, não estatística oficial.",
+  "pegadinhasClassicas": [
+   "Trocar fragmentariedade por subsidiariedade.",
+   "Dizer que medida provisória pode agravar pena.",
+   "Exigir 15 anos de pena para execução imediata no júri.",
+   "Chamar a insignificância de causa de exclusão da ilicitude.",
+   "Trocar a lista de crimes imprescritíveis pela dos insuscetíveis de graça."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a101-b1",
+   "titulo": "Legalidade: só a lei cria crime",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, XXXIX; CP, art. 1º; CF, art. 62, § 1º, I, b",
+    "texto": "XXXIX - não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal;\n\nArt. 62, § 1º É vedada a edição de medidas provisórias sobre matéria:\nI - relativa a:\nb) direito penal, processual penal e processual civil;"
+   },
+   "explicacao": "Antes de punir alguém, o Estado precisa ter avisado, por **lei**, o que é proibido e qual é a pena. A doutrina resume o princípio em quatro exigências para essa lei: **anterior** ao fato, **escrita** (costume não cria crime), **estrita** (sem analogia contra o réu) e **certa** (clara, sem tipo vago: é a taxatividade). Lei aqui é lei em sentido formal, aprovada pelo Congresso: em regra a lei ordinária; a lei complementar também é lei do Parlamento. **Decreto, resolução, portaria e lei delegada não criam crime.** Sobre medida provisória, a Constituição proíbe o uso em matéria penal desde a EC nº 32/2001. O STF já admitiu medida provisória que beneficiava o réu, em caso anterior a essa emenda; o que ela nunca pôde fazer é criar crime ou piorar a situação de alguém. A **norma penal em branco** (a Lei de Drogas depende de uma portaria que lista as substâncias) é aceita, porque o crime e a pena continuam na lei.",
+   "resumo": [
+    "Não há crime nem pena sem lei anterior.",
+    "Lei formal: decreto, portaria e resolução não criam crime.",
+    "Medida provisória não pode tratar de Direito Penal (CF, art. 62, § 1º, I, b).",
+    "A lei penal precisa ser clara (taxatividade).",
+    "Norma penal em branco é compatível com a legalidade."
+   ],
+   "macete": "A lei penal precisa ser A-E-E-C: Anterior, Escrita, Estrita e Certa.",
+   "pegadinhas": [
+    "“Basta lei em sentido material”: errado, exige-se lei em sentido formal.",
+    "Medida provisória não agrava pena nem se for convertida em lei depois.",
+    "Legalidade também alcança a pena, e não só o crime.",
+    "Dizer que a analogia é totalmente proibida: a que favorece o réu é admitida."
+   ],
+   "questoes": [
+    {
+     "id": "a101-q01",
+     "tipo": "ce",
+     "enunciado": "O presidente da República, em caso de extrema relevância e urgência, pode editar medida provisória para agravar a pena de determinado crime, desde que a aplicação da pena agravada ocorra somente após a aprovação da medida pelo Congresso Nacional.",
+     "gabarito": "E",
+     "comentario": "Medida provisória não pode tratar de Direito Penal (CF, art. 62, § 1º, I, b), muito menos para agravar pena. Aplicar a pena só depois da aprovação não conserta o vício.",
+     "dispositivo": "CF, art. 62, § 1º, I, b",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2019"
+     }
+    },
+    {
+     "id": "a101-q02",
+     "tipo": "ce",
+     "enunciado": "O princípio da legalidade é parâmetro fixador do conteúdo das normas penais incriminadoras, ou seja, os tipos penais de tal natureza somente podem ser criados por meio de lei em sentido estrito.",
+     "gabarito": "C",
+     "comentario": "Norma incriminadora (a que cria crime e pena) depende de lei em sentido estrito. É o núcleo da reserva legal.",
+     "dispositivo": "CF, art. 5º, XXXIX; CP, art. 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2013"
+     }
+    },
+    {
+     "id": "a101-q03",
+     "tipo": "ce",
+     "enunciado": "O princípio da legalidade compreende a obediência às formas e aos procedimentos exigidos na criação da lei penal e, principalmente, na elaboração de seu conteúdo normativo.",
+     "gabarito": "C",
+     "comentario": "A legalidade não se esgota em existir um papel chamado lei: exige o processo legislativo correto e um conteúdo claro e compatível com a Constituição.",
+     "dispositivo": "CF, art. 5º, XXXIX",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-MA, Investigador · 2018"
+     }
+    },
+    {
+     "id": "a101-q04",
+     "tipo": "ce",
+     "enunciado": "Em razão do princípio da legalidade penal, a tipificação de conduta como crime deve ser feita por meio de lei em sentido material, não se exigindo, em regra, a lei em sentido formal.",
+     "gabarito": "E",
+     "comentario": "É o contrário: exige-se lei em sentido formal (aprovada pelo Legislativo), e não só um ato com conteúdo de norma.",
+     "dispositivo": "CF, art. 5º, XXXIX",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-SE, Delegado · 2018"
+     }
+    },
+    {
+     "id": "a101-q05",
+     "tipo": "ce",
+     "enunciado": "É legítima a criação de tipos penais por meio de decreto.",
+     "gabarito": "E",
+     "comentario": "Decreto não cria crime. A reserva legal exige lei.",
+     "dispositivo": "CF, art. 5º, XXXIX",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SE, Técnico · 2014"
+     }
+    },
+    {
+     "id": "a101-q06",
+     "tipo": "ce",
+     "enunciado": "Resolução de órgão de trânsito pode instituir novo tipo penal, desde que trate de conduta praticada na condução de veículo automotor.",
+     "gabarito": "E",
+     "comentario": "Só a lei cria crime. Resolução é ato administrativo: pode, no máximo, complementar uma norma penal em branco.",
+     "dispositivo": "CF, art. 5º, XXXIX",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q07",
+     "tipo": "ce",
+     "enunciado": "A existência de normas penais em branco, que dependem de complemento previsto em outro ato normativo, viola necessariamente o princípio da reserva legal.",
+     "gabarito": "E",
+     "comentario": "A norma penal em branco é admitida: a conduta proibida e a pena estão na lei, que remete o detalhe a outra norma.",
+     "dispositivo": "CP, art. 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q08",
+     "tipo": "ce",
+     "enunciado": "A taxatividade, desdobramento da legalidade, exige que a lei descreva a conduta proibida de forma clara e determinada, sendo incompatíveis com ela os tipos penais excessivamente vagos.",
+     "gabarito": "C",
+     "comentario": "Sem descrição precisa, o cidadão não sabe o que é proibido e quem aplica a lei passa a criar o crime.",
+     "dispositivo": "CF, art. 5º, XXXIX",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q09",
+     "tipo": "ce",
+     "enunciado": "Costumes reiterados em determinada região podem servir de fundamento para a criação de crime e a fixação de pena.",
+     "gabarito": "E",
+     "comentario": "O costume ajuda a interpretar, mas não cria crime nem comina pena: a lei penal precisa ser escrita.",
+     "dispositivo": "CF, art. 5º, XXXIX",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a101-b2",
+   "titulo": "Anterioridade e irretroatividade: a lei não volta para piorar",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, XL; CP, arts. 1º e 2º, parágrafo único",
+    "texto": "XL - a lei penal não retroagirá, salvo para beneficiar o réu;\n\nCP, art. 2º, parágrafo único - A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado."
+   },
+   "explicacao": "A lei que define o crime precisa existir **antes** da conduta. A consequência é a irretroatividade: lei nova que cria crime ou aumenta pena só vale dali para a frente. Já a lei que **de qualquer modo favorece** o agente volta no tempo, mesmo que a condenação já tenha transitado em julgado. A doutrina chama de **extra-atividade** a capacidade da lei de produzir efeitos fora do seu período de vigência: **retroatividade** (a lei nova alcança fato anterior) e **ultratividade** (a lei revogada continua regendo o fato praticado enquanto valia). Nos dois casos, só para beneficiar. A garantia vale para penas e, para a doutrina majoritária, também para as medidas de segurança.",
+   "resumo": [
+    "Regra: aplica-se a lei do tempo do fato.",
+    "Lei mais grave não retroage.",
+    "Lei mais benéfica retroage, mesmo após o trânsito em julgado.",
+    "Extra-atividade = retroatividade + ultratividade benéficas."
+   ],
+   "macete": "Para o bem, a lei anda para trás e sobrevive; para o mal, só anda para a frente.",
+   "pegadinhas": [
+    "“A lei penal nunca retroage”: retroage para beneficiar.",
+    "O benefício não depende de o processo ainda estar em curso.",
+    "Ultratividade é da lei revogada mais benéfica."
+   ],
+   "questoes": [
+    {
+     "id": "a101-q10",
+     "tipo": "ce",
+     "enunciado": "A extra-atividade da lei penal constitui exceção à regra geral de aplicação da lei vigente à época dos fatos.",
+     "gabarito": "C",
+     "comentario": "A regra é aplicar a lei vigente quando o fato ocorreu. A retroatividade e a ultratividade benéficas são as exceções.",
+     "dispositivo": "CF, art. 5º, XL; CP, art. 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2013"
+     }
+    },
+    {
+     "id": "a101-q11",
+     "tipo": "ce",
+     "enunciado": "A prévia cominação legal é imprescindível para a existência de pena, já que não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+     "gabarito": "C",
+     "comentario": "É o texto do art. 1º: a lei precisa definir o crime e cominar a pena antes do fato.",
+     "dispositivo": "CF, art. 5º, XXXIX; CP, art. 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ITAIPU · Agente de Segurança · 2024"
+     }
+    },
+    {
+     "id": "a101-q12",
+     "tipo": "ce",
+     "enunciado": "O princípio da legalidade pode ser desdobrado em três: princípio da reserva legal, princípio da taxatividade e princípio da retroatividade como regra, a fim de garantir justiça na aplicação de qualquer norma.",
+     "gabarito": "E",
+     "comentario": "A retroatividade não é a regra. A regra é a irretroatividade, com a exceção da lei que beneficia o réu.",
+     "dispositivo": "CF, art. 5º, XL",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-GO, Agente · 2016 · adaptada"
+     }
+    },
+    {
+     "id": "a101-q13",
+     "tipo": "ce",
+     "enunciado": "A lei penal que beneficia o agente não apenas retroage para alcançar o fato praticado antes de sua entrada em vigor, como também, embora revogada, continua a reger o fato ocorrido ao tempo de sua vigência.",
+     "gabarito": "C",
+     "comentario": "A lei benéfica retroage (alcança o passado) e é ultrativa (continua regendo os fatos do seu tempo, mesmo revogada).",
+     "dispositivo": "CF, art. 5º, XL; CP, art. 2º, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · AGU, Advogado da União · 2011"
+     }
+    },
+    {
+     "id": "a101-q14",
+     "tipo": "ce",
+     "enunciado": "No que diz respeito ao tema lei penal no tempo, a regra é a aplicação da lei apenas durante o seu período de vigência; a exceção é a extra-atividade da lei penal mais benéfica, que comporta duas espécies: a retroatividade e a ultra-atividade.",
+     "gabarito": "C",
+     "comentario": "A regra é a atividade: a lei vale enquanto vigora. A extra-atividade benéfica é a exceção, com as duas espécies citadas.",
+     "dispositivo": "CF, art. 5º, XL",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Polícia Federal, Escrivão · 2013"
+     }
+    },
+    {
+     "id": "a101-q15",
+     "tipo": "ce",
+     "enunciado": "A lei penal posterior que reduz a pena de um crime não alcança quem já foi condenado por sentença transitada em julgado, em respeito à coisa julgada.",
+     "gabarito": "E",
+     "comentario": "O parágrafo único do art. 2º manda aplicar a lei favorável ainda que haja sentença condenatória transitada em julgado.",
+     "dispositivo": "CP, art. 2º, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q16",
+     "tipo": "ce",
+     "enunciado": "Lei revogada pode continuar sendo aplicada a fato praticado durante a sua vigência, quando for mais favorável ao agente do que a lei que a substituiu.",
+     "gabarito": "C",
+     "comentario": "É a ultratividade da lei penal benéfica.",
+     "dispositivo": "CF, art. 5º, XL",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q17",
+     "tipo": "ce",
+     "enunciado": "Lei que cria nova causa de aumento de pena aplica-se aos processos em andamento, ainda que o fato seja anterior à sua vigência.",
+     "gabarito": "E",
+     "comentario": "Causa de aumento piora a situação do réu e, portanto, não retroage. O andamento do processo é irrelevante.",
+     "dispositivo": "CF, art. 5º, XL",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q18",
+     "tipo": "ce",
+     "enunciado": "Pelo princípio da anterioridade, a definição do crime e a previsão da pena devem existir antes da prática da conduta.",
+     "gabarito": "C",
+     "comentario": "Texto do art. 1º: lei anterior para o crime e prévia cominação para a pena.",
+     "dispositivo": "CP, art. 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a101-b3",
+   "titulo": "Individualização da pena e intranscendência",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, XLV e XLVI",
+    "texto": "XLV - nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido;\n\nXLVI - a lei regulará a individualização da pena e adotará, entre outras, as seguintes:\na) privação ou restrição da liberdade;\nb) perda de bens;\nc) multa;\nd) prestação social alternativa;\ne) suspensão ou interdição de direitos;"
+   },
+   "explicacao": "**Individualizar** é dar a cada um a pena na medida do que fez, e isso acontece em três momentos: o **legislador** fixa mínimo e máximo; o **juiz** da condenação calibra a pena no caso concreto; o **juiz da execução** acompanha o cumprimento (progressão, remição, livramento). Por isso o STF derrubou o regime integralmente fechado para crimes hediondos (2006) e, depois, a obrigatoriedade de começar no fechado só porque o crime é hediondo. **Intranscendência** é outra coisa: a pena não passa da pessoa do condenado. Se ele morre, extingue-se a punibilidade. Os herdeiros podem responder pela **reparação do dano** e pelo **perdimento de bens**, sempre até o valor do patrimônio recebido. A **multa é pena** e não é cobrada dos herdeiros.",
+   "resumo": [
+    "Individualização: legislador, juiz da condenação e juiz da execução.",
+    "Regime integralmente fechado é inconstitucional.",
+    "Pena não passa da pessoa do condenado.",
+    "Reparação do dano e perdimento: até o limite da herança.",
+    "Multa não passa aos herdeiros."
+   ],
+   "macete": "L-J-E: a pena é individualizada na Lei, no Julgamento e na Execução.",
+   "pegadinhas": [
+    "Confundir individualização (medida da pena) com intranscendência (quem sofre a pena).",
+    "Herdeiro não paga com patrimônio próprio.",
+    "A individualização também vincula o legislador, e não só o juiz."
+   ],
+   "questoes": [
+    {
+     "id": "a101-q19",
+     "tipo": "ce",
+     "enunciado": "Nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens serem estendidas aos sucessores e contra eles executadas até o limite do valor do patrimônio transferido.",
+     "gabarito": "C",
+     "comentario": "Reproduz o inciso XLV: pena não passa; reparação do dano e perdimento de bens alcançam os sucessores até o limite da herança.",
+     "dispositivo": "CF, art. 5º, XLV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · CGE-RJ · 2024"
+     }
+    },
+    {
+     "id": "a101-q20",
+     "tipo": "ce",
+     "enunciado": "O princípio da individualização da pena determina que nenhuma pena passará da pessoa do condenado, razão pela qual as sanções relativas à restrição de liberdade não alcançarão parentes do autor do delito.",
+     "gabarito": "E",
+     "comentario": "A frase descreve a intranscendência (a pena não passa da pessoa do condenado), e não a individualização.",
+     "dispositivo": "CF, art. 5º, XLV e XLVI",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-SE, Delegado · 2018"
+     }
+    },
+    {
+     "id": "a101-q21",
+     "tipo": "ce",
+     "enunciado": "Um dos princípios basilares do direito penal diz respeito à não transcendência da pena, que significa que a pena deve estar expressamente prevista no tipo penal, não havendo possibilidade de aplicar pena cominada a outro crime.",
+     "gabarito": "E",
+     "comentario": "Intranscendência significa que a pena não passa da pessoa do condenado. A exigência de pena prevista em lei é a legalidade.",
+     "dispositivo": "CF, art. 5º, XLV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Câmara dos Deputados, Consultor Legislativo · 2014"
+     }
+    },
+    {
+     "id": "a101-q22",
+     "tipo": "ce",
+     "enunciado": "Do princípio da individualização da pena decorre a exigência de que a dosimetria obedeça ao perfil do sentenciado, não havendo correlação do referido princípio com a atividade legislativa incriminadora.",
+     "gabarito": "E",
+     "comentario": "A individualização vincula também o legislador, que deve cominar penas proporcionais e permitir a graduação.",
+     "dispositivo": "CF, art. 5º, XLVI",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-PR, Auditor · 2016"
+     }
+    },
+    {
+     "id": "a101-q23",
+     "tipo": "ce",
+     "enunciado": "Os sucessores daquele que falecer antes de cumprir a pena a que tiver sido condenado poderão ser obrigados a cumpri-la em seu lugar.",
+     "gabarito": "E",
+     "comentario": "Ninguém cumpre pena no lugar do falecido. A morte do agente extingue a punibilidade.",
+     "dispositivo": "CF, art. 5º, XLV; CP, art. 107, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-AC, Técnico Judiciário · 2012"
+     }
+    },
+    {
+     "id": "a101-q24",
+     "tipo": "ce",
+     "enunciado": "Dado o princípio da intranscendência da pena, o condenado não pode permanecer mais tempo preso do que aquele estipulado pela sentença transitada em julgado.",
+     "gabarito": "E",
+     "comentario": "Ficar preso além do tempo da sentença viola a legalidade e a liberdade (há até indenização), mas não tem a ver com a intranscendência, que trata de quem sofre a pena.",
+     "dispositivo": "CF, art. 5º, XLV e LXXV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-PR, Auditor · 2016"
+     }
+    },
+    {
+     "id": "a101-q25",
+     "tipo": "ce",
+     "enunciado": "Falecido o condenado, a multa penal que lhe foi imposta poderá ser cobrada dos herdeiros até o limite do patrimônio transferido.",
+     "gabarito": "E",
+     "comentario": "A multa é pena e não passa da pessoa do condenado. Só a reparação do dano e o perdimento de bens alcançam os sucessores, no limite da herança.",
+     "dispositivo": "CF, art. 5º, XLV; CP, art. 107, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q26",
+     "tipo": "ce",
+     "enunciado": "A obrigação de reparar o dano causado pelo crime pode ser estendida aos sucessores do condenado, até o limite do valor do patrimônio que lhes foi transferido.",
+     "gabarito": "C",
+     "comentario": "É a ressalva expressa do inciso XLV.",
+     "dispositivo": "CF, art. 5º, XLV",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q27",
+     "tipo": "ce",
+     "enunciado": "A imposição legal de cumprimento da pena em regime integralmente fechado ofende o princípio da individualização da pena, segundo o STF.",
+     "gabarito": "C",
+     "comentario": "Ao impedir a progressão, a regra eliminava a individualização na fase de execução.",
+     "dispositivo": "CF, art. 5º, XLVI",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q28",
+     "tipo": "me",
+     "enunciado": "A regra constitucional segundo a qual nenhuma pena passará da pessoa do condenado expressa o princípio da:",
+     "gabarito": "B",
+     "comentario": "Intranscendência, também chamada de pessoalidade ou responsabilidade pessoal.",
+     "dispositivo": "CF, art. 5º, XLV",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "individualização da pena",
+      "intranscendência",
+      "presunção de inocência",
+      "adequação social",
+      "taxatividade"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a101-b4",
+   "titulo": "Humanidade: penas proibidas e limite de 40 anos",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CF, art. 5º, XLVII e XLVIII; CP, art. 75",
+    "texto": "XLVII - não haverá penas:\na) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX;\nb) de caráter perpétuo;\nc) de trabalhos forçados;\nd) de banimento;\ne) cruéis;\n\nXLVIII - a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado;\n\nCP, art. 75. O tempo de cumprimento das penas privativas de liberdade não pode ser superior a 40 (quarenta) anos."
+   },
+   "explicacao": "A pena não pode destruir a dignidade de quem a cumpre. A única hipótese de pena de morte é a **guerra declarada**. Como não há pena perpétua, o Código limita o **cumprimento** a **40 anos** (o limite subiu de 30 para 40 com a Lei nº 13.964/2019, que não alcança fatos anteriores). A pessoa pode ser **condenada** a muito mais do que isso: as penas são unificadas para respeitar o teto. Segundo a Súmula 715 do STF, os benefícios da execução, como a progressão, são calculados sobre a pena total aplicada, e não sobre o teto. Trabalho do preso, remunerado e com direito a remição, não se confunde com trabalho forçado.",
+   "resumo": [
+    "Pena de morte só em guerra declarada.",
+    "Proibidas: perpétua, trabalhos forçados, banimento e cruéis.",
+    "Cumprimento máximo: 40 anos (art. 75).",
+    "Benefícios são calculados sobre a pena total (Súmula 715, STF)."
+   ],
+   "macete": "Morte só na guerra. De Pe-Tra-Ba-Cru (perpétua, trabalhos forçados, banimento, cruéis), nunca.",
+   "pegadinhas": [
+    "O limite de 40 anos é de cumprimento, e não de condenação.",
+    "O teto antigo era de 30 anos: questão antiga pode trazer esse número.",
+    "A exceção da guerra vale só para a pena de morte."
+   ],
+   "questoes": [
+    {
+     "id": "a101-q29",
+     "tipo": "ce",
+     "enunciado": "O direito penal brasileiro não admite penas de banimento e de trabalhos forçados.",
+     "gabarito": "C",
+     "comentario": "As duas estão na lista de penas proibidas do inciso XLVII.",
+     "dispositivo": "CF, art. 5º, XLVII, c e d",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DEPEN, Agente Penitenciário · 2013"
+     }
+    },
+    {
+     "id": "a101-q30",
+     "tipo": "ce",
+     "enunciado": "No ordenamento brasileiro, é admitida a pena de morte em caso de guerra declarada.",
+     "gabarito": "C",
+     "comentario": "Única exceção prevista na alínea a do inciso XLVII.",
+     "dispositivo": "CF, art. 5º, XLVII, a",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q31",
+     "tipo": "ce",
+     "enunciado": "O Código Penal proíbe que alguém seja condenado a penas cuja soma ultrapasse 40 anos.",
+     "gabarito": "E",
+     "comentario": "A soma das condenações pode ultrapassar 40 anos. O limite é do tempo de cumprimento, o que exige a unificação das penas.",
+     "dispositivo": "CP, art. 75, caput e § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q32",
+     "tipo": "ce",
+     "enunciado": "Em caso de guerra declarada, admitem-se penas de trabalhos forçados e de banimento.",
+     "gabarito": "E",
+     "comentario": "A exceção da guerra declarada alcança apenas a pena de morte.",
+     "dispositivo": "CF, art. 5º, XLVII",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q33",
+     "tipo": "ce",
+     "enunciado": "Para a concessão de progressão de regime, considera-se a pena total aplicada, e não o limite de cumprimento previsto no art. 75 do Código Penal.",
+     "gabarito": "C",
+     "comentario": "É o sentido da Súmula 715 do STF.",
+     "dispositivo": "CP, art. 75; STF, Súmula 715",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a101-b5",
+   "titulo": "Presunção de inocência",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, LVII",
+    "texto": "LVII - ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;"
+   },
+   "explicacao": "Funciona de dois jeitos. Como **regra de prova**: quem acusa precisa provar, e a dúvida favorece o réu. Como **regra de tratamento**: o acusado não pode ser tratado como culpado antes da hora. A prisão preventiva continua possível, porque é cautelar e exige fundamentação, não é pena antecipada. O STF decidiu em 2019 (ADCs 43, 44 e 54) que a pena não pode ser executada só porque o tribunal de 2º grau confirmou a condenação. A grande exceção atual é o **Tribunal do Júri**: no Tema 1.068 (2024), o STF fixou que a soberania dos veredictos autoriza a **execução imediata** da condenação, **qualquer que seja o total da pena**. O limite de 15 anos escrito no Código de Processo Penal foi afastado. Também vale lembrar: inquéritos e ações em curso não aumentam a pena-base (Súmula 444 do STJ), e a revisão de benefícios por falta grave consistente em crime doloso não exige trânsito em julgado (Súmula 526 do STJ).",
+   "resumo": [
+    "Culpado só com o trânsito em julgado.",
+    "Prisão cautelar não viola a presunção.",
+    "Sem execução da pena só por condenação em 2º grau.",
+    "Júri: execução imediata, com qualquer quantidade de pena (Tema 1.068).",
+    "Inquérito e ação em curso não agravam a pena-base."
+   ],
+   "macete": "Júri condenou, pode executar: não importa o tamanho da pena.",
+   "pegadinhas": [
+    "Material antigo diz que a execução no júri exige 15 anos ou mais: o STF afastou esse limite.",
+    "Responder a processo, por si só, não elimina candidato de concurso sem previsão legal adequada (STF, Tema 22).",
+    "Prisão preventiva não é antecipação de pena."
+   ],
+   "questoes": [
+    {
+     "id": "a101-q34",
+     "tipo": "ce",
+     "enunciado": "Conforme o STF, viola o princípio da presunção de inocência a exclusão de certame público de candidato que responda a inquérito policial ou a ação penal sem trânsito em julgado de sentença condenatória.",
+     "gabarito": "C",
+     "comentario": "O STF entende que, sem condenação definitiva e sem previsão constitucionalmente adequada em lei, a exclusão ofende a presunção de inocência (hoje, Tema 22).",
+     "dispositivo": "CF, art. 5º, LVII; STF, Tema 22",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SE, Técnico · 2014"
+     }
+    },
+    {
+     "id": "a101-q35",
+     "tipo": "ce",
+     "enunciado": "Uma pessoa poderá ser considerada culpada após sentença condenatória pela prática de crime, ainda que dela recorra.",
+     "gabarito": "E",
+     "comentario": "Havendo recurso, não há trânsito em julgado: ninguém é considerado culpado antes dele. A execução imediata no júri não muda essa afirmação.",
+     "dispositivo": "CF, art. 5º, LVII",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-AC, Técnico Judiciário · 2012"
+     }
+    },
+    {
+     "id": "a101-q36",
+     "tipo": "ce",
+     "enunciado": "Segundo o STF, a soberania dos veredictos do Tribunal do Júri autoriza a imediata execução da condenação apenas quando a pena aplicada for igual ou superior a quinze anos de reclusão.",
+     "gabarito": "E",
+     "comentario": "No Tema 1.068, o STF autorizou a execução imediata independentemente do total da pena e afastou o patamar de 15 anos.",
+     "dispositivo": "STF, Tema 1.068; CPP, art. 492, I, e",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q37",
+     "tipo": "ce",
+     "enunciado": "A decretação de prisão preventiva, devidamente fundamentada, não ofende o princípio da presunção de inocência.",
+     "gabarito": "C",
+     "comentario": "É medida cautelar, com requisitos próprios, e não cumprimento antecipado de pena.",
+     "dispositivo": "CF, art. 5º, LVII e LXI",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q38",
+     "tipo": "ce",
+     "enunciado": "Inquéritos policiais e ações penais em curso podem ser usados para aumentar a pena-base.",
+     "gabarito": "E",
+     "comentario": "A Súmula 444 do STJ veda esse uso.",
+     "dispositivo": "STJ, Súmula 444",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q39",
+     "tipo": "ce",
+     "enunciado": "Conforme o entendimento do STF firmado em 2019, a confirmação da condenação em segunda instância autoriza, por si só, o início do cumprimento da pena.",
+     "gabarito": "E",
+     "comentario": "Nas ADCs 43, 44 e 54, o STF voltou a exigir o trânsito em julgado, sem prejuízo de prisão cautelar fundamentada.",
+     "dispositivo": "CF, art. 5º, LVII; CPP, art. 283",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q40",
+     "tipo": "ce",
+     "enunciado": "Havendo dúvida razoável sobre a autoria ao final da instrução, o juiz deve absolver o réu, como decorrência da presunção de inocência.",
+     "gabarito": "C",
+     "comentario": "É a dimensão probatória do princípio: in dubio pro reo.",
+     "dispositivo": "CF, art. 5º, LVII; CPP, art. 386, VII",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a101-b6",
+   "titulo": "Ofensividade, alteridade e adequação social",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "Princípios implícitos; STJ, Súmula 502; STF, Tema 506",
+    "texto": "STJ, Súmula 502: Presentes a materialidade e a autoria, afigura-se típica, em relação ao crime previsto no art. 184, § 2º, do CP, a conduta de expor à venda CDs e DVDs piratas."
+   },
+   "explicacao": "Três freios que não estão escritos com esse nome na Constituição. **Ofensividade** (ou lesividade): só há crime se a conduta lesa ou coloca em risco um bem jurídico; pensamento, estilo de vida e mera intenção ficam de fora. Crimes de perigo continuam válidos. **Alteridade**: o fato precisa atingir bem de **outra pessoa**; por isso a autolesão e o dano na própria coisa não são crimes. Cuidado: quem se machuca para receber seguro responde por fraude, porque o prejudicado é a seguradora. Sobre drogas, o STF decidiu no Tema 506 (2024) que portar **maconha** para consumo próprio **não é crime**: continua proibido, mas a consequência não é penal, e presume-se usuário quem tem até **40 gramas ou 6 plantas fêmeas**, presunção que admite prova em contrário. A decisão não vale para outras drogas. **Adequação social**: conduta aceita pela sociedade tenderia a não ter relevância penal, mas isso **não revoga lei**: vender CD ou DVD pirata continua crime.",
+   "resumo": [
+    "Ofensividade: sem lesão ou perigo ao bem jurídico, não há crime.",
+    "Alteridade: autolesão não é punida.",
+    "Maconha para consumo próprio: ilícito sem natureza penal (Tema 506).",
+    "Adequação social não revoga lei.",
+    "CD e DVD pirata: conduta típica (Súmula 502)."
+   ],
+   "macete": "Alter = outro: sem atingir o outro, não há crime.",
+   "pegadinhas": [
+    "Fraude contra seguro por autolesão é crime (art. 171, § 2º, V).",
+    "A decisão do STF sobre maconha não liberou o uso nem alcança o tráfico.",
+    "Tolerância popular não torna lícita a venda de produto pirata."
+   ],
+   "questoes": [
+    {
+     "id": "a101-q41",
+     "tipo": "me",
+     "enunciado": "O princípio penal da alteridade expressa:",
+     "gabarito": "C",
+     "comentario": "Alteridade vem de “outro”: não se pune a conduta que não lesa bem jurídico alheio. A letra E descreve a adequação social.",
+     "dispositivo": "Princípio da alteridade",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-RJ · 2021"
+     },
+     "opcoes": [
+      "que ninguém responderá por um resultado absolutamente imprevisível se o seu comportamento não for motivado por dolo ou culpa",
+      "a vedação constitucional da tortura e de tratamento desumano ou degradante",
+      "a proibição da intervenção penal à conduta puramente subjetiva do agente, sem a efetiva lesão ao bem jurídico",
+      "que nem toda ofensa ao bem jurídico protegido tipicamente é suficiente para configurar o injusto típico",
+      "que o comportamento que se adéqua a determinada descrição típica formal, mas materialmente irrelevante, sendo socialmente permitido, não se reveste de tipicidade"
+     ]
+    },
+    {
+     "id": "a101-q42",
+     "tipo": "ce",
+     "enunciado": "Aplicado no direito penal brasileiro, o princípio da alteridade assinala que, para haver crime, a conduta humana deve colocar em risco ou lesar bens de terceiros, sendo proibida a incriminação de atitudes que não excedam o âmbito do próprio autor.",
+     "gabarito": "C",
+     "comentario": "Definição direta de alteridade: é preciso atingir ou expor a perigo bem de terceiro.",
+     "dispositivo": "Princípio da alteridade",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-DFT · 2019"
+     }
+    },
+    {
+     "id": "a101-q43",
+     "tipo": "ce",
+     "enunciado": "Nenhum dos princípios que regem o direito penal veda a criminalização, pelo legislador, da tentativa de suicídio, embora, no momento, esta conduta não esteja tipificada.",
+     "gabarito": "E",
+     "comentario": "A alteridade e a ofensividade se opõem a punir quem só atinge a si mesmo, o que alcança a tentativa de suicídio.",
+     "dispositivo": "Princípios da alteridade e da ofensividade",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SC, Promotor · 2021"
+     }
+    },
+    {
+     "id": "a101-q44",
+     "tipo": "ce",
+     "enunciado": "O princípio da lesividade impede que motivações e disposições internas sejam consideradas tanto para a caracterização da tipicidade da conduta quanto para a dosimetria da pena.",
+     "gabarito": "E",
+     "comentario": "A lesividade impede punir o que fica só no íntimo, mas motivos e disposições internas podem pesar na dosimetria de um fato praticado (o motivo é circunstância judicial).",
+     "dispositivo": "CP, art. 59",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SC, Promotor · 2021"
+     }
+    },
+    {
+     "id": "a101-q45",
+     "tipo": "ce",
+     "enunciado": "O princípio da adequação social se aplica à conduta de expor à venda CDs e DVDs piratas, de modo que se revoga o tipo penal incriminador em razão de se tratar de comportamento socialmente aceito.",
+     "gabarito": "E",
+     "comentario": "Adequação social não revoga lei, e a venda de CDs e DVDs piratas é típica.",
+     "dispositivo": "STJ, Súmula 502; CP, art. 184, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Polícia Federal, Perito Criminal · 2018"
+     }
+    },
+    {
+     "id": "a101-q46",
+     "tipo": "ce",
+     "enunciado": "De acordo com o entendimento pacificado no STJ e no STF, a venda de CDs e DVDs piratas é conduta atípica, devido à incidência do princípio da adequação social.",
+     "gabarito": "E",
+     "comentario": "O entendimento é o oposto: a conduta é típica.",
+     "dispositivo": "STJ, Súmula 502",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-RR · 2013 · adaptada"
+     }
+    },
+    {
+     "id": "a101-q47",
+     "tipo": "me",
+     "enunciado": "Quem destrói um objeto que lhe pertence exclusivamente, sem atingir direito de terceiro, não comete crime de dano. A afirmação decorre diretamente do princípio da:",
+     "gabarito": "B",
+     "comentario": "Pela alteridade, o Direito Penal não pune conduta que não ultrapassa a esfera do próprio autor.",
+     "dispositivo": "CP, art. 163",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "adequação social",
+      "alteridade",
+      "anterioridade",
+      "individualização",
+      "continuidade"
+     ]
+    },
+    {
+     "id": "a101-q48",
+     "tipo": "ce",
+     "enunciado": "De acordo com o STF, o porte de maconha para consumo pessoal não configura infração penal, embora a conduta continue sendo ilícita.",
+     "gabarito": "C",
+     "comentario": "Tese do Tema 506: o ilícito permanece, sem natureza penal.",
+     "dispositivo": "STF, Tema 506; Lei 11.343/2006, art. 28",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q49",
+     "tipo": "ce",
+     "enunciado": "A pessoa que lesa o próprio corpo para receber indenização de seguro não pratica crime, em razão do princípio da alteridade.",
+     "gabarito": "E",
+     "comentario": "Há fraude para recebimento de seguro: o patrimônio atingido é o da seguradora.",
+     "dispositivo": "CP, art. 171, § 2º, V",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q50",
+     "tipo": "ce",
+     "enunciado": "O princípio da ofensividade impede a criminalização de pensamentos ou intenções que não se exteriorizem em conduta capaz de lesar ou expor a perigo um bem jurídico.",
+     "gabarito": "C",
+     "comentario": "Sem exteriorização ofensiva não há o que proteger com pena.",
+     "dispositivo": "Princípio da ofensividade",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a101-b7",
+   "titulo": "Intervenção mínima, fragmentariedade, subsidiariedade e proporcionalidade",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "Princípios implícitos",
+    "texto": "Intervenção mínima (ultima ratio): o Direito Penal só deve ser acionado quando for indispensável à proteção de bens jurídicos relevantes."
+   },
+   "explicacao": "A **intervenção mínima** diz que a pena é o último recurso. Ela se desdobra em dois filtros. **Fragmentariedade**: de tudo o que é ilícito, o Direito Penal escolhe só alguns **fragmentos**, as agressões graves aos bens mais importantes. **Subsidiariedade**: mesmo diante de um bem importante, a pena só entra se **os outros ramos** (civil, administrativo, trânsito) não derem conta. Para a prova: fragmentariedade olha a **importância do bem e a gravidade do ataque**; subsidiariedade olha a **insuficiência dos outros meios**. A **proporcionalidade** tem duas mãos: **proibição do excesso** (pena exagerada) e **proibição da proteção deficiente** (resposta fraca demais a um bem relevante).",
+   "resumo": [
+    "Intervenção mínima: Direito Penal como ultima ratio.",
+    "Fragmentariedade: só ofensas graves a bens relevantes.",
+    "Subsidiariedade: só se os outros ramos falharem.",
+    "Proporcionalidade: nem excesso nem proteção deficiente."
+   ],
+   "macete": "Fragmentário escolhe o QUE proteger; subsidiário pergunta se outro remédio já resolve.",
+   "pegadinhas": [
+    "Banca troca a definição de fragmentariedade pela de subsidiariedade.",
+    "Fragmentariedade não tem relação com “fragmentos” do verbo do tipo.",
+    "Proporcionalidade também proíbe proteção insuficiente."
+   ],
+   "questoes": [
+    {
+     "id": "a101-q51",
+     "tipo": "ce",
+     "enunciado": "Pelo princípio da fragmentariedade, o direito penal só deve intervir em ofensas realmente graves aos bens jurídicos mais relevantes.",
+     "gabarito": "C",
+     "comentario": "É o núcleo da fragmentariedade: só as agressões graves aos bens mais relevantes.",
+     "dispositivo": "Princípio da fragmentariedade",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCDF, Procurador · 2021"
+     }
+    },
+    {
+     "id": "a101-q52",
+     "tipo": "ce",
+     "enunciado": "Segundo o princípio da intervenção mínima, o direito penal somente deverá cuidar da proteção dos bens mais relevantes e imprescindíveis à vida social.",
+     "gabarito": "C",
+     "comentario": "A intervenção mínima limita a tutela penal aos bens mais relevantes, quando indispensável.",
+     "dispositivo": "Princípio da intervenção mínima",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-RN, Inspetor · 2015"
+     }
+    },
+    {
+     "id": "a101-q53",
+     "tipo": "ce",
+     "enunciado": "O princípio da fragmentariedade ou o caráter fragmentário do direito penal quer dizer que a pessoa cometerá o crime se sua conduta coincidir com qualquer verbo da descrição desse crime, ou seja, com qualquer fragmento de seu tipo penal.",
+     "gabarito": "E",
+     "comentario": "O nome não tem relação com os verbos do tipo. Fragmentariedade é a seleção de parte dos ilícitos para a proteção penal.",
+     "dispositivo": "Princípio da fragmentariedade",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Agente · 2016 · adaptada"
+     }
+    },
+    {
+     "id": "a101-q54",
+     "tipo": "ce",
+     "enunciado": "O princípio da ultima ratio ou da intervenção mínima do direito penal significa que a pessoa só cometerá um crime se a pessoa a ser prejudicada por esse crime o permitir.",
+     "gabarito": "E",
+     "comentario": "Ultima ratio é o Direito Penal como último recurso. Não depende de autorização da vítima.",
+     "dispositivo": "Princípio da intervenção mínima",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Agente · 2016 · adaptada"
+     }
+    },
+    {
+     "id": "a101-q55",
+     "tipo": "ce",
+     "enunciado": "Dado o princípio da fragmentariedade, o direito penal só deve ser utilizado quando insuficientes as outras formas de controle social.",
+     "gabarito": "E",
+     "comentario": "Essa é a definição de subsidiariedade. A fragmentariedade trata da relevância do bem e da gravidade da ofensa.",
+     "dispositivo": "Princípios da fragmentariedade e da subsidiariedade",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-RR · 2013 · adaptada"
+     }
+    },
+    {
+     "id": "a101-q56",
+     "tipo": "ce",
+     "enunciado": "Em consequência da fragmentariedade do direito penal, ainda que haja outras formas de sanção ou outros meios de controle social para a tutela de determinado bem jurídico, a criminalização, pelo direito penal, de condutas que invistam contra esse bem será adequada e recomendável.",
+     "gabarito": "E",
+     "comentario": "Se outros meios bastam, a criminalização não se recomenda.",
+     "dispositivo": "Princípio da intervenção mínima",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCU, Auditor · 2015"
+     }
+    },
+    {
+     "id": "a101-q57",
+     "tipo": "me",
+     "enunciado": "O direito penal só deve se preocupar com a proteção dos bens jurídicos mais essenciais à vida em sociedade, constituindo a sua intervenção a ultima ratio, ou seja, tal intervenção somente será exigida quando não se fizer suficiente a proteção proporcionada pelos demais ramos do direito. Tal conceito tem relação com o princípio da:",
+     "gabarito": "C",
+     "comentario": "Proteção dos bens essenciais e atuação como último recurso: intervenção mínima.",
+     "dispositivo": "Princípio da intervenção mínima",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-BA, Titular Notarial · 2013"
+     },
+     "opcoes": [
+      "anterioridade",
+      "reserva legal",
+      "intervenção mínima",
+      "proporcionalidade",
+      "intranscendência"
+     ]
+    },
+    {
+     "id": "a101-q58",
+     "tipo": "ce",
+     "enunciado": "Se sanções administrativas forem suficientes para proteger determinado bem jurídico, a subsidiariedade recomenda que a conduta não seja criminalizada.",
+     "gabarito": "C",
+     "comentario": "A pena só se justifica quando os outros meios de controle não bastam.",
+     "dispositivo": "Princípio da subsidiariedade",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q59",
+     "tipo": "ce",
+     "enunciado": "A proporcionalidade, em matéria penal, limita-se a proibir o excesso, sendo irrelevante a proteção insuficiente do bem jurídico.",
+     "gabarito": "E",
+     "comentario": "Há também a proibição da proteção deficiente.",
+     "dispositivo": "Princípio da proporcionalidade",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a101-b8",
+   "titulo": "Insignificância: os quatro requisitos",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "STF, HC 84.412; princípio da insignificância",
+    "texto": "Vetores fixados pelo STF: mínima ofensividade da conduta; nenhuma periculosidade social da ação; reduzidíssimo grau de reprovabilidade do comportamento; inexpressividade da lesão jurídica provocada."
+   },
+   "explicacao": "O furto de um item de valor irrisório se encaixa na lei (**tipicidade formal**), mas não machuca o bem jurídico de modo relevante: falta **tipicidade material**. O resultado é a **atipicidade**, e a absolvição. Para isso o STF exige **quatro vetores juntos**. Primariedade e valor abaixo de um salário mínimo **não** são requisitos dessa lista. O STJ costuma usar como referência valor de até cerca de **10% do salário mínimo** da época do fato, mas olha o conjunto. A reincidência pesa muito contra, sem impedir de forma automática. No furto, o STJ fixou (Tema 1.205) que **devolver o bem** na hora e por inteiro **não basta, sozinho**, para aplicar o princípio. Não confunda com a **bagatela imprópria**: nela o fato é crime, mas a pena se mostra desnecessária no caso concreto.",
+   "resumo": [
+    "Exclui a tipicidade material.",
+    "Quatro vetores cumulativos do STF.",
+    "Referência usual: cerca de 10% do salário mínimo.",
+    "Reincidência não afasta automaticamente.",
+    "Restituição do bem, sozinha, não garante o benefício (Tema 1.205)."
+   ],
+   "macete": "MARI: Mínima ofensividade, Ausência de periculosidade, Reduzida reprovabilidade, Inexpressividade da lesão.",
+   "pegadinhas": [
+    "A conduta continua formalmente típica; o que falta é a tipicidade material.",
+    "Não é causa de exclusão da ilicitude nem da culpabilidade.",
+    "Primariedade não é um dos quatro vetores.",
+    "Bagatela imprópria: o crime existe, a pena é que se dispensa."
+   ],
+   "questoes": [
+    {
+     "id": "a101-q60",
+     "tipo": "me",
+     "enunciado": "De acordo com o entendimento jurisprudencial do STF acerca dos princípios penais fundamentais, a aplicabilidade do princípio da insignificância deve ser analisada em conexão com os postulados:",
+     "gabarito": "A",
+     "comentario": "O STF liga a insignificância à fragmentariedade e à intervenção mínima do Estado em matéria penal.",
+     "dispositivo": "STF, HC 84.412",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Delegado · 2024"
+     },
+     "opcoes": [
+      "da fragmentariedade e da intervenção mínima",
+      "do controle social e da fragmentariedade",
+      "do controle social e da subsidiariedade",
+      "da subsidiariedade e da intervenção mínima",
+      "do controle social e da intervenção mínima"
+     ]
+    },
+    {
+     "id": "a101-q61",
+     "tipo": "me",
+     "enunciado": "De acordo com o entendimento do STF, a aplicação do princípio da insignificância pressupõe a constatação de certos vetores. Tais vetores incluem:",
+     "gabarito": "A",
+     "comentario": "O reduzidíssimo grau de reprovabilidade é um dos quatro vetores. As demais alternativas invertem os outros.",
+     "dispositivo": "STF, HC 84.412",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-MT, Delegado · 2017"
+     },
+     "opcoes": [
+      "reduzidíssimo grau de reprovabilidade do comportamento",
+      "desvalor relevante da conduta e do resultado",
+      "mínima periculosidade social da ação",
+      "relevante ofensividade da conduta do agente",
+      "expressiva lesão jurídica provocada"
+     ]
+    },
+    {
+     "id": "a101-q62",
+     "tipo": "ce",
+     "enunciado": "O fato de a vítima ser juiz de direito demonstra maior reprovabilidade da conduta de João (que subtraiu sacola de roupas usadas), o que impede o reconhecimento do princípio da insignificância.",
+     "gabarito": "E",
+     "comentario": "A profissão da vítima, sozinha, não aumenta a reprovabilidade a ponto de impedir o princípio: olham-se os vetores no caso concreto.",
+     "dispositivo": "STF, HC 84.412",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPU, Analista · 2016"
+     }
+    },
+    {
+     "id": "a101-q63",
+     "tipo": "ce",
+     "enunciado": "O princípio da insignificância no direito penal dispõe que nenhuma vida humana será considerada insignificante, sendo que todas deverão ser protegidas.",
+     "gabarito": "E",
+     "comentario": "Insignificância trata de lesão irrisória ao bem jurídico, que afasta a tipicidade material. Não é um discurso sobre o valor da vida.",
+     "dispositivo": "Princípio da insignificância",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Agente · 2016 · adaptada"
+     }
+    },
+    {
+     "id": "a101-q64",
+     "tipo": "ce",
+     "enunciado": "Conforme o STF, para que incida o princípio da insignificância e, consequentemente, seja afastada a recriminação penal, é indispensável que a conduta do agente seja marcada por ofensividade mínima ao bem jurídico tutelado, reduzido grau de reprovabilidade, inexpressividade da lesão, e nenhuma periculosidade social.",
+     "gabarito": "C",
+     "comentario": "Lista os quatro vetores cumulativos.",
+     "dispositivo": "STF, HC 84.412",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SE, Técnico · 2014"
+     }
+    },
+    {
+     "id": "a101-q65",
+     "tipo": "ce",
+     "enunciado": "Depreende-se da aplicação do princípio da insignificância a determinado caso que a conduta em questão é formal e materialmente atípica.",
+     "gabarito": "E",
+     "comentario": "A conduta continua formalmente típica; o que falta é a tipicidade material.",
+     "dispositivo": "Princípio da insignificância",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-PB, Juiz · 2015 · adaptada"
+     }
+    },
+    {
+     "id": "a101-q66",
+     "tipo": "ce",
+     "enunciado": "De acordo com o entendimento do STF, para a incidência do princípio da insignificância, basta que a conduta do agente tenha mínima ofensividade.",
+     "gabarito": "E",
+     "comentario": "Os vetores são cumulativos: um só não basta.",
+     "dispositivo": "STF, HC 84.412",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-RR · 2013 · adaptada"
+     }
+    },
+    {
+     "id": "a101-q67",
+     "tipo": "ce",
+     "enunciado": "A prática constante de comportamentos contrários à lei penal, ainda que insignificantes, implica a perda da característica de bagatela desses comportamentos, devendo o agente submeter-se ao direito penal, dada a reprovabilidade da conduta.",
+     "gabarito": "E",
+     "comentario": "A habitualidade pesa contra e costuma afastar o benefício, porque aumenta a reprovabilidade.",
+     "dispositivo": "STF e STJ, reiteração delitiva",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SE, Titular Notarial · 2014"
+     }
+    },
+    {
+     "id": "a101-q68",
+     "tipo": "ce",
+     "enunciado": "Segundo a jurisprudência do STF e do STJ, a aplicação do princípio da insignificância no direito penal está condicionada ao atendimento, concomitante, dos seguintes requisitos: primariedade do agente, valor do objeto material da infração inferior a um salário mínimo, não contribuição da vítima para a deflagração da ação criminosa, ausência de violência ou grave ameaça à pessoa.",
+     "gabarito": "E",
+     "comentario": "Os requisitos citados não são os do STF e do STJ. Primariedade e salário mínimo não integram os quatro vetores.",
+     "dispositivo": "STF, HC 84.412",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PG-DF, Procurador · 2013"
+     }
+    },
+    {
+     "id": "a101-q69",
+     "tipo": "me",
+     "enunciado": "Constitui um dos vetores exigidos pelo STF para a aplicação do princípio da insignificância:",
+     "gabarito": "C",
+     "comentario": "Os quatro vetores são mínima ofensividade, nenhuma periculosidade social, reduzidíssima reprovabilidade e lesão inexpressiva.",
+     "dispositivo": "STF, HC 84.412",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "a primariedade do agente",
+      "o valor do bem inferior a um salário mínimo",
+      "o reduzidíssimo grau de reprovabilidade do comportamento",
+      "a ausência de contribuição da vítima",
+      "a confissão espontânea"
+     ]
+    },
+    {
+     "id": "a101-q70",
+     "tipo": "ce",
+     "enunciado": "Segundo o STJ, a restituição imediata e integral do bem furtado não constitui, por si só, motivo suficiente para a incidência do princípio da insignificância.",
+     "gabarito": "C",
+     "comentario": "Tese do Tema 1.205 do STJ.",
+     "dispositivo": "STJ, Tema 1.205; CP, art. 155",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q71",
+     "tipo": "ce",
+     "enunciado": "Na chamada bagatela imprópria, o fato é típico, ilícito e culpável, mas a aplicação da pena se mostra desnecessária no caso concreto.",
+     "gabarito": "C",
+     "comentario": "Diferente da insignificância, que afasta a própria tipicidade material.",
+     "dispositivo": "CP, art. 59",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a101-b9",
+   "titulo": "Insignificância: onde entra e onde não entra",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "STJ, Súmulas 589, 599 e 606; Temas 1.143 e 1.218",
+    "texto": "STJ, Súmula 589: É inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.\nSTJ, Súmula 599: O princípio da insignificância é inaplicável aos crimes contra a administração pública.\nSTJ, Súmula 606: Não se aplica o princípio da insignificância a casos de transmissão clandestina de sinal de internet via radiofrequência, que caracteriza o fato típico previsto no art. 183 da Lei n. 9.472/1997."
+   },
+   "explicacao": "Em regra **não se aplica**: crimes com violência ou grave ameaça (roubo), violência doméstica contra a mulher, crimes contra a administração pública, moeda falsa, tráfico de drogas e contrabando. O STF, em casos concretos, já admitiu o princípio em crime contra a administração, mas a súmula do STJ é a resposta usual em prova que cita o STJ. Dois temas são a cara da PRF. **Descaminho** (iludir o imposto de mercadoria permitida): aplica-se até **R$ 20.000,00** em tributos, mas a **reiteração** impede, independentemente do valor, salvo se o caso concreto mostrar que a medida é socialmente recomendável (Tema 1.218 do STJ). **Contrabando** (mercadoria proibida): em regra não se aplica; para **cigarros**, o STJ admite quando a apreensão **não passa de 1.000 maços**, salvo reiteração (Tema 1.143).",
+   "resumo": [
+    "Violência ou grave ameaça afasta o princípio.",
+    "Violência doméstica contra a mulher: não (Súmula 589).",
+    "Administração pública: não, para o STJ (Súmula 599).",
+    "Descaminho: até R$ 20 mil, salvo reiteração.",
+    "Contrabando de cigarros: até 1.000 maços, salvo reiteração."
+   ],
+   "macete": "Na fronteira: descaminho 20 mil; cigarro 1.000 maços. Repetiu, perdeu.",
+   "pegadinhas": [
+    "Descaminho é imposto iludido; contrabando é mercadoria proibida.",
+    "O limite de 1.000 maços é só para cigarros.",
+    "Súmula 599 é do STJ: leia qual tribunal o enunciado cita."
+   ],
+   "questoes": [
+    {
+     "id": "a101-q72",
+     "tipo": "ce",
+     "enunciado": "É possível a aplicação do princípio da insignificância nos crimes contra a administração pública, desde que o prejuízo seja em valor inferior a um salário mínimo.",
+     "gabarito": "E",
+     "comentario": "Para o STJ, o princípio é inaplicável a esses crimes, sem faixa de valor.",
+     "dispositivo": "STJ, Súmula 599",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STJ, Analista Judiciário · 2018"
+     }
+    },
+    {
+     "id": "a101-q73",
+     "tipo": "ce",
+     "enunciado": "É inaplicável o princípio da insignificância aos crimes contra a administração pública, pois a punição do agente, nesse caso, tem o propósito de resguardar não apenas o aspecto patrimonial, mas, principalmente, a moral administrativa.",
+     "gabarito": "C",
+     "comentario": "É a linha do STJ: protege-se também a moralidade administrativa.",
+     "dispositivo": "STJ, Súmula 599",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · AGU, Advogado da União · 2012"
+     }
+    },
+    {
+     "id": "a101-q74",
+     "tipo": "ce",
+     "enunciado": "Em abordagem rodoviária, foram apreendidos 600 maços de cigarros contrabandeados com pessoa sem histórico de condutas semelhantes. Segundo o entendimento do STJ, é possível, nessa situação, a aplicação do princípio da insignificância.",
+     "gabarito": "C",
+     "comentario": "A quantidade não ultrapassa 1.000 maços e não há reiteração.",
+     "dispositivo": "STJ, Tema 1.143; CP, art. 334-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q75",
+     "tipo": "ce",
+     "enunciado": "A reiteração delitiva é irrelevante para a aplicação da insignificância ao descaminho quando o tributo iludido for inferior a R$ 20.000,00.",
+     "gabarito": "E",
+     "comentario": "Pelo Tema 1.218, a reiteração obsta o princípio independentemente do valor, ressalvado o caso em que a medida se mostre socialmente recomendável.",
+     "dispositivo": "STJ, Tema 1.218; CP, art. 334",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q76",
+     "tipo": "ce",
+     "enunciado": "É inaplicável o princípio da insignificância às contravenções penais praticadas contra a mulher no âmbito das relações domésticas.",
+     "gabarito": "C",
+     "comentario": "Texto da Súmula 589 do STJ, que alcança crimes e contravenções.",
+     "dispositivo": "STJ, Súmula 589",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q77",
+     "tipo": "ce",
+     "enunciado": "O princípio da insignificância pode ser aplicado ao roubo quando o valor do bem subtraído for ínfimo.",
+     "gabarito": "E",
+     "comentario": "A violência ou grave ameaça à pessoa afasta o princípio, qualquer que seja o valor.",
+     "dispositivo": "CP, art. 157",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a101-b10",
+   "titulo": "Crimes que a Constituição já endurece, júri e menoridade",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CF, art. 5º, XXXVIII e XLII a XLIV; art. 22, I; art. 228",
+    "texto": "XLII - a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei;\n\nXLIII - a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem;\n\nXLIV - constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático;\n\nArt. 228. São penalmente inimputáveis os menores de dezoito anos, sujeitos às normas da legislação especial."
+   },
+   "explicacao": "São dois grupos. **Imprescritíveis e inafiançáveis**: racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático. **Inafiançáveis e sem graça nem anistia**: tortura, tráfico, terrorismo e hediondos. Todos são inafiançáveis. O STF considera que a **injúria racial** é forma de racismo (hoje ela está na Lei nº 7.716/1989) e enquadrou a **homofobia e a transfobia** nessa lei até que o Congresso legisle. A vedação de graça alcança o **indulto**. Só a **União** legisla sobre Direito Penal; lei complementar pode autorizar os Estados a tratar de questões específicas. O **Júri** julga os crimes **dolosos contra a vida**; **latrocínio** não vai a júri (Súmula 603 do STF), nem a lesão corporal seguida de morte. **Menores de 18 anos** são inimputáveis.",
+   "resumo": [
+    "Racismo e grupos armados: inafiançáveis e imprescritíveis.",
+    "Tortura, tráfico, terrorismo e hediondos: inafiançáveis, sem graça ou anistia.",
+    "Competência para legislar: União.",
+    "Júri: dolosos contra a vida; latrocínio fica fora.",
+    "Menor de 18: inimputável."
+   ],
+   "macete": "RAÇÃO não prescreve (RAcismo e AÇÃO de grupos armados). TTTH não ganha graça (Tortura, Tráfico, Terrorismo, Hediondos).",
+   "pegadinhas": [
+    "Tortura e tráfico são prescritíveis pela Constituição.",
+    "Ação de grupos armados: a Constituição fala em imprescritível e inafiançável, não em graça ou anistia.",
+    "Latrocínio é crime contra o patrimônio."
+   ],
+   "questoes": [
+    {
+     "id": "a101-q78",
+     "tipo": "ce",
+     "enunciado": "A ação de grupos armados civis contra o Estado democrático constitui crime insuscetível de graça ou anistia.",
+     "gabarito": "E",
+     "comentario": "A Constituição diz que a ação de grupos armados é inafiançável e imprescritível. A vedação de graça e anistia está no inciso XLIII, que não a menciona.",
+     "dispositivo": "CF, art. 5º, XLIII e XLIV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DEPEN, Agente Penitenciário · 2013"
+     }
+    },
+    {
+     "id": "a101-q79",
+     "tipo": "ce",
+     "enunciado": "A Constituição Federal considera imprescritíveis a tortura e o tráfico ilícito de entorpecentes.",
+     "gabarito": "E",
+     "comentario": "São inafiançáveis e insuscetíveis de graça ou anistia. Imprescritíveis são o racismo e a ação de grupos armados.",
+     "dispositivo": "CF, art. 5º, XLII a XLIV",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q80",
+     "tipo": "ce",
+     "enunciado": "A ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático constitui crime inafiançável e imprescritível.",
+     "gabarito": "C",
+     "comentario": "Texto do inciso XLIV.",
+     "dispositivo": "CF, art. 5º, XLIV",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q81",
+     "tipo": "ce",
+     "enunciado": "O latrocínio, por resultar em morte, é julgado pelo Tribunal do Júri.",
+     "gabarito": "E",
+     "comentario": "É crime contra o patrimônio e compete ao juiz singular.",
+     "dispositivo": "STF, Súmula 603; CP, art. 157, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q82",
+     "tipo": "ce",
+     "enunciado": "Lei complementar pode autorizar os Estados a legislar sobre questões específicas de Direito Penal.",
+     "gabarito": "C",
+     "comentario": "A competência é privativa da União, com a possibilidade de delegação do parágrafo único do art. 22.",
+     "dispositivo": "CF, art. 22, I e parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a101-q83",
+     "tipo": "ce",
+     "enunciado": "Pessoa com dezessete anos que pratica conduta descrita como crime responde criminalmente, com redução de pena.",
+     "gabarito": "E",
+     "comentario": "É inimputável e responde por ato infracional, conforme o Estatuto da Criança e do Adolescente.",
+     "dispositivo": "CF, art. 228; CP, art. 27",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

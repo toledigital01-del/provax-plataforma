@@ -1,0 +1,25 @@
+{
+  "materias": [
+    {
+      "id": "legislacao-transito",
+      "nome": "Legislação de Trânsito",
+      "descricao": "CTB e resoluções do CONTRAN, a partir do texto legal.",
+      "pasta": "legislacao-transito",
+      "cor": "#1b4a96",
+      "capa": "/capas/capa-transito-v3.webp",
+      "ativa": true,
+      "extras": [
+        "radar-dados",
+        "infracoes"
+      ]
+    },
+    {
+      "id": "direito-penal",
+      "nome": "Direito Penal",
+      "descricao": "Parte geral e crimes do edital, a partir do texto legal.",
+      "pasta": "direito-penal",
+      "cor": "#1b4a96",
+      "ativa": true
+    }
+  ]
+}

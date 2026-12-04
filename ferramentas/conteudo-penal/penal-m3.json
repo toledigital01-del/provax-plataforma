@@ -1,0 +1,152 @@
+[
+ {
+  "aula": "02a",
+  "src": "CEBRASPE — Pref. Camaçari — 2024",
+  "stem": "1. Hodiernamente, no que concerne aos elementos do crime, o dolo e a culpa são integrantes:",
+  "alts": [
+   "A) da punibilidade",
+   "B) da culpabilidade",
+   "C) do fato típico",
+   "D) da potencial consciência da ilicitude",
+   "E) da antijuridicidade"
+  ],
+  "gab": "Gabarito: Letra C."
+ },
+ {
+  "aula": "02a",
+  "src": "CESPE — DPE-RS, Defensor — 2022",
+  "stem": "2. Segundo a teoria adotada pelo Código Penal brasileiro, a conduta humana, comissiva ou omissiva, é sempre projetada a um fim e iluminada pelo acolhimento ou desprezo a um valor reconhecido pelo direito.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02a",
+  "src": "CESPE — PF, Delegado — 2021",
+  "stem": "3. A consciência atual da ilicitude é elemento do dolo, conforme a teoria finalista da ação.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02b",
+  "src": "CEBRASPE — MPE-SC — 2023",
+  "stem": "1. Nos crimes omissivos impróprios, a relação de causalidade somente será constituída se, com base em elementos empíricos, for possível concluir, com alto grau de probabilidade, que o resultado não ocorreria caso a ação devida fosse efetivamente realizada.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02b",
+  "src": "CEBRASPE — MPE-SC — 2023",
+  "stem": "2. O rol legal de hipóteses com base no qual o agente deve agir para evitar o resultado, assumindo a posição de garantidor, é exemplificativo.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02b",
+  "src": "CESPE — TCDF — 2021",
+  "stem": "3. O ordenamento jurídico brasileiro admite que fato típico capaz de caracterizar um crime pode decorrer de uma conduta comissiva ou omissiva.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02b",
+  "src": "CESPE — PRF, CFORM — 2021",
+  "stem": "4. O crime culposo pode ocorrer por imprudência, negligência ou imperícia, sendo esta última caracterizada pelo comportamento positivo em um ato sem o cuidado necessário, ou seja, uma ação descuidada.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02c",
+  "src": "CEBRASPE — DPE-AC — 2024",
+  "stem": "1. Alberto efetuou disparos de arma de fogo contra Bruno, mas não o acertou. Todavia, em razão do susto, a vítima teve um colapso nervoso e morreu. A causa da morte de Bruno é:",
+  "alts": [
+   "A) superveniente e absolutamente independente",
+   "B) preexistente e absolutamente independente",
+   "C) concomitante e relativamente independente",
+   "D) concomitante e absolutamente independente",
+   "E) preexistente e relativamente independente"
+  ],
+  "gab": "Gabarito: Letra C."
+ },
+ {
+  "aula": "02c",
+  "src": "CESPE — TCDF, Procurador — 2021",
+  "stem": "2. A superveniência de causa relativamente independente que, por si só, produziu o resultado danoso não exclui a imputação.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02c",
+  "src": "CESPE — PC-PE, Delegado (adaptada) — 2016",
+  "stem": "3. Segundo a teoria da imputação objetiva, cuja finalidade é limitar a responsabilidade penal, o resultado não pode ser atribuído à conduta do agente quando o seu agir decorre da prática de um risco permitido ou de uma conduta que diminua o risco proibido.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02c",
+  "src": "CESPE — AGU, Advogado da União — 2015",
+  "stem": "4. Como a relação de causalidade constitui elemento do tipo penal no direito brasileiro, foi adotada como regra, no CP, a teoria da causalidade adequada, também conhecida como teoria da equivalência dos antecedentes causais.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02d",
+  "src": "CEBRASPE — DPE-AC — 2024",
+  "stem": "1. Gonzalez, desejando eliminar a vida de Oliveira, que se encontrava em praça pública, instalou no local uma poderosa bomba, a qual, ao ser detonada, matou todas as pessoas que ali estavam. Nessa situação hipotética, Gonzalez agiu com dolo direto de primeiro grau contra Oliveira e as demais pessoas que morreram no local.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02e",
+  "src": "CESPE — PC-GO, Escrivão (adaptada) — 2016",
+  "stem": "1. Nos crimes materiais, a consumação só ocorre ante a produção do resultado naturalístico, enquanto que, nos crimes formais, este resultado é dispensável.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02e",
+  "src": "CESPE — PC-PE, Delegado (adaptada) — 2016",
+  "stem": "2. O estudo do nexo causal nos crimes de mera conduta é relevante, uma vez que se observa o elo entre a conduta humana propulsora do crime e o resultado naturalístico.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02f",
+  "src": "CESPE — MPE-AP, Promotor — 2021",
+  "stem": "1. É possível a tentativa:",
+  "alts": [
+   "A) nas contravenções penais",
+   "B) nos crimes habituais",
+   "C) nos crimes culposos",
+   "D) nos crimes unissubsistentes",
+   "E) nos crimes praticados com dolo eventual"
+  ],
+  "gab": "Gabarito: Letra E."
+ },
+ {
+  "aula": "02f",
+  "src": "CESPE — Sold. PM-SC — 2023",
+  "stem": "2. Admite-se punição para a forma tentada de:",
+  "alts": [
+   "A) contravenção penal",
+   "B) crime habitual",
+   "C) crime culposo",
+   "D) crime praticado com dolo eventual",
+   "E) crime omissivo próprio"
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "02g",
+  "src": "CESPE — TJ-SE, Titular Notarial (adaptada) — 2014",
+  "stem": "1. É causa de exclusão da culpabilidade o fato de a conduta ser praticada por meio de coação física irresistível.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02g",
+  "src": "CESPE — DPE-RS, Defensor — 2022",
+  "stem": "2. O erro de tipo tem como consequência jurídica a exclusão do dolo enquanto elemento subjetivo, sendo vedada, nesse caso, a responsabilização penal do agente por crime culposo.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ }
+]

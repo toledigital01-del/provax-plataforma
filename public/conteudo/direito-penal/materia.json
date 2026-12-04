@@ -1,0 +1,176 @@
+{
+ "id": "direito-penal",
+ "nome": "Direito Penal",
+ "edital": {
+  "origem": "Edital PRF/Cebraspe nº 1, de 18/01/2021 (último edital publicado).",
+  "itens": [
+   "1 Princípios básicos.",
+   "2 Aplicação da lei penal: a lei penal no tempo (tempo do crime e conflito de leis penais no tempo) e no espaço (lugar do crime, territorialidade e extraterritorialidade).",
+   "3 Tipicidade: crime doloso e culposo; erro de tipo; crime consumado e tentado; crime impossível; punibilidade e causas de extinção.",
+   "4 Ilicitude: causas de exclusão e excesso punível.",
+   "5 Culpabilidade: causas de exclusão; imputabilidade; erro de proibição.",
+   "6 Crimes contra a pessoa, o patrimônio, a dignidade sexual, a incolumidade pública, a fé pública e a Administração Pública."
+  ]
+ },
+ "trilhaNota": "Por que nesta ordem: primeiro os limites do poder de punir, depois a teoria do crime e, por fim, os crimes em espécie.",
+ "orientacao": "Siga as aulas na ordem. As que aparecem “em breve” ainda estão sendo escritas.",
+ "modulos": [
+  {
+   "id": "m1",
+   "titulo": "Módulo 1 · A base",
+   "objetivo": "Os princípios que limitam o poder de punir e como a lei penal vale no tempo e no espaço.",
+   "aulas": [
+    {
+     "id": "aula-01",
+     "numero": 1,
+     "titulo": "Princípios do Direito Penal",
+     "peso": 4,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-02",
+     "numero": 2,
+     "titulo": "Aplicação da lei penal",
+     "peso": 5,
+     "status": "pronta"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "titulo": "Módulo 2 · Teoria do crime",
+   "objetivo": "O que é preciso para existir crime e para alguém responder por ele.",
+   "aulas": [
+    {
+     "id": "aula-03",
+     "numero": 3,
+     "titulo": "Fato típico e tipicidade",
+     "peso": 4,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-04",
+     "numero": 4,
+     "titulo": "Dolo, culpa e erro de tipo",
+     "peso": 5,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-05",
+     "numero": 5,
+     "titulo": "Consumação, tentativa e crime impossível",
+     "peso": 5,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-06",
+     "numero": 6,
+     "titulo": "Punibilidade e sua extinção",
+     "peso": 3,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-07",
+     "numero": 7,
+     "titulo": "Ilicitude e suas excludentes",
+     "peso": 4,
+     "status": "breve"
+    },
+    {
+     "id": "aula-08",
+     "numero": 8,
+     "titulo": "Culpabilidade, imputabilidade e erro de proibição",
+     "peso": 4,
+     "status": "breve"
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "titulo": "Módulo 3 · Crimes em espécie",
+   "objetivo": "Os grupos de crimes que o edital lista.",
+   "aulas": [
+    {
+     "id": "aula-09",
+     "numero": 9,
+     "titulo": "Crimes contra a pessoa",
+     "peso": 4,
+     "status": "breve"
+    },
+    {
+     "id": "aula-10",
+     "numero": 10,
+     "titulo": "Crimes contra o patrimônio",
+     "peso": 5,
+     "status": "breve"
+    },
+    {
+     "id": "aula-11",
+     "numero": 11,
+     "titulo": "Crimes contra a dignidade sexual",
+     "peso": 2,
+     "status": "breve"
+    },
+    {
+     "id": "aula-12",
+     "numero": 12,
+     "titulo": "Crimes contra a incolumidade pública",
+     "peso": 2,
+     "status": "breve"
+    },
+    {
+     "id": "aula-13",
+     "numero": 13,
+     "titulo": "Crimes contra a fé pública",
+     "peso": 3,
+     "status": "breve"
+    },
+    {
+     "id": "aula-14",
+     "numero": 14,
+     "titulo": "Crimes contra a Administração Pública",
+     "peso": 5,
+     "status": "breve"
+    }
+   ]
+  }
+ ],
+ "aulas": [
+  {
+   "id": "aula-01",
+   "arquivo": "aula-01.json",
+   "numero": 1,
+   "titulo": "Princípios do Direito Penal"
+  },
+  {
+   "id": "aula-02",
+   "arquivo": "aula-02.json",
+   "numero": 2,
+   "titulo": "Aplicação da lei penal"
+  },
+  {
+   "id": "aula-03",
+   "arquivo": "aula-03.json",
+   "numero": 3,
+   "titulo": "Fato típico e tipicidade"
+  },
+  {
+   "id": "aula-04",
+   "arquivo": "aula-04.json",
+   "numero": 4,
+   "titulo": "Dolo, culpa e erro de tipo"
+  },
+  {
+   "id": "aula-05",
+   "arquivo": "aula-05.json",
+   "numero": 5,
+   "titulo": "Consumação, tentativa e crime impossível"
+  },
+  {
+   "id": "aula-06",
+   "arquivo": "aula-06.json",
+   "numero": 6,
+   "titulo": "Punibilidade e sua extinção"
+  }
+ ]
+}

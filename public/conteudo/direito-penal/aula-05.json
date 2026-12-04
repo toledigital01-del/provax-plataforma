@@ -1,0 +1,703 @@
+{
+ "id": "aula-05",
+ "numero": 5,
+ "titulo": "Consumação, tentativa e crime impossível",
+ "resumoAula": "O caminho do crime: consumação, tentativa, desistência, arrependimentos, crime impossível e flagrante preparado.",
+ "edital": "Edital PRF 2021, Direito Penal, item 3 (crime consumado e tentado; crime impossível)",
+ "tempoEstimadoMin": 95,
+ "radar": {
+  "baseadoEm": "Edital PRF 2021 (crime consumado e tentado; crime impossível) e questões Cebraspe do concurso e do curso de formação da PRF e de outras carreiras.",
+  "peso": "Muito alto: corrupção ativa na blitz, furto e roubo com fuga de um dos agentes e os arrependimentos aparecem com frequência.",
+  "pegadinhasClassicas": [
+   "Oferecer vantagem ao policial já consuma a corrupção ativa.",
+   "Furto e roubo: basta a inversão da posse, sem posse tranquila.",
+   "Desistência e arrependimento eficaz: só os atos já praticados; nada de tentativa.",
+   "Arrependimento posterior: sem violência, até o recebimento da denúncia, reduz 1/3 a 2/3.",
+   "Crime impossível exige ineficácia ou impropriedade absoluta.",
+   "Câmera e vigilante não tornam o furto impossível."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a105-b1",
+   "titulo": "Iter criminis: o caminho do crime",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 31",
+    "texto": "Art. 31 - O ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário, não são puníveis, se o crime não chega, pelo menos, a ser tentado."
+   },
+   "explicacao": "O crime doloso percorre fases: **cogitação** (pensar e decidir), **preparação** (reunir meios, estudar o local), **execução** (começar a realizar o tipo) e **consumação**. O **exaurimento** é o que vem depois da consumação e não é fase obrigatória. A **cogitação nunca é punida**. A preparação, em regra, também não, salvo quando o próprio ato preparatório já é **crime autônomo** (associação criminosa, petrechos para falsificação de moeda) ou quando a lei manda punir (a Lei nº 13.260/2016 pune atos preparatórios de terrorismo). O marco entre preparar e executar é o ponto mais discutido: a teoria **objetivo-formal** exige começar a praticar o **verbo** do tipo; outras aceitam atos imediatamente anteriores ligados a ele.",
+   "resumo": [
+    "Fases: cogitação, preparação, execução e consumação.",
+    "Exaurimento vem depois da consumação.",
+    "Cogitação é sempre impunível; preparação, em regra.",
+    "Ajuste e auxílio sem início de execução não se punem, salvo lei expressa."
+   ],
+   "macete": "CoPrEC: Cogita, Prepara, Executa, Consuma.",
+   "pegadinhas": [
+    "Chamar a separação dos meios de ato de execução.",
+    "Punir a cogitação revelada a terceiro.",
+    "Tratar o exaurimento como requisito da consumação."
+   ],
+   "questoes": [
+    {
+     "id": "a105-q01",
+     "tipo": "ce",
+     "enunciado": "O iter criminis é composto por fases, entre as quais se inclui a fase de execução, que consiste no ato de separar os meios necessários para a consecução do plano delituoso.",
+     "gabarito": "E",
+     "comentario": "Separar os meios é preparação. Executar é começar a realizar o tipo.",
+     "dispositivo": "CP, art. 14, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2020 · 3ª turma, 1ª prova"
+     }
+    },
+    {
+     "id": "a105-q02",
+     "tipo": "ce",
+     "enunciado": "Considere que Vitor, para matar um desafeto, tenha adquirido ilegalmente uma arma, guardado-a em casa e marcado um encontro com a vítima, mas desistido durante a noite, sendo preso no dia seguinte, em um shopping. Nessa situação, Vitor responderá por tentativa de homicídio.",
+     "gabarito": "E",
+     "comentario": "Não houve início de execução do homicídio: há apenas preparação. Ele pode responder pelo que já é crime em si, como a posse ilegal da arma.",
+     "dispositivo": "CP, arts. 14, II, e 31",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2019 · 1ª prova · adaptada"
+     }
+    },
+    {
+     "id": "a105-q03",
+     "tipo": "me",
+     "enunciado": "Iter criminis corresponde ao percurso do crime, compreendido entre o momento da cogitação pelo agente até os efeitos após sua consumação. Considera-se punível o crime tentado no caso de:",
+     "gabarito": "E",
+     "comentario": "A tentativa exige execução iniciada e interrupção alheia à vontade. Planejar e preparar não se pune; meio absolutamente ineficaz é crime impossível; desistir é desistência voluntária.",
+     "dispositivo": "CP, arts. 14, II, 15 e 17",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJPA · 2020"
+     },
+     "opcoes": [
+      "o agente ser flagrado elaborando os planos para a prática do crime",
+      "o agente ser flagrado realizando atos de preparação para o crime",
+      "o crime, iniciada a execução, não se consumar por ineficácia absoluta do meio empregado para sua prática",
+      "o agente, iniciada a execução, desistir de prosseguir com a ação, impedindo seu resultado",
+      "o crime, iniciada a execução, não se consumar por circunstâncias alheias à vontade do agente"
+     ]
+    },
+    {
+     "id": "a105-q04",
+     "tipo": "ce",
+     "enunciado": "O auxílio prestado a um homicídio que não chega sequer a ser tentado é punível como participação em tentativa.",
+     "gabarito": "E",
+     "comentario": "Sem ao menos o início da execução, a participação não se pune, salvo disposição expressa.",
+     "dispositivo": "CP, art. 31",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a105-b2",
+   "titulo": "Consumação",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 14, I",
+    "texto": "Art. 14 - Diz-se o crime:\nI - consumado, quando nele se reúnem todos os elementos de sua definição legal;"
+   },
+   "explicacao": "**Consumado** é o crime que reuniu **todos os elementos** do tipo. O momento muda conforme a espécie: no **material**, com o resultado; no **formal** e no de **mera conduta**, com a conduta; no **culposo**, com o resultado; no **omissivo próprio**, com a omissão; no **permanente**, desde logo, prolongando-se. Cai muito: **roubo e furto** se consumam com a **inversão da posse**, ainda que por pouco tempo e sem posse tranquila (STJ, Súmula 582 e Tema 934). No **latrocínio**, se a morte se consuma, o crime está consumado mesmo sem a subtração (STF, Súmula 610). A **corrupção ativa** é formal: basta **oferecer ou prometer**, ainda que o funcionário recuse. O **descaminho** também é tratado como formal: não depende da constituição definitiva do tributo.",
+   "resumo": [
+    "Consumação: todos os elementos do tipo.",
+    "Furto e roubo: inversão da posse.",
+    "Latrocínio: morte consumada basta.",
+    "Corrupção ativa: consuma-se com a oferta ou promessa."
+   ],
+   "macete": "Pegou, consumou. Ofereceu, consumou.",
+   "pegadinhas": [
+    "Exigir posse mansa e pacífica no furto ou roubo.",
+    "Dizer que a corrupção ativa depende do aceite.",
+    "Achar que o latrocínio é tentado quando a vítima morre e nada é levado."
+   ],
+   "questoes": [
+    {
+     "id": "a105-q05",
+     "tipo": "ce",
+     "enunciado": "Em uma blitz, um condutor oferece dinheiro a um policial rodoviário federal para ser liberado. Se o policial não aceitar, a conduta deve ser punida na modalidade tentada.",
+     "gabarito": "E",
+     "comentario": "A corrupção ativa se consuma com o oferecimento. A recusa não muda nada.",
+     "dispositivo": "CP, art. 333",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2021 · adaptada"
+     }
+    },
+    {
+     "id": "a105-q06",
+     "tipo": "ce",
+     "enunciado": "O crime de corrupção ativa é tipicamente bilateral, porquanto não acontece de forma autônoma, sendo exigido para sua consumação que o funcionário público aceite a vantagem indevida.",
+     "gabarito": "E",
+     "comentario": "É autônomo: basta oferecer ou prometer a vantagem.",
+     "dispositivo": "CP, art. 333",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2014 · 1ª prova · adaptada"
+     }
+    },
+    {
+     "id": "a105-q07",
+     "tipo": "ce",
+     "enunciado": "Considere que um motorista tenha sido flagrado em rodovia federal próxima à fronteira transportando grande quantidade de mercadoria lícita estrangeira sem o pagamento do imposto de importação. A conduta configura descaminho consumado, ainda que não tenha havido constituição definitiva do crédito tributário e efetivo prejuízo ao erário.",
+     "gabarito": "C",
+     "comentario": "O descaminho é crime formal para os tribunais superiores e não se submete à exigência de lançamento definitivo.",
+     "dispositivo": "CP, art. 334",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a105-q08",
+     "tipo": "ce",
+     "enunciado": "Considere que Antônio e João, previamente ajustados, tenham entrado em uma residência para furtar e sido surpreendidos pelo morador; Antônio foi preso e João fugiu levando parte dos objetos. Nessa situação, Antônio responderá por furto tentado e João, por furto consumado.",
+     "gabarito": "E",
+     "comentario": "O crime é um só para os dois. Consumada a subtração por um, os dois respondem por furto consumado.",
+     "dispositivo": "CP, arts. 29 e 155",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2015 · 2ª turma, 1ª prova · adaptada"
+     }
+    },
+    {
+     "id": "a105-q09",
+     "tipo": "ce",
+     "enunciado": "Considere que Pedro e Marcus tenham sido flagrados subtraindo, mediante ameaça com arma de fogo, o celular e dinheiro da vítima; Pedro, com o celular, foi preso, e Marcus fugiu com o dinheiro. Nessa situação, ambos praticaram roubo tentado.",
+     "gabarito": "E",
+     "comentario": "Houve inversão da posse, e a fuga de um com parte dos bens confirma a consumação, que alcança os dois.",
+     "dispositivo": "CP, arts. 29 e 157; STJ, Súmula 582",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2013 · adaptada"
+     }
+    },
+    {
+     "id": "a105-q10",
+     "tipo": "ce",
+     "enunciado": "Há latrocínio consumado quando o homicídio se consuma, ainda que o agente não realize a subtração dos bens da vítima.",
+     "gabarito": "C",
+     "comentario": "É o texto da súmula.",
+     "dispositivo": "STF, Súmula 610",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a105-b3",
+   "titulo": "Tentativa: conceito, pena e teoria adotada",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 14, II e parágrafo único",
+    "texto": "Art. 14, II - tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente.\nParágrafo único - Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços."
+   },
+   "explicacao": "A tentativa pede **três coisas**: **início da execução**, **não consumação** por motivo **alheio à vontade** e **dolo** de consumar (o dolo da tentativa é o mesmo do crime consumado). O CP adota a **teoria objetiva**: como o dano é menor, a pena é a do crime consumado **reduzida de 1/3 a 2/3**. A medida da redução depende do **caminho percorrido**: quanto **mais perto** da consumação, **menor** a redução. A exceção (“salvo disposição em contrário”) são os **crimes de atentado ou de empreendimento**, em que tentar e consumar têm a mesma pena, como a **evasão mediante violência** (art. 352). A tentativa é norma de **extensão**: tipicidade mediata.",
+   "resumo": [
+    "Execução iniciada + não consumação alheia à vontade + dolo.",
+    "Redução de 1/3 a 2/3.",
+    "Mais perto de consumar, menos redução.",
+    "Atentado: tentativa pune igual (art. 352)."
+   ],
+   "macete": "Quase lá, desconta pouco.",
+   "pegadinhas": [
+    "Dizer que o CP adota a teoria subjetiva.",
+    "Graduar a redução pela periculosidade do agente.",
+    "Reduzir a pena da tentativa nos crimes de atentado."
+   ],
+   "questoes": [
+    {
+     "id": "a105-q11",
+     "tipo": "ce",
+     "enunciado": "Considere que Joaquim, plenamente capaz, tenha desferido golpes de facão em Manoel com intenção de matá-lo, tendo a vítima sobrevivido por ter sido socorrida. Nessa situação, Joaquim responderá por homicídio tentado, com pena reduzida em relação à prevista para o homicídio consumado.",
+     "gabarito": "C",
+     "comentario": "A execução foi iniciada e a morte não veio por motivo alheio à vontade dele.",
+     "dispositivo": "CP, arts. 14, parágrafo único, e 121",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2013 · adaptada"
+     }
+    },
+    {
+     "id": "a105-q12",
+     "tipo": "ce",
+     "enunciado": "Em relação à tentativa, adota-se, no Código Penal, a teoria subjetiva, salvo na hipótese de crime de evasão mediante violência contra a pessoa.",
+     "gabarito": "E",
+     "comentario": "A regra é objetiva. O crime de evasão com violência é exceção, que confirma a regra em vez de afastá-la.",
+     "dispositivo": "CP, arts. 14, parágrafo único, e 352",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPU, Defensor Público · 2015"
+     }
+    },
+    {
+     "id": "a105-q13",
+     "tipo": "ce",
+     "enunciado": "A diminuição da pena na tentativa deve considerar o iter criminis percorrido: quanto mais próximo da consumação, menor a redução.",
+     "gabarito": "C",
+     "comentario": "É o critério firme na jurisprudência.",
+     "dispositivo": "CP, art. 14, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a105-q14",
+     "tipo": "ce",
+     "enunciado": "Salvo disposição em contrário, pune-se a tentativa com a pena do crime consumado diminuída de um sexto a um terço.",
+     "gabarito": "E",
+     "comentario": "A redução é de um a dois terços.",
+     "dispositivo": "CP, art. 14, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a105-b4",
+   "titulo": "Espécies de tentativa",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, art. 14, II",
+    "texto": "Art. 14, II - tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente."
+   },
+   "explicacao": "Quanto ao **uso dos meios**: **perfeita** ou **acabada** (crime falho) quando o agente faz **tudo** o que planejou e mesmo assim não consuma; **imperfeita** ou **inacabada** quando é interrompido **antes** de esgotar os meios. Quanto ao **objeto**: **branca** ou **incruenta** quando a vítima ou coisa **não é atingida**; **vermelha** ou **cruenta** quando é. Fala-se ainda em tentativa **inidônea**, que é o crime impossível, e não se pune. As classificações se combinam: dar todos os tiros e errar todos é tentativa **perfeita e branca**.",
+   "resumo": [
+    "Perfeita: esgotou os meios. Imperfeita: foi interrompido.",
+    "Branca: não atingiu. Cruenta: atingiu.",
+    "Inidônea: crime impossível."
+   ],
+   "macete": "Perfeita acabou a munição; branca acabou sem sangue.",
+   "pegadinhas": [
+    "Chamar de perfeita a tentativa em que o agente foi interrompido.",
+    "Dizer que a tentativa imperfeita não é punível."
+   ],
+   "questoes": [
+    {
+     "id": "a105-q15",
+     "tipo": "ce",
+     "enunciado": "Configura-se tentativa incruenta no caso de o agente não conseguir atingir a pessoa ou a coisa contra a qual deveria recair sua conduta.",
+     "gabarito": "C",
+     "comentario": "Incruenta é a tentativa em que o objeto não é atingido.",
+     "dispositivo": "CP, art. 14, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRE-GO, Analista Judiciário · 2015"
+     }
+    },
+    {
+     "id": "a105-q16",
+     "tipo": "ce",
+     "enunciado": "Tentativa inacabada é impunível, pois nela é impossível a consumação delitiva pela ineficácia absoluta do meio ou por absoluta impropriedade do objeto material.",
+     "gabarito": "E",
+     "comentario": "A frase descreve o crime impossível. A tentativa inacabada é punível.",
+     "dispositivo": "CP, arts. 14, II, e 17",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-RO, Procurador · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a105-q17",
+     "tipo": "ce",
+     "enunciado": "Há tentativa perfeita quando o agente pratica todos os atos executórios ao seu alcance, mas o resultado não ocorre por circunstâncias alheias à sua vontade.",
+     "gabarito": "C",
+     "comentario": "É o chamado crime falho.",
+     "dispositivo": "CP, art. 14, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a105-b5",
+   "titulo": "Crimes que não admitem tentativa",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "Lei das Contravenções Penais, art. 4º",
+    "texto": "Art. 4º - Não é punível a tentativa de contravenção."
+   },
+   "explicacao": "Decore o grupo. **Culposos** (não se tenta o que não se quer; a exceção é a **culpa imprópria**). **Preterdolosos** (o resultado mais grave é culposo). **Contravenções** (a tentativa pode existir de fato, mas **não é punível**). **Omissivos próprios** (ou se omite e consuma, ou nada há). **Unissubsistentes** (um só ato, não dá para fracionar, como a injúria verbal). **Habituais** (um ato isolado é irrelevante). **Atentado** (a tentativa já recebe a pena do consumado). Já **admitem**: os **omissivos impróprios**, os **formais** plurissubsistentes e os praticados com **dolo eventual**, na posição que a banca adota.",
+   "resumo": [
+    "Não admitem: culposos, preterdolosos, omissivos próprios, unissubsistentes, habituais.",
+    "Contravenção: tentativa não punível.",
+    "Dolo eventual admite.",
+    "Culpa imprópria admite."
+   ],
+   "macete": "CCHOUP: Culposos, Contravenções, Habituais, Omissivos próprios, Unissubsistentes, Preterdolosos.",
+   "pegadinhas": [
+    "Excluir a tentativa no dolo eventual.",
+    "Confundir omissivo próprio com impróprio.",
+    "Dizer que todo crime formal não admite tentativa."
+   ],
+   "questoes": [
+    {
+     "id": "a105-q18",
+     "tipo": "ce",
+     "enunciado": "Crime monossubsistente, contravenção penal e crime preterdoloso não admitem punição por tentativa.",
+     "gabarito": "C",
+     "comentario": "Os três estão no grupo dos que não admitem punição por tentativa.",
+     "dispositivo": "CP, art. 14, II; LCP, art. 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-RO, Procurador · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a105-q19",
+     "tipo": "me",
+     "enunciado": "É possível a tentativa:",
+     "gabarito": "E",
+     "comentario": "Com dolo eventual a tentativa é admitida. Nas demais hipóteses, não há tentativa punível.",
+     "dispositivo": "CP, arts. 14 e 18",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-AP, Promotor · 2021"
+     },
+     "opcoes": [
+      "nas contravenções penais",
+      "nos crimes habituais",
+      "nos crimes culposos",
+      "nos crimes unissubsistentes",
+      "nos crimes praticados com dolo eventual"
+     ]
+    },
+    {
+     "id": "a105-q20",
+     "tipo": "me",
+     "enunciado": "Admite-se punição para a forma tentada de:",
+     "gabarito": "D",
+     "comentario": "Dolo eventual é compatível com a tentativa.",
+     "dispositivo": "CP, arts. 14 e 18, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Sold. PM-SC · 2023"
+     },
+     "opcoes": [
+      "contravenção penal",
+      "crime habitual",
+      "crime culposo",
+      "crime praticado com dolo eventual",
+      "crime omissivo próprio"
+     ]
+    },
+    {
+     "id": "a105-q21",
+     "tipo": "ce",
+     "enunciado": "Os crimes omissivos impróprios dolosos admitem tentativa.",
+     "gabarito": "C",
+     "comentario": "O resultado pode deixar de ocorrer por circunstância alheia à vontade do garantidor que se omitiu.",
+     "dispositivo": "CP, arts. 13, § 2º, e 14, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a105-b6",
+   "titulo": "Desistência voluntária e arrependimento eficaz",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 15",
+    "texto": "Art. 15 - O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados."
+   },
+   "explicacao": "É a **ponte de ouro**: quem volta atrás **não responde pela tentativa**, só pelo que já fez (em um homicídio abandonado, a lesão). **Desistência voluntária**: a execução **ainda não terminou** e o agente para (tem balas e deixa de atirar). **Arrependimento eficaz**: a execução **terminou** e ele age para **evitar o resultado** (leva a vítima ao hospital) e **consegue**; se o resultado ocorre, responde pelo consumado. Basta ser **voluntário**; **não precisa ser espontâneo** (pode atender a um pedido). **Fórmula de Frank**: “posso prosseguir, mas **não quero**” é desistência; “quero, mas **não posso**” é tentativa. Valem para crimes **com ou sem violência**.",
+   "resumo": [
+    "Desistência: para no meio. Arrependimento eficaz: terminou e evitou.",
+    "Responde só pelos atos já praticados.",
+    "Voluntário, não precisa ser espontâneo.",
+    "Se o resultado vier, não há benefício do art. 15."
+   ],
+   "macete": "Posso e não quero: desisti. Quero e não posso: tentei.",
+   "pegadinhas": [
+    "Punir a tentativa depois da desistência voluntária.",
+    "Exigir espontaneidade.",
+    "Vedar o arrependimento eficaz em crimes violentos."
+   ],
+   "questoes": [
+    {
+     "id": "a105-q22",
+     "tipo": "ce",
+     "enunciado": "Nos casos de desistência voluntária e arrependimento eficaz, o agente não responde por crime tentado, mas apenas pelos atos delitivos já praticados.",
+     "gabarito": "C",
+     "comentario": "É a consequência do art. 15: só os atos já praticados.",
+     "dispositivo": "CP, art. 15",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-AL, Delegado · 2023"
+     }
+    },
+    {
+     "id": "a105-q23",
+     "tipo": "ce",
+     "enunciado": "Nos casos de desistência voluntária e arrependimento eficaz, o agente responderá apenas pelos atos delitivos já praticados, mas não por delito tentado.",
+     "gabarito": "C",
+     "comentario": "Mesma regra: afasta-se a tentativa do crime que se pretendia.",
+     "dispositivo": "CP, art. 15",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-RO, Procurador · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a105-q24",
+     "tipo": "ce",
+     "enunciado": "Configura-se a desistência voluntária ainda que não tenha partido espontaneamente do agente a ideia de abandonar o propósito criminoso, com o resultado de deixar de prosseguir na execução do crime.",
+     "gabarito": "C",
+     "comentario": "A lei pede voluntariedade. A ideia pode partir de outra pessoa.",
+     "dispositivo": "CP, art. 15",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPU, Defensor Público · 2015"
+     }
+    },
+    {
+     "id": "a105-q25",
+     "tipo": "ce",
+     "enunciado": "É admissível a incidência do arrependimento eficaz nos crimes perpetrados com violência ou grave ameaça.",
+     "gabarito": "C",
+     "comentario": "A restrição de violência ou grave ameaça é só do arrependimento posterior.",
+     "dispositivo": "CP, arts. 15 e 16",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRF1, Analista Judiciário · 2017"
+     }
+    },
+    {
+     "id": "a105-q26",
+     "tipo": "ce",
+     "enunciado": "O agente que, após esgotar os atos executórios, socorre a vítima, que ainda assim morre em razão dos ferimentos, beneficia-se do arrependimento eficaz.",
+     "gabarito": "E",
+     "comentario": "O arrependimento precisa ser eficaz. Com a morte, há homicídio consumado.",
+     "dispositivo": "CP, art. 15",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a105-b7",
+   "titulo": "Arrependimento posterior",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 16",
+    "texto": "Art. 16 - Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços."
+   },
+   "explicacao": "Aqui o crime **já se consumou** e o agente conserta o prejuízo. Requisitos, todos juntos: crime **sem violência ou grave ameaça à pessoa**; **reparação do dano ou restituição** da coisa; **até o recebimento** da denúncia ou queixa; ato **voluntário**. Prêmio: **redução de 1/3 a 2/3** (não extingue a punibilidade). Quanto mais rápida e completa a reparação, maior a redução. A violência **culposa** não impede (lesão culposa admite). O benefício é objetivo e, para o STJ, **alcança os coautores**. Depois do recebimento e antes da sentença, resta uma **atenuante** (art. 65, III, b). Casos especiais: **cheque sem fundos** pago **antes** do recebimento da denúncia impede a ação (STF, Súmula 554, lida ao contrário); no **peculato culposo**, reparar antes da sentença irrecorrível **extingue a punibilidade** (art. 312, § 3º).",
+   "resumo": [
+    "Sem violência ou grave ameaça à pessoa.",
+    "Até o recebimento da denúncia ou queixa.",
+    "Reduz de 1/3 a 2/3.",
+    "Peculato culposo tem regra própria mais favorável."
+   ],
+   "macete": "Devolveu antes do juiz receber: desconto.",
+   "pegadinhas": [
+    "Estender o prazo até a sentença.",
+    "Dizer que extingue a punibilidade em regra.",
+    "Aplicar a crimes com grave ameaça."
+   ],
+   "questoes": [
+    {
+     "id": "a105-q27",
+     "tipo": "me",
+     "enunciado": "No que se refere aos crimes contra o patrimônio previstos no CP, de acordo com a jurisprudência do STJ, a restituição imediata, voluntária e integral do bem furtado constitui, por si só, motivo suficiente para:",
+     "gabarito": "D",
+     "comentario": "O furto já estava consumado: a restituição voluntária e oportuna é arrependimento posterior, e o STJ nega que ela, sozinha, gere insignificância.",
+     "dispositivo": "CP, art. 16",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Delegado · 2024"
+     },
+     "opcoes": [
+      "conversão do fato em irrelevante penal",
+      "incidência do princípio da insignificância",
+      "aplicação do instituto do arrependimento eficaz",
+      "aplicação do instituto do arrependimento posterior",
+      "desclassificação do crime para mera contravenção penal"
+     ]
+    },
+    {
+     "id": "a105-q28",
+     "tipo": "ce",
+     "enunciado": "O instituto do arrependimento posterior pode ser aplicado ao crime de lesão corporal culposa.",
+     "gabarito": "C",
+     "comentario": "A violência que impede o benefício é a dolosa. A lesão culposa admite.",
+     "dispositivo": "CP, art. 16",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ · CE, AJAJ · 2014"
+     }
+    },
+    {
+     "id": "a105-q29",
+     "tipo": "ce",
+     "enunciado": "O arrependimento posterior pode ser reconhecido quando o dano é reparado voluntariamente até a prolação da sentença.",
+     "gabarito": "E",
+     "comentario": "O limite é o recebimento da denúncia ou da queixa. Depois, há apenas atenuante.",
+     "dispositivo": "CP, arts. 16 e 65, III, b",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a105-q30",
+     "tipo": "ce",
+     "enunciado": "No peculato culposo, a reparação do dano anterior à sentença irrecorrível extingue a punibilidade.",
+     "gabarito": "C",
+     "comentario": "Regra especial do crime, mais favorável que a do art. 16.",
+     "dispositivo": "CP, art. 312, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a105-b8",
+   "titulo": "Crime impossível",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 17",
+    "texto": "Art. 17 - Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime."
+   },
+   "explicacao": "Também chamado **tentativa inidônea** ou **quase crime**: nunca daria certo. Duas causas, sempre **absolutas**: **ineficácia do meio** (tentar matar com arma de brinquedo) e **impropriedade do objeto** (atirar em quem **já estava morto**). Se a ineficácia ou impropriedade for **relativa** (arma que falha às vezes, vítima de colete), há **tentativa** punível. O CP adota a teoria **objetiva temperada**. O fato é **atípico**. Cai muito: **câmeras, vigilância ou segurança** em loja **não tornam** impossível o furto, por si sós (STJ, Súmula 567).",
+   "resumo": [
+    "Ineficácia absoluta do meio ou impropriedade absoluta do objeto.",
+    "Se for relativa, há tentativa.",
+    "Teoria objetiva temperada.",
+    "Vigilância eletrônica não torna o furto impossível por si só."
+   ],
+   "macete": "Absoluto: impossível. Relativo: tentou.",
+   "pegadinhas": [
+    "Reconhecer crime impossível por ineficácia relativa.",
+    "Dizer que o monitoramento torna o furto impossível.",
+    "Punir com redução o crime impossível."
+   ],
+   "questoes": [
+    {
+     "id": "a105-q31",
+     "tipo": "ce",
+     "enunciado": "Configura crime impossível a tentativa de subtrair bens de estabelecimento comercial que tem sistema de monitoramento eletrônico por câmeras que possibilitam completa observação da movimentação do agente por agentes de segurança privada.",
+     "gabarito": "E",
+     "comentario": "O sistema dificulta, mas não impede de modo absoluto.",
+     "dispositivo": "STJ, Súmula 567",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SE, Analista · 2014"
+     }
+    },
+    {
+     "id": "a105-q32",
+     "tipo": "ce",
+     "enunciado": "Quem dispara contra pessoa que já havia morrido horas antes, ignorando esse fato, pratica crime impossível por absoluta impropriedade do objeto.",
+     "gabarito": "C",
+     "comentario": "Não existe vida a ser atingida.",
+     "dispositivo": "CP, art. 17",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a105-q33",
+     "tipo": "ce",
+     "enunciado": "A ineficácia relativa do meio empregado também afasta a punição da tentativa.",
+     "gabarito": "E",
+     "comentario": "Só a ineficácia absoluta caracteriza o crime impossível.",
+     "dispositivo": "CP, art. 17",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a105-b9",
+   "titulo": "Flagrante preparado, esperado e delito putativo",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "STF, Súmula 145",
+    "texto": "Súmula 145 - Não há crime, quando a preparação do flagrante pela polícia torna impossível a sua consumação."
+   },
+   "explicacao": "**Flagrante preparado** (provocado): alguém **induz** o agente a praticar o crime e toma providências para que **não se consume**; não há crime. **Flagrante esperado**: a polícia **não provoca**, só **espera**; é **válido**. **Flagrante forjado**: a prova é **inventada** (plantar droga); não há crime do acusado, e quem forja responde. **Flagrante retardado** (ação controlada): autorizado em lei para esperar o melhor momento. No tráfico, atenção: se a conduta de **ter em depósito ou trazer consigo** já existia antes da provocação, o crime estava consumado e a prisão vale por ela. **Delito putativo** é o crime que só existe **na cabeça do agente**: ele pensa que comete um crime e o fato é atípico (cometer incesto, que não é crime no Brasil).",
+   "resumo": [
+    "Preparado: não há crime (Súmula 145).",
+    "Esperado: é válido.",
+    "Forjado: responde quem forjou.",
+    "Putativo: atípico, embora o agente se ache criminoso."
+   ],
+   "macete": "Provocou e travou: não há crime. Só esperou: vale.",
+   "pegadinhas": [
+    "Anular o flagrante esperado.",
+    "Aplicar a Súmula 145 a crime que já estava consumado antes da provocação.",
+    "Confundir delito putativo com erro de tipo."
+   ],
+   "questoes": [
+    {
+     "id": "a105-q34",
+     "tipo": "me",
+     "enunciado": "Julgue os itens: I) Delito putativo refere-se à absoluta impropriedade do objeto, enquanto crime impossível, à ineficácia absoluta do meio. II) No delito putativo, o agente tem a intenção de praticar um crime, porém o ato não encontra tipificação legal correspondente. III) Segundo entendimento do STF, não há crime quando o flagrante preparado pela polícia torna impossível a sua consumação.",
+     "gabarito": "D",
+     "comentario": "O item I erra: impropriedade do objeto e ineficácia do meio são, ambas, crime impossível. II e III estão certos.",
+     "dispositivo": "CP, art. 17; STF, Súmula 145",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Proc. Pref. Natal (PGM) · 2023"
+     },
+     "opcoes": [
+      "Apenas o item I está certo",
+      "Apenas o item III está certo",
+      "Apenas os itens I e II estão certos",
+      "Apenas os itens II e III estão certos",
+      "Todos os itens estão certos"
+     ]
+    },
+    {
+     "id": "a105-q35",
+     "tipo": "ce",
+     "enunciado": "O flagrante esperado, em que a polícia, sem provocar o agente, aguarda o início da execução para prendê-lo, não se confunde com o flagrante preparado e é admitido.",
+     "gabarito": "C",
+     "comentario": "Sem indução, a vontade e a ação são do próprio agente.",
+     "dispositivo": "STF, Súmula 145",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a105-q36",
+     "tipo": "ce",
+     "enunciado": "No delito putativo, o agente pratica um fato típico acreditando que sua conduta é lícita.",
+     "gabarito": "E",
+     "comentario": "É o inverso: acredita praticar crime, mas o fato é atípico.",
+     "dispositivo": "Doutrina: delito putativo",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

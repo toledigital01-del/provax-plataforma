@@ -1,0 +1,17 @@
+node_modules
+dist
+.DS_Store
+*.log
+.env*
+
+.vercel
+.env*
+
+kit-de-marca/
+
+# Cloudflare (arquivos locais do wrangler)
+.wrangler/
+
+# podcast: áudio gerado e cache (não vão para o repositório; os roteiros vão)
+podcast/cache/
+podcast/saida/

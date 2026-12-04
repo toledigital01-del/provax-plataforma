@@ -1,0 +1,11 @@
+{
+  "name": "provax-plataforma-copia",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-04-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/", "/api/*", "/conteudo-pago/*", "/vendas", "/vendas/*", "/ig", "/ig/"]
+  }
+}

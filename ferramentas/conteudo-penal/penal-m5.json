@@ -1,0 +1,111 @@
+[
+ {
+  "aula": "02k",
+  "src": "CESPE — TJPA — 2020",
+  "stem": "1. Iter criminis corresponde ao percurso do crime, compreendido entre o momento da cogitação pelo agente até os efeitos após sua consumação. Considera-se punível o crime tentado no caso de:",
+  "alts": [
+   "A) o agente ser flagrado elaborando os planos para a prática do crime",
+   "B) o agente ser flagrado realizando atos de preparação para o crime",
+   "C) o crime, iniciada a execução, não se consumar por ineficácia absoluta do meio empregado para sua prática",
+   "D) o agente, iniciada a execução, desistir de prosseguir com a ação, impedindo seu resultado",
+   "E) o crime, iniciada a execução, não se consumar por circunstâncias alheias à vontade do agente"
+  ],
+  "gab": "Gabarito: Letra E."
+ },
+ {
+  "aula": "02l",
+  "src": "CESPE — DPU, Defensor Público — 2015",
+  "stem": "1. Em relação à tentativa, adota-se, no Código Penal, a teoria subjetiva, salvo na hipótese de crime de evasão mediante violência contra a pessoa.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02l",
+  "src": "CESPE — TRE-GO, Analista Judiciário — 2015",
+  "stem": "2. Configura-se tentativa incruenta no caso de o agente não conseguir atingir a pessoa ou a coisa contra a qual deveria recair sua conduta.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02l",
+  "src": "CESPE — TCE-RO, Procurador (adaptada) — 2019",
+  "stem": "3. Crime monossubsistente, contravenção penal e crime preterdoloso não admitem punição por tentativa.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02m",
+  "src": "CESPE — PC-AL, Delegado — 2023",
+  "stem": "1. Nos casos de desistência voluntária e arrependimento eficaz, o agente não responde por crime tentado, mas apenas pelos atos delitivos já praticados.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02m",
+  "src": "CESPE — TCE-RO, Procurador (adaptada) — 2019",
+  "stem": "2. Nos casos de desistência voluntária e arrependimento eficaz, o agente responderá apenas pelos atos delitivos já praticados, mas não por delito tentado.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02m",
+  "src": "CESPE — DPU, Defensor Público — 2015",
+  "stem": "3. Configura-se a desistência voluntária ainda que não tenha partido espontaneamente do agente a ideia de abandonar o propósito criminoso, com o resultado de deixar de prosseguir na execução do crime.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02m",
+  "src": "CESPE — TRF1, Analista Judiciário — 2017",
+  "stem": "4. É admissível a incidência do arrependimento eficaz nos crimes perpetrados com violência ou grave ameaça.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02n",
+  "src": "CEBRASPE — PC-PE, Delegado — 2024",
+  "stem": "1. No que se refere aos crimes contra o patrimônio previstos no CP, de acordo com a jurisprudência do STJ, a restituição imediata, voluntária e integral do bem furtado constitui, por si só, motivo suficiente para:",
+  "alts": [
+   "A) conversão do fato em irrelevante penal",
+   "B) incidência do princípio da insignificância",
+   "C) aplicação do instituto do arrependimento eficaz",
+   "D) aplicação do instituto do arrependimento posterior",
+   "E) desclassificação do crime para mera contravenção penal"
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "02n",
+  "src": "CESPE — TJ/CE, AJAJ — 2014",
+  "stem": "2. O instituto do arrependimento posterior pode ser aplicado ao crime de lesão corporal culposa.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02o",
+  "src": "CESPE — Proc. Pref. Natal (PGM) — 2023",
+  "stem": "1. Julgue os itens: I) Delito putativo refere-se à absoluta impropriedade do objeto, enquanto crime impossível, à ineficácia absoluta do meio. II) No delito putativo, o agente tem a intenção de praticar um crime, porém o ato não encontra tipificação legal correspondente. III) Segundo entendimento do STF, não há crime quando o flagrante preparado pela polícia torna impossível a sua consumação.",
+  "alts": [
+   "A) Apenas o item I está certo",
+   "B) Apenas o item III está certo",
+   "C) Apenas os itens I e II estão certos",
+   "D) Apenas os itens II e III estão certos",
+   "E) Todos os itens estão certos"
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "02o",
+  "src": "CESPE — TCE-RO, Procurador (adaptada) — 2019",
+  "stem": "2. Tentativa inacabada é impunível, pois nela é impossível a consumação delitiva pela ineficácia absoluta do meio ou por absoluta impropriedade do objeto material.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02o",
+  "src": "CESPE — TJ-SE, Analista — 2014",
+  "stem": "3. Configura crime impossível a tentativa de subtrair bens de estabelecimento comercial que tem sistema de monitoramento eletrônico por câmeras que possibilitam completa observação da movimentação do agente por agentes de segurança privada.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ }
+]

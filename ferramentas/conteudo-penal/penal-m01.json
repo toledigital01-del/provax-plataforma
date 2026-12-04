@@ -1,0 +1,604 @@
+[
+ {
+  "aula": "00a",
+  "src": "CEBRASPE — ITAIPU/Agente de Segurança — 2024",
+  "stem": "1. A prévia cominação legal é imprescindível para a existência de pena, já que não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00a",
+  "src": "CESPE — PRF — 2019",
+  "stem": "2. O presidente da República, em caso de extrema relevância e urgência, pode editar medida provisória para agravar a pena de determinado crime, desde que a aplicação da pena agravada ocorra somente após a aprovação da medida pelo Congresso Nacional.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00a",
+  "src": "CESPE — PC-MA, Investigador — 2018",
+  "stem": "3. O princípio da legalidade compreende a obediência às formas e aos procedimentos exigidos na criação da lei penal e, principalmente, na elaboração de seu conteúdo normativo.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00a",
+  "src": "CESPE — PC-SE, Delegado — 2018",
+  "stem": "4. Em razão do princípio da legalidade penal, a tipificação de conduta como crime deve ser feita por meio de lei em sentido material, não se exigindo, em regra, a lei em sentido formal.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00a",
+  "src": "CESPE — PC-GO, Agente (adaptada) — 2016",
+  "stem": "5. O princípio da legalidade pode ser desdobrado em três: princípio da reserva legal, princípio da taxatividade e princípio da retroatividade como regra, a fim de garantir justiça na aplicação de qualquer norma.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00a",
+  "src": "CESPE — PC-GO, Agente (adaptada) — 2016",
+  "stem": "6. Em razão do princípio da legalidade, a analogia não pode ser usada em matéria penal.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00a",
+  "src": "CESPE — TJ-SE, Técnico — 2014",
+  "stem": "7. É legítima a criação de tipos penais por meio de decreto.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00a",
+  "src": "CESPE — AGU, Advogado da União — 2011",
+  "stem": "8. A lei penal que beneficia o agente não apenas retroage para alcançar o fato praticado antes de sua entrada em vigor, como também, embora revogada, continua a reger o fato ocorrido ao tempo de sua vigência.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00a",
+  "src": "CESPE — PRF — 2013",
+  "stem": "9. A extra-atividade da lei penal constitui exceção à regra geral de aplicação da lei vigente à época dos fatos.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00a",
+  "src": "CESPE — Polícia Federal, Escrivão — 2013",
+  "stem": "10. No que diz respeito ao tema lei penal no tempo, a regra é a aplicação da lei apenas durante o seu período de vigência; a exceção é a extra-atividade da lei penal mais benéfica, que comporta duas espécies: a retroatividade e a ultra-atividade.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00b",
+  "src": "CEBRASPE — CGE-RJ — 2024",
+  "stem": "1. Nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens serem estendidas aos sucessores e contra eles executadas até o limite do valor do patrimônio transferido.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00b",
+  "src": "CESPE — PC-SE, Delegado — 2018",
+  "stem": "2. O princípio da individualização da pena determina que nenhuma pena passará da pessoa do condenado, razão pela qual as sanções relativas à restrição de liberdade não alcançarão parentes do autor do delito.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00b",
+  "src": "CESPE — Câmara dos Deputados, Consultor Legislativo — 2014",
+  "stem": "3. Um dos princípios basilares do direito penal diz respeito à não transcendência da pena, que significa que a pena deve estar expressamente prevista no tipo penal, não havendo possibilidade de aplicar pena cominada a outro crime.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00b",
+  "src": "CESPE — TCE-PR, Auditor — 2016",
+  "stem": "4. Do princípio da individualização da pena decorre a exigência de que a dosimetria obedeça ao perfil do sentenciado, não havendo correlação do referido princípio com a atividade legislativa incriminadora.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00b",
+  "src": "CESPE — TJ-AC, Técnico Judiciário — 2012",
+  "stem": "5. Os sucessores daquele que falecer antes de cumprir a pena a que tiver sido condenado poderão ser obrigados a cumpri-la em seu lugar.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00b",
+  "src": "CESPE — DEPEN, Agente Penitenciário — 2013",
+  "stem": "6. O direito penal brasileiro não admite penas de banimento e de trabalhos forçados.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00b",
+  "src": "CESPE — TCE-PR, Auditor — 2016",
+  "stem": "7. Dado o princípio da intranscendência da pena, o condenado não pode permanecer mais tempo preso do que aquele estipulado pela sentença transitada em julgado.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00c",
+  "src": "CESPE — TJ-SE, Técnico — 2014",
+  "stem": "1. Conforme o STF, viola o princípio da presunção de inocência a exclusão de certame público de candidato que responda a inquérito policial ou a ação penal sem trânsito em julgado de sentença condenatória.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00c",
+  "src": "CESPE — TJ-AC, Técnico Judiciário — 2012",
+  "stem": "2. Uma pessoa poderá ser considerada culpada após sentença condenatória pela prática de crime, ainda que dela recorra.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00d",
+  "src": "CESPE — TJ-RJ — 2021",
+  "stem": "1. O princípio penal da alteridade expressa:",
+  "alts": [
+   "A) que ninguém responderá por um resultado absolutamente imprevisível se o seu comportamento não for motivado por dolo ou culpa",
+   "B) a vedação constitucional da tortura e de tratamento desumano ou degradante",
+   "C) a proibição da intervenção penal à conduta puramente subjetiva do agente, sem a efetiva lesão ao bem jurídico",
+   "D) que nem toda ofensa ao bem jurídico protegido tipicamente é suficiente para configurar o injusto típico",
+   "E) que o comportamento que se adéqua a determinada descrição típica formal, mas materialmente irrelevante, sendo socialmente permitido, não se reveste de tipicidade"
+  ],
+  "gab": "Gabarito: Letra C."
+ },
+ {
+  "aula": "00d",
+  "src": "CESPE — TJ-DFT — 2019",
+  "stem": "2. Aplicado no direito penal brasileiro, o princípio da alteridade assinala que, para haver crime, a conduta humana deve colocar em risco ou lesar bens de terceiros, sendo proibida a incriminação de atitudes que não excedam o âmbito do próprio autor.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00d",
+  "src": "CESPE — MPE-SC, Promotor — 2021",
+  "stem": "3. Nenhum dos princípios que regem o direito penal veda a criminalização, pelo legislador, da tentativa de suicídio, embora, no momento, esta conduta não esteja tipificada.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00d",
+  "src": "CESPE — MPE-SC, Promotor — 2021",
+  "stem": "4. O princípio da lesividade impede que motivações e disposições internas sejam consideradas tanto para a caracterização da tipicidade da conduta quanto para a dosimetria da pena.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00d",
+  "src": "CESPE — Polícia Federal, Perito Criminal — 2018",
+  "stem": "5. O princípio da adequação social se aplica à conduta de expor à venda CDs e DVDs piratas, de modo que se revoga o tipo penal incriminador em razão de se tratar de comportamento socialmente aceito.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00d",
+  "src": "CESPE — TJ-RR (adaptada) — 2013",
+  "stem": "6. De acordo com o entendimento pacificado no STJ e no STF, a venda de CDs e DVDs piratas é conduta atípica, devido à incidência do princípio da adequação social.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00e",
+  "src": "CESPE — TCDF, Procurador — 2021",
+  "stem": "1. Pelo princípio da fragmentariedade, o direito penal só deve intervir em ofensas realmente graves aos bens jurídicos mais relevantes.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00e",
+  "src": "CESPE — TCE-RN, Inspetor — 2015",
+  "stem": "2. Segundo o princípio da intervenção mínima, o direito penal somente deverá cuidar da proteção dos bens mais relevantes e imprescindíveis à vida social.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00e",
+  "src": "CESPE — PC-PE, Agente (adaptada) — 2016",
+  "stem": "3. O princípio da fragmentariedade ou o caráter fragmentário do direito penal quer dizer que a pessoa cometerá o crime se sua conduta coincidir com qualquer verbo da descrição desse crime, ou seja, com qualquer fragmento de seu tipo penal.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00e",
+  "src": "CESPE — PC-PE, Agente (adaptada) — 2016",
+  "stem": "4. O princípio da ultima ratio ou da intervenção mínima do direito penal significa que a pessoa só cometerá um crime se a pessoa a ser prejudicada por esse crime o permitir.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00e",
+  "src": "CESPE — TJ-RR (adaptada) — 2013",
+  "stem": "5. Dado o princípio da fragmentariedade, o direito penal só deve ser utilizado quando insuficientes as outras formas de controle social.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00e",
+  "src": "CESPE — TCU, Auditor — 2015",
+  "stem": "6. Em consequência da fragmentariedade do direito penal, ainda que haja outras formas de sanção ou outros meios de controle social para a tutela de determinado bem jurídico, a criminalização, pelo direito penal, de condutas que invistam contra esse bem será adequada e recomendável.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00e",
+  "src": "CESPE — TJ-BA, Titular Notarial — 2013",
+  "stem": "7. O direito penal só deve se preocupar com a proteção dos bens jurídicos mais essenciais à vida em sociedade, constituindo a sua intervenção a ultima ratio, ou seja, tal intervenção somente será exigida quando não se fizer suficiente a proteção proporcionada pelos demais ramos do direito. Tal conceito tem relação com o princípio da:",
+  "alts": [
+   "A) anterioridade",
+   "B) reserva legal",
+   "C) intervenção mínima",
+   "D) proporcionalidade",
+   "E) intranscendência"
+  ],
+  "gab": "Gabarito: Letra C."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — PC-PE, Delegado — 2024",
+  "stem": "1. De acordo com o entendimento jurisprudencial do STF acerca dos princípios penais fundamentais, a aplicabilidade do princípio da insignificância deve ser analisada em conexão com os postulados:",
+  "alts": [
+   "A) da fragmentariedade e da intervenção mínima",
+   "B) do controle social e da fragmentariedade",
+   "C) do controle social e da subsidiariedade",
+   "D) da subsidiariedade e da intervenção mínima",
+   "E) do controle social e da intervenção mínima"
+  ],
+  "gab": "Gabarito: Letra A."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — STJ, Analista Judiciário — 2018",
+  "stem": "2. É possível a aplicação do princípio da insignificância nos crimes contra a administração pública, desde que o prejuízo seja em valor inferior a um salário mínimo.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — PC-MT, Delegado — 2017",
+  "stem": "3. De acordo com o entendimento do STF, a aplicação do princípio da insignificância pressupõe a constatação de certos vetores. Tais vetores incluem:",
+  "alts": [
+   "A) reduzidíssimo grau de reprovabilidade do comportamento",
+   "B) desvalor relevante da conduta e do resultado",
+   "C) mínima periculosidade social da ação",
+   "D) relevante ofensividade da conduta do agente",
+   "E) expressiva lesão jurídica provocada"
+  ],
+  "gab": "Gabarito: Letra A."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — DPU, Analista — 2016",
+  "stem": "4. O fato de a vítima ser juiz de direito demonstra maior reprovabilidade da conduta de João (que subtraiu sacola de roupas usadas), o que impede o reconhecimento do princípio da insignificância.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — PC-PE, Agente (adaptada) — 2016",
+  "stem": "5. O princípio da insignificância no direito penal dispõe que nenhuma vida humana será considerada insignificante, sendo que todas deverão ser protegidas.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — TJ-SE, Técnico — 2014",
+  "stem": "6. Conforme o STF, para que incida o princípio da insignificância e, consequentemente, seja afastada a recriminação penal, é indispensável que a conduta do agente seja marcada por ofensividade mínima ao bem jurídico tutelado, reduzido grau de reprovabilidade, inexpressividade da lesão, e nenhuma periculosidade social.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — TJ-PB, Juiz (adaptada) — 2015",
+  "stem": "7. Depreende-se da aplicação do princípio da insignificância a determinado caso que a conduta em questão é formal e materialmente atípica.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — TJ-RR (adaptada) — 2013",
+  "stem": "8. De acordo com o entendimento do STF, para a incidência do princípio da insignificância, basta que a conduta do agente tenha mínima ofensividade.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — TJ-SE, Titular Notarial — 2014",
+  "stem": "9. A prática constante de comportamentos contrários à lei penal, ainda que insignificantes, implica a perda da característica de bagatela desses comportamentos, devendo o agente submeter-se ao direito penal, dada a reprovabilidade da conduta.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — PG-DF, Procurador — 2013",
+  "stem": "10. Segundo a jurisprudência do STF e do STJ, a aplicação do princípio da insignificância no direito penal está condicionada ao atendimento, concomitante, dos seguintes requisitos: primariedade do agente, valor do objeto material da infração inferior a um salário mínimo, não contribuição da vítima para a deflagração da ação criminosa, ausência de violência ou grave ameaça à pessoa.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00f",
+  "src": "CESPE — AGU, Advogado da União — 2012",
+  "stem": "11. É inaplicável o princípio da insignificância aos crimes contra a administração pública, pois a punição do agente, nesse caso, tem o propósito de resguardar não apenas o aspecto patrimonial, mas, principalmente, a moral administrativa.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "00g",
+  "src": "CESPE — DEPEN, Agente Penitenciário — 2013",
+  "stem": "1. A ação de grupos armados civis contra o Estado democrático constitui crime insuscetível de graça ou anistia.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "00g",
+  "src": "CESPE — PRF — 2013",
+  "stem": "2. O princípio da legalidade é parâmetro fixador do conteúdo das normas penais incriminadoras, ou seja, os tipos penais de tal natureza somente podem ser criados por meio de lei em sentido estrito.",
+  "alts": null,
+  "gab": "Gabarito: CERTO"
+ },
+ {
+  "aula": "01b",
+  "src": "CEBRASPE — PC-PE, Escrivão — 2024",
+  "stem": "1. Sônia cometeu crime de furto em julho de 2023. Em agosto do mesmo ano, uma nova lei penal foi promulgada, aumentando a pena para esse delito. De acordo com o princípio da irretroatividade da lei penal:",
+  "alts": [
+   "A) a nova lei penal não se aplica a Sônia, pois o princípio impede a retroatividade da legislação mais gravosa",
+   "B) aplica-se a Sônia a nova lei penal, mais gravosa",
+   "C) a nova lei pode retroagir, desde que Sônia não tenha sido julgada até a promulgação",
+   "D) Sônia só seria submetida à nova lei se houvesse cometido crime grave",
+   "E) o princípio só se aplica a casos já sentenciados"
+  ],
+  "gab": "Gabarito: Letra A."
+ },
+ {
+  "aula": "01b",
+  "src": "CEBRASPE — DPE-AC — 2024",
+  "stem": "2. Com relação à aplicação da lei penal no tempo, considerando o entendimento do STF:",
+  "alts": [
+   "A) aplica-se a pena mais branda quando o crime for continuado e surgir lei posterior mais gravosa",
+   "B) admite-se a conjugação de partes de uma lei, criando-se uma lex tertia",
+   "C) aplica-se retroatividade da lei penal mais benéfica quando houver evolução de entendimento jurisprudencial mais benéfico",
+   "D) lei penal intermediária mais favorável, vigente entre o fato e a sentença, não tem relevância no Brasil",
+   "E) no caso de lei posterior que beneficie em parte e prejudique em parte, o juiz deve aplicar, em sua integralidade, a lei mais benéfica"
+  ],
+  "gab": "Gabarito: Letra E."
+ },
+ {
+  "aula": "01b",
+  "src": "CEBRASPE — ITAIPU, Agente de Segurança — 2024",
+  "stem": "3. Acerca da aplicação da lei penal, julgue os itens: I) O crime é considerado praticado no momento da ação ou omissão, independentemente do momento do resultado. II) A lei temporária aplica-se ao fato praticado durante sua vigência, ainda que decorrido o período de sua duração. III) A lei posterior mais benéfica ao agente é aplicável aos fatos anteriores, exceto se decididos por sentença condenatória transitada em julgado.",
+  "alts": [
+   "A) Apenas o item III está certo",
+   "B) Apenas os itens I e II estão certos",
+   "C) Apenas os itens I e III estão certos",
+   "D) Apenas os itens II e III estão certos",
+   "E) Todos os itens estão certos"
+  ],
+  "gab": "Gabarito: Letra B."
+ },
+ {
+  "aula": "01b",
+  "src": "CEBRASPE — CGE-RJ — 2024",
+  "stem": "4. João efetuou disparos de arma de fogo contra Antônio em 15/12/2023, que faleceu em 17/12/2023 após socorro hospitalar. De acordo com o Código Penal, o crime de homicídio considera-se praticado no momento da ação, ainda que o resultado morte tenha ocorrido em momento posterior.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "01b",
+  "src": "CESPE — PC-GO, Escrivão (adaptada) — 2016",
+  "stem": "5. Considerando os princípios informativos da retroatividade e ultratividade da lei penal, a lei nova mais benéfica será aplicada mesmo quando a ação penal tiver sido iniciada antes da sua vigência.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "01b",
+  "src": "CESPE — PC-GO, Escrivão (adaptada) — 2016",
+  "stem": "6. A novatio legis in mellius só poderá ser aplicada ao réu condenado antes do trânsito em julgado da sentença, pois somente o juiz ou tribunal processante poderá reconhecê-la e aplicá-la.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01b",
+  "src": "CESPE — PC-GO, Escrivão (adaptada) — 2016",
+  "stem": "7. Ainda que se trate de crime permanente, a novatio legis in pejus não poderá ser aplicada se efetivamente agravar a situação do réu.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01b",
+  "src": "CESPE — PC-PE, Agente (adaptada) — 2016",
+  "stem": "8. O princípio da anterioridade, no direito penal, informa que ninguém será punido sem lei anterior que defina a conduta como crime e que a pena também deve ser prevista previamente, ou seja, a lei nunca poderá retroagir.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01b",
+  "src": "CESPE — PC-PE, Agente (adaptada) — 2016",
+  "stem": "9. É possível que uma lei penal mais benigna alcance condutas anteriores à sua vigência, seja para possibilitar a aplicação de pena menos severa, seja para contemplar situação em que a conduta tipificada passe a não mais ser crime.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "01c",
+  "src": "CEBRASPE — PC-PE, Escrivão — 2024",
+  "stem": "1. Durante sua estadia nos Estados Unidos, Caroline, brasileira, foi acusada de conduta tipificada como crime tanto na legislação estadunidense quanto na brasileira. Sobre a extraterritorialidade da lei penal brasileira:",
+  "alts": [
+   "A) não se aplica à situação",
+   "B) só se aplica a crimes cometidos por estrangeiros no exterior",
+   "C) basta haver acordo de extradição entre Brasil e EUA",
+   "D) Caroline poderá ser processada no Brasil, independentemente do interesse dos EUA",
+   "E) só se aplica a crimes imprescritíveis e inafiançáveis"
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "01c",
+  "src": "CEBRASPE — PC-AL — 2023",
+  "stem": "2. Para efeitos penais, consideram-se como extensão do território nacional as aeronaves e as embarcações brasileiras, mercantes ou de propriedade privada, que se achem, respectivamente, no espaço aéreo correspondente ou em alto-mar.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "01c",
+  "src": "CEBRASPE — PM-SC, Soldado — 2023",
+  "stem": "3. Acerca da aplicação da lei penal, assinale a opção correta:",
+  "alts": [
+   "A) compete ao juízo das execuções a aplicação da lei penal mais benéfica, ainda que não transitada em julgado a sentença",
+   "B) sem prejuízo de convenções/tratados, aplica-se a lei penal brasileira aos fatos em aeronaves privadas estrangeiras em voo sobre o território brasileiro",
+   "C) a lei excepcional/temporária, decorrido o prazo, não se aplica ao fato praticado durante sua vigência",
+   "D) para o local do crime, adota-se a teoria da atividade",
+   "E) na contagem de prazos do CP, exclui-se o dia do começo"
+  ],
+  "gab": "Gabarito: Letra B."
+ },
+ {
+  "aula": "01c",
+  "src": "CESPE — PC-GO, Escrivão (adaptada) — 2016",
+  "stem": "4. Por adotar a teoria da ubiquidade, o CP reputa praticado o crime tanto no momento da conduta quanto no da produção do resultado.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01c",
+  "src": "CESPE — PC-PE, Polícia Científica (adaptada) — 2016",
+  "stem": "5. De acordo com o princípio da nacionalidade, é possível a aplicação da lei penal brasileira a fato criminoso lesivo a interesse nacional ocorrido no exterior.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01c",
+  "src": "CESPE — PC-PE, Polícia Científica (adaptada) — 2016",
+  "stem": "6. De acordo com o princípio da representação, a lei penal brasileira poderá ser aplicada a delitos cometidos em aeronaves ou embarcações brasileiras privadas, quando estes delitos ocorrerem no estrangeiro e aí não forem julgados.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "01c",
+  "src": "CESPE — PC-PE, Polícia Científica (adaptada) — 2016",
+  "stem": "7. Segundo o princípio da territorialidade, a lei penal brasileira poderá ser aplicada no exterior quando o sujeito ativo do crime praticado for brasileiro.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01d",
+  "src": "CESPE — PC-ERJ, Delegado — 2022",
+  "stem": "1. Em viagem ao Rio de Janeiro, Paolo, italiano, filho do embaixador da Itália no Brasil, registrado como dependente deste, com quem vive, foi à Lapa, onde se embriagou. Com a capacidade psicomotora comprometida, assumiu a direção de um veículo e, em seguida, devido à embriaguez, atropelou e matou uma pessoa. Nessa situação hipotética:",
+  "alts": [
+   "A) Paolo não possui imunidade diplomática, devendo a lei do Estado acreditante ser aplicada com primazia sobre a lei brasileira",
+   "B) Paolo não poderá ser punido pela lei brasileira, pois, salvo em caso de renúncia, possui imunidade diplomática, embora possa ser punido pelas leis do Estado acreditante",
+   "C) Paolo será isento de pena, seja no Brasil, seja no Estado acreditante, pois possui imunidade diplomática, salvo se renunciá-la",
+   "D) embora Paolo possua imunidade diplomática, excetuada a hipótese de renúncia, ela se restringe aos atos de ofício, razão pela qual ele poderá ser punido pela lei brasileira",
+   "E) como Paolo não fazia parte de missão diplomática, ele não possui nenhum tipo de imunidade penal"
+  ],
+  "gab": "Gabarito: Letra B."
+ },
+ {
+  "aula": "01e",
+  "src": "CEBRASPE — POLC-AL — 2023",
+  "stem": "1. O cômputo do prazo do direito penal é suspenso em feriados nacionais e durante o recesso forense.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01e",
+  "src": "CEBRASPE — Boa Vista, GCM — 2023",
+  "stem": "2. De acordo com a doutrina e a legislação penal, os prazos penais são:",
+  "alts": [
+   "A) prorrogáveis, incluindo-se em sua contagem o dia do começo",
+   "B) improrrogáveis, excluindo-se o dia do começo em seu cômputo",
+   "C) improrrogáveis, incluindo-se em seu cômputo o dia do começo",
+   "D) prorrogáveis, excluindo-se o dia do começo em sua contagem"
+  ],
+  "gab": "Gabarito: Letra C."
+ },
+ {
+  "aula": "01e",
+  "src": "CESPE — TJ-PI, Juiz Estadual — 2012",
+  "stem": "3. No que se refere à aplicação da lei penal, assinale a opção correta:",
+  "alts": [
+   "A) em relação ao lugar do crime, o legislador adotou a teoria do resultado",
+   "B) desprezam-se as frações de dia nas penas privativas de liberdade e restritivas de direitos, mas na multa não se desconsideram as frações da moeda",
+   "C) a abolitio criminis conduz à extinção dos efeitos penais e extrapenais da sentença",
+   "D) a jurisprudência admite a combinação de leis penais em benefício do réu",
+   "E) em relação ao tempo do crime, o legislador adotou a teoria da atividade"
+  ],
+  "gab": "Gabarito: Letra E."
+ },
+ {
+  "aula": "01f",
+  "src": "CEBRASPE — POLC-AL — 2023",
+  "stem": "1. O emprego da analogia in bonam partem não é admitido no direito penal, devido ao princípio da legalidade.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01f",
+  "src": "CESPE — Proc. Pref. Natal (PGM) — 2023",
+  "stem": "2. São formas de interpretação da lei penal quanto ao sujeito:",
+  "alts": [
+   "A) a histórica e a sistemática",
+   "B) a legislativa e a jurisprudencial",
+   "C) a sistemática e a declaratória",
+   "D) a restritiva e a extensiva",
+   "E) a declaratória e a analógica"
+  ],
+  "gab": "Gabarito: Letra B."
+ },
+ {
+  "aula": "01f",
+  "src": "CESPE — PC-GO, Agente (adaptada) — 2016",
+  "stem": "3. Em razão do princípio da legalidade, a analogia não pode ser usada em matéria penal.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01f",
+  "src": "CESPE — TJDFT, Oficial de Justiça — 2015",
+  "stem": "4. No Código Penal, a exposição de motivos é exemplo de interpretação autêntica, pois é realizada no próprio texto legal.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01f",
+  "src": "CESPE — TJDFT, Oficial de Justiça — 2015",
+  "stem": "5. Em se tratando de direito penal, admite-se a analogia quando existir efetiva lacuna a ser preenchida e sua aplicação for favorável ao réu. Constitui exemplo de analogia a aplicação ao companheiro em união estável da regra que isenta de pena o cônjuge que subtrai bem pertencente ao outro cônjuge, na constância da sociedade conjugal.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "01f",
+  "src": "CESPE — DETRAN-DF, Advocacia — 2009",
+  "stem": "6. A lei penal admite interpretação analógica, recurso que permite a ampliação do conteúdo da lei penal, através da indicação de fórmula genérica pelo legislador.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "01f",
+  "src": "CESPE — STF, Analista Judiciário — 2008",
+  "stem": "7. Se o presidente do STF, em palestra proferida em seminário para magistrados de todo o Brasil, interpreta uma lei penal recém-publicada, essa interpretação é considerada interpretação judicial.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01f",
+  "src": "CESPE — STF, Analista Judiciário — 2008",
+  "stem": "8. Segundo a máxima \"in claris cessat interpretatio\", pacificamente aceita pela doutrina penalista, quando o texto for suficientemente claro, não cabe ao aplicador da lei interpretá-lo.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01g",
+  "src": "CESPE — TJ-ES, Apoio Especializado — 2023",
+  "stem": "1. Com previsão expressa na parte geral do Código Penal brasileiro, o princípio da consunção pode ser caracterizado como um subprincípio do princípio da intervenção mínima.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "01g",
+  "src": "CESPE — TJ-ES, Apoio Especializado — 2023",
+  "stem": "2. O princípio da consunção é um princípio de resolução de conflito de leis penais no tempo, sem previsão expressa na parte geral do Código Penal brasileiro.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ }
+]

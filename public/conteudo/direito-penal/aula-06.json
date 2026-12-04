@@ -1,0 +1,863 @@
+{
+ "id": "aula-06",
+ "numero": 6,
+ "titulo": "Punibilidade e sua extinção",
+ "resumoAula": "Causas de extinção da punibilidade, anistia, graça e indulto, perdão, decadência e a prescrição do começo ao fim.",
+ "edital": "Edital PRF 2021, Direito Penal, item 3 (punibilidade e causas de extinção)",
+ "tempoEstimadoMin": 110,
+ "radar": {
+  "baseadoEm": "Edital PRF 2021 (punibilidade e causas de extinção) e questões Cebraspe de carreiras policiais, tribunais e procuradorias reunidas na apostila. Nas páginas de questões da PRF consultadas não apareceu item sobre este tema.",
+  "peso": "Alto: cálculo do prazo pela pena, redução pela idade, causas interruptivas e a diferença entre anistia, graça e indulto.",
+  "pegadinhasClassicas": [
+   "Extinção da punibilidade do crime pressuposto não se estende ao outro.",
+   "Anistia é lei do Congresso; graça e indulto são do Presidente.",
+   "Redução pela metade: menor de 21 no fato ou maior de 70 na sentença, salvo violência sexual contra a mulher.",
+   "Concurso de crimes: prescrição calculada para cada um.",
+   "Reincidência: só interrompe e só aumenta a prescrição executória.",
+   "Prescrição pela pena hipotética não é admitida."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a106-b1",
+   "titulo": "Punibilidade e as causas de extinção",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 107 e 108",
+    "texto": "Art. 107 - Extingue-se a punibilidade:\nI - pela morte do agente;\nII - pela anistia, graça ou indulto;\nIII - pela retroatividade de lei que não mais considera o fato como criminoso;\nIV - pela prescrição, decadência ou perempção;\nV - pela renúncia do direito de queixa ou pelo perdão aceito, nos crimes de ação privada;\nVI - pela retratação do agente, nos casos em que a lei a admite;\nIX - pelo perdão judicial, nos casos previstos em lei.\nArt. 108 - A extinção da punibilidade de crime que é pressuposto, elemento constitutivo ou circunstância agravante de outro não se estende a este. Nos crimes conexos, a extinção da punibilidade de um deles não impede, quanto aos outros, a agravação da pena resultante da conexão."
+   },
+   "explicacao": "**Punibilidade** é a possibilidade de o Estado **aplicar ou executar a pena**. Extinta a punibilidade, o crime continua tendo acontecido, mas a pena não pode mais ser imposta ou cumprida (a **anistia** e a **abolitio criminis** vão além e apagam o caráter penal do fato). O rol do art. 107 é **exemplificativo**: há outras causas, como a **reparação do dano no peculato culposo** antes da sentença irrecorrível (art. 312, § 3º), o **pagamento** nos crimes tributários (Lei nº 10.684/2003, art. 9º, § 2º), o fim do prazo da **suspensão condicional do processo** sem revogação (Lei nº 9.099/1995, art. 89, § 5º) e o cumprimento do **acordo de não persecução penal** (CPP, art. 28-A, § 13). Não confunda com as **escusas absolutórias** (art. 181): ali o agente já nasce **isento de pena**. O art. 108 trata a extinção como **autônoma**: a prescrição do furto não apaga a receptação da coisa furtada.",
+   "resumo": [
+    "Punibilidade: poder de aplicar ou executar a pena.",
+    "Rol do art. 107 é exemplificativo.",
+    "Extinção do crime pressuposto não se estende ao outro.",
+    "Nos conexos, a agravação pela conexão permanece."
+   ],
+   "macete": "O que some em um crime não contamina o outro.",
+   "pegadinhas": [
+    "Dizer que o rol do art. 107 é taxativo.",
+    "Estender à receptação a extinção da punibilidade do furto anterior.",
+    "Confundir escusa absolutória com causa de extinção."
+   ],
+   "questoes": [
+    {
+     "id": "a106-q01",
+     "tipo": "ce",
+     "enunciado": "A extinção da punibilidade de crime que seja pressuposto ou elemento constitutivo de outro a este se estende.",
+     "gabarito": "E",
+     "comentario": "A lei diz o contrário: a extinção da punibilidade do crime pressuposto, elemento ou agravante não se estende ao outro.",
+     "dispositivo": "CP, art. 108",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-RJ, Procurador · 2023"
+     }
+    },
+    {
+     "id": "a106-q02",
+     "tipo": "ce",
+     "enunciado": "No sistema penal brasileiro, há causas pessoais que excluem e extinguem totalmente a punibilidade e, igualmente, causas pessoais de exclusão e extinção parcial da punibilidade.",
+     "gabarito": "C",
+     "comentario": "Existem causas pessoais que excluem a punição desde o início e outras que a extinguem depois, e ambas podem ser totais ou parciais.",
+     "dispositivo": "CP, arts. 107 e 181",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TC-DF, Procurador · 2013"
+     }
+    },
+    {
+     "id": "a106-q03",
+     "tipo": "ce",
+     "enunciado": "No peculato culposo, a reparação do dano anterior à sentença irrecorrível extingue a punibilidade; se posterior, reduz de metade a pena imposta.",
+     "gabarito": "C",
+     "comentario": "É o texto do parágrafo. A regra vale só para a modalidade culposa.",
+     "dispositivo": "CP, art. 312, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a106-q04",
+     "tipo": "ce",
+     "enunciado": "As causas de extinção da punibilidade se esgotam no rol do art. 107 do Código Penal.",
+     "gabarito": "E",
+     "comentario": "Há outras na própria Parte Especial e em leis especiais, como o cumprimento do acordo de não persecução penal.",
+     "dispositivo": "CP, arts. 107 e 312, § 3º; CPP, art. 28-A, § 13",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a106-b2",
+   "titulo": "Morte, anistia, graça e indulto",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 107, I e II; CF, arts. 5º, XLIII, 48, VIII, e 84, XII",
+    "texto": "CP, art. 107 - Extingue-se a punibilidade: I - pela morte do agente; II - pela anistia, graça ou indulto.\nCF, art. 5º, XLIII - a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem."
+   },
+   "explicacao": "A **morte** extingue a punibilidade e se prova pela **certidão de óbito**, ouvido o Ministério Público (CPP, art. 62). A pena **não passa** da pessoa do condenado, mas a obrigação de reparar o dano alcança os herdeiros até o limite da herança. A **anistia** é dada por **lei** do **Congresso Nacional**, recai sobre **fatos** (é geral), vale antes ou depois da condenação e **apaga os efeitos penais**, inclusive a reincidência; os civis permanecem. A **graça** (individual) e o **indulto** (coletivo) são do **Presidente da República**, por decreto, e podem ser **delegados** a Ministros de Estado, ao Procurador-Geral da República e ao Advogado-Geral da União. O indulto extingue os efeitos **primários**, mas **não os secundários** (STJ, Súmula 631): o indultado continua podendo ser reincidente. Tortura, tráfico, terrorismo e hediondos **não admitem** anistia, graça nem indulto (Lei nº 8.072/1990, art. 2º, I).",
+   "resumo": [
+    "Anistia: lei do Congresso, sobre fatos, apaga efeitos penais.",
+    "Graça e indulto: Presidente, sobre pessoas, delegáveis.",
+    "Indulto não afasta efeitos secundários (Súmula 631).",
+    "Tortura, tráfico, terrorismo e hediondos: sem anistia, graça ou indulto."
+   ],
+   "macete": "Anistia apaga o fato; graça e indulto perdoam a pena.",
+   "pegadinhas": [
+    "Dar a anistia ao Presidente da República.",
+    "Dizer que o indultado deixa de ser reincidente.",
+    "Permitir anistia, graça ou indulto a crime hediondo."
+   ],
+   "questoes": [
+    {
+     "id": "a106-q05",
+     "tipo": "ce",
+     "enunciado": "A anistia representa o esquecimento do crime, afastando a punição por fatos considerados delituosos, e constitui ato privativo do presidente da República.",
+     "gabarito": "E",
+     "comentario": "O conceito está certo, o dono do ato é que não: a anistia vem de lei do Congresso Nacional.",
+     "dispositivo": "CF, art. 48, VIII",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-DF, Técnico Judiciário · 2013"
+     }
+    },
+    {
+     "id": "a106-q06",
+     "tipo": "ce",
+     "enunciado": "A anistia exclui o crime, rescinde a condenação e extingue totalmente a punibilidade, tendo, de regra, ao contrário da graça, o caráter da generalidade, ao abranger fatos e não pessoas.",
+     "gabarito": "C",
+     "comentario": "A anistia é geral e alcança fatos; a graça é individual e alcança pessoas.",
+     "dispositivo": "CP, art. 107, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · SEJUS-ES, Agente Penitenciário · 2009"
+     }
+    },
+    {
+     "id": "a106-q07",
+     "tipo": "ce",
+     "enunciado": "Determinado indivíduo condenado definitivamente obteve a extinção da punibilidade por anistia e, um ano depois do trânsito em julgado, cometeu novo delito. Nessa situação, esse indivíduo é considerado reincidente.",
+     "gabarito": "E",
+     "comentario": "A anistia apaga os efeitos penais, inclusive a reincidência.",
+     "dispositivo": "CP, art. 107, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PGE-BA, Procurador · 2014"
+     }
+    },
+    {
+     "id": "a106-q08",
+     "tipo": "me",
+     "enunciado": "Assinale a opção correta, acerca de extinção da punibilidade:",
+     "gabarito": "D",
+     "comentario": "A prescrição atinge a pretensão de punir ou a de executar. Anistia concedida não se revoga, graça e indulto admitem delegação e há crimes que não os aceitam.",
+     "dispositivo": "CP, art. 107; CF, arts. 5º, XLIII, e 84, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-GO, Delegado · 2017"
+     },
+     "opcoes": [
+      "Uma lei de anistia pode ser revogada por lei posterior, diante de mudança de opinião do Congresso Nacional.",
+      "Graça e indulto só podem ser concedidos pelo Presidente, por serem insuscetíveis de delegação.",
+      "A punibilidade de qualquer crime pode ser extinta por graça e indulto.",
+      "O instituto da prescrição atinge a pretensão de punir ou de executar a pena.",
+      "A anistia ou abolitio criminis é causa extintiva de punibilidade discutida no âmbito do Poder Legislativo."
+     ]
+    },
+    {
+     "id": "a106-q09",
+     "tipo": "ce",
+     "enunciado": "O indulto extingue os efeitos primários da condenação, mas não atinge os efeitos secundários, penais ou extrapenais.",
+     "gabarito": "C",
+     "comentario": "É o enunciado da súmula.",
+     "dispositivo": "STJ, Súmula 631",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a106-b3",
+   "titulo": "Abolitio criminis, decadência, perempção, renúncia, perdão e retratação",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 103 a 107, III a VI",
+    "texto": "Art. 103 - Salvo disposição expressa em contrário, o ofendido decai do direito de queixa ou de representação se não o exerce dentro do prazo de 6 (seis) meses, contado do dia em que veio a saber quem é o autor do crime.\nArt. 106, III - se o querelado o recusa, não produz efeito.\nArt. 106, § 2º - Não é admissível o perdão depois que passa em julgado a sentença condenatória."
+   },
+   "explicacao": "**Abolitio criminis**: lei nova deixa de considerar o fato crime; cessam a execução e os efeitos **penais**, ficam os **civis**. **Decadência**: perda do direito de **queixa ou representação** em **6 meses** contados do conhecimento da **autoria**; o prazo não se suspende nem se interrompe. **Perempção**: punição à **inércia do querelante** na ação privada (CPP, art. 60), como parar o processo por 30 dias seguidos. **Renúncia**: vem **antes** da ação, expressa ou tácita, e **não depende de aceitação**. **Perdão do ofendido**: vem **depois** de proposta a queixa, **depende de aceitação**, dado a um querelado **aproveita a todos** que aceitarem e só cabe **até o trânsito em julgado**. **Retratação**: só quando a lei permite, como na **calúnia e na difamação** (antes da sentença; **não na injúria**) e no **falso testemunho** (antes da sentença no processo em que se mentiu).",
+   "resumo": [
+    "Decadência: 6 meses do conhecimento do autor.",
+    "Renúncia: antes da ação, unilateral.",
+    "Perdão do ofendido: durante a ação, bilateral, até o trânsito.",
+    "Retratação: calúnia e difamação, não injúria."
+   ],
+   "macete": "Renuncio antes; perdoo depois, se aceitar.",
+   "pegadinhas": [
+    "Contar a decadência da data do fato.",
+    "Dispensar a aceitação no perdão do ofendido.",
+    "Admitir retratação na injúria."
+   ],
+   "questoes": [
+    {
+     "id": "a106-q10",
+     "tipo": "ce",
+     "enunciado": "Além de conduzir à extinção da punibilidade, a abolitio criminis faz cessar todos os efeitos penais e cíveis da sentença condenatória.",
+     "gabarito": "E",
+     "comentario": "Somem os efeitos penais. Os efeitos civis permanecem.",
+     "dispositivo": "CP, art. 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STM, Analista Judiciário · 2011"
+     }
+    },
+    {
+     "id": "a106-q11",
+     "tipo": "ce",
+     "enunciado": "O perdão do ofendido, concedido a um dos querelados, a todos aproveita, mas não produz efeito em relação àquele que o recusar.",
+     "gabarito": "C",
+     "comentario": "É a combinação dos incisos I e III.",
+     "dispositivo": "CP, art. 106, I e III",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a106-q12",
+     "tipo": "ce",
+     "enunciado": "A renúncia ao direito de queixa depende da aceitação do autor do fato para extinguir a punibilidade.",
+     "gabarito": "E",
+     "comentario": "A renúncia é unilateral. Quem depende de aceitação é o perdão.",
+     "dispositivo": "CP, arts. 104 e 107, V",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a106-q13",
+     "tipo": "ce",
+     "enunciado": "O querelado que, antes da sentença, se retrata cabalmente da injúria fica isento de pena.",
+     "gabarito": "E",
+     "comentario": "A retratação do art. 143 alcança só a calúnia e a difamação.",
+     "dispositivo": "CP, art. 143",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a106-q14",
+     "tipo": "ce",
+     "enunciado": "Salvo disposição em contrário, o prazo decadencial de seis meses para a representação começa na data em que o ofendido vem a saber quem é o autor do crime.",
+     "gabarito": "C",
+     "comentario": "O marco é o conhecimento da autoria, não a data do fato.",
+     "dispositivo": "CP, art. 103",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a106-b4",
+   "titulo": "Perdão judicial",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 107, IX, 120 e 121, § 5º",
+    "texto": "Art. 120 - A sentença que conceder perdão judicial não será considerada para efeitos de reincidência.\nArt. 121, § 5º - Na hipótese de homicídio culposo, o juiz poderá deixar de aplicar a pena, se as conseqüências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária."
+   },
+   "explicacao": "No **perdão judicial** é o **juiz** que deixa de aplicar a pena, **só nos casos previstos em lei**, e **não depende de aceitação**. Exemplos centrais: **homicídio culposo** (art. 121, § 5º) e **lesão corporal culposa** (art. 129, § 8º) quando as consequências atingem o próprio agente de forma muito grave. Os tribunais admitem a mesma solução no **homicídio e na lesão culposos de trânsito** do CTB, como o motorista que perde o filho no acidente que causou. A sentença que o concede é **declaratória da extinção da punibilidade**, sem restar efeito condenatório (STJ, Súmula 18), e **não gera reincidência**. Compare: o **perdão do ofendido** é ato da vítima, na ação privada, e precisa ser aceito.",
+   "resumo": [
+    "Concedido pelo juiz, só nos casos em lei.",
+    "Não depende de aceitação.",
+    "Sentença declaratória, sem efeito condenatório (Súmula 18).",
+    "Não conta para reincidência."
+   ],
+   "macete": "Juiz perdoa sozinho; vítima precisa de “aceito”.",
+   "pegadinhas": [
+    "Tratar perdão judicial como ato da vítima.",
+    "Dizer que a sentença de perdão judicial é condenatória.",
+    "Contar o perdão judicial para reincidência."
+   ],
+   "questoes": [
+    {
+     "id": "a106-q15",
+     "tipo": "ce",
+     "enunciado": "O perdão judicial, uma das possíveis causas extintivas da punibilidade, consiste na manifestação de vontade, expressa ou tácita, do ofendido ou de seu representante legal, acerca de sua desistência da ação penal privada já iniciada.",
+     "gabarito": "E",
+     "comentario": "A frase descreve o perdão do ofendido. Perdão judicial é o juiz deixando de aplicar a pena nos casos da lei.",
+     "dispositivo": "CP, arts. 105, 107, V e IX",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-ES, Analista Judiciário · 2011"
+     }
+    },
+    {
+     "id": "a106-q16",
+     "tipo": "ce",
+     "enunciado": "A sentença concessiva do perdão judicial é declaratória da extinção da punibilidade, não subsistindo qualquer efeito condenatório.",
+     "gabarito": "C",
+     "comentario": "É o enunciado da súmula.",
+     "dispositivo": "STJ, Súmula 18",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a106-q17",
+     "tipo": "ce",
+     "enunciado": "Considere que um motorista, por imprudência em rodovia federal, tenha causado acidente que matou o próprio filho. Nessa situação, o juiz poderá deixar de aplicar a pena se as consequências atingirem o agente de forma tão grave que a sanção se torne desnecessária.",
+     "gabarito": "C",
+     "comentario": "É o perdão judicial, admitido pelos tribunais no homicídio culposo de trânsito.",
+     "dispositivo": "CP, art. 121, § 5º; CTB, art. 302",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a106-b5",
+   "titulo": "Prescrição: espécies, prazos e imprescritibilidade",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 109 e 114",
+    "texto": "Art. 109. A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no § 1º do art. 110 deste Código, regula-se pelo máximo da pena privativa de liberdade cominada ao crime, verificando-se:\nI - em vinte anos, se o máximo da pena é superior a doze;\nII - em dezesseis anos, se o máximo da pena é superior a oito anos e não excede a doze;\nIII - em doze anos, se o máximo da pena é superior a quatro anos e não excede a oito;\nIV - em oito anos, se o máximo da pena é superior a dois anos e não excede a quatro;\nV - em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois;\nVI - em 3 (três) anos, se o máximo da pena é inferior a 1 (um) ano."
+   },
+   "explicacao": "A **prescrição** é a perda, pelo tempo, do poder de **punir** (pretensão **punitiva**, antes do trânsito em julgado) ou de **executar a pena** (pretensão **executória**, depois). Antes da pena aplicada, entre no art. 109 pelo **máximo da pena em abstrato**: acima de 12, **20 anos**; acima de 8 até 12, **16**; acima de 4 até 8, **12**; acima de 2 até 4, **8**; de 1 até 2, **4**; menos de 1, **3**. As **restritivas de direitos** usam os mesmos prazos. **Multa** sozinha: **2 anos**; junto ou alternativa à prisão: o prazo da prisão. As penas mais leves prescrevem com as mais graves (art. 118). São **imprescritíveis** o **racismo** e a **ação de grupos armados** contra a ordem constitucional e o Estado Democrático (CF, art. 5º, XLII e XLIV); a **injúria racial** também é tratada como racismo. A prescrição também vale para **medidas socioeducativas** (STJ, Súmula 338).",
+   "resumo": [
+    "Punitiva: antes do trânsito. Executória: depois.",
+    "Escada: 20, 16, 12, 8, 4 e 3 anos.",
+    "Multa isolada: 2 anos.",
+    "Imprescritíveis: racismo e grupos armados."
+   ],
+   "macete": "Máximo até 12/8/4/2/1: prazos 16/12/8/4, com 20 no topo e 3 no chão.",
+   "pegadinhas": [
+    "Usar a pena mínima para achar o prazo.",
+    "Dizer que a multa sempre prescreve em 2 anos.",
+    "Chamar crimes hediondos ou tortura de imprescritíveis."
+   ],
+   "questoes": [
+    {
+     "id": "a106-q18",
+     "tipo": "me",
+     "enunciado": "Conforme o CP quanto ao crime de infanticídio, cuja pena aplicável é de detenção de dois a seis anos, a prescrição, em regra, ocorrerá em:",
+     "gabarito": "D",
+     "comentario": "Máximo de 6 anos: acima de 4 até 8, prazo de 12 anos.",
+     "dispositivo": "CP, art. 109, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Delegado · 2024"
+     },
+     "opcoes": [
+      "4 anos.",
+      "6 anos.",
+      "8 anos.",
+      "12 anos.",
+      "16 anos."
+     ]
+    },
+    {
+     "id": "a106-q19",
+     "tipo": "ce",
+     "enunciado": "No que se refere à aplicação da pena de multa, esta prescreverá, impreterivelmente, em dois anos.",
+     "gabarito": "E",
+     "comentario": "Dois anos só quando a multa é a única pena. Cumulada ou alternativa, segue o prazo da prisão.",
+     "dispositivo": "CP, art. 114",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-ES, Comissário da Infância · 2023"
+     }
+    },
+    {
+     "id": "a106-q20",
+     "tipo": "ce",
+     "enunciado": "Considere que o máximo da pena cominada a determinado crime seja de dez meses de detenção. Nessa situação, a prescrição antes do trânsito em julgado ocorrerá em dois anos.",
+     "gabarito": "E",
+     "comentario": "Máximo inferior a um ano prescreve em três.",
+     "dispositivo": "CP, art. 109, VI",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a106-q21",
+     "tipo": "ce",
+     "enunciado": "Segundo a Constituição Federal, os crimes hediondos e a tortura são imprescritíveis.",
+     "gabarito": "E",
+     "comentario": "Eles são insuscetíveis de graça e anistia. Imprescritíveis são o racismo e a ação de grupos armados.",
+     "dispositivo": "CF, art. 5º, XLII, XLIII e XLIV",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a106-b6",
+   "titulo": "Redução dos prazos pela idade",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 115 (redação da Lei nº 15.160/2025)",
+    "texto": "Art. 115. São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, menor de 21 (vinte e um) anos ou, na data da sentença, maior de 70 (setenta) anos, salvo se o crime envolver violência sexual contra a mulher."
+   },
+   "explicacao": "Os prazos caem **pela metade** em dois casos: **menor de 21** anos **ao tempo do crime** ou **maior de 70** anos **na data da sentença**. Preste atenção nos dois relógios: a juventude se mede **no fato**; a velhice, **na sentença**. Quem tem **exatamente 21** não é menor de 21, e **60 anos** não dá benefício. A menoridade se prova por **documento** (STJ, Súmula 74). **Atualização importante**: a **Lei nº 15.160/2025** retirou a redução quando o crime envolve **violência sexual contra a mulher**. Como é regra **mais severa**, só vale para fatos praticados **depois** que ela entrou em vigor. A redução atinge todas as espécies de prescrição.",
+   "resumo": [
+    "Menor de 21 no fato ou maior de 70 na sentença: metade.",
+    "Violência sexual contra a mulher: sem redução.",
+    "A mudança de 2025 não retroage.",
+    "Menoridade exige prova documental."
+   ],
+   "macete": "Jovem no crime, idoso na sentença.",
+   "pegadinhas": [
+    "Medir os 21 anos na data da sentença.",
+    "Reduzir para maior de 60 anos.",
+    "Estudar o art. 115 sem a ressalva de 2025."
+   ],
+   "questoes": [
+    {
+     "id": "a106-q22",
+     "tipo": "ce",
+     "enunciado": "O prazo da prescrição é reduzido à metade quando o criminoso tiver, ao tempo do crime, idade igual a 21 anos de idade.",
+     "gabarito": "E",
+     "comentario": "A lei exige menos de 21 anos. Quem tem 21 já não é alcançado.",
+     "dispositivo": "CP, art. 115",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-ES, Comissário da Infância · 2023"
+     }
+    },
+    {
+     "id": "a106-q23",
+     "tipo": "ce",
+     "enunciado": "Pedro furtou um cofre da casa de sua avó e vendeu as joias a João, comerciante de 20 anos, que comprou os objetos sem se importar em apurar a origem. O prazo prescricional do crime cometido por João será reduzido pela metade, e eventual recebimento da denúncia interromperá a prescrição.",
+     "gabarito": "C",
+     "comentario": "João tinha 20 anos (prazo pela metade) e o recebimento da denúncia interrompe a prescrição.",
+     "dispositivo": "CP, arts. 115 e 117, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-AL, Delegado · 2023"
+     }
+    },
+    {
+     "id": "a106-q24",
+     "tipo": "me",
+     "enunciado": "No que se refere à prescrição, assinale a opção correta:",
+     "gabarito": "E",
+     "comentario": "Quem tem 20 anos na sentença necessariamente tinha menos de 21 no fato. Medida de segurança também prescreve, o benefício etário é aos 70 e o acréscimo do concurso não entra no cálculo.",
+     "dispositivo": "CP, arts. 115 e 119",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Delegado · 2024"
+     },
+     "opcoes": [
+      "A prescrição da pretensão executória não se aplica àqueles submetidos a medida de segurança.",
+      "Aplica-se a redução do prazo ao maior de 60 anos, na data da sentença.",
+      "Aplica-se a redução do prazo se o acusado completar 70 anos entre a sentença e o trânsito em julgado.",
+      "Calcula-se a prescrição, antes do trânsito em julgado, incluindo o acréscimo do concurso de crimes.",
+      "Aplica-se a redução do prazo ao indivíduo que tenha 20 anos de idade na data da sentença."
+     ]
+    },
+    {
+     "id": "a106-q25",
+     "tipo": "ce",
+     "enunciado": "Considere que um homem de vinte anos pratique, na vigência da Lei nº 15.160/2025, crime que envolva violência sexual contra a mulher. Nessa situação, o prazo prescricional não será reduzido de metade em razão da idade.",
+     "gabarito": "C",
+     "comentario": "É a ressalva incluída em 2025.",
+     "dispositivo": "CP, art. 115",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a106-q26",
+     "tipo": "ce",
+     "enunciado": "A vedação de redução do prazo prescricional nos crimes que envolvam violência sexual contra a mulher, trazida pela Lei nº 15.160/2025, aplica-se também aos fatos anteriores à sua vigência.",
+     "gabarito": "E",
+     "comentario": "É lei penal mais gravosa: não retroage.",
+     "dispositivo": "CF, art. 5º, XL; CP, art. 115",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a106-b7",
+   "titulo": "Termo inicial e concurso de crimes",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 111 e 119",
+    "texto": "Art. 111 - A prescrição, antes de transitar em julgado a sentença final, começa a correr:\nI - do dia em que o crime se consumou;\nII - no caso de tentativa, do dia em que cessou a atividade criminosa;\nIII - nos crimes permanentes, do dia em que cessou a permanência;\nIV - nos de bigamia e nos de falsificação ou alteração de assentamento do registro civil, da data em que o fato se tornou conhecido;\nV - nos crimes contra a dignidade sexual ou que envolvam violência contra a criança e o adolescente, previstos neste Código ou em legislação especial, da data em que a vítima completar 18 (dezoito) anos, salvo se a esse tempo já houver sido proposta a ação penal.\nArt. 119 - No caso de concurso de crimes, a extinção da punibilidade incidirá sobre a pena de cada um, isoladamente."
+   },
+   "explicacao": "Antes do trânsito em julgado, o relógio começa: na **consumação**; na **tentativa**, quando **cessa a atividade**; no **permanente**, quando **cessa a permanência**; na **bigamia** e nas **falsificações de registro civil**, quando o fato fica **conhecido**; nos crimes **sexuais ou violentos contra criança e adolescente**, quando a vítima faz **18 anos**, salvo se a ação já tiver sido proposta. Nos crimes **materiais contra a ordem tributária** (Lei nº 8.137/1990, art. 1º, I a IV) só há tipicidade com o **lançamento definitivo** (Súmula Vinculante 24), e é daí que a prescrição corre. Em **qualquer concurso de crimes**, calcule **um por um** (art. 119), sem o aumento do concurso formal ou do crime continuado (STF, Súmula 497).",
+   "resumo": [
+    "Consumado: consumação. Tentado: último ato.",
+    "Permanente: fim da permanência.",
+    "Vítima criança em crime sexual ou violento: 18 anos, salvo ação já proposta.",
+    "Concurso: cada pena isolada, sem o acréscimo."
+   ],
+   "macete": "Concurso soma na pena, não no prazo.",
+   "pegadinhas": [
+    "Contar a prescrição do permanente desde o início.",
+    "Esquecer a ressalva da ação penal já proposta.",
+    "Calcular o prazo sobre a pena somada."
+   ],
+   "questoes": [
+    {
+     "id": "a106-q27",
+     "tipo": "ce",
+     "enunciado": "Nos crimes que envolvam violência contra criança ou adolescente, previstos no CP ou em legislação especial, a prescrição se inicia a partir da data em que a vítima completar dezoito anos, mesmo se, a esse tempo, já houver sido proposta a ação penal.",
+     "gabarito": "E",
+     "comentario": "Se a ação já foi proposta antes dos 18 anos, a data especial não se aplica.",
+     "dispositivo": "CP, art. 111, V",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SC · 2023"
+     }
+    },
+    {
+     "id": "a106-q28",
+     "tipo": "me",
+     "enunciado": "Mário, 20 anos, praticou roubo circunstanciado tentado (pena de 4 a 10 anos) contra duas vítimas, em concurso formal. Foi condenado a 3 anos e 6 meses pela primeira vítima, pena que, com o concurso formal, passou a 4 anos e 1 mês. O menor prazo para a ocorrência da prescrição punitiva será de:",
+     "gabarito": "A",
+     "comentario": "Sai o aumento do concurso: 3 anos e 6 meses geram 8 anos, reduzidos à metade pela idade.",
+     "dispositivo": "CP, arts. 109, IV, 115 e 119",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-PA · 2023"
+     },
+     "opcoes": [
+      "4 anos.",
+      "6 anos.",
+      "8 anos.",
+      "12 anos.",
+      "16 anos."
+     ]
+    },
+    {
+     "id": "a106-q29",
+     "tipo": "me",
+     "enunciado": "Um funcionário público de 24 anos foi indiciado por corrupção passiva (reclusão de 2 a 12 anos), em concurso com prevaricação (detenção de 3 meses a 1 ano). Para que não ocorra a prescrição, o prazo máximo para o recebimento da denúncia:",
+     "gabarito": "D",
+     "comentario": "Cada crime tem seu prazo: corrupção passiva, máximo 12, 16 anos; prevaricação, máximo 1, 4 anos.",
+     "dispositivo": "CP, arts. 109, II e V, e 119",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PGFN · 2023"
+     },
+     "opcoes": [
+      "é de vinte anos.",
+      "dependerá da pena em concreto a ser aplicada.",
+      "é de dezesseis anos.",
+      "é de dezesseis anos para a corrupção passiva, e de quatro anos para a prevaricação.",
+      "é de vinte anos para a corrupção passiva, e de oito para a prevaricação."
+     ]
+    },
+    {
+     "id": "a106-q30",
+     "tipo": "me",
+     "enunciado": "O prazo prescricional da pretensão punitiva:",
+     "gabarito": "D",
+     "comentario": "Em concurso formal, material ou continuado, o prazo é de cada delito, sem acréscimo.",
+     "dispositivo": "CP, art. 119; STF, Súmula 497",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRE-PE, Analista Judiciário · 2017"
+     },
+     "opcoes": [
+      "será calculado sobre o total da pena de todos os crimes após o acréscimo, no concurso formal imperfeito.",
+      "será calculado sobre a soma das penas, se crime continuado.",
+      "será calculado sobre a soma de todas as penas, se concurso material.",
+      "será calculado isoladamente em cada crime, desconsiderando o acréscimo do concurso, se concurso formal perfeito.",
+      "será calculado isoladamente, computando o acréscimo da continuidade, se crime continuado."
+     ]
+    },
+    {
+     "id": "a106-q31",
+     "tipo": "ce",
+     "enunciado": "Nos crimes permanentes, a prescrição da pretensão punitiva começa a correr do dia em que se iniciou a conduta.",
+     "gabarito": "E",
+     "comentario": "Começa quando cessa a permanência.",
+     "dispositivo": "CP, art. 111, III",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a106-b8",
+   "titulo": "Causas que suspendem e que interrompem a prescrição",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 116 e 117",
+    "texto": "Art. 117 - O curso da prescrição interrompe-se:\nI - pelo recebimento da denúncia ou da queixa;\nII - pela pronúncia;\nIII - pela decisão confirmatória da pronúncia;\nIV - pela publicação da sentença ou acórdão condenatórios recorríveis;\nV - pelo início ou continuação do cumprimento da pena;\nVI - pela reincidência.\n§ 1º - Excetuados os casos dos incisos V e VI deste artigo, a interrupção da prescrição produz efeitos relativamente a todos os autores do crime."
+   },
+   "explicacao": "**Suspender** é pausar: o prazo volta **de onde parou**. **Interromper** é zerar: o prazo **recomeça inteiro** (salvo no cumprimento da pena, em que conta o resto). **Suspendem** (art. 116): questão prejudicial em outro processo; agente cumprindo pena **no exterior**; embargos de declaração ou recursos aos tribunais superiores **inadmissíveis**; **acordo de não persecução** pendente; depois do trânsito, o condenado **preso por outro motivo**. Fora do CP: citação por edital com réu ausente (CPP, art. 366), limitada ao prazo da pena máxima (STJ, Súmula 415), e a suspensão condicional do processo. **Interrompem** (art. 117): recebimento da denúncia ou queixa; **pronúncia** (mesmo que o júri desclassifique, STJ, Súmula 191) e sua confirmação; publicação da sentença ou **acórdão condenatório**, inclusive o **confirmatório** (STF, HC 176.473); início ou continuação da pena; **reincidência**, que só interrompe a **executória** (e não aumenta o prazo da punitiva, STJ, Súmula 220). A interrupção atinge **todos os autores**, **menos** nos incisos V e VI.",
+   "resumo": [
+    "Suspende: pausa. Interrompe: recomeça.",
+    "Acórdão que confirma a condenação interrompe.",
+    "Reincidência interrompe só a executória.",
+    "Início da pena e reincidência não alcançam os coautores."
+   ],
+   "macete": "RPPAIR: Recebimento, Pronúncia, confirmação da Pronúncia, Acórdão ou sentença, Início da pena, Reincidência.",
+   "pegadinhas": [
+    "Dizer que a reincidência interrompe a prescrição punitiva.",
+    "Contar a interrupção da sentença pela data da imprensa oficial quando ela já estava publicada em cartório.",
+    "Estender a todos os coautores a interrupção pelo início da pena."
+   ],
+   "questoes": [
+    {
+     "id": "a106-q32",
+     "tipo": "ce",
+     "enunciado": "A reincidência penal caracteriza causa interruptiva do prazo da prescrição da pretensão punitiva.",
+     "gabarito": "E",
+     "comentario": "A reincidência interrompe apenas a prescrição da pretensão executória.",
+     "dispositivo": "CP, art. 117, VI; STJ, Súmula 220",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Delegado · 2016 · adaptada"
+     }
+    },
+    {
+     "id": "a106-q33",
+     "tipo": "ce",
+     "enunciado": "Uma sentença condenatória de dez anos de reclusão foi recebida em termo próprio, em cartório, pelo escrivão, em 13/8/2011, e publicada no órgão oficial em 17/8/2011. Nessa situação, a interrupção do curso da prescrição ocorreu em 17/8/2011.",
+     "gabarito": "E",
+     "comentario": "A sentença se publica quando é entregue ao escrivão em cartório (CPP, art. 389): a interrupção foi em 13/8/2011.",
+     "dispositivo": "CP, art. 117, IV; CPP, art. 389",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Polícia Federal · Delegado · 2013"
+     }
+    },
+    {
+     "id": "a106-q34",
+     "tipo": "ce",
+     "enunciado": "Jorge, Carlos e Antônio foram condenados, definitivamente, à mesma pena, por coautoria em roubo. Incidindo a interrupção da prescrição da pretensão executória em relação a Jorge, essa interrupção não produzirá efeitos em relação aos demais coautores.",
+     "gabarito": "C",
+     "comentario": "O início ou a continuação da pena é causa pessoal: não alcança os outros condenados.",
+     "dispositivo": "CP, art. 117, V e § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Polícia Federal · Delegado · 2013"
+     }
+    },
+    {
+     "id": "a106-q35",
+     "tipo": "ce",
+     "enunciado": "O acórdão que confirma a sentença condenatória interrompe a prescrição, ainda que mantenha ou reduza a pena.",
+     "gabarito": "C",
+     "comentario": "Tese fixada pelo Plenário do STF.",
+     "dispositivo": "CP, art. 117, IV; STF, HC 176.473",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a106-q36",
+     "tipo": "ce",
+     "enunciado": "Enquanto não cumprido ou não rescindido o acordo de não persecução penal, a prescrição é interrompida e recomeça do zero ao final.",
+     "gabarito": "E",
+     "comentario": "É causa suspensiva: o prazo fica parado e depois continua.",
+     "dispositivo": "CP, art. 116, IV",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a106-q37",
+     "tipo": "ce",
+     "enunciado": "A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a desclassificar o crime.",
+     "gabarito": "C",
+     "comentario": "É o enunciado da súmula.",
+     "dispositivo": "STJ, Súmula 191",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a106-b9",
+   "titulo": "Prescrição pela pena aplicada: retroativa, superveniente e virtual",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 110, § 1º",
+    "texto": "Art. 110, § 1º - A prescrição, depois da sentença condenatória com trânsito em julgado para a acusação ou depois de improvido seu recurso, regula-se pela pena aplicada, não podendo, em nenhuma hipótese, ter por termo inicial data anterior à da denúncia ou queixa."
+   },
+   "explicacao": "Quando a **acusação já não pode aumentar a pena**, o prazo passa a ser medido pela **pena aplicada** na sentença (STF, Súmula 146). **Retroativa**: olha **para trás**, do **recebimento da denúncia até a sentença** (ou, no júri, entre os outros marcos). **Superveniente** ou intercorrente: olha **para a frente**, da sentença até o trânsito em julgado. As duas são prescrição da pretensão **punitiva** e apagam a condenação. **Atenção à Lei nº 12.234/2010**: para fatos **depois** dela, a retroativa **não** alcança o período **entre o fato e o recebimento da denúncia**; para fatos **anteriores**, a regra antiga, mais benéfica, continua. A **prescrição virtual** (em perspectiva, pela pena que se imagina) **não é admitida** (STJ, Súmula 438).",
+   "resumo": [
+    "Pena aplicada vale depois do trânsito para a acusação.",
+    "Retroativa: para trás. Superveniente: para a frente.",
+    "Depois de 2010, não conta o tempo entre fato e denúncia.",
+    "Prescrição virtual: não."
+   ],
+   "macete": "Retroativa volta no máximo até a denúncia (fatos após 2010).",
+   "pegadinhas": [
+    "Admitir prescrição pela pena hipotética.",
+    "Aplicar a Lei nº 12.234/2010 a fato anterior.",
+    "Tratar a retroativa como prescrição executória."
+   ],
+   "questoes": [
+    {
+     "id": "a106-q38",
+     "tipo": "ce",
+     "enunciado": "Para crimes praticados em 2016, a prescrição retroativa deverá ser regulada pela pena aplicada, tendo-se por termo inicial data anterior à da denúncia ou da queixa.",
+     "gabarito": "E",
+     "comentario": "Para fatos de 2016 vale a Lei nº 12.234/2010: o termo inicial não pode ser anterior à denúncia ou queixa.",
+     "dispositivo": "CP, art. 110, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Delegado · 2016 · adaptada"
+     }
+    },
+    {
+     "id": "a106-q39",
+     "tipo": "ce",
+     "enunciado": "O juiz, ao analisar a ocorrência de prescrição depois da sentença transitada em julgado para a acusação ou depois de improvido o seu recurso, deve considerar a pena aplicada, não podendo, em nenhuma hipótese, ter por termo inicial data anterior à da denúncia ou queixa.",
+     "gabarito": "C",
+     "comentario": "A frase segue a lei: pena aplicada e nada de termo inicial anterior à denúncia ou queixa.",
+     "dispositivo": "CP, art. 110, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ · SE, Analista · 2014"
+     }
+    },
+    {
+     "id": "a106-q40",
+     "tipo": "ce",
+     "enunciado": "Carlos praticou falsidade ideológica em 15/10/2005. Foi denunciado em 1/5/2010, com denúncia recebida em 24/5/2010. Em sentença de 23/8/2012, foi condenado a 1 ano e 2 meses de reclusão, pena substituída por restritiva de direitos. O MP não apelou. Entre a data do fato e o recebimento da denúncia passaram-se mais de 4 anos — deve ser reconhecida a prescrição da pretensão punitiva retroativa.",
+     "gabarito": "C",
+     "comentario": "Pena de 1 ano e 2 meses prescreve em 4 anos. O fato é de 2005, antes da Lei nº 12.234/2010, e mais de 4 anos passaram até o recebimento da denúncia.",
+     "dispositivo": "CP, arts. 109, V, e 110",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-DF, Analista Judiciário · 2013"
+     }
+    },
+    {
+     "id": "a106-q41",
+     "tipo": "ce",
+     "enunciado": "Joaquim foi denunciado por falsidade ideológica, denúncia recebida em 3/10/2007. Sentença publicada em 19/7/2012 condenou-o a 1 ano, 10 meses e 20 dias de reclusão. O MP não recorreu, e a defesa alegou prescrição da pretensão punitiva. O tribunal deverá negar provimento ao apelo (ou seja, não reconhecer a prescrição).",
+     "gabarito": "E",
+     "comentario": "O prazo pela pena aplicada é de 4 anos, e entre o recebimento da denúncia (2007) e a sentença (2012) passaram mais.",
+     "dispositivo": "CP, arts. 109, V, e 110, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PGE-BA, Procurador · 2014"
+     }
+    },
+    {
+     "id": "a106-q42",
+     "tipo": "ce",
+     "enunciado": "É admissível a extinção da punibilidade pela prescrição da pretensão punitiva com fundamento em pena hipotética.",
+     "gabarito": "E",
+     "comentario": "A súmula rejeita a prescrição em perspectiva.",
+     "dispositivo": "STJ, Súmula 438",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a106-b10",
+   "titulo": "Prescrição da pretensão executória",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 110, 112 e 113",
+    "texto": "Art. 110 - A prescrição depois de transitar em julgado a sentença condenatória regula-se pela pena aplicada e verifica-se nos prazos fixados no artigo anterior, os quais se aumentam de um terço, se o condenado é reincidente.\nArt. 113 - No caso de evadir-se o condenado ou de revogar-se o livramento condicional, a prescrição é regulada pelo tempo que resta da pena."
+   },
+   "explicacao": "Depois do trânsito em julgado, o Estado tem prazo para **executar** a pena **aplicada**. Para o **reincidente**, o prazo **aumenta 1/3** (só aqui: STJ, Súmula 220). O art. 112, I, fala em trânsito **para a acusação**, mas o **STF (Tema 788)** decidiu que o prazo só começa com o trânsito em julgado **para ambas as partes**; a tese vale quando a acusação deixou de recorrer **depois de 12/11/2020** e a pena ainda não tinha sido declarada prescrita. Em caso de **fuga** ou **revogação do livramento condicional**, o prazo se mede pelo **tempo que falta** cumprir. Essa prescrição apaga **a pena**, mas **não a condenação**: continuam a reincidência e a obrigação de indenizar.",
+   "resumo": [
+    "Executória: pena aplicada.",
+    "Reincidente: prazo + 1/3.",
+    "Termo inicial: trânsito para ambas as partes (Tema 788).",
+    "Fuga: conta o resto da pena."
+   ],
+   "macete": "Fugiu, mede pelo que falta.",
+   "pegadinhas": [
+    "Aplicar o aumento de 1/3 à prescrição punitiva.",
+    "Ler o art. 112, I, sem o Tema 788.",
+    "Dizer que a prescrição executória apaga a reincidência."
+   ],
+   "questoes": [
+    {
+     "id": "a106-q43",
+     "tipo": "me",
+     "enunciado": "Antônio foi condenado a 1 ano e 6 meses de detenção. Tinha 20 anos ao tempo do fato e era réu primário. A condenação transitou em julgado para a acusação em 9/12/2021 e para ambas as partes em 24/1/2023. De acordo com o CP e a atual jurisprudência do STF, a prescrição da pretensão executória:",
+     "gabarito": "D",
+     "comentario": "Pena de 1 ano e 6 meses: 4 anos, pela metade por ter 20 anos. Conta do trânsito para ambas as partes, 24/1/2023: consuma-se em 23/1/2025.",
+     "dispositivo": "CP, arts. 109, V, e 115; STF, Tema 788",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PGE-RN, Procurador · 2024"
+     },
+     "opcoes": [
+      "consumou-se em 8/12/2023.",
+      "será consumada em 8/12/2025.",
+      "será consumada em 23/1/2027.",
+      "será consumada em 23/1/2025.",
+      "será consumada em 23/7/2024."
+     ]
+    },
+    {
+     "id": "a106-q44",
+     "tipo": "ce",
+     "enunciado": "Depois de transitada em julgado a sentença condenatória, a prescrição regula-se pela pena aplicada, e os prazos legais aumentam de um terço em caso de reincidência.",
+     "gabarito": "C",
+     "comentario": "É o texto da lei. O aumento do reincidente vale para a pretensão executória.",
+     "dispositivo": "CP, art. 110; STJ, Súmula 220",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-RJ, Procurador · 2023"
+     }
+    },
+    {
+     "id": "a106-q45",
+     "tipo": "ce",
+     "enunciado": "Em casos de fuga ou de revogação do livramento condicional, a prescrição da pretensão executória é regulada pelo tempo remanescente da pena.",
+     "gabarito": "C",
+     "comentario": "Na fuga e na revogação do livramento, conta o que resta da pena.",
+     "dispositivo": "CP, art. 113",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-ES, Comissário da Infância · 2023"
+     }
+    },
+    {
+     "id": "a106-q46",
+     "tipo": "ce",
+     "enunciado": "A reincidência aumenta de um terço o prazo da prescrição da pretensão punitiva.",
+     "gabarito": "E",
+     "comentario": "A súmula afasta essa influência: o aumento é da pretensão executória.",
+     "dispositivo": "CP, art. 110; STJ, Súmula 220",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

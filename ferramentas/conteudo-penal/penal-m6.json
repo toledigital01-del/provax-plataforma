@@ -1,0 +1,233 @@
+[
+ {
+  "aula": "04a",
+  "src": "CESPE — TCE-RJ, Procurador — 2023",
+  "stem": "1. A extinção da punibilidade de crime que seja pressuposto ou elemento constitutivo de outro a este se estende.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04a",
+  "src": "CESPE — TC-DF, Procurador — 2013",
+  "stem": "2. No sistema penal brasileiro, há causas pessoais que excluem e extinguem totalmente a punibilidade e, igualmente, causas pessoais de exclusão e extinção parcial da punibilidade.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "04b",
+  "src": "CESPE — PC-PE, Delegado — 2024",
+  "stem": "1. Conforme o CP quanto ao crime de infanticídio, cuja pena aplicável é de detenção de dois a seis anos, a prescrição, em regra, ocorrerá em:",
+  "alts": [
+   "A) 4 anos.",
+   "B) 6 anos.",
+   "C) 8 anos.",
+   "D) 12 anos.",
+   "E) 16 anos."
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "04b",
+  "src": "CESPE — MPE-SC — 2023",
+  "stem": "2. Nos crimes que envolvam violência contra criança ou adolescente, previstos no CP ou em legislação especial, a prescrição se inicia a partir da data em que a vítima completar dezoito anos, mesmo se, a esse tempo, já houver sido proposta a ação penal.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04b",
+  "src": "CESPE — TJ-ES, Comissário da Infância — 2023",
+  "stem": "3. O prazo da prescrição é reduzido à metade quando o criminoso tiver, ao tempo do crime, idade igual a 21 anos de idade.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04b",
+  "src": "CESPE — TJ-ES, Comissário da Infância — 2023",
+  "stem": "4. No que se refere à aplicação da pena de multa, esta prescreverá, impreterivelmente, em dois anos.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04c",
+  "src": "CESPE — PC-AL, Delegado — 2023",
+  "stem": "1. Pedro furtou um cofre da casa de sua avó e vendeu as joias a João, comerciante de 20 anos, que comprou os objetos sem se importar em apurar a origem. O prazo prescricional do crime cometido por João será reduzido pela metade, e eventual recebimento da denúncia interromperá a prescrição.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "04c",
+  "src": "CESPE — PC-PE, Delegado — 2016 (adaptada)",
+  "stem": "2. A reincidência penal caracteriza causa interruptiva do prazo da prescrição da pretensão punitiva.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04c",
+  "src": "Polícia Federal — Delegado — 2013",
+  "stem": "3. Uma sentença condenatória de dez anos de reclusão foi recebida em termo próprio, em cartório, pelo escrivão, em 13/8/2011, e publicada no órgão oficial em 17/8/2011. Nessa situação, a interrupção do curso da prescrição ocorreu em 17/8/2011.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04d",
+  "src": "CESPE — PC-PE, Delegado — 2016 (adaptada)",
+  "stem": "1. Para crimes praticados em 2016, a prescrição retroativa deverá ser regulada pela pena aplicada, tendo-se por termo inicial data anterior à da denúncia ou da queixa.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04d",
+  "src": "CESPE — TJ/SE, Analista — 2014",
+  "stem": "2. O juiz, ao analisar a ocorrência de prescrição depois da sentença transitada em julgado para a acusação ou depois de improvido o seu recurso, deve considerar a pena aplicada, não podendo, em nenhuma hipótese, ter por termo inicial data anterior à da denúncia ou queixa.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "04d",
+  "src": "CESPE — TJ-DF, Analista Judiciário — 2013",
+  "stem": "3. Carlos praticou falsidade ideológica em 15/10/2005. Foi denunciado em 1/5/2010, com denúncia recebida em 24/5/2010. Em sentença de 23/8/2012, foi condenado a 1 ano e 2 meses de reclusão, pena substituída por restritiva de direitos. O MP não apelou. Entre a data do fato e o recebimento da denúncia passaram-se mais de 4 anos — deve ser reconhecida a prescrição da pretensão punitiva retroativa.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "04d",
+  "src": "CESPE — PGE-BA, Procurador — 2014",
+  "stem": "4. Joaquim foi denunciado por falsidade ideológica, denúncia recebida em 3/10/2007. Sentença publicada em 19/7/2012 condenou-o a 1 ano, 10 meses e 20 dias de reclusão. O MP não recorreu, e a defesa alegou prescrição da pretensão punitiva. O tribunal deverá negar provimento ao apelo (ou seja, não reconhecer a prescrição).",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04e",
+  "src": "CESPE — PGE-RN, Procurador — 2024",
+  "stem": "1. Antônio foi condenado a 1 ano e 6 meses de detenção. Tinha 20 anos ao tempo do fato e era réu primário. A condenação transitou em julgado para a acusação em 9/12/2021 e para ambas as partes em 24/1/2023. De acordo com o CP e a atual jurisprudência do STF, a prescrição da pretensão executória:",
+  "alts": [
+   "A) consumou-se em 8/12/2023.",
+   "B) será consumada em 8/12/2025.",
+   "C) será consumada em 23/1/2027.",
+   "D) será consumada em 23/1/2025.",
+   "E) será consumada em 23/7/2024."
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "04e",
+  "src": "CESPE — PC-PE, Delegado — 2024",
+  "stem": "2. No que se refere à prescrição, assinale a opção correta:",
+  "alts": [
+   "A) A prescrição da pretensão executória não se aplica àqueles submetidos a medida de segurança.",
+   "B) Aplica-se a redução do prazo ao maior de 60 anos, na data da sentença.",
+   "C) Aplica-se a redução do prazo se o acusado completar 70 anos entre a sentença e o trânsito em julgado.",
+   "D) Calcula-se a prescrição, antes do trânsito em julgado, incluindo o acréscimo do concurso de crimes.",
+   "E) Aplica-se a redução do prazo ao indivíduo que tenha 20 anos de idade na data da sentença."
+  ],
+  "gab": "Gabarito: Letra E."
+ },
+ {
+  "aula": "04e",
+  "src": "CESPE — TCE-RJ, Procurador — 2023",
+  "stem": "3. Depois de transitada em julgado a sentença condenatória, a prescrição regula-se pela pena aplicada, e os prazos legais aumentam de um terço em caso de reincidência.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "04e",
+  "src": "CESPE — TJ-ES, Comissário da Infância — 2023",
+  "stem": "4. Em casos de fuga ou de revogação do livramento condicional, a prescrição da pretensão executória é regulada pelo tempo remanescente da pena.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "04e",
+  "src": "Polícia Federal — Delegado — 2013",
+  "stem": "5. Jorge, Carlos e Antônio foram condenados, definitivamente, à mesma pena, por coautoria em roubo. Incidindo a interrupção da prescrição da pretensão executória em relação a Jorge, essa interrupção não produzirá efeitos em relação aos demais coautores.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "04f",
+  "src": "CESPE — MPE-PA — 2023",
+  "stem": "1. Mário, 20 anos, praticou roubo circunstanciado tentado (pena de 4 a 10 anos) contra duas vítimas, em concurso formal. Foi condenado a 3 anos e 6 meses pela primeira vítima, pena que, com o concurso formal, passou a 4 anos e 1 mês. O menor prazo para a ocorrência da prescrição punitiva será de:",
+  "alts": [
+   "A) 4 anos.",
+   "B) 6 anos.",
+   "C) 8 anos.",
+   "D) 12 anos.",
+   "E) 16 anos."
+  ],
+  "gab": "Gabarito: Letra A."
+ },
+ {
+  "aula": "04f",
+  "src": "CESPE — PGFN — 2023",
+  "stem": "2. Um funcionário público de 24 anos foi indiciado por corrupção passiva (reclusão de 2 a 12 anos), em concurso com prevaricação (detenção de 3 meses a 1 ano). Para que não ocorra a prescrição, o prazo máximo para o recebimento da denúncia:",
+  "alts": [
+   "A) é de vinte anos.",
+   "B) dependerá da pena em concreto a ser aplicada.",
+   "C) é de dezesseis anos.",
+   "D) é de dezesseis anos para a corrupção passiva, e de quatro anos para a prevaricação.",
+   "E) é de vinte anos para a corrupção passiva, e de oito para a prevaricação."
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "04f",
+  "src": "CESPE — TRE-PE, Analista Judiciário — 2017",
+  "stem": "3. O prazo prescricional da pretensão punitiva:",
+  "alts": [
+   "A) será calculado sobre o total da pena de todos os crimes após o acréscimo, no concurso formal imperfeito.",
+   "B) será calculado sobre a soma das penas, se crime continuado.",
+   "C) será calculado sobre a soma de todas as penas, se concurso material.",
+   "D) será calculado isoladamente em cada crime, desconsiderando o acréscimo do concurso, se concurso formal perfeito.",
+   "E) será calculado isoladamente, computando o acréscimo da continuidade, se crime continuado."
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "04g",
+  "src": "CESPE — PC-GO, Delegado — 2017",
+  "stem": "1. Assinale a opção correta, acerca de extinção da punibilidade:",
+  "alts": [
+   "A) Uma lei de anistia pode ser revogada por lei posterior, diante de mudança de opinião do Congresso Nacional.",
+   "B) Graça e indulto só podem ser concedidos pelo Presidente, por serem insuscetíveis de delegação.",
+   "C) A punibilidade de qualquer crime pode ser extinta por graça e indulto.",
+   "D) O instituto da prescrição atinge a pretensão de punir ou de executar a pena.",
+   "E) A anistia ou abolitio criminis é causa extintiva de punibilidade discutida no âmbito do Poder Legislativo."
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "04g",
+  "src": "CESPE — STM, Analista Judiciário — 2011",
+  "stem": "2. Além de conduzir à extinção da punibilidade, a abolitio criminis faz cessar todos os efeitos penais e cíveis da sentença condenatória.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04g",
+  "src": "CESPE — SEJUS-ES, Agente Penitenciário",
+  "stem": "3. A anistia exclui o crime, rescinde a condenação e extingue totalmente a punibilidade, tendo, de regra, ao contrário da graça, o caráter da generalidade, ao abranger fatos e não pessoas.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "04g",
+  "src": "CESPE — TJ-DF, Técnico Judiciário — 2013",
+  "stem": "4. A anistia representa o esquecimento do crime, afastando a punição por fatos considerados delituosos, e constitui ato privativo do presidente da República.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04g",
+  "src": "CESPE — PGE-BA, Procurador — 2014",
+  "stem": "5. Determinado indivíduo condenado definitivamente obteve a extinção da punibilidade por anistia e, um ano depois do trânsito em julgado, cometeu novo delito. Nessa situação, esse indivíduo é considerado reincidente.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "04h",
+  "src": "CESPE — TJ-ES, Analista Judiciário — 2011",
+  "stem": "1. O perdão judicial, uma das possíveis causas extintivas da punibilidade, consiste na manifestação de vontade, expressa ou tácita, do ofendido ou de seu representante legal, acerca de sua desistência da ação penal privada já iniciada.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ }
+]

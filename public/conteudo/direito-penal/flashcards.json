@@ -1,0 +1,1251 @@
+{
+ "versao": 1,
+ "temas": [
+  {
+   "id": "principios",
+   "nome": "Princípios"
+  },
+  {
+   "id": "insignificancia",
+   "nome": "Insignificância"
+  },
+  {
+   "id": "constituicao",
+   "nome": "Regras penais da Constituição"
+  },
+  {
+   "id": "tempo",
+   "nome": "Lei penal no tempo"
+  },
+  {
+   "id": "espaco",
+   "nome": "Lei penal no espaço"
+  },
+  {
+   "id": "prazos",
+   "nome": "Sentença estrangeira e prazos"
+  },
+  {
+   "id": "interpretacao",
+   "nome": "Interpretação, conflito e imunidades"
+  },
+  {
+   "id": "fato",
+   "nome": "Fato típico e conduta"
+  },
+  {
+   "id": "omissao",
+   "nome": "Omissão"
+  },
+  {
+   "id": "resultado",
+   "nome": "Resultado"
+  },
+  {
+   "id": "nexo",
+   "nome": "Nexo causal"
+  },
+  {
+   "id": "tipicidade",
+   "nome": "Tipicidade"
+  },
+  {
+   "id": "classificacao",
+   "nome": "Classificação dos crimes"
+  },
+  {
+   "id": "dolo",
+   "nome": "Dolo"
+  },
+  {
+   "id": "culpa",
+   "nome": "Culpa e preterdolo"
+  },
+  {
+   "id": "erro",
+   "nome": "Erro de tipo e erros acidentais"
+  },
+  {
+   "id": "iter",
+   "nome": "Iter criminis e consumação"
+  },
+  {
+   "id": "tentativa",
+   "nome": "Tentativa"
+  },
+  {
+   "id": "arrependimento",
+   "nome": "Desistência e arrependimentos"
+  },
+  {
+   "id": "impossivel",
+   "nome": "Crime impossível e flagrante"
+  },
+  {
+   "id": "extincao",
+   "nome": "Extinção da punibilidade"
+  },
+  {
+   "id": "prescricao",
+   "nome": "Prescrição: prazos"
+  },
+  {
+   "id": "marcos",
+   "nome": "Prescrição: marcos e espécies"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "c9001",
+   "tema": "principios",
+   "p": "Quais as quatro exigências que a legalidade faz à lei penal?",
+   "r": "Anterior, escrita, estrita e certa (taxativa).",
+   "aula": "aula-01",
+   "bloco": 1,
+   "fonte": "Aula 1 · Legalidade: só a lei cria crime"
+  },
+  {
+   "id": "c9002",
+   "tema": "principios",
+   "p": "Medida provisória pode tratar de Direito Penal?",
+   "r": "Não. A Constituição veda (art. 62, § 1º, I, b).",
+   "aula": "aula-01",
+   "bloco": 1,
+   "fonte": "Aula 1 · Legalidade: só a lei cria crime"
+  },
+  {
+   "id": "c9003",
+   "tema": "principios",
+   "p": "O que é norma penal em branco e ela fere a legalidade?",
+   "r": "É a que depende de complemento em outro ato. É admitida: crime e pena continuam na lei.",
+   "aula": "aula-01",
+   "bloco": 1,
+   "fonte": "Aula 1 · Legalidade: só a lei cria crime"
+  },
+  {
+   "id": "c9004",
+   "tema": "principios",
+   "p": "Quais as duas espécies de extra-atividade da lei penal?",
+   "r": "Retroatividade e ultratividade, sempre em favor do agente.",
+   "aula": "aula-01",
+   "bloco": 2,
+   "fonte": "Aula 1 · Anterioridade e irretroatividade: a lei não volta para piorar"
+  },
+  {
+   "id": "c9005",
+   "tema": "principios",
+   "p": "A lei benéfica alcança condenação transitada em julgado?",
+   "r": "Sim (CP, art. 2º, parágrafo único).",
+   "aula": "aula-01",
+   "bloco": 2,
+   "fonte": "Aula 1 · Anterioridade e irretroatividade: a lei não volta para piorar"
+  },
+  {
+   "id": "c9006",
+   "tema": "principios",
+   "p": "O que pode passar da pessoa do condenado aos sucessores?",
+   "r": "Reparação do dano e perdimento de bens, até o limite do patrimônio transferido. A pena não passa.",
+   "aula": "aula-01",
+   "bloco": 3,
+   "fonte": "Aula 1 · Individualização da pena e intranscendência"
+  },
+  {
+   "id": "c9007",
+   "tema": "principios",
+   "p": "Quais penas a Constituição proíbe?",
+   "r": "Morte (salvo guerra declarada), caráter perpétuo, trabalhos forçados, banimento e cruéis.",
+   "aula": "aula-01",
+   "bloco": 4,
+   "fonte": "Aula 1 · Humanidade: penas proibidas e limite de 40 anos"
+  },
+  {
+   "id": "c9008",
+   "tema": "principios",
+   "p": "Tempo máximo de cumprimento de pena privativa de liberdade?",
+   "r": "40 anos (CP, art. 75).",
+   "aula": "aula-01",
+   "bloco": 4,
+   "fonte": "Aula 1 · Humanidade: penas proibidas e limite de 40 anos"
+  },
+  {
+   "id": "c9009",
+   "tema": "principios",
+   "p": "Até quando alguém é presumido não culpado?",
+   "r": "Até o trânsito em julgado da sentença penal condenatória.",
+   "aula": "aula-01",
+   "bloco": 5,
+   "fonte": "Aula 1 · Presunção de inocência"
+  },
+  {
+   "id": "c9010",
+   "tema": "principios",
+   "p": "Inquérito e ação penal em curso servem para aumentar a pena-base?",
+   "r": "Não (STJ, Súmula 444).",
+   "aula": "aula-01",
+   "bloco": 5,
+   "fonte": "Aula 1 · Presunção de inocência"
+  },
+  {
+   "id": "c9011",
+   "tema": "principios",
+   "p": "Júri: a condenação pode ser executada de imediato?",
+   "r": "Sim, qualquer que seja o total da pena (STF, Tema 1.068).",
+   "aula": "aula-01",
+   "bloco": 5,
+   "fonte": "Aula 1 · Presunção de inocência"
+  },
+  {
+   "id": "c9012",
+   "tema": "principios",
+   "p": "O que diz o princípio da alteridade?",
+   "r": "Não se pune conduta que não lesa nem ameaça bem de terceiro.",
+   "aula": "aula-01",
+   "bloco": 6,
+   "fonte": "Aula 1 · Ofensividade, alteridade e adequação social"
+  },
+  {
+   "id": "c9013",
+   "tema": "principios",
+   "p": "Vender CD e DVD pirata é atípico pela adequação social?",
+   "r": "Não. É crime (STJ, Súmula 502).",
+   "aula": "aula-01",
+   "bloco": 6,
+   "fonte": "Aula 1 · Ofensividade, alteridade e adequação social"
+  },
+  {
+   "id": "c9014",
+   "tema": "principios",
+   "p": "Fragmentariedade em uma frase?",
+   "r": "O Direito Penal protege só os bens mais importantes contra as agressões mais graves.",
+   "aula": "aula-01",
+   "bloco": 7,
+   "fonte": "Aula 1 · Intervenção mínima, fragmentariedade, subsidiariedade e proporcionalidade"
+  },
+  {
+   "id": "c9015",
+   "tema": "principios",
+   "p": "Subsidiariedade em uma frase?",
+   "r": "O Direito Penal só entra quando os outros ramos não bastam (ultima ratio).",
+   "aula": "aula-01",
+   "bloco": 7,
+   "fonte": "Aula 1 · Intervenção mínima, fragmentariedade, subsidiariedade e proporcionalidade"
+  },
+  {
+   "id": "c9016",
+   "tema": "insignificancia",
+   "p": "Quais os quatro vetores da insignificância?",
+   "r": "Mínima ofensividade da conduta, nenhuma periculosidade social, reduzidíssima reprovabilidade e inexpressividade da lesão.",
+   "aula": "aula-01",
+   "bloco": 8,
+   "fonte": "Aula 1 · Insignificância: os quatro requisitos"
+  },
+  {
+   "id": "c9017",
+   "tema": "insignificancia",
+   "p": "A insignificância exclui o quê?",
+   "r": "A tipicidade material.",
+   "aula": "aula-01",
+   "bloco": 8,
+   "fonte": "Aula 1 · Insignificância: os quatro requisitos"
+  },
+  {
+   "id": "c9018",
+   "tema": "insignificancia",
+   "p": "Devolver o bem basta para a insignificância no furto?",
+   "r": "Não, sozinho não basta (STJ, Tema 1.205).",
+   "aula": "aula-01",
+   "bloco": 8,
+   "fonte": "Aula 1 · Insignificância: os quatro requisitos"
+  },
+  {
+   "id": "c9019",
+   "tema": "insignificancia",
+   "p": "Insignificância em crime contra a Administração Pública, segundo o STJ?",
+   "r": "Inaplicável (Súmula 599).",
+   "aula": "aula-01",
+   "bloco": 9,
+   "fonte": "Aula 1 · Insignificância: onde entra e onde não entra"
+  },
+  {
+   "id": "c9020",
+   "tema": "insignificancia",
+   "p": "Insignificância em violência doméstica contra a mulher?",
+   "r": "Inaplicável a crimes e contravenções (STJ, Súmula 589).",
+   "aula": "aula-01",
+   "bloco": 9,
+   "fonte": "Aula 1 · Insignificância: onde entra e onde não entra"
+  },
+  {
+   "id": "c9021",
+   "tema": "insignificancia",
+   "p": "Insignificância em rádio clandestina (telecomunicações)?",
+   "r": "Inaplicável (STJ, Súmula 606).",
+   "aula": "aula-01",
+   "bloco": 9,
+   "fonte": "Aula 1 · Insignificância: onde entra e onde não entra"
+  },
+  {
+   "id": "c9022",
+   "tema": "insignificancia",
+   "p": "Descaminho: qual o parâmetro de valor para a insignificância?",
+   "r": "Tributo iludido de até R$ 20 mil; a reiteração afasta, em regra (STJ, Tema 1.218).",
+   "aula": "aula-01",
+   "bloco": 9,
+   "fonte": "Aula 1 · Insignificância: onde entra e onde não entra"
+  },
+  {
+   "id": "c9023",
+   "tema": "insignificancia",
+   "p": "Contrabando de cigarros: quando cabe a insignificância?",
+   "r": "Até 1.000 maços, salvo reiteração (STJ, Tema 1.143).",
+   "aula": "aula-01",
+   "bloco": 9,
+   "fonte": "Aula 1 · Insignificância: onde entra e onde não entra"
+  },
+  {
+   "id": "c9024",
+   "tema": "constituicao",
+   "p": "Quais condutas a CF diz serem inafiançáveis e imprescritíveis?",
+   "r": "Racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático.",
+   "aula": "aula-01",
+   "bloco": 10,
+   "fonte": "Aula 1 · Crimes que a Constituição já endurece, júri e menoridade"
+  },
+  {
+   "id": "c9025",
+   "tema": "constituicao",
+   "p": "Quais são inafiançáveis e insuscetíveis de graça ou anistia?",
+   "r": "Tortura, tráfico, terrorismo e crimes hediondos.",
+   "aula": "aula-01",
+   "bloco": 10,
+   "fonte": "Aula 1 · Crimes que a Constituição já endurece, júri e menoridade"
+  },
+  {
+   "id": "c9026",
+   "tema": "constituicao",
+   "p": "Idade da inimputabilidade penal na Constituição?",
+   "r": "Menores de 18 anos.",
+   "aula": "aula-01",
+   "bloco": 10,
+   "fonte": "Aula 1 · Crimes que a Constituição já endurece, júri e menoridade"
+  },
+  {
+   "id": "c9027",
+   "tema": "tempo",
+   "p": "Teoria do tempo do crime?",
+   "r": "Atividade: momento da ação ou omissão.",
+   "aula": "aula-02",
+   "bloco": 1,
+   "fonte": "Aula 2 · Tempo do crime: vale o momento da conduta"
+  },
+  {
+   "id": "c9028",
+   "tema": "tempo",
+   "p": "Mnemônico LUTA?",
+   "r": "Lugar = Ubiquidade; Tempo = Atividade.",
+   "aula": "aula-02",
+   "bloco": 1,
+   "fonte": "Aula 2 · Tempo do crime: vale o momento da conduta"
+  },
+  {
+   "id": "c9029",
+   "tema": "tempo",
+   "p": "Abolitio criminis: o que cessa e o que permanece?",
+   "r": "Cessam a execução e os efeitos penais; permanecem os civis.",
+   "aula": "aula-02",
+   "bloco": 2,
+   "fonte": "Aula 2 · Lei penal no tempo: abolitio, lei melhor e lei pior"
+  },
+  {
+   "id": "c9030",
+   "tema": "tempo",
+   "p": "Quem aplica a lei mais benéfica depois do trânsito em julgado?",
+   "r": "O juízo da execução (STF, Súmula 611).",
+   "aula": "aula-02",
+   "bloco": 2,
+   "fonte": "Aula 2 · Lei penal no tempo: abolitio, lei melhor e lei pior"
+  },
+  {
+   "id": "c9031",
+   "tema": "tempo",
+   "p": "Crime continuado ou permanente e lei mais grave?",
+   "r": "Aplica-se a mais grave se vigente antes de cessar a continuidade ou a permanência (Súmula 711).",
+   "aula": "aula-02",
+   "bloco": 2,
+   "fonte": "Aula 2 · Lei penal no tempo: abolitio, lei melhor e lei pior"
+  },
+  {
+   "id": "c9032",
+   "tema": "tempo",
+   "p": "Pode combinar partes de duas leis penais?",
+   "r": "Não. Aplica-se por inteiro a mais favorável (STF, Tema 169; STJ, Súmula 501).",
+   "aula": "aula-02",
+   "bloco": 2,
+   "fonte": "Aula 2 · Lei penal no tempo: abolitio, lei melhor e lei pior"
+  },
+  {
+   "id": "c9033",
+   "tema": "tempo",
+   "p": "O que é continuidade normativo-típica?",
+   "r": "O artigo é revogado, mas a conduta continua crime em outro dispositivo.",
+   "aula": "aula-02",
+   "bloco": 2,
+   "fonte": "Aula 2 · Lei penal no tempo: abolitio, lei melhor e lei pior"
+  },
+  {
+   "id": "c9034",
+   "tema": "tempo",
+   "p": "Lei excepcional e temporária valem depois de encerradas?",
+   "r": "Sim, para os fatos praticados na vigência (ultratividade).",
+   "aula": "aula-02",
+   "bloco": 3,
+   "fonte": "Aula 2 · Lei excepcional, lei temporária e norma penal em branco"
+  },
+  {
+   "id": "c9035",
+   "tema": "espaco",
+   "p": "Teoria do lugar do crime?",
+   "r": "Ubiquidade: conduta, resultado ocorrido ou que deveria ocorrer.",
+   "aula": "aula-02",
+   "bloco": 4,
+   "fonte": "Aula 2 · Lugar do crime e territorialidade"
+  },
+  {
+   "id": "c9036",
+   "tema": "espaco",
+   "p": "Embarcação brasileira pública no exterior é território nacional?",
+   "r": "Sim, onde quer que se encontre.",
+   "aula": "aula-02",
+   "bloco": 4,
+   "fonte": "Aula 2 · Lugar do crime e territorialidade"
+  },
+  {
+   "id": "c9037",
+   "tema": "espaco",
+   "p": "E a embarcação brasileira mercante ou privada?",
+   "r": "Só em alto-mar (aeronave: no espaço aéreo correspondente).",
+   "aula": "aula-02",
+   "bloco": 4,
+   "fonte": "Aula 2 · Lugar do crime e territorialidade"
+  },
+  {
+   "id": "c9038",
+   "tema": "espaco",
+   "p": "Largura do mar territorial brasileiro?",
+   "r": "12 milhas marítimas (Lei nº 8.617/1993).",
+   "aula": "aula-02",
+   "bloco": 4,
+   "fonte": "Aula 2 · Lugar do crime e territorialidade"
+  },
+  {
+   "id": "c9039",
+   "tema": "espaco",
+   "p": "Casos de extraterritorialidade incondicionada do art. 7º, I?",
+   "r": "Vida ou liberdade do Presidente; patrimônio ou fé pública da Administração; Administração por quem está a seu serviço; genocídio por brasileiro ou domiciliado.",
+   "aula": "aula-02",
+   "bloco": 5,
+   "fonte": "Aula 2 · Extraterritorialidade: a lei brasileira fora do Brasil"
+  },
+  {
+   "id": "c9040",
+   "tema": "espaco",
+   "p": "Quais as condições da extraterritorialidade condicionada?",
+   "r": "Entrar no país; punível também lá; admitir extradição; não ter sido absolvido nem cumprido pena; não ter sido perdoado nem extinta a punibilidade.",
+   "aula": "aula-02",
+   "bloco": 5,
+   "fonte": "Aula 2 · Extraterritorialidade: a lei brasileira fora do Brasil"
+  },
+  {
+   "id": "c9041",
+   "tema": "espaco",
+   "p": "Estrangeiro contra brasileiro no exterior: exigências extras?",
+   "r": "Extradição não pedida ou negada e requisição do Ministro da Justiça.",
+   "aula": "aula-02",
+   "bloco": 5,
+   "fonte": "Aula 2 · Extraterritorialidade: a lei brasileira fora do Brasil"
+  },
+  {
+   "id": "c9042",
+   "tema": "espaco",
+   "p": "Princípio da bandeira (representação) cobre o quê?",
+   "r": "Crimes em aeronave ou embarcação brasileira privada no exterior, ali não julgados.",
+   "aula": "aula-02",
+   "bloco": 5,
+   "fonte": "Aula 2 · Extraterritorialidade: a lei brasileira fora do Brasil"
+  },
+  {
+   "id": "c9043",
+   "tema": "prazos",
+   "p": "Pena cumprida no estrangeiro pelo mesmo crime?",
+   "r": "Diversa: atenua. Idêntica: é computada.",
+   "aula": "aula-02",
+   "bloco": 6,
+   "fonte": "Aula 2 · Pena e sentença estrangeiras, prazos e legislação especial"
+  },
+  {
+   "id": "c9044",
+   "tema": "prazos",
+   "p": "Quem homologa sentença estrangeira?",
+   "r": "O STJ.",
+   "aula": "aula-02",
+   "bloco": 6,
+   "fonte": "Aula 2 · Pena e sentença estrangeiras, prazos e legislação especial"
+  },
+  {
+   "id": "c9045",
+   "tema": "prazos",
+   "p": "Como se conta prazo penal?",
+   "r": "Inclui o dia do começo, pelo calendário comum, sem prorrogação.",
+   "aula": "aula-02",
+   "bloco": 6,
+   "fonte": "Aula 2 · Pena e sentença estrangeiras, prazos e legislação especial"
+  },
+  {
+   "id": "c9046",
+   "tema": "prazos",
+   "p": "O que se despreza na pena?",
+   "r": "Frações de dia (privativas e restritivas) e frações da moeda na multa.",
+   "aula": "aula-02",
+   "bloco": 6,
+   "fonte": "Aula 2 · Pena e sentença estrangeiras, prazos e legislação especial"
+  },
+  {
+   "id": "c9047",
+   "tema": "interpretacao",
+   "p": "Interpretação quanto ao sujeito?",
+   "r": "Autêntica, doutrinária e jurisprudencial.",
+   "aula": "aula-02",
+   "bloco": 7,
+   "fonte": "Aula 2 · Interpretação da lei penal e analogia"
+  },
+  {
+   "id": "c9048",
+   "tema": "interpretacao",
+   "p": "A exposição de motivos do CP é que interpretação?",
+   "r": "Doutrinária.",
+   "aula": "aula-02",
+   "bloco": 7,
+   "fonte": "Aula 2 · Interpretação da lei penal e analogia"
+  },
+  {
+   "id": "c9049",
+   "tema": "interpretacao",
+   "p": "Analogia é admitida no Direito Penal?",
+   "r": "Só em favor do réu (in bonam partem).",
+   "aula": "aula-02",
+   "bloco": 7,
+   "fonte": "Aula 2 · Interpretação da lei penal e analogia"
+  },
+  {
+   "id": "c9050",
+   "tema": "interpretacao",
+   "p": "Diferença entre interpretação analógica e analogia?",
+   "r": "Na interpretação analógica a lei dá exemplos e uma fórmula genérica; a analogia preenche lacuna.",
+   "aula": "aula-02",
+   "bloco": 7,
+   "fonte": "Aula 2 · Interpretação da lei penal e analogia"
+  },
+  {
+   "id": "c9051",
+   "tema": "interpretacao",
+   "p": "Os quatro critérios do conflito aparente?",
+   "r": "Subsidiariedade, especialidade, consunção e alternatividade (SECA).",
+   "aula": "aula-02",
+   "bloco": 8,
+   "fonte": "Aula 2 · Conflito aparente de normas"
+  },
+  {
+   "id": "c9052",
+   "tema": "interpretacao",
+   "p": "Falso que se esgota no estelionato?",
+   "r": "É absorvido (STJ, Súmula 17).",
+   "aula": "aula-02",
+   "bloco": 8,
+   "fonte": "Aula 2 · Conflito aparente de normas"
+  },
+  {
+   "id": "c9053",
+   "tema": "interpretacao",
+   "p": "Quem pode renunciar à imunidade diplomática?",
+   "r": "Só o Estado que envia o agente, de forma expressa.",
+   "aula": "aula-02",
+   "bloco": 9,
+   "fonte": "Aula 2 · Imunidades: quando a lei penal não alcança a pessoa"
+  },
+  {
+   "id": "c9054",
+   "tema": "interpretacao",
+   "p": "Limite da imunidade material do vereador?",
+   "r": "Circunscrição do município e relação com o mandato (STF, Tema 469).",
+   "aula": "aula-02",
+   "bloco": 9,
+   "fonte": "Aula 2 · Imunidades: quando a lei penal não alcança a pessoa"
+  },
+  {
+   "id": "c9055",
+   "tema": "fato",
+   "p": "Quais os elementos do fato típico no crime material consumado?",
+   "r": "Conduta, resultado, nexo causal e tipicidade.",
+   "aula": "aula-03",
+   "bloco": 1,
+   "fonte": "Aula 3 · Conceito de crime e os elementos do fato típico"
+  },
+  {
+   "id": "c9056",
+   "tema": "fato",
+   "p": "Onde ficam o dolo e a culpa no finalismo?",
+   "r": "Na conduta, dentro do fato típico.",
+   "aula": "aula-03",
+   "bloco": 2,
+   "fonte": "Aula 3 · Conduta e as teorias da ação"
+  },
+  {
+   "id": "c9057",
+   "tema": "fato",
+   "p": "Coação física x coação moral irresistível?",
+   "r": "Física exclui a conduta (fato atípico). Moral exclui a culpabilidade.",
+   "aula": "aula-03",
+   "bloco": 3,
+   "fonte": "Aula 3 · Quando não há conduta: causas que excluem o fato típico"
+  },
+  {
+   "id": "c9058",
+   "tema": "fato",
+   "p": "Cite causas que excluem a conduta.",
+   "r": "Coação física irresistível, caso fortuito, força maior, ato reflexo e inconsciência.",
+   "aula": "aula-03",
+   "bloco": 3,
+   "fonte": "Aula 3 · Quando não há conduta: causas que excluem o fato típico"
+  },
+  {
+   "id": "c9059",
+   "tema": "omissao",
+   "p": "Quais as três fontes do dever de garantidor?",
+   "r": "Obrigação legal, assunção da responsabilidade e criação do risco.",
+   "aula": "aula-03",
+   "bloco": 4,
+   "fonte": "Aula 3 · Ação, omissão própria e omissão imprópria"
+  },
+  {
+   "id": "c9060",
+   "tema": "omissao",
+   "p": "Omissivo próprio admite tentativa?",
+   "r": "Não.",
+   "aula": "aula-03",
+   "bloco": 4,
+   "fonte": "Aula 3 · Ação, omissão própria e omissão imprópria"
+  },
+  {
+   "id": "c9061",
+   "tema": "omissao",
+   "p": "Pelo que responde o garantidor que se omite?",
+   "r": "Pelo próprio resultado (por exemplo, homicídio), doloso ou culposo.",
+   "aula": "aula-03",
+   "bloco": 4,
+   "fonte": "Aula 3 · Ação, omissão própria e omissão imprópria"
+  },
+  {
+   "id": "c9062",
+   "tema": "resultado",
+   "p": "Material, formal e mera conduta: a diferença?",
+   "r": "Material exige o resultado; formal prevê e dispensa; mera conduta nem prevê.",
+   "aula": "aula-03",
+   "bloco": 5,
+   "fonte": "Aula 3 · Resultado: crimes materiais, formais e de mera conduta"
+  },
+  {
+   "id": "c9063",
+   "tema": "resultado",
+   "p": "A extorsão depende da obtenção da vantagem?",
+   "r": "Não (STJ, Súmula 96).",
+   "aula": "aula-03",
+   "bloco": 5,
+   "fonte": "Aula 3 · Resultado: crimes materiais, formais e de mera conduta"
+  },
+  {
+   "id": "c9064",
+   "tema": "nexo",
+   "p": "Qual a teoria do nexo causal adotada como regra?",
+   "r": "Equivalência dos antecedentes (conditio sine qua non).",
+   "aula": "aula-03",
+   "bloco": 6,
+   "fonte": "Aula 3 · Nexo causal e as concausas"
+  },
+  {
+   "id": "c9065",
+   "tema": "nexo",
+   "p": "Concausa absolutamente independente: o agente responde pelo resultado?",
+   "r": "Não. Responde pelo que fez, em regra por tentativa.",
+   "aula": "aula-03",
+   "bloco": 6,
+   "fonte": "Aula 3 · Nexo causal e as concausas"
+  },
+  {
+   "id": "c9066",
+   "tema": "nexo",
+   "p": "Quando a causa superveniente relativamente independente exclui a imputação?",
+   "r": "Quando, por si só, produziu o resultado.",
+   "aula": "aula-03",
+   "bloco": 7,
+   "fonte": "Aula 3 · Concausa superveniente: a regra do § 1º"
+  },
+  {
+   "id": "c9067",
+   "tema": "nexo",
+   "p": "Acidente da ambulância e infecção do ferimento: o que muda?",
+   "r": "Acidente: tentativa. Infecção: resultado consumado.",
+   "aula": "aula-03",
+   "bloco": 7,
+   "fonte": "Aula 3 · Concausa superveniente: a regra do § 1º"
+  },
+  {
+   "id": "c9068",
+   "tema": "nexo",
+   "p": "Quais os três passos da imputação objetiva?",
+   "r": "Criar ou aumentar risco, risco proibido e realização do risco no resultado.",
+   "aula": "aula-03",
+   "bloco": 8,
+   "fonte": "Aula 3 · Teoria da imputação objetiva"
+  },
+  {
+   "id": "c9069",
+   "tema": "tipicidade",
+   "p": "Quais as normas de extensão da adequação típica mediata?",
+   "r": "Tentativa (art. 14, II), participação (art. 29) e omissão do garantidor (art. 13, § 2º).",
+   "aula": "aula-03",
+   "bloco": 9,
+   "fonte": "Aula 3 · Tipicidade: formal, material e adequação ao tipo"
+  },
+  {
+   "id": "c9070",
+   "tema": "tipicidade",
+   "p": "O que é tipicidade material?",
+   "r": "Lesão ou perigo relevante ao bem jurídico.",
+   "aula": "aula-03",
+   "bloco": 9,
+   "fonte": "Aula 3 · Tipicidade: formal, material e adequação ao tipo"
+  },
+  {
+   "id": "c9071",
+   "tema": "classificacao",
+   "p": "CTB 309 e 310: perigo concreto ou abstrato?",
+   "r": "309 concreto (STF, Súmula 720); 310 abstrato (STJ, Súmula 575).",
+   "aula": "aula-03",
+   "bloco": 10,
+   "fonte": "Aula 3 · Classificação dos crimes que a banca mistura"
+  },
+  {
+   "id": "c9072",
+   "tema": "classificacao",
+   "p": "Crime próprio x de mão própria?",
+   "r": "Próprio exige qualidade e admite coautoria; mão própria só se executa pessoalmente.",
+   "aula": "aula-03",
+   "bloco": 10,
+   "fonte": "Aula 3 · Classificação dos crimes que a banca mistura"
+  },
+  {
+   "id": "c9073",
+   "tema": "classificacao",
+   "p": "Permanente x instantâneo de efeitos permanentes?",
+   "r": "No permanente a consumação dura pela vontade do agente; no outro só o efeito permanece.",
+   "aula": "aula-03",
+   "bloco": 10,
+   "fonte": "Aula 3 · Classificação dos crimes que a banca mistura"
+  },
+  {
+   "id": "c9074",
+   "tema": "dolo",
+   "p": "Quais teorias do dolo o CP adotou?",
+   "r": "Vontade (dolo direto) e assentimento (dolo eventual).",
+   "aula": "aula-04",
+   "bloco": 1,
+   "fonte": "Aula 4 · Dolo: conceito, elementos e teorias"
+  },
+  {
+   "id": "c9075",
+   "tema": "dolo",
+   "p": "Dolo direto de 2º grau x dolo eventual?",
+   "r": "No 2º grau o efeito colateral é certo; no eventual é possível e aceito.",
+   "aula": "aula-04",
+   "bloco": 2,
+   "fonte": "Aula 4 · Espécies de dolo"
+  },
+  {
+   "id": "c9076",
+   "tema": "dolo",
+   "p": "O que é dolo geral e como se responde?",
+   "r": "Pensa ter consumado, age de novo e só então mata: um homicídio doloso consumado.",
+   "aula": "aula-04",
+   "bloco": 2,
+   "fonte": "Aula 4 · Espécies de dolo"
+  },
+  {
+   "id": "c9077",
+   "tema": "culpa",
+   "p": "Elementos do crime culposo?",
+   "r": "Conduta voluntária, falta de cuidado, resultado involuntário, nexo, previsibilidade e tipicidade.",
+   "aula": "aula-04",
+   "bloco": 3,
+   "fonte": "Aula 4 · Crime culposo: elementos e a regra da excepcionalidade"
+  },
+  {
+   "id": "c9078",
+   "tema": "culpa",
+   "p": "Existe furto ou dano culposo no Código Penal?",
+   "r": "Não. Culpa só com previsão expressa (art. 18, parágrafo único).",
+   "aula": "aula-04",
+   "bloco": 3,
+   "fonte": "Aula 4 · Crime culposo: elementos e a regra da excepcionalidade"
+  },
+  {
+   "id": "c9079",
+   "tema": "culpa",
+   "p": "Imprudência, negligência e imperícia?",
+   "r": "Ação afoita; falta de cautela; falta de aptidão técnica.",
+   "aula": "aula-04",
+   "bloco": 4,
+   "fonte": "Aula 4 · Imprudência, negligência e imperícia"
+  },
+  {
+   "id": "c9080",
+   "tema": "culpa",
+   "p": "Há compensação de culpas?",
+   "r": "Não. Há concorrência: cada um responde pela sua.",
+   "aula": "aula-04",
+   "bloco": 4,
+   "fonte": "Aula 4 · Imprudência, negligência e imperícia"
+  },
+  {
+   "id": "c9081",
+   "tema": "culpa",
+   "p": "Culpa consciente x dolo eventual?",
+   "r": "Prevê e confia que evita; prevê e aceita.",
+   "aula": "aula-04",
+   "bloco": 5,
+   "fonte": "Aula 4 · Culpa consciente x dolo eventual"
+  },
+  {
+   "id": "c9082",
+   "tema": "culpa",
+   "p": "Embriaguez no trânsito significa dolo eventual?",
+   "r": "Não automaticamente. Há homicídio culposo com embriaguez (CTB, art. 302, § 3º).",
+   "aula": "aula-04",
+   "bloco": 5,
+   "fonte": "Aula 4 · Culpa consciente x dolo eventual"
+  },
+  {
+   "id": "c9083",
+   "tema": "culpa",
+   "p": "O que é crime preterdoloso?",
+   "r": "Dolo no antecedente e culpa no resultado mais grave.",
+   "aula": "aula-04",
+   "bloco": 6,
+   "fonte": "Aula 4 · Crime preterdoloso e o resultado que agrava a pena"
+  },
+  {
+   "id": "c9084",
+   "tema": "culpa",
+   "p": "Quando o resultado agravador é imputado?",
+   "r": "Se causado ao menos culposamente (art. 19).",
+   "aula": "aula-04",
+   "bloco": 6,
+   "fonte": "Aula 4 · Crime preterdoloso e o resultado que agrava a pena"
+  },
+  {
+   "id": "c9085",
+   "tema": "erro",
+   "p": "Erro de tipo inevitável e evitável?",
+   "r": "Inevitável exclui dolo e culpa; evitável exclui o dolo e permite punir por culpa, se prevista.",
+   "aula": "aula-04",
+   "bloco": 7,
+   "fonte": "Aula 4 · Erro de tipo essencial"
+  },
+  {
+   "id": "c9086",
+   "tema": "erro",
+   "p": "Erro de tipo x erro de proibição?",
+   "r": "No tipo não sabe o que faz; na proibição sabe, mas acha permitido.",
+   "aula": "aula-04",
+   "bloco": 7,
+   "fonte": "Aula 4 · Erro de tipo essencial"
+  },
+  {
+   "id": "c9087",
+   "tema": "erro",
+   "p": "O que é culpa imprópria?",
+   "r": "Ato querido, por erro evitável sobre excludente, punido como culposo (art. 20, § 1º).",
+   "aula": "aula-04",
+   "bloco": 8,
+   "fonte": "Aula 4 · Descriminantes putativas, culpa imprópria e erro provocado"
+  },
+  {
+   "id": "c9088",
+   "tema": "erro",
+   "p": "Quem responde no erro determinado por terceiro?",
+   "r": "O terceiro que determina o erro.",
+   "aula": "aula-04",
+   "bloco": 8,
+   "fonte": "Aula 4 · Descriminantes putativas, culpa imprópria e erro provocado"
+  },
+  {
+   "id": "c9089",
+   "tema": "erro",
+   "p": "Erro sobre a pessoa: quais qualidades valem?",
+   "r": "As da vítima pretendida.",
+   "aula": "aula-04",
+   "bloco": 9,
+   "fonte": "Aula 4 · Erro acidental: objeto e pessoa"
+  },
+  {
+   "id": "c9090",
+   "tema": "erro",
+   "p": "Aberratio ictus x aberratio criminis?",
+   "r": "Ictus: acerta outra pessoa. Criminis: produz resultado de outra natureza.",
+   "aula": "aula-04",
+   "bloco": 10,
+   "fonte": "Aula 4 · Erro na execução, resultado diverso e erro sobre o nexo"
+  },
+  {
+   "id": "c9091",
+   "tema": "erro",
+   "p": "Erro na execução com dois resultados: qual regra?",
+   "r": "Concurso formal (art. 70).",
+   "aula": "aula-04",
+   "bloco": 10,
+   "fonte": "Aula 4 · Erro na execução, resultado diverso e erro sobre o nexo"
+  },
+  {
+   "id": "c9092",
+   "tema": "iter",
+   "p": "Quais as fases do iter criminis?",
+   "r": "Cogitação, preparação, execução e consumação.",
+   "aula": "aula-05",
+   "bloco": 1,
+   "fonte": "Aula 5 · Iter criminis: o caminho do crime"
+  },
+  {
+   "id": "c9093",
+   "tema": "iter",
+   "p": "Quando se consumam furto e roubo?",
+   "r": "Com a inversão da posse, ainda que breve (STJ, Súmula 582 e Tema 934).",
+   "aula": "aula-05",
+   "bloco": 2,
+   "fonte": "Aula 5 · Consumação"
+  },
+  {
+   "id": "c9094",
+   "tema": "iter",
+   "p": "Latrocínio com morte e sem subtração?",
+   "r": "Consumado (STF, Súmula 610).",
+   "aula": "aula-05",
+   "bloco": 2,
+   "fonte": "Aula 5 · Consumação"
+  },
+  {
+   "id": "c9095",
+   "tema": "iter",
+   "p": "Quando se consuma a corrupção ativa?",
+   "r": "Com o oferecimento ou a promessa da vantagem.",
+   "aula": "aula-05",
+   "bloco": 2,
+   "fonte": "Aula 5 · Consumação"
+  },
+  {
+   "id": "c9096",
+   "tema": "tentativa",
+   "p": "Pena da tentativa?",
+   "r": "A do consumado, reduzida de 1/3 a 2/3.",
+   "aula": "aula-05",
+   "bloco": 3,
+   "fonte": "Aula 5 · Tentativa: conceito, pena e teoria adotada"
+  },
+  {
+   "id": "c9097",
+   "tema": "tentativa",
+   "p": "Critério para graduar a redução?",
+   "r": "O caminho percorrido: mais perto de consumar, menor a redução.",
+   "aula": "aula-05",
+   "bloco": 3,
+   "fonte": "Aula 5 · Tentativa: conceito, pena e teoria adotada"
+  },
+  {
+   "id": "c9098",
+   "tema": "tentativa",
+   "p": "Tentativa perfeita e branca?",
+   "r": "Perfeita: esgotou os meios. Branca: não atingiu o objeto.",
+   "aula": "aula-05",
+   "bloco": 4,
+   "fonte": "Aula 5 · Espécies de tentativa"
+  },
+  {
+   "id": "c9099",
+   "tema": "tentativa",
+   "p": "Quais crimes não admitem tentativa?",
+   "r": "Culposos, preterdolosos, contravenções (não punível), omissivos próprios, unissubsistentes, habituais e de atentado (pena igual).",
+   "aula": "aula-05",
+   "bloco": 5,
+   "fonte": "Aula 5 · Crimes que não admitem tentativa"
+  },
+  {
+   "id": "c9100",
+   "tema": "arrependimento",
+   "p": "Desistência voluntária x arrependimento eficaz?",
+   "r": "Na desistência para antes de terminar; no arrependimento termina e evita o resultado.",
+   "aula": "aula-05",
+   "bloco": 6,
+   "fonte": "Aula 5 · Desistência voluntária e arrependimento eficaz"
+  },
+  {
+   "id": "c9101",
+   "tema": "arrependimento",
+   "p": "Fórmula de Frank?",
+   "r": "“Posso, mas não quero”: desistência. “Quero, mas não posso”: tentativa.",
+   "aula": "aula-05",
+   "bloco": 6,
+   "fonte": "Aula 5 · Desistência voluntária e arrependimento eficaz"
+  },
+  {
+   "id": "c9102",
+   "tema": "arrependimento",
+   "p": "Requisitos do arrependimento posterior?",
+   "r": "Sem violência ou grave ameaça, reparação ou restituição, até o recebimento da denúncia, voluntário.",
+   "aula": "aula-05",
+   "bloco": 7,
+   "fonte": "Aula 5 · Arrependimento posterior"
+  },
+  {
+   "id": "c9103",
+   "tema": "arrependimento",
+   "p": "Redução no arrependimento posterior?",
+   "r": "De 1/3 a 2/3.",
+   "aula": "aula-05",
+   "bloco": 7,
+   "fonte": "Aula 5 · Arrependimento posterior"
+  },
+  {
+   "id": "c9104",
+   "tema": "arrependimento",
+   "p": "Peculato culposo: reparação antes da sentença irrecorrível?",
+   "r": "Extingue a punibilidade.",
+   "aula": "aula-05",
+   "bloco": 7,
+   "fonte": "Aula 5 · Arrependimento posterior"
+  },
+  {
+   "id": "c9105",
+   "tema": "impossivel",
+   "p": "Quais as causas do crime impossível?",
+   "r": "Ineficácia absoluta do meio ou impropriedade absoluta do objeto.",
+   "aula": "aula-05",
+   "bloco": 8,
+   "fonte": "Aula 5 · Crime impossível"
+  },
+  {
+   "id": "c9106",
+   "tema": "impossivel",
+   "p": "Câmeras na loja tornam o furto impossível?",
+   "r": "Não, por si sós (STJ, Súmula 567).",
+   "aula": "aula-05",
+   "bloco": 8,
+   "fonte": "Aula 5 · Crime impossível"
+  },
+  {
+   "id": "c9107",
+   "tema": "impossivel",
+   "p": "Flagrante preparado x esperado?",
+   "r": "Preparado: não há crime (Súmula 145). Esperado: válido.",
+   "aula": "aula-05",
+   "bloco": 9,
+   "fonte": "Aula 5 · Flagrante preparado, esperado e delito putativo"
+  },
+  {
+   "id": "c9108",
+   "tema": "impossivel",
+   "p": "O que é delito putativo?",
+   "r": "O agente pensa praticar crime, mas o fato é atípico.",
+   "aula": "aula-05",
+   "bloco": 9,
+   "fonte": "Aula 5 · Flagrante preparado, esperado e delito putativo"
+  },
+  {
+   "id": "c9109",
+   "tema": "extincao",
+   "p": "O rol do art. 107 é taxativo?",
+   "r": "Não. Há outras causas, como a reparação no peculato culposo e o cumprimento do ANPP.",
+   "aula": "aula-06",
+   "bloco": 1,
+   "fonte": "Aula 6 · Punibilidade e as causas de extinção"
+  },
+  {
+   "id": "c9110",
+   "tema": "extincao",
+   "p": "Extinção da punibilidade do furto alcança a receptação?",
+   "r": "Não. A do crime pressuposto não se estende ao outro (art. 108).",
+   "aula": "aula-06",
+   "bloco": 1,
+   "fonte": "Aula 6 · Punibilidade e as causas de extinção"
+  },
+  {
+   "id": "c9111",
+   "tema": "extincao",
+   "p": "Quem concede anistia, graça e indulto?",
+   "r": "Anistia: Congresso, por lei. Graça e indulto: Presidente, por decreto, com delegação possível.",
+   "aula": "aula-06",
+   "bloco": 2,
+   "fonte": "Aula 6 · Morte, anistia, graça e indulto"
+  },
+  {
+   "id": "c9112",
+   "tema": "extincao",
+   "p": "Indulto afasta os efeitos secundários da condenação?",
+   "r": "Não (STJ, Súmula 631).",
+   "aula": "aula-06",
+   "bloco": 2,
+   "fonte": "Aula 6 · Morte, anistia, graça e indulto"
+  },
+  {
+   "id": "c9113",
+   "tema": "extincao",
+   "p": "Quais crimes não admitem anistia, graça ou indulto?",
+   "r": "Tortura, tráfico, terrorismo e hediondos.",
+   "aula": "aula-06",
+   "bloco": 2,
+   "fonte": "Aula 6 · Morte, anistia, graça e indulto"
+  },
+  {
+   "id": "c9114",
+   "tema": "extincao",
+   "p": "Prazo decadencial da queixa e da representação?",
+   "r": "Seis meses a partir do conhecimento da autoria.",
+   "aula": "aula-06",
+   "bloco": 3,
+   "fonte": "Aula 6 · Abolitio criminis, decadência, perempção, renúncia, perdão e retratação"
+  },
+  {
+   "id": "c9115",
+   "tema": "extincao",
+   "p": "Renúncia x perdão do ofendido?",
+   "r": "Renúncia: antes da ação e unilateral. Perdão: durante a ação, precisa ser aceito, até o trânsito em julgado.",
+   "aula": "aula-06",
+   "bloco": 3,
+   "fonte": "Aula 6 · Abolitio criminis, decadência, perempção, renúncia, perdão e retratação"
+  },
+  {
+   "id": "c9116",
+   "tema": "extincao",
+   "p": "Natureza da sentença de perdão judicial?",
+   "r": "Declaratória da extinção da punibilidade, sem efeito condenatório (STJ, Súmula 18).",
+   "aula": "aula-06",
+   "bloco": 4,
+   "fonte": "Aula 6 · Perdão judicial"
+  },
+  {
+   "id": "c9117",
+   "tema": "prescricao",
+   "p": "Prazos do art. 109?",
+   "r": "20, 16, 12, 8, 4 e 3 anos, conforme o máximo da pena.",
+   "aula": "aula-06",
+   "bloco": 5,
+   "fonte": "Aula 6 · Prescrição: espécies, prazos e imprescritibilidade"
+  },
+  {
+   "id": "c9118",
+   "tema": "prescricao",
+   "p": "Prescrição da multa isolada?",
+   "r": "Dois anos.",
+   "aula": "aula-06",
+   "bloco": 5,
+   "fonte": "Aula 6 · Prescrição: espécies, prazos e imprescritibilidade"
+  },
+  {
+   "id": "c9119",
+   "tema": "prescricao",
+   "p": "Quais crimes a Constituição declara imprescritíveis?",
+   "r": "Racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático.",
+   "aula": "aula-06",
+   "bloco": 5,
+   "fonte": "Aula 6 · Prescrição: espécies, prazos e imprescritibilidade"
+  },
+  {
+   "id": "c9120",
+   "tema": "prescricao",
+   "p": "Quando o prazo prescricional cai pela metade?",
+   "r": "Menor de 21 no fato ou maior de 70 na sentença, salvo violência sexual contra a mulher.",
+   "aula": "aula-06",
+   "bloco": 6,
+   "fonte": "Aula 6 · Redução dos prazos pela idade"
+  },
+  {
+   "id": "c9121",
+   "tema": "prescricao",
+   "p": "Termo inicial no crime permanente e na tentativa?",
+   "r": "Fim da permanência; dia em que cessou a atividade.",
+   "aula": "aula-06",
+   "bloco": 7,
+   "fonte": "Aula 6 · Termo inicial e concurso de crimes"
+  },
+  {
+   "id": "c9122",
+   "tema": "prescricao",
+   "p": "Prescrição no concurso de crimes?",
+   "r": "Cada pena isoladamente, sem o acréscimo.",
+   "aula": "aula-06",
+   "bloco": 7,
+   "fonte": "Aula 6 · Termo inicial e concurso de crimes"
+  },
+  {
+   "id": "c9123",
+   "tema": "marcos",
+   "p": "Quais as causas interruptivas do art. 117?",
+   "r": "Recebimento da denúncia ou queixa, pronúncia e sua confirmação, sentença ou acórdão condenatório, início ou continuação da pena e reincidência.",
+   "aula": "aula-06",
+   "bloco": 8,
+   "fonte": "Aula 6 · Causas que suspendem e que interrompem a prescrição"
+  },
+  {
+   "id": "c9124",
+   "tema": "marcos",
+   "p": "Diferença entre suspender e interromper?",
+   "r": "Suspender pausa; interromper faz o prazo recomeçar.",
+   "aula": "aula-06",
+   "bloco": 8,
+   "fonte": "Aula 6 · Causas que suspendem e que interrompem a prescrição"
+  },
+  {
+   "id": "c9125",
+   "tema": "marcos",
+   "p": "Prescrição retroativa para fatos após 2010?",
+   "r": "Pela pena aplicada, sem termo inicial anterior à denúncia ou queixa.",
+   "aula": "aula-06",
+   "bloco": 9,
+   "fonte": "Aula 6 · Prescrição pela pena aplicada: retroativa, superveniente e virtual"
+  },
+  {
+   "id": "c9126",
+   "tema": "marcos",
+   "p": "Prescrição virtual é admitida?",
+   "r": "Não (STJ, Súmula 438).",
+   "aula": "aula-06",
+   "bloco": 9,
+   "fonte": "Aula 6 · Prescrição pela pena aplicada: retroativa, superveniente e virtual"
+  },
+  {
+   "id": "c9127",
+   "tema": "marcos",
+   "p": "Termo inicial da prescrição executória segundo o STF?",
+   "r": "Trânsito em julgado para ambas as partes (Tema 788, com modulação).",
+   "aula": "aula-06",
+   "bloco": 10,
+   "fonte": "Aula 6 · Prescrição da pretensão executória"
+  },
+  {
+   "id": "c9128",
+   "tema": "marcos",
+   "p": "Efeito da reincidência na prescrição executória?",
+   "r": "Aumenta o prazo em um terço e interrompe.",
+   "aula": "aula-06",
+   "bloco": 10,
+   "fonte": "Aula 6 · Prescrição da pretensão executória"
+  }
+ ]
+}

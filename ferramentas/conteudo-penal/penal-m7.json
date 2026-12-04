@@ -1,0 +1,149 @@
+[
+ {
+  "aula": "02p",
+  "src": "CEBRASPE — CNJ, Analista — 2024",
+  "stem": "1. No sistema penal brasileiro, a ilicitude é subjetiva, uma vez que sua configuração depende da capacidade de avaliação do agente acerca do caráter criminoso da conduta.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02p",
+  "src": "CESPE — Proc. Pref. Natal (PGM) — 2023",
+  "stem": "2. Segundo o Código Penal, é excludente de ilicitude:",
+  "alts": [
+   "A) erro de proibição",
+   "B) estado de necessidade",
+   "C) doença mental",
+   "D) embriaguez acidental",
+   "E) menoridade penal"
+  ],
+  "gab": "Gabarito: Letra B."
+ },
+ {
+  "aula": "02p",
+  "src": "CESPE — Proc. Pref. São Paulo (PGM) — 2023",
+  "stem": "3. Considerando as disposições do Código Penal, assinale a opção correta:",
+  "alts": [
+   "A) o exercício legal de direito afasta a culpabilidade do agente e o excesso é punível se doloso ou culposo",
+   "B) o estado de necessidade afasta a ilicitude da conduta e o excesso só é punível se doloso",
+   "C) o estrito cumprimento de dever legal afasta a culpabilidade do agente e se aplica exclusivamente aos funcionários públicos",
+   "D) o exercício legal de direito afasta a ilicitude da conduta e o excesso é punível se doloso ou culposo",
+   "E) a legítima defesa afasta a ilicitude da conduta e o excesso só é punível se doloso"
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "02q",
+  "src": "CESPE — PC-PB — 2022",
+  "stem": "1. Pedro e sua filha de cinco anos estavam caminhando pela rua quando foram surpreendidos com a chegada de um cachorro de grande porte, sem coleira, indo na direção deles. Ao perceber que o cão começaria o ataque contra sua filha, Pedro atirou uma pedra na cabeça do animal, que veio a falecer. Pedro agiu em:",
+  "alts": [
+   "A) legítima defesa de terceiro, excluindo a culpabilidade da conduta",
+   "B) legítima defesa de terceiro, excluindo a ilicitude da conduta",
+   "C) legítima defesa de terceiro, excluindo a tipicidade da conduta",
+   "D) estado de necessidade, excluindo a culpabilidade da conduta",
+   "E) estado de necessidade, excluindo a ilicitude da conduta"
+  ],
+  "gab": "Gabarito: Letra E."
+ },
+ {
+  "aula": "02q",
+  "src": "CESPE — PC-PB — 2022",
+  "stem": "2. André, verificando que sua esposa Francisca estava correndo risco de morte, invadiu, munido de faca, o posto de saúde local e de lá subtraiu ataduras, gazes e medicamentos. Configurada a ação típica, o juiz o absolveu por entender presente uma das causas excludentes de ilicitude, que é:",
+  "alts": [
+   "A) a legítima defesa",
+   "B) o estado de necessidade",
+   "C) o consentimento do ofendido",
+   "D) o exercício regular de direito",
+   "E) o estrito cumprimento de dever legal"
+  ],
+  "gab": "Gabarito: Letra B."
+ },
+ {
+  "aula": "02q",
+  "src": "CESPE — SEFAZ-RS, Técnico — 2018",
+  "stem": "3. A respeito do estado de necessidade, assinale a opção correta:",
+  "alts": [
+   "A) o estado de necessidade recíproco não é aceito no direito brasileiro",
+   "B) o código penal brasileiro admite o estado de necessidade exculpante como causa excludente de ilicitude",
+   "C) considera-se em estado de necessidade aquele que ofende bem jurídico de terceiros, ainda que haja outro modo de evitar a lesão",
+   "D) havendo mais de um agente, o estado de necessidade de um se estende aos demais",
+   "E) no estado de necessidade justificante, o bem jurídico sacrificado é de maior valor que o bem jurídico preservado"
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "02r",
+  "src": "CESPE — PC-RO — 2022",
+  "stem": "1. Francisco estava em uma festa, e foi agredido injustamente por outro convidado, o qual praticava artes marciais. Imediatamente, a fim de repelir as agressões, Francisco arremessou uma cadeira na cabeça de seu agressor, que desmaiou. A conduta de Francisco:",
+  "alts": [
+   "A) caracteriza estado de necessidade, causa excludente de culpabilidade",
+   "B) é atípica",
+   "C) configura legítima defesa, o que exclui a culpabilidade",
+   "D) configura legítima defesa, causa excludente de ilicitude",
+   "E) é exercício regular de direito, o que exclui a antijuridicidade"
+  ],
+  "gab": "Gabarito: Letra D."
+ },
+ {
+  "aula": "02r",
+  "src": "CESPE — IBAMA — 2022",
+  "stem": "2. A legítima defesa é admitida contra quem pratica a agressão, física ou moral, mesmo que o agressor esteja acobertado por uma causa de exclusão da culpabilidade.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02r",
+  "src": "CESPE — PRF, CFORM — 2019",
+  "stem": "3. Para que a conduta de um policial seja considerada em legítima defesa, ele deve usar moderadamente dos meios necessários para repelir injusta agressão, que pode ser atual ou iminente.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02s",
+  "src": "CESPE — PC-RO — 2022",
+  "stem": "1. Em relação às excludentes de ilicitude, assinale a opção correta:",
+  "alts": [
+   "A) a legítima defesa sucessiva é a que se origina após a agressão inicial e excede a causa",
+   "B) os ofendículos são artefatos utilizados para defesa do bem jurídico e configuram estado de necessidade",
+   "C) o Código Penal não admite a legítima defesa real recíproca",
+   "D) na legítima defesa, o excesso será punido apenas na modalidade dolosa",
+   "E) na legítima defesa putativa, o agente responderá pelo crime doloso na modalidade tentada"
+  ],
+  "gab": "Gabarito: Letra C."
+ },
+ {
+  "aula": "02s",
+  "src": "CESPE — TCDF — 2021",
+  "stem": "2. Segundo a classificação doutrinária dominante, os ofendículos, desde que instalados com moderação, caracterizam situação de exclusão de antijuridicidade.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ },
+ {
+  "aula": "02t",
+  "src": "CESPE — TJ-ES, Judiciária — 2023",
+  "stem": "1. Admite-se a excludente de antijuridicidade do estrito cumprimento de dever legal nos crimes culposos.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02t",
+  "src": "CESPE — TCE-SC — 2022",
+  "stem": "2. O estrito cumprimento do dever legal exclui a culpabilidade da conduta, não sendo ela, portanto, punível.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02t",
+  "src": "CESPE — PRF, CFORM — 2020",
+  "stem": "3. Age em legítima defesa o policial rodoviário federal que, aplicando técnicas de defesa policial, causa escoriações em um infrator que resiste à prisão.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO."
+ },
+ {
+  "aula": "02t",
+  "src": "CESPE — PRF, CFORM — 2019",
+  "stem": "4. Durante operação em rodovia federal, uma equipe da PRF abordou Pamela [...]. O policial, por sua vez, solicitou que Pamela saísse do veículo, mas ela se negou, então, o policial usou de força necessária para fazê-la cumprir a ordem. O policial rodoviário agiu sem excesso ao utilizar força para retirar Pamela, pois ele está amparado pela excludente de ilicitude — estrito cumprimento do dever legal.",
+  "alts": null,
+  "gab": "Gabarito: CERTO."
+ }
+]

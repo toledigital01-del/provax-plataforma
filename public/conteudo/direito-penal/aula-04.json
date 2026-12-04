@@ -1,0 +1,810 @@
+{
+ "id": "aula-04",
+ "numero": 4,
+ "titulo": "Dolo, culpa e erro de tipo",
+ "resumoAula": "O elemento subjetivo do crime: espécies de dolo, crime culposo, preterdolo e os erros que a banca mais cobra.",
+ "edital": "Edital PRF 2021, Direito Penal, item 3 (crime doloso e culposo; erro de tipo)",
+ "tempoEstimadoMin": 100,
+ "radar": {
+  "baseadoEm": "Edital PRF 2021 (crime doloso e culposo; erro de tipo) e questões Cebraspe do concurso e do curso de formação da PRF e de outras carreiras.",
+  "peso": "Muito alto: culpa consciente x dolo eventual e as três modalidades de culpa aparecem em casos de trânsito.",
+  "pegadinhasClassicas": [
+   "Confiou que evitaria: culpa consciente. Aceitou: dolo eventual.",
+   "Imperícia é falta de técnica; ação afoita é imprudência.",
+   "Erro de tipo sempre exclui o dolo; a culpa só se o erro for inevitável.",
+   "Redução de 1/6 a 1/3 é do erro de proibição, não do erro de tipo.",
+   "Erro sobre a pessoa e na execução: valem as qualidades da vítima pretendida.",
+   "Não existe compensação de culpas no Direito Penal."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a104-b1",
+   "titulo": "Dolo: conceito, elementos e teorias",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 18, I",
+    "texto": "Art. 18 - Diz-se o crime:\nI - doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo;"
+   },
+   "explicacao": "**Dolo** é consciência e vontade de realizar o que o tipo descreve. Tem dois elementos: o **cognitivo** (saber o que faz) e o **volitivo** (querer ou aceitar). No finalismo ele é **natural**: não inclui saber que é proibido. O art. 18, I, traz duas teorias. Da **vontade**: age com dolo quem **quer** o resultado (dolo direto). Do **assentimento** (consentimento): também quem **assume o risco** (dolo eventual). A teoria da **representação**, para a qual bastaria prever o resultado, **não foi adotada**: prever, sozinho, não é dolo, porque a culpa consciente também prevê. Como regra, o dolo se verifica **no momento da conduta**: querer o resultado só depois (dolo subsequente) não transforma o fato.",
+   "resumo": [
+    "Dolo = consciência + vontade.",
+    "CP adota vontade (dolo direto) e assentimento (dolo eventual).",
+    "Só prever não basta.",
+    "Dolo natural: sem consciência da ilicitude."
+   ],
+   "macete": "Quis: vontade. Aceitou: assentimento.",
+   "pegadinhas": [
+    "Dizer que o CP adotou a teoria da representação.",
+    "Colocar a consciência da ilicitude como elemento do dolo.",
+    "Aceitar dolo posterior à conduta."
+   ],
+   "questoes": [
+    {
+     "id": "a104-q01",
+     "tipo": "ce",
+     "enunciado": "Um crime é classificado como crime culposo quando o agente quis o resultado ou assumiu o risco de produzi-lo.",
+     "gabarito": "E",
+     "comentario": "Quem quer ou assume o risco age com dolo. A frase usa o nome errado.",
+     "dispositivo": "CP, art. 18, I e II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-AL, Soldado · 2017"
+     }
+    },
+    {
+     "id": "a104-q02",
+     "tipo": "ce",
+     "enunciado": "Crime doloso é aquele em que o sujeito passivo age com imprudência, negligência ou imperícia.",
+     "gabarito": "E",
+     "comentario": "Imprudência, negligência e imperícia são culpa. E quem age é o sujeito ativo.",
+     "dispositivo": "CP, art. 18, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STJ, Técnico Judiciário · 2018"
+     }
+    },
+    {
+     "id": "a104-q03",
+     "tipo": "ce",
+     "enunciado": "O Código Penal adotou a teoria da vontade quanto ao dolo direto e a teoria do assentimento quanto ao dolo eventual.",
+     "gabarito": "C",
+     "comentario": "Querer o resultado e assumir o risco de produzi-lo são as duas fórmulas do inciso I.",
+     "dispositivo": "CP, art. 18, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q04",
+     "tipo": "ce",
+     "enunciado": "Segundo o Código Penal, basta que o agente preveja a possibilidade do resultado para que se configure o dolo eventual.",
+     "gabarito": "E",
+     "comentario": "É preciso assumir o risco. Quem prevê e confia que não ocorrerá age com culpa consciente.",
+     "dispositivo": "CP, art. 18, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a104-b2",
+   "titulo": "Espécies de dolo",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 18, I",
+    "texto": "Art. 18 - Diz-se o crime:\nI - doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo;"
+   },
+   "explicacao": "**Direto de 1º grau**: o resultado é o próprio objetivo. **Direto de 2º grau** (consequências necessárias): o efeito colateral é **certo** diante do meio escolhido (explodir o avião para matar um passageiro: quanto aos demais, 2º grau). **Eventual**: o resultado é **possível ou provável** e o agente aceita, indiferente (“dê no que der”). **Alternativo**: quer um resultado ou outro (ferir ou matar, tanto faz). **Genérico e específico** hoje se explicam assim: há tipos que pedem uma **finalidade especial**, o **elemento subjetivo especial** (“para si ou para outrem”). **Dolo geral** (erro sucessivo): o agente pensa ter matado, faz outra coisa para ocultar e é esta que mata; responde por **um homicídio doloso consumado**. **Dolo de dano** quer lesar; **de perigo** quer só expor a risco.",
+   "resumo": [
+    "1º grau: o alvo. 2º grau: efeito colateral certo.",
+    "Eventual: resultado possível, aceito.",
+    "Dolo geral: um só crime consumado.",
+    "Finalidade especial é elemento subjetivo do tipo."
+   ],
+   "macete": "2º grau é certeza; eventual é “tanto faz”.",
+   "pegadinhas": [
+    "Chamar de eventual o efeito colateral certo.",
+    "No dolo geral, separar tentativa de homicídio e homicídio culposo."
+   ],
+   "questoes": [
+    {
+     "id": "a104-q05",
+     "tipo": "ce",
+     "enunciado": "Gonzalez, desejando eliminar a vida de Oliveira, que se encontrava em praça pública, instalou no local uma poderosa bomba, a qual, ao ser detonada, matou todas as pessoas que ali estavam. Nessa situação hipotética, Gonzalez agiu com dolo direto de primeiro grau contra Oliveira e as demais pessoas que morreram no local.",
+     "gabarito": "E",
+     "comentario": "Oliveira é o alvo (1º grau). As outras mortes são consequência certa do meio escolhido (2º grau).",
+     "dispositivo": "CP, art. 18, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-AC · 2024"
+     }
+    },
+    {
+     "id": "a104-q06",
+     "tipo": "ce",
+     "enunciado": "O agente que, para matar um desafeto, derruba o avião em que ele viaja, sabendo que todos os ocupantes morrerão, age com dolo eventual em relação aos demais passageiros.",
+     "gabarito": "E",
+     "comentario": "A morte dos demais é certa: dolo direto de segundo grau.",
+     "dispositivo": "CP, art. 18, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q07",
+     "tipo": "ce",
+     "enunciado": "Pratica um único homicídio doloso consumado quem, acreditando ter matado a vítima por esganadura, atira o corpo ao rio para ocultá-lo, vindo ela a morrer por afogamento.",
+     "gabarito": "C",
+     "comentario": "É o dolo geral: a vontade de matar cobre todo o desenvolvimento do fato, conforme a doutrina majoritária.",
+     "dispositivo": "CP, arts. 18, I, e 121",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q08",
+     "tipo": "ce",
+     "enunciado": "No dolo alternativo, o agente dirige a conduta à produção de um ou outro resultado, satisfazendo-se com qualquer deles.",
+     "gabarito": "C",
+     "comentario": "É a definição: a vontade abrange os dois resultados indistintamente.",
+     "dispositivo": "CP, art. 18, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a104-b3",
+   "titulo": "Crime culposo: elementos e a regra da excepcionalidade",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 18, II e parágrafo único",
+    "texto": "Art. 18, II - culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia.\nParágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente."
+   },
+   "explicacao": "Na **culpa**, a vontade está na conduta, mas **não no resultado**. O crime culposo reúne: **conduta voluntária**; **violação do dever de cuidado**; **resultado involuntário**; **nexo causal**; **previsibilidade objetiva** (uma pessoa prudente poderia prever) e **tipicidade**. Os tipos culposos costumam ser **abertos**: o juiz completa dizendo qual cuidado faltou. A regra do parágrafo único é a **excepcionalidade**: só há crime culposo **quando a lei diz**. Por isso **não existe furto culposo nem dano culposo** no Código Penal (o prejuízo se resolve na esfera civil). Em regra, o crime culposo **não admite tentativa**, porque ninguém tenta o que não quer.",
+   "resumo": [
+    "Elementos: conduta, falta de cuidado, resultado involuntário, nexo, previsibilidade e tipicidade.",
+    "Culpa só com previsão expressa.",
+    "Dano e furto não têm forma culposa no CP.",
+    "Em regra, sem tentativa."
+   ],
+   "macete": "Silêncio da lei: só dolo.",
+   "pegadinhas": [
+    "Punir furto ou dano por culpa.",
+    "Admitir tentativa em crime culposo comum.",
+    "Confundir previsibilidade (poder prever) com previsão (ter previsto)."
+   ],
+   "questoes": [
+    {
+     "id": "a104-q09",
+     "tipo": "ce",
+     "enunciado": "Um agente que, por equívoco, pega um relógio de ouro que estava sobre o balcão de uma joalheria, pensando ser o seu, quando pertencia a outro comprador, responderá pelo crime de furto culposo.",
+     "gabarito": "E",
+     "comentario": "Há erro sobre o elemento “coisa alheia”, que exclui o dolo. E não existe furto culposo.",
+     "dispositivo": "CP, arts. 18, parágrafo único, 20 e 155",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2004 · adaptada"
+     }
+    },
+    {
+     "id": "a104-q10",
+     "tipo": "ce",
+     "enunciado": "Considere que um cidadão habilitado tenha causado, por imprudência, um acidente de trânsito sem vítimas, que danificou uma placa de sinalização e um poste de iluminação pública. Nessa situação, o condutor será responsabilizado civilmente pelo prejuízo, uma vez que o dano ao patrimônio público não é tipificado como crime quando decorre apenas de imprudência.",
+     "gabarito": "C",
+     "comentario": "O crime de dano só existe na forma dolosa. Resta a reparação civil.",
+     "dispositivo": "CP, arts. 18, parágrafo único, e 163",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2015 · 3ª turma, 1ª prova · adaptada"
+     }
+    },
+    {
+     "id": "a104-q11",
+     "tipo": "ce",
+     "enunciado": "O crime culposo ocorre quando o agente não quer o resultado, mas assume o risco de produzi-lo, admitindo-se, assim, a forma tentada.",
+     "gabarito": "E",
+     "comentario": "Assumir o risco é dolo eventual. E a culpa, em regra, não admite tentativa.",
+     "dispositivo": "CP, arts. 14, II, e 18",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2020 · 3ª turma, 1ª prova · adaptada"
+     }
+    },
+    {
+     "id": "a104-q12",
+     "tipo": "ce",
+     "enunciado": "Pune-se a forma culposa de um crime sempre que a lei não a proibir expressamente.",
+     "gabarito": "E",
+     "comentario": "É o inverso: só com previsão expressa.",
+     "dispositivo": "CP, art. 18, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q13",
+     "tipo": "ce",
+     "enunciado": "A previsibilidade objetiva do resultado é elemento do crime culposo.",
+     "gabarito": "C",
+     "comentario": "Resultado que ninguém prudente poderia prever não é imputado a título de culpa.",
+     "dispositivo": "CP, art. 18, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a104-b4",
+   "titulo": "Imprudência, negligência e imperícia",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 18, II",
+    "texto": "Art. 18, II - culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia."
+   },
+   "explicacao": "São três formas de quebrar o dever de cuidado. **Imprudência**: fazer o que não devia, de modo afoito; é **ação** (avançar o sinal, correr na chuva). **Negligência**: deixar de fazer o que devia; é **falta de precaução** (não revisar os freios, deixar a arma ao alcance). **Imperícia**: falta de **aptidão técnica** em arte, ofício ou profissão (o motorista habilitado que não sabe controlar o veículo; o profissional que erra por despreparo). Um mesmo fato pode ter mais de uma. A banca troca os nomes de propósito. Se duas pessoas agem com culpa e causam o resultado, há **concorrência de culpas**: cada uma responde pela sua. **Não existe compensação**: a culpa da vítima não apaga a do agente (só a culpa **exclusiva** dela afasta a responsabilidade).",
+   "resumo": [
+    "Imprudência: ação sem cuidado.",
+    "Negligência: omissão de cautela.",
+    "Imperícia: falta de técnica profissional.",
+    "Concorrência de culpas existe; compensação, não."
+   ],
+   "macete": "Imprudente faz demais, negligente faz de menos, imperito não sabe fazer.",
+   "pegadinhas": [
+    "Chamar a ação afoita de imperícia.",
+    "Chamar a falta de técnica de negligência.",
+    "Admitir compensação de culpas."
+   ],
+   "questoes": [
+    {
+     "id": "a104-q14",
+     "tipo": "ce",
+     "enunciado": "O crime culposo pode ocorrer por imprudência, negligência ou imperícia, sendo esta última caracterizada pelo comportamento positivo em um ato sem o cuidado necessário, ou seja, uma ação descuidada.",
+     "gabarito": "E",
+     "comentario": "A descrição é de imprudência. Imperícia é falta de aptidão técnica.",
+     "dispositivo": "CP, art. 18, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2021 · 1ª prova"
+     }
+    },
+    {
+     "id": "a104-q15",
+     "tipo": "ce",
+     "enunciado": "A negligência, como modalidade de conduta, é caracterizada quando o agente do delito demonstra inaptidão técnica em profissão ou atividade.",
+     "gabarito": "E",
+     "comentario": "Inaptidão técnica é imperícia. Negligência é deixar de tomar a cautela devida.",
+     "dispositivo": "CP, art. 18, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2020 · 3ª turma, 1ª prova"
+     }
+    },
+    {
+     "id": "a104-q16",
+     "tipo": "ce",
+     "enunciado": "Antônio, renomado cientista, ao desenvolver uma atividade habitual, em razão da pressa para entregar determinado produto, foi omisso ao não tomar todas as precauções no preparo de uma fase do procedimento laboratorial, o que acabou ocasionando dano à integridade física de uma pessoa. Embora não tenha desejado o resultado danoso, Antônio poderá ser punido devido à imperícia na execução do procedimento laboratorial.",
+     "gabarito": "E",
+     "comentario": "Deixar de tomar precauções por pressa é negligência, não falta de técnica de um cientista renomado.",
+     "dispositivo": "CP, art. 18, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRF1, Técnico Judiciário · 2017"
+     }
+    },
+    {
+     "id": "a104-q17",
+     "tipo": "ce",
+     "enunciado": "No direito penal brasileiro, admite-se a compensação de culpas no caso de duas ou mais pessoas concorrerem culposamente para a produção de um resultado naturalístico, respondendo cada um, nesse caso, na medida de suas culpabilidades.",
+     "gabarito": "E",
+     "comentario": "Cada um responde pela própria culpa. A culpa de um não compensa a do outro.",
+     "dispositivo": "CP, art. 18, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPU, Defensor Público · 2015"
+     }
+    },
+    {
+     "id": "a104-q18",
+     "tipo": "ce",
+     "enunciado": "O motorista que avança o sinal vermelho em alta velocidade e atinge um pedestre, sem querer ou aceitar o resultado, age com imprudência.",
+     "gabarito": "C",
+     "comentario": "É um agir perigoso e sem cautela.",
+     "dispositivo": "CP, art. 18, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a104-b5",
+   "titulo": "Culpa consciente x dolo eventual",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 18; CTB, art. 302, § 3º",
+    "texto": "Art. 302, § 3º - Se o agente conduz veículo automotor sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência:\nPenas - reclusão, de cinco a oito anos, e suspensão ou proibição do direito de se obter a permissão ou a habilitação para dirigir veículo automotor."
+   },
+   "explicacao": "Na **culpa inconsciente**, o agente não prevê o que era previsível. Na **culpa consciente**, ele **prevê**, mas **confia sinceramente que não vai acontecer** (confia na própria habilidade). No **dolo eventual**, ele também prevê, mas **aceita**: o resultado lhe é indiferente. A diferença está na atitude diante do resultado. No trânsito, **não há fórmula automática**: excesso de velocidade ou álcool, sozinhos, não provam dolo eventual; examina-se o conjunto das circunstâncias. A própria lei prevê o **homicídio culposo** de quem dirige sob influência de álcool (CTB, art. 302, § 3º). Disputar “racha” e matar também tem forma qualificada pelo resultado culposo (art. 308, § 2º).",
+   "resumo": [
+    "Prevê e confia que evita: culpa consciente.",
+    "Prevê e aceita: dolo eventual.",
+    "Álcool ou velocidade não geram dolo eventual por si sós.",
+    "CTB prevê homicídio culposo com embriaguez."
+   ],
+   "macete": "Consciente diz “não vai dar”; eventual diz “se der, deu”.",
+   "pegadinhas": [
+    "Presumir dolo eventual só pela embriaguez.",
+    "Dizer que na culpa consciente não há previsão."
+   ],
+   "questoes": [
+    {
+     "id": "a104-q19",
+     "tipo": "ce",
+     "enunciado": "Cleiton, policial rodoviário federal e instrutor de direção, viajava em alta velocidade sob chuva e, alertado pela namorada, respondeu que nada aconteceria, por ser um excelente profissional. Em uma curva, o veículo derrapou e capotou, e ela morreu. Nessa situação, Cleiton agiu com dolo eventual, devendo responder por homicídio doloso.",
+     "gabarito": "E",
+     "comentario": "Ele previu e confiou na própria habilidade para evitar: culpa consciente.",
+     "dispositivo": "CP, art. 18; CTB, art. 302",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2019 · 1ª prova · adaptada"
+     }
+    },
+    {
+     "id": "a104-q20",
+     "tipo": "ce",
+     "enunciado": "Caracteriza-se o dolo eventual no caso de um caçador que, confiando em sua habilidade de atirador, dispara contra a caça, mas atinge um companheiro que se encontra próximo ao animal que ele desejava abater.",
+     "gabarito": "E",
+     "comentario": "O caçador confia na pontaria: culpa consciente.",
+     "dispositivo": "CP, art. 18",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-SC, Auditor Fiscal · 2016"
+     }
+    },
+    {
+     "id": "a104-q21",
+     "tipo": "ce",
+     "enunciado": "Age com dolo eventual o agente que prevê possíveis resultados ilícitos decorrentes da sua conduta, mas acredita que, com suas habilidades, será capaz de evitá-los.",
+     "gabarito": "E",
+     "comentario": "Acreditar que vai evitar é a marca da culpa consciente.",
+     "dispositivo": "CP, art. 18",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Câmara dos Deputados, Consultor Legislativo · 2014"
+     }
+    },
+    {
+     "id": "a104-q22",
+     "tipo": "ce",
+     "enunciado": "Na culpa inconsciente, o agente não prevê o resultado, embora ele fosse objetivamente previsível.",
+     "gabarito": "C",
+     "comentario": "É o que a separa da culpa consciente, em que há previsão.",
+     "dispositivo": "CP, art. 18, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q23",
+     "tipo": "ce",
+     "enunciado": "A embriaguez do condutor que causa morte no trânsito conduz, obrigatoriamente, à imputação por dolo eventual.",
+     "gabarito": "E",
+     "comentario": "Não há automatismo. O CTB prevê o homicídio culposo qualificado pela embriaguez, e o dolo eventual precisa ser extraído das circunstâncias.",
+     "dispositivo": "CTB, art. 302, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a104-b6",
+   "titulo": "Crime preterdoloso e o resultado que agrava a pena",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, art. 19",
+    "texto": "Art. 19 - Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente."
+   },
+   "explicacao": "No **preterdoloso**, há **dolo no antes** e **culpa no depois**: o agente quer um resultado menor e causa, sem querer, um maior. Exemplo clássico: **lesão corporal seguida de morte** (art. 129, § 3º): quis ferir, matou por culpa. Ele é uma espécie de **crime qualificado pelo resultado**, que também pode ter dolo + dolo (latrocínio em que se quer matar). O art. 19 barra a responsabilidade objetiva: o resultado mais grave só é imputado se **houve ao menos culpa**. Se foi **imprevisível**, o agente responde só pelo que quis. O preterdoloso, em regra, **não admite tentativa**, porque o resultado mais grave não foi desejado.",
+   "resumo": [
+    "Preterdolo: dolo no antecedente, culpa no consequente.",
+    "Resultado agravador exige ao menos culpa.",
+    "Resultado imprevisível não é imputado.",
+    "Lesão seguida de morte é o exemplo típico."
+   ],
+   "macete": "Dolo na ida, culpa na volta.",
+   "pegadinhas": [
+    "Inverter: culpa antes e dolo depois.",
+    "Imputar o resultado mais grave mesmo sem previsibilidade.",
+    "Tratar latrocínio sempre como preterdoloso."
+   ],
+   "questoes": [
+    {
+     "id": "a104-q24",
+     "tipo": "ce",
+     "enunciado": "O crime preterdoloso ocorre quando o agente atua com culpa na conduta antecedente, mas o resultado agrava a pena devido a uma conduta dolosa posterior.",
+     "gabarito": "E",
+     "comentario": "A ordem é a contrária: dolo no antecedente e culpa no resultado agravador.",
+     "dispositivo": "CP, art. 19",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJDFT, Notário · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a104-q25",
+     "tipo": "ce",
+     "enunciado": "Pelo resultado que agrava especialmente a pena, responde o agente ainda que não o tenha causado sequer culposamente.",
+     "gabarito": "E",
+     "comentario": "A lei exige ao menos culpa. Não há responsabilidade objetiva.",
+     "dispositivo": "CP, art. 19",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q26",
+     "tipo": "ce",
+     "enunciado": "A lesão corporal seguida de morte é exemplo de crime preterdoloso.",
+     "gabarito": "C",
+     "comentario": "O tipo exige que as circunstâncias mostrem que o agente não quis a morte nem assumiu o risco.",
+     "dispositivo": "CP, art. 129, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q27",
+     "tipo": "ce",
+     "enunciado": "Todo crime qualificado pelo resultado é preterdoloso.",
+     "gabarito": "E",
+     "comentario": "Há qualificados pelo resultado com dolo nos dois momentos, como o latrocínio com intenção de matar.",
+     "dispositivo": "CP, arts. 19 e 157, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a104-b7",
+   "titulo": "Erro de tipo essencial",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 20, caput",
+    "texto": "Art. 20 - O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei."
+   },
+   "explicacao": "No **erro de tipo**, o agente **não sabe o que está fazendo**: engana-se sobre um elemento do tipo (leva a mala alheia pensando ser a sua; atira em uma pessoa achando que é um animal). Como falta consciência, **o dolo cai sempre**. O resto depende do erro: **inevitável** (invencível, escusável), qualquer pessoa cuidadosa erraria: caem **dolo e culpa**, e o fato é **atípico**; **evitável** (vencível, inescusável): cai o dolo, mas cabe **punição por culpa, se houver tipo culposo**. Não confunda com o **erro de proibição** (art. 21): ali o agente sabe o que faz, mas pensa que é permitido; mexe na **culpabilidade** (isenta de pena se inevitável; diminui de 1/6 a 1/3 se evitável).",
+   "resumo": [
+    "Erro de tipo sempre exclui o dolo.",
+    "Inevitável: exclui dolo e culpa.",
+    "Evitável: pune por culpa, se prevista.",
+    "Erro de proibição: culpabilidade."
+   ],
+   "macete": "Tipo: não sei o que faço. Proibição: sei, mas acho que pode.",
+   "pegadinhas": [
+    "Aplicar a redução de 1/6 a 1/3 ao erro de tipo.",
+    "Dizer que o erro de tipo exclui sempre a culpa.",
+    "Proibir a punição culposa no erro evitável."
+   ],
+   "questoes": [
+    {
+     "id": "a104-q28",
+     "tipo": "ce",
+     "enunciado": "O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo e a culpa.",
+     "gabarito": "E",
+     "comentario": "Exclui sempre o dolo. A culpa só cai se o erro for inevitável.",
+     "dispositivo": "CP, art. 20",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · 2023 · adaptada"
+     }
+    },
+    {
+     "id": "a104-q29",
+     "tipo": "ce",
+     "enunciado": "O erro sobre elemento constitutivo do tipo penal exclui o dolo, se inevitável, ou diminui a pena de um sexto a um terço, se evitável.",
+     "gabarito": "E",
+     "comentario": "A redução de 1/6 a 1/3 é do erro de proibição.",
+     "dispositivo": "CP, arts. 20 e 21",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC, Juiz Substituto · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a104-q30",
+     "tipo": "ce",
+     "enunciado": "O erro de tipo tem como consequência jurídica a exclusão do dolo enquanto elemento subjetivo, sendo vedada, nesse caso, a responsabilização penal do agente por crime culposo.",
+     "gabarito": "E",
+     "comentario": "Se o erro era evitável e há tipo culposo, a lei permite punir por culpa.",
+     "dispositivo": "CP, art. 20",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RS, Defensor · 2022"
+     }
+    },
+    {
+     "id": "a104-q31",
+     "tipo": "ce",
+     "enunciado": "O erro de tipo inevitável exclui o dolo e a culpa, tornando o fato atípico.",
+     "gabarito": "C",
+     "comentario": "Sem dolo e sem culpa não sobra conduta típica.",
+     "dispositivo": "CP, art. 20",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q32",
+     "tipo": "ce",
+     "enunciado": "Quem leva para casa a mochila de um colega, idêntica à sua, acreditando de boa-fé ser a própria, comete erro sobre a ilicitude do fato.",
+     "gabarito": "E",
+     "comentario": "O engano é sobre o elemento “alheia”: erro de tipo.",
+     "dispositivo": "CP, arts. 20 e 155",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a104-b8",
+   "titulo": "Descriminantes putativas, culpa imprópria e erro provocado",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 20, §§ 1º e 2º",
+    "texto": "Art. 20, § 1º - É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.\n§ 2º - Responde pelo crime o terceiro que determina o erro."
+   },
+   "explicacao": "**Putativo** é o imaginário. O agente supõe uma situação que, se fosse real, justificaria o ato: vê o desafeto levar a mão ao bolso, acha que é arma e atira, mas era um celular (**legítima defesa putativa**). Se o erro é **plenamente justificado**, fica **isento de pena**. Se vem de descuido, responde **por culpa**, se houver o tipo culposo. É a **culpa imprópria**: o ato foi querido, mas a lei manda punir como culposo por causa do erro; por isso a doutrina admite **tentativa** nela. Para a **teoria limitada da culpabilidade** (a da exposição de motivos), o erro sobre a **situação de fato** é **erro de tipo permissivo**; o erro sobre a **existência ou o limite** da excludente é **erro de proibição**. No **erro determinado por terceiro**, quem enganou responde, a título de dolo ou culpa (o médico que manda a enfermeira, sem ela saber, aplicar veneno).",
+   "resumo": [
+    "Erro justificado sobre situação de fato: isenta de pena.",
+    "Erro culposo: pune como crime culposo (culpa imprópria).",
+    "Teoria limitada: erro sobre fato é erro de tipo permissivo.",
+    "Quem provoca o erro responde pelo crime."
+   ],
+   "macete": "Errou o fato: tipo permissivo. Errou a regra: proibição.",
+   "pegadinhas": [
+    "Tratar o erro sobre os fatos como erro de proibição, segundo a teoria limitada.",
+    "Isentar quem errou por descuido.",
+    "Punir o enganado sem culpa em vez de quem enganou."
+   ],
+   "questoes": [
+    {
+     "id": "a104-q33",
+     "tipo": "ce",
+     "enunciado": "Culpa imprópria é aquela em que o agente, por erro evitável, cria certa situação de fato, acreditando estar sob a proteção de uma excludente da ilicitude, e, por isso, provoca intencionalmente o resultado ilícito; nesse caso, portanto, a ação é dolosa, mas o agente responde por culpa, em razão de política criminal.",
+     "gabarito": "C",
+     "comentario": "Descrição da culpa imprópria: conduta querida, punida como culpa por causa do erro evitável.",
+     "dispositivo": "CP, art. 20, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SC, Promotor · 2021"
+     }
+    },
+    {
+     "id": "a104-q34",
+     "tipo": "ce",
+     "enunciado": "A culpa imprópria ocorre nas hipóteses de descriminantes putativas em que o agente, em virtude de erro evitável pelas circunstâncias, dá causa dolosamente a um resultado, mas responde como se tivesse praticado um delito culposo.",
+     "gabarito": "C",
+     "comentario": "É a mesma figura, nascida de descriminante putativa com erro evitável.",
+     "dispositivo": "CP, art. 20, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-SC, Auditor Fiscal · 2016"
+     }
+    },
+    {
+     "id": "a104-q35",
+     "tipo": "ce",
+     "enunciado": "Para a teoria limitada da culpabilidade, o erro de agente que recaia sobre pressupostos fáticos de uma causa de justificação configura erro de tipo permissivo.",
+     "gabarito": "C",
+     "comentario": "Na teoria limitada, o erro sobre os pressupostos de fato segue o regime do erro de tipo.",
+     "dispositivo": "CP, art. 20, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-DF, Defensor Público · 2019"
+     }
+    },
+    {
+     "id": "a104-q36",
+     "tipo": "ce",
+     "enunciado": "Responde pelo crime o terceiro que, dolosamente, induz outra pessoa em erro sobre elemento do tipo para que ela pratique o fato.",
+     "gabarito": "C",
+     "comentario": "É a regra do erro determinado por terceiro.",
+     "dispositivo": "CP, art. 20, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q37",
+     "tipo": "ce",
+     "enunciado": "Quem, por erro plenamente justificado pelas circunstâncias, supõe estar diante de agressão iminente e reage, responde pelo crime doloso com pena diminuída.",
+     "gabarito": "E",
+     "comentario": "O erro plenamente justificado isenta de pena.",
+     "dispositivo": "CP, art. 20, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a104-b9",
+   "titulo": "Erro acidental: objeto e pessoa",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 20, § 3º",
+    "texto": "Art. 20, § 3º - O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena. Não se consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente queria praticar o crime."
+   },
+   "explicacao": "O **erro acidental** recai sobre um dado secundário: o agente **sabe que comete crime**, e por isso **não exclui o dolo**. **Erro sobre o objeto**: quer furtar ouro e leva bijuteria; responde por furto. **Erro sobre a pessoa**: **confunde** a vítima (quer matar o próprio pai e mata um sósia). Responde como se tivesse atingido **quem queria**, com as **condições e qualidades da vítima visada** (a vítima virtual): a agravante de crime contra ascendente incide, mesmo que o pai nem tenha sido tocado. A execução é perfeita; o engano é só na identificação.",
+   "resumo": [
+    "Erro acidental não exclui dolo nem isenta de pena.",
+    "Erro sobre a pessoa: confusão na identificação.",
+    "Valem as qualidades da vítima pretendida."
+   ],
+   "macete": "Matou o sósia, responde como se fosse o alvo.",
+   "pegadinhas": [
+    "Considerar as qualidades da vítima efetivamente atingida.",
+    "Dizer que o erro sobre a pessoa exclui o dolo."
+   ],
+   "questoes": [
+    {
+     "id": "a104-q38",
+     "tipo": "ce",
+     "enunciado": "O agente que, pretendendo matar o próprio pai, mata por engano um estranho muito parecido com ele responde como se tivesse matado o pai.",
+     "gabarito": "C",
+     "comentario": "Valem as condições da pessoa que se queria atingir.",
+     "dispositivo": "CP, arts. 20, § 3º, e 61, II, e",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q39",
+     "tipo": "ce",
+     "enunciado": "O erro quanto à pessoa contra a qual o crime é praticado isenta o agente de pena, se for inevitável.",
+     "gabarito": "E",
+     "comentario": "Não isenta em nenhuma hipótese.",
+     "dispositivo": "CP, art. 20, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q40",
+     "tipo": "ce",
+     "enunciado": "Quem, querendo subtrair um relógio valioso, leva por engano uma imitação sem grande valor, tem excluído o dolo do furto.",
+     "gabarito": "E",
+     "comentario": "Erro sobre o objeto é acidental: o agente quis subtrair coisa alheia.",
+     "dispositivo": "CP, art. 155",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a104-b10",
+   "titulo": "Erro na execução, resultado diverso e erro sobre o nexo",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 73 e 74",
+    "texto": "Art. 73 - Quando, por acidente ou erro no uso dos meios de execução, o agente, ao invés de atingir a pessoa que pretendia ofender, atinge pessoa diversa, responde como se tivesse praticado o crime contra aquela, atendendo-se ao disposto no § 3º do art. 20 deste Código. No caso de ser também atingida a pessoa que o agente pretendia ofender, aplica-se a regra do art. 70 deste Código.\n\nArt. 74 - Fora dos casos do artigo anterior, quando, por acidente ou erro na execução do crime, sobrevém resultado diverso do pretendido, o agente responde por culpa, se o fato é previsto como crime culposo; se ocorre também o resultado pretendido, aplica-se a regra do art. 70 deste Código."
+   },
+   "explicacao": "**Aberratio ictus** (art. 73): o agente identifica bem a vítima, mas **erra a pontaria** e acerta **outra pessoa**. Responde como se tivesse atingido a pretendida, com as qualidades **dela**. Se acertar **as duas**, **concurso formal** (art. 70). **Aberratio criminis** ou delicti (art. 74): o erro leva a um **resultado de outra natureza**: joga a pedra na vitrine (coisa) e fere alguém (pessoa). Responde pelo resultado produzido **por culpa**, se houver o tipo; se também quebrar a vitrine, concurso formal. Atenção: no sentido contrário (queria ferir a pessoa e só quebrou a vitrine), não há dano culposo; resta a tentativa contra a pessoa. **Aberratio causae**: erra sobre o **caminho causal** (empurra da ponte para afogar, e a vítima morre batendo na pilastra). Responde pelo crime consumado; é construção da **doutrina**, sem artigo próprio.",
+   "resumo": [
+    "Ictus: pessoa por pessoa.",
+    "Criminis: coisa por pessoa ou resultado de outra natureza.",
+    "Dois resultados: concurso formal.",
+    "Aberratio causae: sem previsão legal; responde pelo resultado."
+   ],
+   "macete": "Ictus erra o tiro; criminis erra o crime; causae erra o caminho.",
+   "pegadinhas": [
+    "Chamar de aberratio ictus o erro que atinge bem de natureza diferente.",
+    "Dizer que o CP regula a aberratio causae.",
+    "Confundir erro na execução (pontaria) com erro sobre a pessoa (confusão)."
+   ],
+   "questoes": [
+    {
+     "id": "a104-q41",
+     "tipo": "ce",
+     "enunciado": "No caso de aberratio causae, há erro de tipo acidental e o CP determina para tal caso a responsabilização do agente pelo resultado efetivamente produzido, em adoção da teoria da concretização.",
+     "gabarito": "E",
+     "comentario": "A responsabilização pelo resultado vem da doutrina. O Código não tem regra sobre o erro no nexo causal.",
+     "dispositivo": "Aberratio causae (doutrina)",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SC · 2023"
+     }
+    },
+    {
+     "id": "a104-q42",
+     "tipo": "ce",
+     "enunciado": "Ocorre aberratio ictus quando o acidente ou erro no emprego dos meios executórios faz com que se atinja um bem jurídico diferente do pretendido.",
+     "gabarito": "E",
+     "comentario": "Bem de natureza diferente é resultado diverso do pretendido (art. 74). Aberratio ictus é pessoa por pessoa.",
+     "dispositivo": "CP, arts. 73 e 74",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · 2023 · adaptada"
+     }
+    },
+    {
+     "id": "a104-q43",
+     "tipo": "ce",
+     "enunciado": "No chamado aberratio ictus, quando, por acidente ou erro no uso dos meios de execução, em vez de vitimar a pessoa que pretendia ofender, o agente atingir pessoa diversa, consideram-se as condições e qualidades não da vítima, mas da pessoa que o agente pretendia atingir.",
+     "gabarito": "C",
+     "comentario": "O art. 73 manda aplicar o § 3º do art. 20: valem as qualidades de quem se queria atingir.",
+     "dispositivo": "CP, arts. 20, § 3º, e 73",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC, Juiz Substituto · 2019"
+     }
+    },
+    {
+     "id": "a104-q44",
+     "tipo": "ce",
+     "enunciado": "Segundo o Código Penal, no caso de erro de execução, devem-se considerar, para fins de aplicação da pena, tanto as condições ou qualidades da pessoa contra a qual se deseja praticar o delito quanto as condições ou qualidades da pessoa contra a qual efetivamente se praticou o crime.",
+     "gabarito": "E",
+     "comentario": "Só contam as condições da vítima pretendida.",
+     "dispositivo": "CP, art. 73",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJDFT, Analista Judiciário · 2015"
+     }
+    },
+    {
+     "id": "a104-q45",
+     "tipo": "ce",
+     "enunciado": "Se, por erro na pontaria, o agente atinge a pessoa que pretendia matar e também um terceiro, aplica-se a regra do concurso formal de crimes.",
+     "gabarito": "C",
+     "comentario": "É a parte final do art. 73.",
+     "dispositivo": "CP, arts. 70 e 73",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a104-q46",
+     "tipo": "ce",
+     "enunciado": "O agente que arremessa uma pedra para quebrar uma vitrine e, por erro, atinge apenas um pedestre responde por lesão corporal dolosa.",
+     "gabarito": "E",
+     "comentario": "Sobreveio resultado diverso do pretendido: responde por lesão culposa.",
+     "dispositivo": "CP, art. 74",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}
