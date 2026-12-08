@@ -1,0 +1,1522 @@
+{
+ "id": "aula-11",
+ "numero": 11,
+ "titulo": "Crimes contra a dignidade sexual",
+ "resumoAula": "Estupro, estupro de vulnerável, importunação e assédio sexual, exploração sexual, lenocínio, ação penal e aumentos, com as leis de 2025 e 2026.",
+ "edital": "Edital PRF 2021, Direito Penal, item 6 (crimes contra a dignidade sexual)",
+ "tempoEstimadoMin": 210,
+ "radar": {
+  "baseadoEm": "Questões da apostila e provas reais da Cebraspe, com a PRF em primeiro lugar, atualizadas pelas Leis nº 15.280/2025, 15.353/2026 e 15.035/2024.",
+  "peso": "Alto: os crimes sexuais aparecem em quase toda prova de Penal, e as leis de 2025 e 2026 mudaram penas e a presunção de vulnerabilidade.",
+  "pegadinhasClassicas": [
+   "Consentimento e namoro não afastam o estupro de vulnerável.",
+   "Quem tem 14 anos completos não é vulnerável pela idade.",
+   "Importunação sexual é sem violência; com violência, estupro.",
+   "Toda ação penal nos crimes sexuais é pública incondicionada.",
+   "Hediondos: estupro, estupro de vulnerável e art. 218-B."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a111-b1",
+   "titulo": "Estupro: conduta, consumação e penas",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 213",
+    "texto": "Art. 213. Constranger alguém, mediante violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso:\nPena - reclusão, de 6 (seis) a 10 (dez) anos.\n§ 1o Se da conduta resulta lesão corporal de natureza grave ou se a vítima é menor de 18 (dezoito) ou maior de 14 (catorze) anos:\nPena - reclusão, de 8 (oito) a 12 (doze) anos.\n§ 2o Se da conduta resulta morte:\nPena - reclusão, de 12 (doze) a 30 (trinta) anos"
+   },
+   "explicacao": "Estupro é **constranger alguém**, com **violência ou grave ameaça**, a ter **conjunção carnal** ou a praticar ou permitir **outro ato libidinoso**. Desde a Lei nº 12.015/2009 o **atentado violento ao pudor** deixou de ser crime separado: tudo está no art. 213. Por isso **qualquer pessoa**, **homem ou mulher**, pode ser autora ou vítima. É **tipo misto alternativo**: se, no **mesmo contexto** e contra a **mesma vítima**, o agente faz conjunção carnal e outro ato libidinoso, responde por **um só crime**. As penas são de **6 a 10 anos**; **8 a 12** se há **lesão grave** ou se a vítima tem **mais de 14 e menos de 18 anos**; **12 a 30** se há **morte**. O resultado agravador precisa vir **da violência ou do ato**: a morte por doença que o agente não conhecia não qualifica. Cabe **tentativa** (se o agente para por circunstância alheia à vontade) e cabe **omissão** de quem tinha o dever de evitar. Para o STJ, o ato libidinoso pode existir **sem contato físico** (a **contemplação lasciva**), desde que haja o constrangimento. O estupro é **crime hediondo** e a ação é **pública incondicionada**.",
+   "resumo": [
+    "Constranger com violência ou grave ameaça: 6 a 10 anos.",
+    "Lesão grave ou vítima de 14 a 18 anos: 8 a 12; morte: 12 a 30.",
+    "Crime comum: homem ou mulher, autor ou vítima.",
+    "Tipo misto alternativo: um só crime no mesmo contexto.",
+    "Hediondo, de ação pública incondicionada."
+   ],
+   "macete": "Conjunção ou outro ato, no mesmo contexto: um estupro só.",
+   "pegadinhas": [
+    "Falar em atentado violento ao pudor como crime separado.",
+    "Exigir conjunção carnal ou contato físico para consumar.",
+    "Qualificar pela morte vinda de causa que o agente não conhecia."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q01",
+     "tipo": "me",
+     "enunciado": "Filolau, querendo estuprar Filomena, deu início à execução do crime empregando grave ameaça à vítima. Ao se preparar para o coito vagínico, que era sua única intenção, não conseguiu manter o pênis ereto por falha fisiológica alheia à sua vontade. Por conta disso, desistiu de prosseguir e abandonou o local. É correto afirmar que:",
+     "gabarito": "D",
+     "comentario": "Filolau começou a executar o crime com grave ameaça e só parou porque o corpo falhou. Desistência voluntária exige parar por vontade própria; aqui houve causa alheia à vontade dele: é tentativa.",
+     "dispositivo": "CP, arts. 14, II, 15 e 213",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · OAB, Exame de Ordem Unificado VII · 2012"
+     },
+     "opcoes": [
+      "trata-se de desistência voluntária, e Filolau não responderá pelo crime.",
+      "trata-se de arrependimento eficaz, respondendo só pelos atos já praticados.",
+      "a conduta de Filolau é atípica.",
+      "Filolau deve responder por tentativa de estupro."
+     ]
+    },
+    {
+     "id": "a111-q02",
+     "tipo": "me",
+     "enunciado": "De acordo com o ordenamento jurídico e o posicionamento dos tribunais superiores sobre os crimes contra a dignidade sexual:",
+     "gabarito": "B",
+     "comentario": "É a regra do tipo misto alternativo: conjunção carnal e outro ato libidinoso no mesmo contexto formam um só crime. Carícias por dentro da roupa em menor de 14 anos são estupro de vulnerável; a ação é sempre pública incondicionada; o art. 229 exige exploração sexual no local; o estupro coletivo é o praticado por dois ou mais agentes.",
+     "dispositivo": "CP, arts. 213, 217-A, 225, 226, IV, “a”, e 229",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · MPE-MT, Promotor · 2019"
+     },
+     "opcoes": [
+      "passar as mãos nas coxas e seios de vítima menor de 14 anos, por dentro da roupa, não pode ser tipificado como estupro de vulnerável, pois não houve conjunção carnal.",
+      "o estupro é tipo penal misto alternativo: se o agente, no mesmo contexto fático, pratica conjunção carnal e outro ato libidinoso contra uma só vítima, pratica um só crime do art. 213.",
+      "manter casa para fins libidinosos já basta para caracterizar o crime do art. 229, sendo dispensável a exploração sexual.",
+      "somente no estupro mediante violência real a ação penal é incondicionada; nas demais modalidades, é condicionada à representação.",
+      "o estupro coletivo é aquele praticado mediante concurso de três ou mais pessoas."
+     ]
+    },
+    {
+     "id": "a111-q03",
+     "tipo": "me",
+     "enunciado": "Fragmento I: João constrange Maria, por violência, a ter com ele relação sexual; em razão da violência, Maria sofre lesões graves que a levam a óbito. Fragmento II: Joaquim constrange Benedita, por grave ameaça, a ter com ele relação sexual; após o coito, Benedita morre de ataque cardíaco, por cardiopatia grave desconhecida de Joaquim. Os delitos são, respectivamente:",
+     "gabarito": "D",
+     "comentario": "No primeiro caso a morte veio da violência: estupro qualificado pela morte (§ 2º). No segundo, a morte veio de doença que Joaquim não conhecia, sem dolo nem culpa dele: não se atribui o resultado, e ele responde por estupro simples.",
+     "dispositivo": "CP, arts. 13, 19 e 213, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · OAB, Exame de Ordem · 2014"
+     },
+     "opcoes": [
+      "estupro qualificado pelo resultado morte e estupro qualificado pelo resultado morte.",
+      "estupro em concurso com lesão corporal seguida de morte e estupro simples.",
+      "estupro qualificado pelo resultado morte e estupro em concurso com homicídio preterdoloso.",
+      "estupro qualificado pelo resultado morte e estupro simples."
+     ]
+    },
+    {
+     "id": "a111-q04",
+     "tipo": "ce",
+     "enunciado": "Lucas invadiu a residência de sua ex-namorada, Sandra, durante a madrugada. No local, ameaçou-a com uma faca e a constrangeu a manter relações sexuais. Um vizinho acionou a polícia após ouvir gritos. Lucas foi preso em flagrante e, durante o interrogatório policial, confessou o crime. Julgue o seguinte item, referente à situação hipotética precedente. Lucas praticou o delito de estupro, o qual é classificado como comum quanto ao sujeito ativo.",
+     "gabarito": "C",
+     "comentario": "O estupro é crime comum: qualquer pessoa pode ser autora.",
+     "dispositivo": "CP, art. 213",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-PA · Analista Judiciário · Especialidade: Direito · 2025"
+     }
+    },
+    {
+     "id": "a111-q05",
+     "tipo": "ce",
+     "enunciado": "Lucas invadiu a residência de sua ex-namorada, Sandra, durante a madrugada. No local, ameaçou-a com uma faca e a constrangeu a manter relações sexuais. Um vizinho acionou a polícia após ouvir gritos. Lucas foi preso em flagrante e, durante o interrogatório policial, confessou o crime. Julgue o seguinte item, referente à situação hipotética precedente. O crime de estupro praticado por Lucas contra Sandra configura delito de ação penal pública condicionada à representação, sendo necessário que a vítima manifeste sua vontade de que o agente seja processado para que o Ministério Público possa oferecer a denúncia.",
+     "gabarito": "E",
+     "comentario": "Desde a Lei nº 13.718/2018 a ação penal nos crimes sexuais dos Capítulos I e II é pública incondicionada; não depende de representação.",
+     "dispositivo": "CP, art. 225",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-PA · Analista Judiciário · Especialidade: Direito · 2025"
+     }
+    },
+    {
+     "id": "a111-q06",
+     "tipo": "ce",
+     "enunciado": "No que se refere aos crimes contra o patrimônio, contra a dignidade sexual e contra a fé e a administração públicas, julgue o item que se segue. Cometerá o crime de estupro a mulher que constranger homem, mediante grave ameaça, a com ela praticar conjunção carnal.",
+     "gabarito": "C",
+     "comentario": "Desde 2009 qualquer pessoa pode ser vítima de estupro. A mulher que constrange um homem, com grave ameaça, a ter conjunção carnal comete o crime.",
+     "dispositivo": "CP, art. 213",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRE-GO · Analista Judiciário · Área Judiciária · 2015"
+     }
+    },
+    {
+     "id": "a111-q07",
+     "tipo": "me",
+     "enunciado": "Marta, com 18 anos de idade, conheceu Jacinto em uma festa. Após algum tempo de conversa, Jacinto, simulando portar uma arma de fogo, constrangeu Marta fisicamente a fazer sexo oral, sem o consentimento dela. Acerca dessa situação hipotética, julgue os itens subsecutivos, considerando a legislação penal brasileira e o entendimento jurisprudencial do STJ. I O ato praticado por Jacinto configura apenas constrangimento ilegal, uma vez que não houve conjunção carnal. II Jacinto praticou o crime de importunação sexual. III A simulação do porte de arma de fogo pode configurar grave ameaça para fins de estupro. Assinale a opção correta.",
+     "gabarito": "C",
+     "comentario": "I está errado: obrigar a sexo oral é ato libidinoso, e o constrangimento ilegal fica absorvido pelo estupro. II está errado: a importunação sexual não tem violência nem grave ameaça. III está certo: a simulação de arma pode intimidar a vítima e configurar grave ameaça.",
+     "dispositivo": "CP, arts. 146, 213 e 215-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Agente de Polícia · 2024"
+     },
+     "opcoes": [
+      "Apenas o item I está certo.",
+      "Apenas o item II está certo.",
+      "Apenas o item III está certo.",
+      "Apenas os itens I e III estão certos.",
+      "Apenas os itens II e III estão certos."
+     ]
+    },
+    {
+     "id": "a111-q08",
+     "tipo": "ce",
+     "enunciado": "Julgue o próximo item, que versa sobre sexologia forense. De acordo com a legislação penal brasileira vigente, o crime de estupro é configurado exclusivamente pela conjunção carnal, portanto qualquer outro ato libidinoso, ainda que praticado mediante violência ou grave ameaça, deve ser tipificado como crime de atentado violento ao pudor, exigindo-se laudos periciais distintos para cada conduta.",
+     "gabarito": "E",
+     "comentario": "O atentado violento ao pudor foi incorporado ao estupro em 2009. Qualquer ato libidinoso mediante violência ou grave ameaça é estupro, sem exigência de laudos distintos.",
+     "dispositivo": "CP, art. 213",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-DF · Delegado de Polícia · 2026"
+     }
+    },
+    {
+     "id": "a111-q09",
+     "tipo": "ce",
+     "enunciado": "Julgue o item que se segue, em relação aos crimes em espécie, de acordo com o disposto no Código Penal e o entendimento do STJ. Para a configuração do crime de estupro, exige-se o constrangimento da vítima pelo autor do fato à prática de relação libidinosa, impondo-se a existência de contato físico intenso para a consumação do delito.",
+     "gabarito": "E",
+     "comentario": "O STJ aceita estupro sem contato físico, como na contemplação lasciva, desde que haja o constrangimento. Não se exige contato físico intenso.",
+     "dispositivo": "CP, art. 213",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-CE · Analista Ministerial · Especialidade: Direito · 2025"
+     }
+    },
+    {
+     "id": "a111-q10",
+     "tipo": "ce",
+     "enunciado": "O estupro praticado mediante violência contra vítima de 16 anos é punido com reclusão de 8 a 12 anos.",
+     "gabarito": "C",
+     "comentario": "A vítima com mais de 14 e menos de 18 anos qualifica o crime (§ 1º): 8 a 12 anos.",
+     "dispositivo": "CP, art. 213, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q11",
+     "tipo": "ce",
+     "enunciado": "O resultado morte do § 2º do art. 213 só se aplica se o agente quis a morte da vítima.",
+     "gabarito": "E",
+     "comentario": "O § 2º é preterdoloso: a morte pode ter sido causada com culpa. Se o agente quis matar, há estupro e homicídio em concurso.",
+     "dispositivo": "CP, art. 213, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b2",
+   "titulo": "Estupro de vulnerável: menor de 14 anos",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 217-A, caput e §§ 3º a 5º",
+    "texto": "Art. 217-A. Ter conjunção carnal ou praticar outro ato libidinoso com menor de 14 (catorze) anos:\nPena – reclusão, de 10 (dez) a 18 (dezoito) anos, e multa.\n§ 1o Incorre na mesma pena quem pratica as ações descritas no caput com alguém que, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato, ou que, por qualquer outra causa, não pode oferecer resistência.\n§ 2º (Vetado).\n§ 3o Se da conduta resulta lesão corporal de natureza grave:\nPena – reclusão, de 12 (doze) a 24 (vinte e quatro) anos, e multa.\n§ 4o Se da conduta resulta morte:\nPena – reclusão, de 20 (vinte) a 40 (quarenta) anos, e multa.\n§ 4º-A. É absoluta a presunção de vulnerabilidade da vítima e inadmissível sua relativização.\n§ 5º As penas previstas no caput e nos §§ 1º, 3º e 4º deste artigo aplicam-se independentemente do consentimento da vítima, de sua experiência sexual, do fato de ela ter mantido relações sexuais anteriormente ao crime ou da ocorrência de gravidez resultante da prática do crime."
+   },
+   "explicacao": "No **estupro de vulnerável** basta **ter conjunção carnal ou praticar outro ato libidinoso com menor de 14 anos**. A lei não exige violência: presume que a criança não pode consentir. Desde a **Lei nº 15.280/2025** as penas são de **10 a 18 anos e multa**; **12 a 24** se há lesão grave; **20 a 40** se há morte. A **Lei nº 15.353/2026** acrescentou o **§ 4º-A** (a presunção de vulnerabilidade é **absoluta** e **inadmissível relativizá-la**) e o **§ 5º** (as penas valem **independentemente do consentimento**, da **experiência sexual**, de **relações anteriores** ou de **gravidez**). Isso já era a **Súmula 593 do STJ** (Tema 918): consentimento, experiência anterior e **namoro** com o agente não afastam o crime. Conta a idade **na data do fato**: quem tem **14 anos completos não é vulnerável pela idade**; se houve violência, o crime é estupro (art. 213, § 1º). O STJ aceita o ato libidinoso **sem contato físico** (contemplação lasciva, também pela internet) e **não admite** desclassificar para importunação sexual. É crime **hediondo**.",
+   "resumo": [
+    "Menor de 14 anos: 10 a 18 anos e multa (Lei 15.280/2025).",
+    "Lesão grave: 12 a 24; morte: 20 a 40.",
+    "Presunção absoluta (§ 4º-A, Lei 15.353/2026).",
+    "Súmula 593: consentimento, experiência e namoro não afastam.",
+    "Quem tem 14 anos completos não é vulnerável pela idade."
+   ],
+   "macete": "Menos de 14: nada de consentimento, namoro ou “já tinha experiência”.",
+   "pegadinhas": [
+    "Aceitar consentimento ou namoro como causa de atipicidade.",
+    "Tratar quem tem 14 anos como vulnerável pela idade.",
+    "Desclassificar para importunação sexual por ser toque rápido."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q12",
+     "tipo": "me",
+     "enunciado": "Em relação ao crime de estupro de vulnerável, é questão pacificada no Direito Penal:",
+     "gabarito": "A",
+     "comentario": "É a Súmula 593 do STJ. A idade não é o único critério (há o § 1º); a vítima pode ser de qualquer sexo; e o aumento do art. 226, II é de metade, e não o dobro.",
+     "dispositivo": "CP, art. 217-A; STJ, Súmula 593",
+     "fonte": {
+      "origem": "prova",
+      "texto": "AOCP · PC-ES, Escrivão · 2019"
+     },
+     "opcoes": [
+      "a irrelevância do consentimento da vítima para a prática do ato, bem como sua experiência sexual anterior ou existência de relacionamento amoroso com o agente.",
+      "o critério exclusivo de vulnerabilidade pela idade da vítima, menor de 14 anos.",
+      "que a vítima do sexo masculino não pode ser sujeito passivo do delito.",
+      "que o desconhecimento da lei exclui a tipicidade delitiva.",
+      "que a pena é duplicada se o agente exercer autoridade sobre a vítima."
+     ]
+    },
+    {
+     "id": "a111-q13",
+     "tipo": "ce",
+     "enunciado": "João, imputável, namora Maria, 13 anos de idade. O namoro é de conhecimento de todos, inclusive dos pais de Maria. Numa viagem de férias, João e Maria mantiveram relação sexual de forma consentida. Nessa situação, a prática de conjunção carnal consentida não afasta a tipificação do crime de estupro de vulnerável.",
+     "gabarito": "C",
+     "comentario": "Maria tem 13 anos. O namoro, o consentimento e a ciência dos pais não afastam o crime (Súmula 593 do STJ e art. 217-A, § 5º).",
+     "dispositivo": "CP, art. 217-A, § 5º; STJ, Súmula 593",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FUNDEP · DPE-MG, Defensor · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a111-q14",
+     "tipo": "me",
+     "enunciado": "Maicon, 25 anos, e Maria, 13 anos, iniciaram relacionamento amoroso com a concordância dos pais da menor. O casal praticou relação sexual antes do 14º aniversário de Maria, com o consentimento de Joana, mãe da adolescente, que incentivou o ato como \"prova de amor\". O pai de Maria, André, soube depois e registrou o fato na delegacia. É correto afirmar que:",
+     "gabarito": "A",
+     "comentario": "Maicon pratica o crime, e Joana, ao instigar, é partícipe do mesmo crime. Como há mais de uma pessoa, incide o aumento do art. 226; para Joana, soma-se o aumento de metade por ser mãe (art. 226, II). O consentimento da mãe não afasta nada.",
+     "dispositivo": "CP, arts. 29, 217-A e 226",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · PCRN, Delegado · 2021"
+     },
+     "opcoes": [
+      "Maicon e Joana responderão por estupro de vulnerável, na forma majorada.",
+      "Maicon responderá por estupro de vulnerável e Joana, por corrupção de menores.",
+      "o fato será atípico, porque houve consentimento expresso da representante legal da vítima.",
+      "o fato será atípico, pois a vítima, apesar da idade, não era mais virgem e inexperiente.",
+      "Maicon e Joana responderão por estupro de vulnerável, não incidindo qualquer majorante."
+     ]
+    },
+    {
+     "id": "a111-q15",
+     "tipo": "me",
+     "enunciado": "Tício, padrasto de Lourdes (11 anos), praticou, mediante violência consistente em diversos socos no rosto, atos libidinosos diversos da conjunção carnal com a enteada. O promotor deverá oferecer denúncia imputando a Tício o crime de:",
+     "gabarito": "A",
+     "comentario": "Lourdes tem 11 anos: estupro de vulnerável. A violência real não é elementar desse crime e pode pesar na pena-base. O padrasto sofre o aumento de metade.",
+     "dispositivo": "CP, arts. 59, 217-A e 226, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · MPE-RJ, Analista · 2019"
+     },
+     "opcoes": [
+      "estupro de vulnerável, podendo a violência real ser considerada na pena-base, cabendo a majorante por ser o autor padrasto da vítima.",
+      "estupro de vulnerável, não podendo a violência real ser considerada na pena-base por já ser elementar, mas cabendo a majorante de padrasto.",
+      "estupro qualificado pela idade da vítima (art. 213, §1º), diante da violência real, sem a idade funcionar como agravante.",
+      "estupro simples, com a idade da vítima funcionando como agravante, sem causa de aumento.",
+      "estupro qualificado pela idade da vítima, sem majorante de padrasto, podendo a idade também funcionar como agravante."
+     ]
+    },
+    {
+     "id": "a111-q16",
+     "tipo": "me",
+     "enunciado": "Segundo entendimento do Superior Tribunal de Justiça (STJ), a contemplação lasciva de uma criança, por meio da Internet, sem qualquer contato físico, configura",
+     "gabarito": "C",
+     "comentario": "O STJ entende que a contemplação lasciva, mesmo sem contato físico e pela internet, é ato libidinoso: com criança, estupro de vulnerável.",
+     "dispositivo": "CP, art. 217-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SE · Promotor de Justiça Substituto · 2022"
+     },
+     "opcoes": [
+      "estupro.",
+      "importunação ofensiva ao pudor.",
+      "estupro de vulnerável.",
+      "corrupção de menores.",
+      "violação sexual mediante fraude."
+     ]
+    },
+    {
+     "id": "a111-q17",
+     "tipo": "me",
+     "enunciado": "Um adolescente com doze anos de idade foi abusado sexualmente por Almir, indivíduo de sua própria família e maior de idade, tendo sido praticados diversos atos libidinosos contra ele. Nessa situação hipotética, Almir responderá por crime de",
+     "gabarito": "D",
+     "comentario": "Atos libidinosos contra menino de 12 anos: estupro de vulnerável.",
+     "dispositivo": "CP, art. 217-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PB · Técnico em Perícia · Área Geral · 2022"
+     },
+     "opcoes": [
+      "estupro simples.",
+      "abuso sexual.",
+      "corrupção de menores.",
+      "estupro de vulnerável.",
+      "exploração sexual."
+     ]
+    },
+    {
+     "id": "a111-q18",
+     "tipo": "me",
+     "enunciado": "José, com trinta anos de idade, manteve, entre 2013 e 2015, relacionamento amoroso com uma menor que atualmente tem treze anos de idade. Nesse período, constantemente, José, praticava com ela conjunção carnal e outros atos libidinosos diversos. A mãe da menor descobriu o caso e denunciou José à polícia. A menor, em seu depoimento, afirmou que sempre consentiu com o namoro e com os atos sexuais praticados e que, da mesma forma, já havia namorado outros rapazes antes de José. Acerca dessa situação hipotética, assinale a opção correta à luz da jurisprudência dominante, atualmente, no STF e no STJ.",
+     "gabarito": "C",
+     "comentario": "A vítima tem 13 anos: o consentimento e o namoro não afastam o crime (Súmula 593 do STJ). Não há atentado violento ao pudor em separado, e a ação é pública incondicionada.",
+     "dispositivo": "CP, arts. 217-A e 225; STJ, Súmula 593",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RN · Defensor Público Substituto · 2015"
+     },
+     "opcoes": [
+      "A prévia existência de relacionamento amoroso e duradouro entre a menor e José extingue a punibilidade do agente por crime de estupro de vulnerável.",
+      "José praticou crime de estupro de vulnerável e atentado violento ao pudor em continuidade delitiva.",
+      "José praticou crime de estupro de vulnerável, ainda que a adolescente tenha consentido em manter com ele relações sexuais.",
+      "A ausência de representação formulada pela menor ou por sua mãe impede que José seja processado pelos fatos ocorridos.",
+      "A anterior experiência sexual da vítima afasta sua vulnerabilidade, de forma que José deve responder apenas por corrupção de menor."
+     ]
+    },
+    {
+     "id": "a111-q19",
+     "tipo": "ce",
+     "enunciado": "Júnia, de quatorze anos de idade, acusa Pierre, de dezoito anos de idade, de ter praticado crime de natureza sexual consistente em conjunção carnal forçada no dia do último aniversário da jovem. Pierre, contudo, alega que o ato sexual foi consentido. A respeito dessa situação hipotética, julgue o item a seguir, tendo como referência aspectos legais e jurisprudenciais a ela relacionados. Caso fique comprovado o consentimento de Júnia para a prática do ato sexual, a conduta de Pierre será considerada atípica",
+     "gabarito": "C",
+     "comentario": "Júnia completou 14 anos no dia do fato: não é menor de 14. Sem violência ou grave ameaça, o ato consentido é atípico.",
+     "dispositivo": "CP, arts. 213 e 217-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-AM · Analista Judiciário · Oficial de Justiça Avaliador · 2019"
+     }
+    },
+    {
+     "id": "a111-q20",
+     "tipo": "ce",
+     "enunciado": "Júnia, de quatorze anos de idade, acusa Pierre, de dezoito anos de idade, de ter praticado crime de natureza sexual consistente em conjunção carnal forçada no dia do último aniversário da jovem. Pierre, contudo, alega que o ato sexual foi consentido. A respeito dessa situação hipotética, julgue o item a seguir, tendo como referência aspectos legais e jurisprudenciais a ela relacionados. Se comprovada a prática do crime, Pierre responderá por estupro de vulnerável, haja vista a idade da vítima.",
+     "gabarito": "E",
+     "comentario": "Com 14 anos completos a vítima não é vulnerável pela idade. Se houve violência, o crime é estupro com a qualificadora do § 1º do art. 213.",
+     "dispositivo": "CP, arts. 213, § 1º, e 217-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-AM · Analista Judiciário · Oficial de Justiça Avaliador · 2019"
+     }
+    },
+    {
+     "id": "a111-q21",
+     "tipo": "ce",
+     "enunciado": "Depois da Lei nº 15.353/2026, a presunção de vulnerabilidade da vítima menor de 14 anos é absoluta e não pode ser relativizada.",
+     "gabarito": "C",
+     "comentario": "É a redação do § 4º-A do art. 217-A.",
+     "dispositivo": "CP, art. 217-A, § 4º-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q22",
+     "tipo": "ce",
+     "enunciado": "Se a vítima de estupro de vulnerável engravidar do crime, deixa de ser aplicada a pena do art. 217-A.",
+     "gabarito": "E",
+     "comentario": "O § 5º diz o contrário: as penas se aplicam mesmo com gravidez. A gravidez ainda aumenta a pena (art. 234-A, III).",
+     "dispositivo": "CP, arts. 217-A, § 5º, e 234-A, III",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b3",
+   "titulo": "Vulnerável por enfermidade, sono ou embriaguez (art. 217-A, § 1º)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 217-A, § 1º",
+    "texto": "Art. 217-A. Ter conjunção carnal ou praticar outro ato libidinoso com menor de 14 (catorze) anos:\nPena – reclusão, de 10 (dez) a 18 (dezoito) anos, e multa.\n§ 1o Incorre na mesma pena quem pratica as ações descritas no caput com alguém que, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato, ou que, por qualquer outra causa, não pode oferecer resistência.\n§ 2º (Vetado).\n§ 3o Se da conduta resulta lesão corporal de natureza grave:\nPena – reclusão, de 12 (doze) a 24 (vinte e quatro) anos, e multa.\n§ 4o Se da conduta resulta morte:\nPena – reclusão, de 20 (vinte) a 40 (quarenta) anos, e multa.\n§ 4º-A. É absoluta a presunção de vulnerabilidade da vítima e inadmissível sua relativização.\n§ 5º As penas previstas no caput e nos §§ 1º, 3º e 4º deste artigo aplicam-se independentemente do consentimento da vítima, de sua experiência sexual, do fato de ela ter mantido relações sexuais anteriormente ao crime ou da ocorrência de gravidez resultante da prática do crime."
+   },
+   "explicacao": "A mesma pena do caput vale para quem pratica as ações com alguém que, por **enfermidade ou deficiência mental**, **não tem o necessário discernimento** para o ato, ou que, **por qualquer outra causa**, **não pode oferecer resistência**. Aqui a vítima pode ter **qualquer idade**: o que importa é a **incapacidade na hora do fato**. São exemplos a vítima **dormindo**, **inconsciente**, **muito embriagada** ou **drogada**. Quando o próprio agente a deixou inconsciente (o golpe do “boa noite, Cinderela”), a posição que mais aparece em prova é **estupro de vulnerável**, e não violação sexual mediante fraude. A **superficialidade** do ato, como um toque rápido, **não** muda a tipificação nem permite desclassificar para importunação sexual. O que decide é a **capacidade real de resistir ou de consentir** naquele momento.",
+   "resumo": [
+    "Enfermidade ou deficiência mental sem discernimento: vulnerável.",
+    "Quem não pode resistir por qualquer causa: vulnerável.",
+    "Vale qualquer idade, avalia-se o momento do fato.",
+    "Mesma pena do caput.",
+    "Toque rápido não rebaixa para importunação."
+   ],
+   "macete": "Dormindo, desacordada ou sem discernimento: vulnerável na hora.",
+   "pegadinhas": [
+    "Exigir que a vítima seja menor de 14 anos no § 1º.",
+    "Tratar o toque rápido como importunação sexual.",
+    "Confundir vítima inconsciente com fraude do art. 215."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q23",
+     "tipo": "me",
+     "enunciado": "Jailson, aproveitando que sua esposa saiu para fazer compras, foi até o quarto de sua enteada Jéssica, 19 anos. Ao perceber que ela dormia, Jailson apalpou seus seios e acariciou sua vagina por dentro da calcinha. O irmão de Jéssica chegou, viu a cena e gritou; Jailson fugiu. Sem analisar se o delito ficou consumado ou tentado, Jailson incorreu em:",
+     "gabarito": "C",
+     "comentario": "Jéssica tem 19 anos, mas estava dormindo e não podia oferecer resistência naquele momento: § 1º do art. 217-A. Não é importunação, porque a vítima estava incapaz de resistir.",
+     "dispositivo": "CP, art. 217-A, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · DPE-SP, Defensor · 2019"
+     },
+     "opcoes": [
+      "Constrangimento ilegal (art. 146, caput, CP).",
+      "Estupro (art. 213, caput, CP).",
+      "Estupro de vulnerável (art. 217-A, §1º, CP).",
+      "Violação sexual mediante fraude (art. 215, caput, CP).",
+      "Importunação sexual (art. 215-A, CP)."
+     ]
+    },
+    {
+     "id": "a111-q24",
+     "tipo": "me",
+     "enunciado": "José, para satisfazer a própria lascívia, passou a mão, de maneira superficial e rápida, por baixo da blusa de Júlia, na altura dos seios dela. Júlia tem deficiência mental e, por isso, não tinha o necessário discernimento sobre a prática do ato. Assinale a opção que indica corretamente a tipificação da conduta de José na situação hipotética apresentada.",
+     "gabarito": "C",
+     "comentario": "Júlia não tinha discernimento por deficiência mental: § 1º. A superficialidade do toque não afasta o estupro de vulnerável.",
+     "dispositivo": "CP, art. 217-A, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC · Titular de Serviços de Notas e de Registros · 2023"
+     },
+     "opcoes": [
+      "importunação sexual",
+      "assédio sexual",
+      "estupro de vulnerável",
+      "ato obsceno",
+      "estupro corretivo"
+     ]
+    },
+    {
+     "id": "a111-q25",
+     "tipo": "ce",
+     "enunciado": "Com relação aos crimes previstos na Parte Especial do Código Penal, julgue o próximo item. A prática sexual com pessoa em estado de sono caracteriza estupro de vulnerável.",
+     "gabarito": "C",
+     "comentario": "Quem dorme não pode oferecer resistência: o ato sexual com pessoa nesse estado é estupro de vulnerável.",
+     "dispositivo": "CP, art. 217-A, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SC · Promotor de Justiça Substituto · 2021"
+     }
+    },
+    {
+     "id": "a111-q26",
+     "tipo": "me",
+     "enunciado": "Com relação ao crime de estupro, considera-se vulnerável a vítima",
+     "gabarito": "C",
+     "comentario": "É vulnerável a vítima enferma ou deficiente mental sem discernimento (§ 1º). Quem morre é resultado agravador; 14 anos completos e 18 anos não são vulneráveis pela idade.",
+     "dispositivo": "CP, art. 217-A, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-MA · Escrivão de Polícia Civil · 2018"
+     },
+     "opcoes": [
+      "que morre em consequência da violência sexual.",
+      "que pratica o ato sexual mediante fraude ou dissimulação.",
+      "mentalmente enferma, sem discernimento para o ato sexual.",
+      "com quatorze anos de idade completos.",
+      "com até dezoito anos de idade."
+     ]
+    },
+    {
+     "id": "a111-q27",
+     "tipo": "ce",
+     "enunciado": "Quem pratica ato libidinoso com pessoa de 25 anos inconsciente por ter bebido em excesso comete estupro de vulnerável.",
+     "gabarito": "C",
+     "comentario": "A vítima não pode oferecer resistência por outra causa (§ 1º), qualquer que seja a idade.",
+     "dispositivo": "CP, art. 217-A, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q28",
+     "tipo": "ce",
+     "enunciado": "No estupro de vulnerável cometido contra pessoa sem discernimento por deficiência mental, a vítima precisa ter menos de 14 anos.",
+     "gabarito": "E",
+     "comentario": "A idade só importa no caput. No § 1º vale a falta de discernimento ou de capacidade de resistir.",
+     "dispositivo": "CP, art. 217-A, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b4",
+   "titulo": "Violação sexual mediante fraude",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 215",
+    "texto": "Art. 215. Ter conjunção carnal ou praticar outro ato libidinoso com alguém, mediante fraude ou outro meio que impeça ou dificulte a livre manifestação de vontade da vítima:\nPena - reclusão, de 2 (dois) a 6 (seis) anos.\nParágrafo único. Se o crime é cometido com o fim de obter vantagem econômica, aplica-se também multa."
+   },
+   "explicacao": "O agente tem **conjunção carnal ou outro ato libidinoso** com a vítima **sem violência nem grave ameaça**, mas usa **fraude** ou **outro meio que impeça ou dificulte a livre manifestação da vontade**. A vítima parece concordar, mas o consentimento está **viciado**. A pena é de **2 a 6 anos** e, se o fim é **vantagem econômica**, aplica-se também **multa**. O exemplo clássico é o falso curandeiro que convence a vítima de que um ritual sexual a curará: se ela tem **14 anos ou mais**, não há estupro de vulnerável (não houve violência), e o crime é o do **art. 215**. Se a vítima tem **menos de 14 anos** ou **não pode resistir**, o crime é o do art. 217-A. Se houver **violência ou grave ameaça**, é estupro. **Não** é crime hediondo.",
+   "resumo": [
+    "Ato sexual obtido por fraude ou meio que dificulta a vontade.",
+    "Pena: 2 a 6 anos; multa se há fim econômico.",
+    "Sem violência ou grave ameaça (senão, estupro).",
+    "Vítima menor de 14 ou sem resistência: art. 217-A.",
+    "Não é hediondo."
+   ],
+   "macete": "Enganou para conseguir o sexo: art. 215; forçou: art. 213.",
+   "pegadinhas": [
+    "Chamar de estupro o ato obtido por simples engano.",
+    "Aplicar o art. 217-A à vítima de 14 anos.",
+    "Dizer que a violação sexual mediante fraude é hedionda."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q29",
+     "tipo": "me",
+     "enunciado": "José, 23 anos, acredita ter poderes espirituais excepcionais, amplamente conhecidos. Apaixonado por Maria, 14 anos, e não correspondido, José a convence de que ela sofre um mal espiritual curável apenas por um ritual mágico que consiste em manter relações sexuais com alguém espiritualmente capacitado. Maria, assustada, aceita e mantém relação sexual consentida com José, que fica satisfeito por tê-la enganado. Qual crime José praticou?",
+     "gabarito": "B",
+     "comentario": "Maria tem 14 anos, então não é vulnerável pela idade. Não houve violência ou grave ameaça, e sim engano para obter o consentimento: violação sexual mediante fraude.",
+     "dispositivo": "CP, arts. 213, 215 e 217-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · OAB, X Exame Unificado · 2013"
+     },
+     "opcoes": [
+      "Corrupção de menores (art. 218, CP).",
+      "Violação sexual mediante fraude (art. 215, CP).",
+      "Estupro qualificado (art. 213, §1º, parte final, CP).",
+      "Estupro de vulnerável (art. 217-A, CP)."
+     ]
+    },
+    {
+     "id": "a111-q30",
+     "tipo": "me",
+     "enunciado": "Indivíduo maior e capaz, sob a alegação de que estava doente e precisava de material genético humano, praticou atos libidinosos com adolescente de 15 anos de idade, o qual consentiu com a prática em razão da argumentação do maior. A conduta do indivíduo maior e capaz, no caso apresentado, é",
+     "gabarito": "D",
+     "comentario": "O adolescente de 15 anos consentiu porque foi enganado com a história da doença: fraude que vicia a vontade. É violação sexual mediante fraude, não estupro de vulnerável (15 anos) nem estupro simples (sem violência).",
+     "dispositivo": "CP, art. 215",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RO · Defensor Público Substituto · 2023"
+     },
+     "opcoes": [
+      "estupro de vulnerável.",
+      "assédio sexual.",
+      "atípica.",
+      "violação sexual mediante fraude.",
+      "estupro na forma simples."
+     ]
+    },
+    {
+     "id": "a111-q31",
+     "tipo": "ce",
+     "enunciado": "No crime de violação sexual mediante fraude, o agente emprega violência ou grave ameaça para vencer a resistência da vítima.",
+     "gabarito": "E",
+     "comentario": "O art. 215 não tem violência nem grave ameaça. Com elas, o crime seria estupro.",
+     "dispositivo": "CP, arts. 213 e 215",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q32",
+     "tipo": "ce",
+     "enunciado": "A violação sexual mediante fraude é crime hediondo.",
+     "gabarito": "E",
+     "comentario": "A Lei nº 8.072/1990 lista o estupro, o estupro de vulnerável e o art. 218-B. O art. 215 não está na lista.",
+     "dispositivo": "CP, art. 215; Lei nº 8.072/1990, art. 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b5",
+   "titulo": "Importunação sexual",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 215-A",
+    "texto": "Art. 215-A. Praticar contra alguém e sem a sua anuência ato libidinoso com o objetivo de satisfazer a própria lascívia ou a de terceiro:\nPena - reclusão, de 1 (um) a 5 (cinco) anos, se o ato não constitui crime mais grave."
+   },
+   "explicacao": "Importunação sexual é **praticar contra alguém, sem a sua anuência, ato libidinoso** com o objetivo de **satisfazer a própria lascívia ou a de terceiro**. A pena é de **1 a 5 anos**, **se o ato não constitui crime mais grave**: o crime é **subsidiário**. Veio com a **Lei nº 13.718/2018**, que também acabou com a contravenção de importunação ofensiva ao pudor. É o ato **rápido e sem violência ou grave ameaça**: passar a mão, ejacular em passageiro de ônibus lotado, beijo roubado. Com **violência ou grave ameaça**, é **estupro**. Se a vítima tem **menos de 14 anos** ou não pode resistir, é **estupro de vulnerável**, e o STJ não aceita desclassificar. A vítima pode ser qualquer pessoa e a ação é pública incondicionada. Sem **ato libidinoso contra a vítima**, como fotografar às escondidas pessoas na praia, a FGV considerou o fato **atípico** neste artigo (TJ-ES, 2023).",
+   "resumo": [
+    "Ato libidinoso contra alguém, sem anuência, por lascívia.",
+    "Pena: 1 a 5 anos, se não for crime mais grave.",
+    "Sem violência ou grave ameaça; com elas, estupro.",
+    "Não vale para menor de 14 anos: art. 217-A.",
+    "Criado pela Lei 13.718/2018."
+   ],
+   "macete": "Rápido e sem força: importunação. Com força: estupro.",
+   "pegadinhas": [
+    "Exigir violência ou grave ameaça na importunação.",
+    "Desclassificar estupro de vulnerável para importunação.",
+    "Falar em contravenção de importunação ofensiva ao pudor (revogada)."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q33",
+     "tipo": "me",
+     "enunciado": "Sobre a definição de crime de importunação sexual, assinale a alternativa correta:",
+     "gabarito": "C",
+     "comentario": "É a redação literal do art. 215-A. A é a violação sexual mediante fraude, B é estupro, D é corrupção de menores e E é assédio sexual.",
+     "dispositivo": "CP, art. 215-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "IBFC · SAEB-BA · 2020"
+     },
+     "opcoes": [
+      "ter conjunção carnal ou praticar outro ato libidinoso com alguém, mediante fraude ou outro meio que impeça ou dificulte a livre manifestação de vontade da vítima.",
+      "constranger alguém, mediante violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso.",
+      "praticar contra alguém e sem a sua anuência ato libidinoso com o objetivo de satisfazer a própria lascívia ou a de terceiro.",
+      "induzir alguém menor de 14 anos a satisfazer a lascívia de outrem.",
+      "constranger alguém com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se o agente de sua condição de superior hierárquico."
+     ]
+    },
+    {
+     "id": "a111-q34",
+     "tipo": "me",
+     "enunciado": "Gumercindo, num domingo de sol, numa praia repleta de pessoas, usa seu celular para fotografar, discreta e clandestinamente, algumas mulheres presentes no local, buscando sobretudo captar imagens de suas nádegas. Gumercindo:",
+     "gabarito": "A",
+     "comentario": "Não há importunação sexual porque não houve ato libidinoso praticado contra as mulheres: elas nem perceberam. Também não há registro não autorizado, que exige cena de caráter íntimo e privado. É o gabarito oficial da FGV.",
+     "dispositivo": "CP, arts. 215-A e 216-B",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · TJ-ES, Juiz Substituto · 2023"
+     },
+     "opcoes": [
+      "não praticou crime.",
+      "cometeu o crime de assédio sexual.",
+      "cometeu o crime de importunação sexual.",
+      "cometeu o crime de perseguição.",
+      "cometeu o crime de registro não autorizado da intimidade sexual."
+     ]
+    },
+    {
+     "id": "a111-q35",
+     "tipo": "me",
+     "enunciado": "A prática de ato libidinoso contra alguém maior e capaz, sem sua anuência, a fim de satisfazer a própria lascívia, configura crime de",
+     "gabarito": "B",
+     "comentario": "Ato libidinoso contra pessoa maior e capaz, sem anuência, sem violência ou grave ameaça, para satisfazer a lascívia: importunação sexual.",
+     "dispositivo": "CP, art. 215-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PB · Perito Oficial Químico Legal · Área Química · 2022"
+     },
+     "opcoes": [
+      "estupro.",
+      "importunação sexual.",
+      "assédio sexual.",
+      "violação sexual mediante fraude.",
+      "ato obsceno."
+     ]
+    },
+    {
+     "id": "a111-q36",
+     "tipo": "ce",
+     "enunciado": "Quem passa a mão nas nádegas de uma passageira em ônibus lotado, sem violência ou grave ameaça, comete importunação sexual.",
+     "gabarito": "C",
+     "comentario": "É ato libidinoso contra alguém, sem anuência, para satisfazer a lascívia, e sem violência: art. 215-A.",
+     "dispositivo": "CP, art. 215-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q37",
+     "tipo": "ce",
+     "enunciado": "A importunação sexual só se configura se o ato libidinoso for praticado mediante violência ou grave ameaça.",
+     "gabarito": "E",
+     "comentario": "Com violência ou grave ameaça o crime é estupro. A importunação é justamente o ato sem elas, e só vale se não houver crime mais grave.",
+     "dispositivo": "CP, arts. 213 e 215-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b6",
+   "titulo": "Assédio sexual",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 216-A",
+    "texto": "Art. 216-A. Constranger alguém com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se o agente da sua condição de superior hierárquico ou ascendência inerentes ao exercício de emprego, cargo ou função.\nPena – detenção, de 1 (um) a 2 (dois) anos.\n§ 2o A pena é aumentada em até um terço se a vítima é menor de 18 (dezoito) anos."
+   },
+   "explicacao": "Assédio sexual é **constranger alguém com o intuito de obter vantagem ou favorecimento sexual**, **prevalecendo-se da condição de superior hierárquico ou da ascendência** ligada a **emprego, cargo ou função**. A pena é de **detenção de 1 a 2 anos**, **aumentada em até um terço** se a vítima tem **menos de 18 anos** (§ 2º). O **sujeito ativo é próprio**: só quem tem **superioridade** na relação de trabalho ou de função. O crime é **formal**: consuma-se com o **constrangimento**, mesmo que o agente **não obtenha** o favorecimento. **Não há violência nem grave ameaça**: com elas, o crime seria estupro. Como o tipo exige a relação **de emprego, cargo ou função**, a conduta entre colegas de mesmo nível, ou de alguém sem essa ascendência (em regra, o professor com o aluno ou o líder religioso com o fiel), não se encaixa no art. 216-A. Não é crime hediondo e a ação é pública incondicionada.",
+   "resumo": [
+    "Constranger por vantagem sexual, valendo-se de superioridade no trabalho.",
+    "Detenção de 1 a 2 anos; + 1/3 se vítima menor de 18.",
+    "Crime próprio e formal.",
+    "Sem violência ou grave ameaça.",
+    "Relação de emprego, cargo ou função."
+   ],
+   "macete": "Chefe que pede em troca do emprego: assédio. Colega de mesmo nível: não.",
+   "pegadinhas": [
+    "Aplicar a colegas de mesma hierarquia.",
+    "Exigir que o agente obtenha a vantagem.",
+    "Chamar de assédio o constrangimento com violência."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q38",
+     "tipo": "me",
+     "enunciado": "José, Guarda Municipal de Classe Distinta, constrangeu Maria, Guarda Municipal de 1ª Classe, prevalecendo-se da sua condição hierárquica na carreira, sem violência ou grave ameaça, com o fim de com ela praticar sexo oral. José:",
+     "gabarito": "E",
+     "comentario": "José tem classe superior à de Maria e constrangeu a subordinada, sem violência, para obter sexo oral: assédio sexual.",
+     "dispositivo": "CP, art. 216-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · GCM Pref. SJC · 2023"
+     },
+     "opcoes": [
+      "não cometeu qualquer crime, pois não houve violência ou grave ameaça.",
+      "não cometeu qualquer crime, pois ausente a condição de superior hierárquico.",
+      "cometeu o crime de estupro de vulnerável.",
+      "cometeu apenas infrações administrativas e disciplinares.",
+      "cometeu o crime de assédio sexual."
+     ]
+    },
+    {
+     "id": "a111-q39",
+     "tipo": "me",
+     "enunciado": "Paulo, diretor da empresa onde Joana é secretária, diz a ela que sua demissão só seria revertida se Joana aceitasse se relacionar sexualmente com ele, ali mesmo. Joana recusa e sai correndo para a delegacia. Sobre Paulo:",
+     "gabarito": "C",
+     "comentario": "O crime é formal: consuma-se com o constrangimento, ainda que o agente não consiga a vantagem sexual. Paulo, diretor, usou a demissão para constranger Joana.",
+     "dispositivo": "CP, art. 216-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · IMBEL · 2021"
+     },
+     "opcoes": [
+      "praticou assédio sexual tentado, pois o crime é material e exige o resultado.",
+      "praticou assédio sexual consumado, pois o crime é de mera conduta.",
+      "praticou assédio sexual consumado, pois o crime é formal, consumando-se com o mero constrangimento.",
+      "não será responsabilizado, pois ficou apenas nos atos preparatórios.",
+      "praticou assédio sexual consumado, pois crimes formais nunca admitem tentativa."
+     ]
+    },
+    {
+     "id": "a111-q40",
+     "tipo": "me",
+     "enunciado": "Glória, 25 anos, professora recém-contratada, é chamada pelo diretor da escola à sala da direção, onde é constrangida a praticar ato sexual sob o argumento de que todas as professoras \"devem o trabalho a ele, que as contratou\". Glória cede, com medo de perder o emprego. A conduta do diretor:",
+     "gabarito": "B",
+     "comentario": "O diretor usou a posição de chefe para constranger a subordinada, sem violência ou grave ameaça: assédio sexual.",
+     "dispositivo": "CP, art. 216-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · Pref. Cuiabá-MT, Técnico · 2015"
+     },
+     "opcoes": [
+      "é atípica.",
+      "configura crime de assédio sexual.",
+      "configura crime de atentado violento ao pudor.",
+      "configura crime de estupro.",
+      "configura crime de constrangimento ilegal."
+     ]
+    },
+    {
+     "id": "a111-q41",
+     "tipo": "ce",
+     "enunciado": "O assédio sexual exige que o agente empregue violência ou grave ameaça contra o subordinado.",
+     "gabarito": "E",
+     "comentario": "O constrangimento do art. 216-A se faz pela posição de superioridade. Com violência ou grave ameaça, o crime é estupro.",
+     "dispositivo": "CP, arts. 213 e 216-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q42",
+     "tipo": "ce",
+     "enunciado": "A pena do assédio sexual é aumentada em até um terço se a vítima é menor de 18 anos.",
+     "gabarito": "C",
+     "comentario": "É o § 2º do art. 216-A.",
+     "dispositivo": "CP, art. 216-A, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q43",
+     "tipo": "ce",
+     "enunciado": "Comete assédio sexual o colega de mesma hierarquia que insiste em convites de natureza sexual para uma colega de trabalho.",
+     "gabarito": "E",
+     "comentario": "Falta a superioridade hierárquica ou a ascendência. O fato pode ser outro crime ou infração, mas não o do art. 216-A.",
+     "dispositivo": "CP, art. 216-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b7",
+   "titulo": "Registro e divulgação de cenas íntimas (arts. 216-B e 218-C)",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 216-B e 218-C",
+    "texto": "Art. 216-B. Produzir, fotografar, filmar ou registrar, por qualquer meio, conteúdo com cena de nudez ou ato sexual ou libidinoso de caráter íntimo e privado sem autorização dos participantes:\nPena - detenção, de 6 (seis) meses a 1 (um) ano, e multa.\nParágrafo único. Na mesma pena incorre quem realiza montagem em fotografia, vídeo, áudio ou qualquer outro registro com o fim de incluir pessoa em cena de nudez ou ato sexual ou libidinoso de caráter íntimo.\nArt. 218-C. Oferecer, trocar, disponibilizar, transmitir, vender ou expor à venda, distribuir, publicar ou divulgar, por qualquer meio - inclusive por meio de comunicação de massa ou sistema de informática ou telemática -, fotografia, vídeo ou outro registro audiovisual que contenha cena de estupro ou de estupro de vulnerável ou que faça apologia ou induza a sua prática, ou, sem o consentimento da vítima, cena de sexo, nudez ou pornografia:\nPena – reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se o fato não constitui crime mais grave.\n§ 1º A pena é aumentada de 1/3 (um terço) a 2/3 (dois terços) se o crime é praticado por agente que mantém ou tenha mantido relação íntima de afeto com a vítima ou com o fim de vingança ou humilhação.\n§ 2º Não há crime quando o agente pratica as condutas descritas no caput deste artigo em publicação de natureza jornalística, científica, cultural ou acadêmica com a adoção de recurso que impossibilite a identificação da vítima, ressalvada sua prévia autorização, caso seja maior de 18 (dezoito) anos."
+   },
+   "explicacao": "O **art. 216-B** pune quem **produz, fotografa, filma ou registra**, por qualquer meio, **cena de nudez ou ato sexual ou libidinoso de caráter íntimo e privado, sem autorização dos participantes**: **detenção de 6 meses a 1 ano e multa**. A mesma pena vale para quem faz **montagem** que **inclui uma pessoa** em cena de nudez ou ato sexual (parágrafo único), como o deepfake. O **art. 218-C** pune quem **oferece, troca, transmite, vende, distribui, publica ou divulga** foto ou vídeo com **cena de estupro** ou de estupro de vulnerável, ou que faça **apologia** a eles, ou, **sem o consentimento da vítima**, **cena de sexo, nudez ou pornografia**: **4 a 10 anos e multa** (Lei nº 15.280/2025), se não houver crime mais grave. A pena sobe **de 1/3 a 2/3** quando o agente tem ou teve **relação íntima de afeto** com a vítima ou age com **fim de vingança ou humilhação**. **Não há crime** quando a publicação é **jornalística, científica, cultural ou acadêmica** e usa **recurso que impossibilita identificar a vítima**, ressalvada a **autorização prévia** se for maior de 18 anos. Se a vítima é **criança ou adolescente**, o ECA (art. 241-A) trata da divulgação de pornografia infantil.",
+   "resumo": [
+    "216-B: registrar cena íntima sem autorização: 6 meses a 1 ano e multa.",
+    "Montagem que insere pessoa em cena sexual: mesma pena.",
+    "218-C: divulgar cena de estupro ou cena íntima sem consentimento: 4 a 10 anos.",
+    "Aumento de 1/3 a 2/3: afeto, vingança ou humilhação.",
+    "Exclusão de ilicitude: publicação jornalística ou científica que oculta a vítima."
+   ],
+   "macete": "Gravar sem autorização: 216-B. Espalhar: 218-C.",
+   "pegadinhas": [
+    "Trocar o 216-B pelo 218-C: um registra, o outro divulga.",
+    "Achar que borrar só o rosto do agressor exclui o crime.",
+    "Esquecer o aumento por vingança ou humilhação."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q44",
+     "tipo": "ce",
+     "enunciado": "Julgue o item seguinte, relativo aos crimes contra a dignidade sexual. O agente que simule participação de celebridade em fotografias ou vídeos de ato sexual, ainda que se valendo tão somente do rosto da vítima na montagem das imagens, pratica crime de registro não autorizado da intimidade sexual.",
+     "gabarito": "C",
+     "comentario": "A montagem que usa o rosto de uma pessoa para simular cena de ato sexual é punida com a mesma pena do registro não autorizado (parágrafo único do art. 216-B).",
+     "dispositivo": "CP, art. 216-B, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-CE · Técnico Ministerial · 2025"
+     }
+    },
+    {
+     "id": "a111-q45",
+     "tipo": "ce",
+     "enunciado": "Acerca dos crimes previstos no Código Penal, julgue o próximo item. Suponha que um indivíduo, durante um seminário acadêmico sobre violência sexual na faculdade em que estuda, tenha divulgado vídeo com cenas de um estupro cuja vítima era uma amiga sua, maior de idade, que havia consentido com a divulgação do material. Nessa situação, não se configura o crime de divulgação de cena de estupro.",
+     "gabarito": "C",
+     "comentario": "A exclusão de ilicitude do § 2º do art. 218-C cobre a divulgação acadêmica, e a autorização da vítima maior de 18 anos afasta o crime: não se configura o delito.",
+     "dispositivo": "CP, art. 218-C, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRF 6ª Região · Técnico Judiciário · Agente de Polícia Judicial · 2025"
+     }
+    },
+    {
+     "id": "a111-q46",
+     "tipo": "me",
+     "enunciado": "Ricardo e Tiago, maiores de idade e capazes, praticaram, em comunhão de desígnios, conjunção carnal consentida com Júlia, de 13 anos de idade. Durante a prática, Tiago gravou a cena em vídeo pelo celular. Passados alguns meses, já sob investigação, Tiago, com o propósito de humilhar Júlia, compartilhou o vídeo em um grupo de aplicativo de mensagens. Tempos depois, um pesquisador universitário, ao elaborar artigo científico sobre exploração sexual infantil na Internet, reproduziu na publicação acadêmica fotogramas extraídos do mesmo vídeo, tendo aplicado recurso de borradura apenas sobre o rosto de Tiago, um dos agressores, sob o argumento de que a identificação do autor do fato já seria suficiente para resguardar direitos de terceiros, tendo mantido nítidos, contudo, o rosto e outros elementos identificadores de Júlia. Considerando essa situação hipotética, assinale a opção correta.",
+     "gabarito": "E",
+     "comentario": "Dois agentes em comunhão de desígnios praticaram estupro de vulnerável com o aumento do estupro coletivo (art. 226, IV, “a”). Tiago divulgou a cena com fim de humilhação, o que sobe a pena do art. 218-C (§ 1º). O pesquisador não está amparado: a excludente exige recurso que impeça identificar a vítima, e Júlia continuou identificável.",
+     "dispositivo": "CP, arts. 217-A, 218-C e 226, IV, “a”",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-MA · Delegado de Polícia Civil · 3ª Classe · 2026"
+     },
+     "opcoes": [
+      "O pesquisador universitário está amparado pela excludente de ilicitude, pois a lei exclui o crime devido à adoção do recurso de borradura da cena, ainda que parcial.",
+      "Ricardo e Tiago, por terem sido os autores da conjunção carnal, devem responder por estupro de vulnerável, e Tiago, apesar de ter gravado e publicado cena do crime, não deverá responder pelo crime de registro não autorizado da intimidade sexual, em razão da consunção do delito pelo estupro de vulnerável.",
+      "Não houve estupro coletivo, segundo a lei penal vigente, então Ricardo e Tiago devem responder por estupro de vulnerável. Tiago, por ter divulgado cena do estupro de vulnerável, deve responder, ainda, pelo respectivo crime previsto no Código Penal, com pena aumentada em razão do fim de humilhação.",
+      "A presunção de vulnerabilidade de menor de 14 anos de idade é relativa e pode ser afastada por prova de experiência sexual anterior ou do consentimento da vítima, conforme entendimento atualmente predominante acerca da legislação penal.",
+      "Ricardo e Tiago devem responder por estupro coletivo de vulnerável, devendo Tiago responder, ainda, pelo crime previsto no Código Penal para a divulgação da cena de estupro de vulnerável, com pena aumentada devido ao fim de humilhação."
+     ]
+    },
+    {
+     "id": "a111-q47",
+     "tipo": "ce",
+     "enunciado": "Para o crime do art. 216-B, o agente precisa divulgar o conteúdo íntimo registrado sem autorização.",
+     "gabarito": "E",
+     "comentario": "O art. 216-B pune produzir ou registrar. Divulgar é o art. 218-C.",
+     "dispositivo": "CP, arts. 216-B e 218-C",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q48",
+     "tipo": "ce",
+     "enunciado": "A pena do art. 218-C é aumentada de 1/3 a 2/3 se o agente age com fim de vingança ou humilhação.",
+     "gabarito": "C",
+     "comentario": "É o aumento do § 1º, que vale também para quem tem ou teve relação íntima de afeto com a vítima.",
+     "dispositivo": "CP, art. 218-C, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b8",
+   "titulo": "Corrupção de menores e satisfação de lascívia (arts. 218 e 218-A)",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 218 e 218-A",
+    "texto": "Art. 218. Induzir alguém menor de 14 (catorze) anos a satisfazer a lascívia de outrem:\nPena – reclusão, de 6 (seis) a 14 (quatorze) anos, e multa.\nArt. 218-A. Praticar, na presença de alguém menor de 14 (catorze) anos, ou induzi-lo a presenciar, conjunção carnal ou outro ato libidinoso, a fim de satisfazer lascívia própria ou de outrem:\nPena – reclusão, de 5 (cinco) a 12 (doze) anos, e multa."
+   },
+   "explicacao": "No **art. 218**, o agente **induz alguém menor de 14 anos a satisfazer a lascívia de outra pessoa**: **6 a 14 anos e multa** (Lei nº 15.280/2025). A vítima é levada a **agir** para o prazer de um terceiro. No **art. 218-A**, o agente **pratica, na presença de menor de 14 anos, conjunção carnal ou outro ato libidinoso**, ou **induz o menor a presenciar**, **para satisfazer lascívia própria ou alheia**: **5 a 12 anos e multa**. Aqui a vítima só **assiste**. É preciso o **fim de satisfazer a lascívia**: quem tem relação na casa onde a criança acorda, sem saber, não comete o crime. Se o agente pratica ato libidinoso **com** a criança, é **estupro de vulnerável**. Não confunda o art. 218 com a **corrupção de menores do ECA** (art. 244-B): são crimes diferentes. Os arts. 218 e 218-A **não** estão na lista de **crimes hediondos**.",
+   "resumo": [
+    "218: induzir menor de 14 a satisfazer a lascívia de outrem: 6 a 14 anos.",
+    "218-A: praticar ato na presença do menor de 14 ou induzi-lo a presenciar: 5 a 12 anos.",
+    "Exige o fim de satisfazer lascívia.",
+    "Se há ato libidinoso com a criança: art. 217-A.",
+    "Não são hediondos."
+   ],
+   "macete": "218: faz para outro. 218-A: assiste. 217-A: sofre o ato.",
+   "pegadinhas": [
+    "Dar a pena antiga (2 a 5 e 2 a 4 anos).",
+    "Aplicar o 218-A sem o fim de satisfazer lascívia.",
+    "Confundir com a corrupção de menores do ECA."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q49",
+     "tipo": "me",
+     "enunciado": "A profissional do sexo Gumercinda atende clientes no local onde reside com seu filho Joaquim, de 10 anos, num espaço exíguo onde a cama do filho fica ao lado da cama da mãe. Numa madrugada, Gumercinda leva o cliente Caio para casa. Durante o ato, Joaquim acorda e presencia tudo, sem que Gumercinda ou Caio percebam. Diante disso, do ponto de vista legal:",
+     "gabarito": "B",
+     "comentario": "Gumercinda e Caio nem perceberam que Joaquim acordou: faltou o fim de satisfazer a lascívia por meio da presença da criança. Não há dolo do art. 218-A.",
+     "dispositivo": "CP, art. 218-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "INST. ACESSO · PC-ES, Delegado · 2019"
+     },
+     "opcoes": [
+      "Gumercinda e Caio responderão por satisfação de lascívia mediante presença de criança.",
+      "Gumercinda e Caio não cometeram nenhum crime.",
+      "Gumercinda e Caio praticaram exploração sexual de criança ou adolescente.",
+      "Gumercinda e Caio praticaram crime previsto no Estatuto da Criança e do Adolescente.",
+      "Apenas Gumercinda responderá pelo delito de satisfação de lascívia mediante presença de criança."
+     ]
+    },
+    {
+     "id": "a111-q50",
+     "tipo": "me",
+     "enunciado": "Maria, a pedido de sua prima Joana, por concupiscência desta, convenceu sua vizinha Pauliana, de 12 anos, a assistir Joana e seu namorado Paulo em intimidades sexuais. Maria obrou para o crime de:",
+     "gabarito": "D",
+     "comentario": "Maria induziu a menina de 12 anos a assistir à intimidade sexual de Joana, para satisfazer a lascívia desta: é o art. 218-A (induzir a presenciar). Não é o art. 218, em que a vítima age para satisfazer a lascívia alheia.",
+     "dispositivo": "CP, art. 218-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FUNCAB · PC-ES, Delegado · 2013"
+     },
+     "opcoes": [
+      "submeter criança sob sua autoridade, guarda ou vigilância a vexame ou constrangimento.",
+      "aliciar criança, com o fim de com ela praticar ato libidinoso.",
+      "favorecimento da prostituição ou outra forma de exploração sexual de vulnerável.",
+      "satisfação de lascívia mediante presença de criança ou adolescente.",
+      "corrupção de menores."
+     ]
+    },
+    {
+     "id": "a111-q51",
+     "tipo": "me",
+     "enunciado": "Considere que João tenha induzido Maria, menor de 14 anos, a satisfazer a lascívia de Paulo, seu irmão. Nesse caso, João praticou o crime de",
+     "gabarito": "E",
+     "comentario": "João induziu Maria, menor de 14 anos, a satisfazer a lascívia de Paulo: é o crime do art. 218, chamado de corrupção de menores.",
+     "dispositivo": "CP, art. 218",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Delegado de Polícia · 2024"
+     },
+     "opcoes": [
+      "importunação sexual.",
+      "estupro de vulnerável.",
+      "registro não autorizado da intimidade sexual.",
+      "satisfação de lascívia mediante presença de criança ou adolescente.",
+      "corrupção sexual de menores."
+     ]
+    },
+    {
+     "id": "a111-q52",
+     "tipo": "ce",
+     "enunciado": "No art. 218-A a vítima menor de 14 anos apenas presencia o ato; no art. 218 ela é induzida a satisfazer a lascívia de outra pessoa.",
+     "gabarito": "C",
+     "comentario": "É a diferença entre os dois tipos.",
+     "dispositivo": "CP, arts. 218 e 218-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q53",
+     "tipo": "ce",
+     "enunciado": "Desde a Lei nº 15.280/2025, a pena do art. 218 é de 6 a 14 anos e multa.",
+     "gabarito": "C",
+     "comentario": "A Lei nº 15.280/2025 aumentou a pena do art. 218.",
+     "dispositivo": "CP, art. 218",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b9",
+   "titulo": "Exploração sexual de menor de 18 anos ou de vulnerável (art. 218-B)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 218-B",
+    "texto": "Art. 218-B. Submeter, induzir ou atrair à prostituição ou outra forma de exploração sexual alguém menor de 18 (dezoito) anos ou que, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato, facilitá-la, impedir ou dificultar que a abandone:\nPena – reclusão, de 7 (sete) a 16 (dezesseis) anos, e multa.\n§ 1º (Revogado).\n§ 2o Incorre nas mesmas penas:\nI - quem pratica conjunção carnal ou outro ato libidinoso com alguém menor de 18 (dezoito) e maior de 14 (catorze) anos na situação descrita no caput deste artigo;\nII - o proprietário, o gerente ou o responsável pelo local em que se verifiquem as práticas referidas no caput deste artigo.\n§ 3o Na hipótese do inciso II do § 2o, constitui efeito obrigatório da condenação a cassação da licença de localização e de funcionamento do estabelecimento."
+   },
+   "explicacao": "No **art. 218-B** o agente **submete, induz ou atrai** à **prostituição ou outra forma de exploração sexual** alguém **menor de 18 anos** (ou sem discernimento por enfermidade ou deficiência mental), **facilita** essa situação ou **impede ou dificulta que a vítima a abandone**. A pena é de **7 a 16 anos e multa** (Lei nº 15.280/2025, que **revogou o § 1º**). Incorrem nas mesmas penas (§ 2º): **quem pratica conjunção carnal ou outro ato libidinoso com maior de 14 e menor de 18 anos na situação de exploração** (o cliente) e **o proprietário, gerente ou responsável pelo local**; neste último caso, a condenação tem como **efeito obrigatório** a **cassação da licença de funcionamento** (§ 3º). O **consentimento** do adolescente **não** importa: a lei protege o menor de 18 anos. O crime é **hediondo**. Se a vítima é **menor de 14 anos**, o ato sexual é estupro de vulnerável (art. 217-A). Exploração de adolescente em **rodovia federal** é situação que interessa de perto à PRF.",
+   "resumo": [
+    "Submeter, induzir ou atrair menor de 18 anos à exploração sexual: 7 a 16 anos.",
+    "Quem usa o serviço sexual do maior de 14 e menor de 18 também responde.",
+    "Dono ou gerente do local: mesma pena e cassação da licença.",
+    "Consentimento irrelevante.",
+    "Crime hediondo."
+   ],
+   "macete": "Menor de 18 em exploração sexual: ninguém precisa “concordar”; o cliente também responde.",
+   "pegadinhas": [
+    "Aceitar o consentimento do adolescente como excludente.",
+    "Esquecer o cliente e o dono do local (§ 2º).",
+    "Usar a pena antiga de 4 a 10 anos."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q54",
+     "tipo": "ce",
+     "enunciado": "João foi flagrado, em operação da PRF, submetendo uma adolescente a exploração sexual em rodovia federal. Nessa situação, João poderá não responder pelo crime se comprovar o consentimento da menor.",
+     "gabarito": "E",
+     "comentario": "O art. 218-B protege quem tem menos de 18 anos em situação de exploração sexual. O consentimento do adolescente não afasta o crime.",
+     "dispositivo": "CP, art. 218-B",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · 2019"
+     }
+    },
+    {
+     "id": "a111-q55",
+     "tipo": "me",
+     "enunciado": "Aquele que submeter, induzir ou atrair à prostituição ou outra forma de exploração sexual alguém menor de 18 anos ou que, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato, facilitá-la, impedir ou dificultar que a abandone, comete o crime de:",
+     "gabarito": "D",
+     "comentario": "É a redação literal do caput do art. 218-B: submeter, induzir ou atrair à prostituição ou outra forma de exploração sexual menor de 18 anos ou pessoa sem discernimento.",
+     "dispositivo": "CP, art. 218-B",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FEPESE · DPE-SC, Analista · 2013"
+     },
+     "opcoes": [
+      "estupro de vulnerável.",
+      "corrupção de menores.",
+      "instigação sexual de vulnerável.",
+      "favorecimento da prostituição ou outra forma de exploração sexual de vulnerável.",
+      "satisfação de lascívia mediante presença de criança ou adolescente."
+     ]
+    },
+    {
+     "id": "a111-q56",
+     "tipo": "me",
+     "enunciado": "Constitui crime contra a dignidade sexual praticar conjunção carnal ou outro ato libidinoso, sem violência ou grave ameaça, com alguém não deficiente mental ou enfermo:",
+     "gabarito": "B",
+     "comentario": "Sem violência ou grave ameaça, a relação com adolescente de 14 a 18 anos só é crime se a vítima estiver em situação de prostituição ou exploração sexual (§ 2º, I). Em regra, é fato atípico.",
+     "dispositivo": "CP, art. 218-B, § 2º, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · DPE-AM, Defensor Público · 2013"
+     },
+     "opcoes": [
+      "menor de dezoito anos e maior de dezesseis anos.",
+      "menor de dezoito anos e maior de quatorze anos em situação de prostituição.",
+      "menor de vinte e um anos e maior de quatorze anos em situação de prostituição.",
+      "em situação de prostituição, independentemente da idade.",
+      "menor de dezesseis anos e maior de quatorze anos."
+     ]
+    },
+    {
+     "id": "a111-q57",
+     "tipo": "me",
+     "enunciado": "Em relação aos crimes contra a dignidade sexual e contra a família, assinale a opção correta.",
+     "gabarito": "B",
+     "comentario": "O cliente que mantém conjunção carnal com adolescente de 17 anos explorada sexualmente incorre nas penas do art. 218-B (§ 2º, I). A: induzir à prostituição já é crime. C: sem resistência, é estupro de vulnerável. D: 15 anos não é vulnerável pela idade. E: primo não está entre as pessoas do art. 226, II.",
+     "dispositivo": "CP, arts. 217-A, 218-B, § 2º, I, e 226, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Escrivão de Polícia Civil · 2016"
+     },
+     "opcoes": [
+      "Situação hipotética: Mário, aliciador de garotas de programa, induziu Bruna, de quinze anos de idade, a manter relações sexuais com várias pessoas, com a promessa de uma vida luxuosa. Bruna decidiu não se prostituir e voltou a estudar. Assertiva: Nessa situação, é atípica a conduta de Mário.",
+      "Considere que em uma casa de prostituição, uma garota de dezessete anos de idade tenha sido explorada sexualmente. Nesse caso, o cliente que praticar conjunção carnal com essa garota responderá pelo crime de favorecimento à prostituição ou outra forma de exploração sexual de vulnerável.",
+      "Situação hipotética: Em uma boate, João, segurança do local, sorrateiramente colocou entorpecente na bebida de Maria, o que a levou a perder os sentidos. Aproveitando-se da situação, João levou Maria até seu veículo, onde praticou sexo com ela, sem qualquer resistência, dada a condição da vítima. Assertiva: Nessa situação, João responderá pelo crime de violação sexual mediante fraude",
+      "Indivíduo que mantiver conjunção carnal com menor de quinze anos de idade responderá pelo crime de estupro de vulnerável, ainda que tenha cometido o ato sem o emprego de violência e com o consentimento da menor.",
+      "No caso de crime de violação sexual mediante fraude, o fato de o ofensor ser o filho mais velho do tio da vítima fará incidir a causa especial de aumento de pena por exercer relação de autoridade sobre a vítima, de acordo com o Código Penal."
+     ]
+    },
+    {
+     "id": "a111-q58",
+     "tipo": "ce",
+     "enunciado": "Desde a Lei nº 15.280/2025 a pena do art. 218-B é de 7 a 16 anos e multa, e o § 1º foi revogado.",
+     "gabarito": "C",
+     "comentario": "A mesma lei elevou a pena e revogou o § 1º.",
+     "dispositivo": "CP, art. 218-B",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q59",
+     "tipo": "ce",
+     "enunciado": "O proprietário do local onde ocorre exploração sexual de adolescente responde pelo art. 218-B e, na condenação, perde obrigatoriamente a licença de funcionamento do estabelecimento.",
+     "gabarito": "C",
+     "comentario": "É o § 2º, II, combinado com o § 3º.",
+     "dispositivo": "CP, art. 218-B, §§ 2º, II, e 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b10",
+   "titulo": "Lenocínio e tráfico de pessoas (arts. 227 a 232-A)",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 227 a 230",
+    "texto": "Art. 227 - Induzir alguém a satisfazer a lascívia de outrem:\nPena - reclusão, de um a três anos.\n§ 1o Se a vítima é maior de 14 (catorze) e menor de 18 (dezoito) anos, ou se o agente é seu ascendente, descendente, cônjuge ou companheiro, irmão, tutor ou curador ou pessoa a quem esteja confiada para fins de educação, de tratamento ou de guarda:\nPena - reclusão, de dois a cinco anos.\n§ 2º - Se o crime é cometido com emprego de violência, grave ameaça ou fraude:\nPena - reclusão, de dois a oito anos, além da pena correspondente à violência.\n§ 3º - Se o crime é cometido com o fim de lucro, aplica-se também multa.\nArt. 228. Induzir ou atrair alguém à prostituição ou outra forma de exploração sexual, facilitá-la, impedir ou dificultar que alguém a abandone:\nPena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.\n§ 1o Se o agente é ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou se assumiu, por lei ou outra forma, obrigação de cuidado, proteção ou vigilância:\nPena - reclusão, de 3 (três) a 8 (oito) anos.\n§ 2º - Se o crime, é cometido com emprego de violência, grave ameaça ou fraude:\nPena - reclusão, de quatro a dez anos, além da pena correspondente à violência.\n§ 3º - Se o crime é cometido com o fim de lucro, aplica-se também multa.\nArt. 229. Manter, por conta própria ou de terceiro, estabelecimento em que ocorra exploração sexual, haja, ou não, intuito de lucro ou mediação direta do proprietário ou gerente:\nPena - reclusão, de dois a cinco anos, e multa.\nArt. 230 - Tirar proveito da prostituição alheia, participando diretamente de seus lucros ou fazendo-se sustentar, no todo ou em parte, por quem a exerça:\nPena - reclusão, de um a quatro anos, e multa.\n§ 1o Se a vítima é menor de 18 (dezoito) e maior de 14 (catorze) anos ou se o crime é cometido por ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou por quem assumiu, por lei ou outra forma, obrigação de cuidado, proteção ou vigilância:\nPena - reclusão, de 3 (três) a 6 (seis) anos, e multa.\n§ 2o Se o crime é cometido mediante violência, grave ameaça, fraude ou outro meio que impeça ou dificulte a livre manifestação da vontade da vítima:\nPena - reclusão, de 2 (dois) a 8 (oito) anos, sem prejuízo da pena correspondente à violência."
+   },
+   "explicacao": "A **prostituição exercida por adulto**, por si só, **não é crime**. São punidos os que **exploram ou favorecem**. **Mediação para servir a lascívia de outrem** (art. 227): induzir alguém a satisfazer a lascívia de outra pessoa; **1 a 3 anos**. **Favorecimento da prostituição ou de outra forma de exploração sexual** (art. 228): induzir ou atrair alguém à prostituição, facilitá-la ou impedir que a abandone; **2 a 5 anos e multa**. **Casa de prostituição** (art. 229): **manter estabelecimento em que ocorra exploração sexual**, **haja ou não intuito de lucro** ou mediação direta do dono; **2 a 5 anos e multa**. É **crime habitual**, e a interdição logo na abertura impede a configuração. **Rufianismo** (art. 230): **tirar proveito da prostituição alheia**, participando dos lucros ou sendo sustentado por quem a exerce; **1 a 4 anos e multa**. Os antigos arts. **231 e 231-A** (tráfico de pessoas para fim sexual) foram **revogados** pela Lei nº 13.344/2016: o tráfico de pessoas está no **art. 149-A**. O **art. 232-A** (promoção de migração ilegal), da Lei nº 13.445/2017, ficou no mesmo Título.",
+   "resumo": [
+    "Prostituição do adulto não é crime.",
+    "Casa de prostituição exige exploração sexual no local, com ou sem lucro.",
+    "Rufianismo: viver da prostituição alheia.",
+    "Tráfico de pessoas: art. 149-A (231 revogado).",
+    "Art. 232-A: promoção de migração ilegal."
+   ],
+   "macete": "O adulto que se prostitui não comete crime; quem explora, sim.",
+   "pegadinhas": [
+    "Dizer que a prostituição é crime.",
+    "Exigir lucro para configurar a casa de prostituição.",
+    "Admitir tentativa em crime habitual como a casa de prostituição."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q60",
+     "tipo": "ce",
+     "enunciado": "Determinado cidadão, penalmente responsável, estabeleceu em determinada cidade, e com evidente intuito lucrativo, uma casa destinada a encontros libidinosos e outras formas de exploração sexual, facilitando, com isso, a prostituição. Na data de inauguração da casa, a polícia, em ação conjunta com fiscais do município, interditou o estabelecimento, impedindo, de pronto, seu funcionamento. A conduta do cidadão caracteriza a figura tentada do crime de casa de prostituição (art. 229, CP).",
+     "gabarito": "E",
+     "comentario": "O art. 229 exige manter o estabelecimento, ou seja, habitualidade. Sendo crime habitual, não admite tentativa: a interdição na inauguração impede a figura.",
+     "dispositivo": "CP, art. 229",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-ES, Delegado · 2011"
+     }
+    },
+    {
+     "id": "a111-q61",
+     "tipo": "me",
+     "enunciado": "A dignidade sexual é tema que tem sido socialmente debatido com maior seriedade nas últimas décadas e que merece atenção da sociedade. A discussão em torno do assunto tem gerado reação legislativa positiva e atenção dos tribunais. Acerca desse tema, considerando os dispositivos do Código Penal e a jurisprudência do Superior Tribunal de Justiça, assinale a opção correta.",
+     "gabarito": "B",
+     "comentario": "O art. 229 exige que no local ocorra exploração sexual, e não basta manter casa para fins libidinosos. A: importunação não tem constrangimento. C: há causas de aumento. D: induzir à prostituição é o art. 228. E: estupro é o art. 213, de ação pública incondicionada.",
+     "dispositivo": "CP, arts. 213, 215-A, 226, 228 e 229",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-ES · Delegado de Polícia · 2022"
+     },
+     "opcoes": [
+      "A importunação sexual, que consiste no ato de constranger alguém à prática de atos libidinosos, passou a ser um tipo penal diferente do estupro por força da Lei n.º 13.718/2018.",
+      "A exploração sexual constitui elemento normativo do crime de casa de prostituição, não bastando a conduta consistente na manutenção de casa para fins libidinosos.",
+      "Para os crimes praticados contra a dignidade sexual, não há previsão de causa de aumento de pena.",
+      "Constitui crime de rufianismo a indução à prostituição ou a outra forma de exploração sexual.",
+      "O crime de estupro, previsto no artigo 215 do Código Penal, processa-se mediante representação."
+     ]
+    },
+    {
+     "id": "a111-q62",
+     "tipo": "me",
+     "enunciado": "Assinale a opção correta a respeito dos crimes contra a dignidade sexual.",
+     "gabarito": "E",
+     "comentario": "O art. 232-A (promoção de migração ilegal), incluído pela Lei nº 13.445/2017, está no Título dos crimes contra a dignidade sexual. A: o aliciamento para exploração sexual hoje está no art. 149-A. B: imagem de adolescente identificado de 16 anos sem autorização é crime. C: montagem também é crime. D: o art. 218-A vale para menor de 14 anos.",
+     "dispositivo": "CP, arts. 149-A, 216-B, 218-A, 218-C e 232-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PB · Escrivão de Polícia · 2022"
+     },
+     "opcoes": [
+      "Segundo o atual Código Penal, constitui crime contra a dignidade sexual o aliciamento de pessoa, mediante abuso, para fim de exploração sexual.",
+      "Não há crime quando o agente transmite e divulga cenas pornográficas que envolvam pessoa com 16 anos de idade, devidamente identificada, no caso de se destinarem a fins acadêmicos.",
+      "Constitui crime a filmagem de conteúdo com ato libidinoso, de caráter íntimo e privado, sem autorização dos participantes, não havendo delito quando se tratar de mera montagem de cena de nudez, ainda que sem o consentimento dos participantes.",
+      "Trata-se de delito de satisfação de lascívia mediante a presença de adolescente, previsto no Código Penal, a prática de conjunção carnal, na presença de uma pessoa com 16 anos, com o objetivo de saciar a própria lascívia.",
+      "Inclui-se entre os crimes contra a dignidade sexual, descrito no Código Penal, a promoção, por qualquer meio, de entrada ilegal de brasileiro em país estrangeiro, com a finalidade de obtenção de vantagem econômica."
+     ]
+    },
+    {
+     "id": "a111-q63",
+     "tipo": "ce",
+     "enunciado": "A prostituição exercida por pessoa adulta, por si só, é crime no Código Penal.",
+     "gabarito": "E",
+     "comentario": "A prostituição do adulto não é crime. Punem-se o favorecimento, a casa de prostituição, o rufianismo e a mediação.",
+     "dispositivo": "CP, arts. 227 a 230",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q64",
+     "tipo": "ce",
+     "enunciado": "Tirar proveito da prostituição alheia, participando diretamente de seus lucros ou fazendo-se sustentar por quem a exerça, é rufianismo.",
+     "gabarito": "C",
+     "comentario": "É a redação do art. 230.",
+     "dispositivo": "CP, art. 230",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q65",
+     "tipo": "ce",
+     "enunciado": "O tráfico de pessoas para fim de exploração sexual está nos arts. 231 e 231-A do Código Penal.",
+     "gabarito": "E",
+     "comentario": "Esses artigos foram revogados pela Lei nº 13.344/2016. O tráfico de pessoas passou ao art. 149-A.",
+     "dispositivo": "CP, arts. 149-A, 231 e 231-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b11",
+   "titulo": "Ação penal, aumentos de pena e segredo de justiça (arts. 225, 226, 234-A e 234-B)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 225, 226, 234-A e 234-B",
+    "texto": "Art. 225. Nos crimes definidos nos Capítulos I e II deste Título, procede-se mediante ação penal pública incondicionada.\nArt. 226. A pena é aumentada:\nI – de quarta parte, se o crime é cometido com o concurso de 2 (duas) ou mais pessoas;\nII - de metade, se o agente é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela;\nIII – (Revogado)\nIV - de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado: a) mediante concurso de 2 (dois) ou mais agentes; b) para controlar o comportamento social ou sexual da vítima.\nArt. 234-A. Nos crimes previstos neste Título a pena é aumentada:\nI – [(VETADO)]; \nII – [(VETADO)]; \nIII - de metade a 2/3 (dois terços), se do crime resulta gravidez; \nIV - de 1/3 (um terço) a 2/3 (dois terços), se o agente transmite à vítima doença sexualmente transmissível de que sabe ou deveria saber ser portador, ou se a vítima é idosa ou pessoa com deficiência. \nArt. 234-B. Os processos em que se apuram crimes definidos neste Título correrão em segredo de justiça. \n§ 1º O sistema de consulta processual tornará de acesso público o nome completo do réu, seu número de inscrição no Cadastro de Pessoas Físicas (CPF) e a tipificação penal do fato a partir da condenação em primeira instância pelos crimes tipificados nos arts. 213, 216-B, 217-A, 218-B, 227, 228, 229 e 230 deste Código, inclusive com os dados da pena ou da medida de segurança imposta, ressalvada a possibilidade de o juiz fundamentadamente determinar a manutenção do sigilo. \n§ 2º Caso o réu seja absolvido em grau recursal, será restabelecido o sigilo sobre as informações a que se refere o\n§ 1º deste artigo. \n§ 3º O réu condenado passará a ser monitorado por dispositivo eletrônico."
+   },
+   "explicacao": "Nos crimes dos Capítulos I e II (estupro, violação sexual mediante fraude, importunação, assédio, estupro de vulnerável e outros) a ação é **pública incondicionada** (art. 225, desde a **Lei nº 13.718/2018**). Não existe mais representação nem ação privada. O **art. 226** aumenta a pena **de quarta parte** se há **concurso de duas ou mais pessoas**; **de metade** se o agente é **ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor, empregador** ou tem **autoridade** sobre a vítima; e **de 1/3 a 2/3** no **estupro coletivo** (dois ou mais agentes) e no **estupro corretivo** (para controlar o comportamento social ou sexual da vítima). O **art. 234-A** aumenta a pena **de metade a 2/3** se resulta **gravidez**, e **de 1/3 a 2/3** se o agente transmite **doença sexualmente transmissível** que sabe ou deveria saber ter, ou se a vítima é **idosa ou pessoa com deficiência**. O **art. 234-B** manda correr os processos em **segredo de justiça**; a Lei nº 15.035/2024 acrescentou que, **depois da condenação em primeira instância** por certos crimes (arts. 213, 216-B, 217-A, 218-B, 227, 228, 229 e 230), o **nome, o CPF e a tipificação** do réu ficam **públicos** na consulta processual, e o condenado passa a ser **monitorado por dispositivo eletrônico**.",
+   "resumo": [
+    "Ação pública incondicionada em todos os crimes dos Capítulos I e II.",
+    "Aumento de metade: ascendente, padrasto, tio, empregador, tutor…",
+    "Estupro coletivo e corretivo: 1/3 a 2/3.",
+    "Gravidez: metade a 2/3. DST, idosa ou deficiente: 1/3 a 2/3.",
+    "Segredo de justiça, com nome público após condenação."
+   ],
+   "macete": "Família e empregador: metade. Gravidez: metade a 2/3.",
+   "pegadinhas": [
+    "Falar em ação condicionada ou privada em crime sexual.",
+    "Esquecer o tio na lista do art. 226, II.",
+    "Achar que o processo é sempre totalmente sigiloso."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q66",
+     "tipo": "ce",
+     "enunciado": "Os crimes contra a dignidade sexual serão processados mediante ação penal pública condicionada à representação, tendo em vista evitar a vitimização secundária, salvo no caso de estupro de vulnerável, hipótese em que a ação penal será pública incondicionada e a pena será aumentada da metade se o agente for ascendente, padrasto ou madrasta da vítima.",
+     "gabarito": "E",
+     "comentario": "Todos os crimes sexuais dos Capítulos I e II são de ação pública incondicionada, e não só o estupro de vulnerável. O aumento de metade para ascendente, padrasto ou madrasta está certo, mas a regra geral da questão está errada.",
+     "dispositivo": "CP, arts. 225 e 226, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FUNDEP · DPE-MG, Defensor Público · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a111-q67",
+     "tipo": "me",
+     "enunciado": "A prática do ato libidinoso sem a anuência de alguém com o objetivo de satisfazer-se é considerado crime e passível de reclusão de 1 a 5 anos. A pena é acrescida de 1/3 a 2/3 quando o crime é praticado para controlar o comportamento social ou sexual da vítima. Esse tipo de agressão é denominado:",
+     "gabarito": "A",
+     "comentario": "A majorante “para controlar o comportamento social ou sexual da vítima” é o estupro corretivo (art. 226, IV, “b”).",
+     "dispositivo": "CP, art. 226, IV, “b”",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · MPE-PB, Assistência Social · 2023"
+     },
+     "opcoes": [
+      "estupro corretivo.",
+      "agravo sexual.",
+      "estupro coletivo.",
+      "assédio sexual.",
+      "stalker."
+     ]
+    },
+    {
+     "id": "a111-q68",
+     "tipo": "ce",
+     "enunciado": "Tanto ao agente, maior e capaz, que praticar o crime de estupro coletivo quanto ao agente, maior e capaz, que praticar o crime de estupro corretivo será aplicada a mesma majorante de pena in abstrato.",
+     "gabarito": "C",
+     "comentario": "O estupro coletivo e o estupro corretivo estão no mesmo inciso IV do art. 226, com o mesmo aumento, de 1/3 a 2/3.",
+     "dispositivo": "CP, art. 226, IV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC, Juiz · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a111-q69",
+     "tipo": "me",
+     "enunciado": "Mirtes, com 19 anos de idade, foi forçada a praticar ato sexual com seu patrão, Carlos. Por ter a vítima demorado alguns dias para ir até a delegacia de polícia registrar a ocorrência, não foi possível realizar a perícia. Carlos foi ouvido no inquérito policial e indiciado. Em relação a essa situação hipotética, assinale a opção correta.",
+     "gabarito": "D",
+     "comentario": "O empregador da vítima está entre os agentes do art. 226, II (aumento de metade). A: a ação é pública incondicionada. B: o indiciamento não exige advogado. C: com constrangimento sexual forçado, o crime é estupro, e não assédio. E: confissão não supre o exame quando há vestígios.",
+     "dispositivo": "CP, arts. 213, 216-A, 225 e 226, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RO · Datiloscopista Policial · 2022"
+     },
+     "opcoes": [
+      "A instauração do inquérito policial está condicionada à representação de Mirtes no prazo legal.",
+      "Durante o indiciamento, é indispensável a presença de advogado, assegurados ao indiciado o contraditório e a ampla defesa.",
+      "Conforme o princípio da especialidade, a conduta de Carlos tipifica o crime de assédio sexual no ambiente de trabalho.",
+      "Configura causa de aumento de pena nos crimes sexuais o fato de o agente ser empregador da vítima.",
+      "Dada a falta do exame de corpo de delito, eventual confissão de Carlos pode suprir a ausência da perícia."
+     ]
+    },
+    {
+     "id": "a111-q70",
+     "tipo": "ce",
+     "enunciado": "Se do crime sexual resulta gravidez, a pena é aumentada de metade a dois terços.",
+     "gabarito": "C",
+     "comentario": "É o inciso III do art. 234-A.",
+     "dispositivo": "CP, art. 234-A, III",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q71",
+     "tipo": "ce",
+     "enunciado": "Nos crimes sexuais, depois da condenação em primeira instância por estupro, o nome do réu passa a constar na consulta processual pública, apesar do segredo de justiça.",
+     "gabarito": "C",
+     "comentario": "É a regra do art. 234-B, § 1º, incluída pela Lei nº 15.035/2024.",
+     "dispositivo": "CP, art. 234-B, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b12",
+   "titulo": "Ato obsceno e escrito obsceno (ultraje público ao pudor)",
+   "incidencia": "baixa",
+   "lei": {
+    "artigo": "CP, arts. 233 e 234",
+    "texto": "Art. 233 - Praticar ato obsceno em lugar público, ou aberto ou exposto ao público:\nPena - detenção, de três meses a um ano, ou multa.\nArt. 234 - Fazer, importar, exportar, adquirir ou ter sob sua guarda, para fim de comércio, de distribuição ou de exposição pública, escrito, desenho, pintura, estampa ou qualquer objeto obsceno:\nPena - detenção, de seis meses a dois anos, ou multa.\nParágrafo único - Incorre na mesma pena quem:\nI - vende, distribui ou expõe à venda ou ao público qualquer dos objetos referidos neste artigo;\nII - realiza, em lugar público ou acessível ao público, representação teatral, ou exibição cinematográfica de caráter obsceno, ou qualquer outro espetáculo, que tenha o mesmo caráter;\nIII - realiza, em lugar público ou acessível ao público, ou pelo rádio, audição ou recitação de caráter obsceno."
+   },
+   "explicacao": "No **ato obsceno** (art. 233) o agente **pratica ato obsceno em lugar público, ou aberto ou exposto ao público**; a pena é **detenção de 3 meses a 1 ano, ou multa**. O bem protegido é o **pudor coletivo**: **não há vítima determinada**, o que o distingue da **importunação sexual**, em que o ato é praticado **contra alguém**. Um **cinema** é lugar aberto ao público: quem se masturba na sala comete o crime, mesmo com filme de sexo em cartaz. O **escrito ou objeto obsceno** (art. 234) pune quem **faz, importa, exporta, adquire ou guarda**, para **comércio, distribuição ou exposição pública**, escrito, desenho, pintura, estampa ou objeto obsceno: **detenção de 6 meses a 2 anos, ou multa**. A mesma pena vale para quem **vende, distribui ou expõe**, ou realiza espetáculo, exibição ou audição obscena em lugar público. São **infrações de menor potencial ofensivo**.",
+   "resumo": [
+    "Ato obsceno: lugar público ou aberto ou exposto ao público.",
+    "Pena: detenção de 3 meses a 1 ano, ou multa.",
+    "Sem vítima determinada (pudor coletivo).",
+    "Escrito ou objeto obsceno: 6 meses a 2 anos, ou multa.",
+    "Importunação tem vítima; ato obsceno não."
+   ],
+   "macete": "Ato obsceno ofende o público; importunação ofende alguém.",
+   "pegadinhas": [
+    "Chamar de importunação o ato sem vítima determinada.",
+    "Achar que o cinema é lugar apropriado para o ato.",
+    "Trocar as penas dos arts. 233 e 234."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q72",
+     "tipo": "me",
+     "enunciado": "\"X\", em um cinema, durante a exibição de um filme que continha cenas de sexo, é flagrado por policiais expondo e manipulando sua genitália. Tal conduta, em tese:",
+     "gabarito": "B",
+     "comentario": "O cinema é lugar aberto ao público, e não há excludente: a exposição e a manipulação da genitália são ato obsceno. O crime fere o pudor da coletividade presente.",
+     "dispositivo": "CP, art. 233",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-CE, Delegado · 2014"
+     },
+     "opcoes": [
+      "tipifica o crime de mediação para satisfazer a lascívia de outrem.",
+      "tipifica o crime de ato obsceno.",
+      "tipifica o crime de favorecimento da prostituição.",
+      "não tipifica crime algum, em razão da existência de excludente de ilicitude.",
+      "não tipifica crime algum, uma vez que \"X\" estava em local apropriado para a prática desse tipo de conduta."
+     ]
+    },
+    {
+     "id": "a111-q73",
+     "tipo": "ce",
+     "enunciado": "O ato obsceno do art. 233 exige que o ato seja praticado contra uma vítima determinada.",
+     "gabarito": "E",
+     "comentario": "O ato obsceno ofende o pudor coletivo e não tem vítima determinada. Com vítima, pode ser importunação sexual.",
+     "dispositivo": "CP, arts. 215-A e 233",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q74",
+     "tipo": "ce",
+     "enunciado": "A pena do ato obsceno é de detenção de três meses a um ano, ou multa.",
+     "gabarito": "C",
+     "comentario": "É a pena do art. 233.",
+     "dispositivo": "CP, art. 233",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a111-b13",
+   "titulo": "Lei nº 15.280/2025: o que mudou nos crimes sexuais",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "Lei nº 15.280/2025 (CP, art. 338-A; CPP, art. 300-A; LEP, art. 119-A)",
+    "texto": "CP, art. 338-A. Descumprir decisão judicial que defere medidas protetivas de urgência:\nPena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.\n§ 1º A configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas.\n§ 2º Na hipótese de prisão em flagrante, apenas a autoridade judicial pode conceder fiança.\n§ 3º O disposto neste artigo não exclui a aplicação de outras sanções cabíveis.\nCPP, art. 300-A. O investigado por crimes contra a dignidade sexual, quando preso cautelarmente, e o condenado pelos mesmos crimes deverão ser submetidos obrigatoriamente à identificação do perfil genético, mediante extração de DNA, por técnica adequada e indolor, por ocasião do ingresso no estabelecimento prisional.\nLEP, art. 119-A. O condenado por crimes contra a dignidade sexual somente ingressará em regime mais benéfico de cumprimento de pena ou perceberá benefício penal que autorize a saída do estabelecimento se os resultados do exame criminológico afirmarem a existência de indícios de que não voltará a cometer crimes da mesma natureza."
+   },
+   "explicacao": "A **Lei nº 15.280/2025** (publicada em 8/12/2025) endureceu a resposta aos crimes sexuais contra vulneráveis. No Código Penal, **aumentou as penas** dos arts. **217-A, 218, 218-A, 218-B e 218-C**, **revogou o § 1º do art. 218-B** e criou o **art. 338-A**: descumprir medida protetiva de urgência é crime, com **reclusão de 2 a 5 anos e multa**, e em flagrante **só o juiz concede fiança**. No **CPP** entraram o **art. 300-A** (**DNA obrigatório** do preso cautelar ou condenado por crime sexual), o **art. 350-A** (medidas protetivas de urgência, com **monitoração eletrônica** do agressor) e o **art. 350-B** (proibição de atividades com contato direto com vulneráveis). Na **LEP**, o **art. 119-A** só permite **progressão de regime e saídas** se o **exame criminológico** apontar indícios de que o condenado **não voltará a cometer crimes da mesma natureza**, e o **art. 146-E** manda **monitorar** quem sair do presídio. São **hediondos** o **estupro**, o **estupro de vulnerável** e o **art. 218-B** (Lei nº 8.072/1990). **Não** são hediondos os arts. 215, 215-A, 216-A, 218 e 218-A.",
+   "resumo": [
+    "Penas maiores nos arts. 217-A, 218, 218-A, 218-B e 218-C.",
+    "Revogado o § 1º do art. 218-B.",
+    "Novo art. 338-A: descumprir medida protetiva, 2 a 5 anos.",
+    "CPP: DNA, medidas protetivas e monitoração.",
+    "LEP: exame criminológico para progredir de regime."
+   ],
+   "macete": "Hediondos do capítulo: estupro, estupro de vulnerável e 218-B.",
+   "pegadinhas": [
+    "Dizer que a importunação sexual é crime hediondo.",
+    "Usar as penas anteriores à Lei 15.280/2025.",
+    "Esquecer o exame criminológico na progressão."
+   ],
+   "questoes": [
+    {
+     "id": "a111-q75",
+     "tipo": "ce",
+     "enunciado": "O condenado por crime contra a dignidade sexual só ingressa em regime mais benéfico se o exame criminológico indicar que provavelmente não voltará a cometer crimes da mesma natureza.",
+     "gabarito": "C",
+     "comentario": "É a regra do art. 119-A da Lei de Execução Penal, incluída pela Lei nº 15.280/2025.",
+     "dispositivo": "LEP, art. 119-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q76",
+     "tipo": "ce",
+     "enunciado": "Descumprir decisão judicial que defere medida protetiva de urgência passou a ser crime, com reclusão de 2 a 5 anos e multa.",
+     "gabarito": "C",
+     "comentario": "É o art. 338-A do Código Penal.",
+     "dispositivo": "CP, art. 338-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q77",
+     "tipo": "ce",
+     "enunciado": "São crimes hediondos o estupro, o estupro de vulnerável e o favorecimento da exploração sexual de menor de 18 anos (art. 218-B).",
+     "gabarito": "C",
+     "comentario": "Estão na lista do art. 1º da Lei nº 8.072/1990.",
+     "dispositivo": "Lei nº 8.072/1990, art. 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q78",
+     "tipo": "ce",
+     "enunciado": "A importunação sexual é crime hediondo.",
+     "gabarito": "E",
+     "comentario": "Não está na lista da Lei nº 8.072/1990, que traz o estupro, o estupro de vulnerável e o art. 218-B.",
+     "dispositivo": "CP, art. 215-A; Lei nº 8.072/1990, art. 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a111-q79",
+     "tipo": "ce",
+     "enunciado": "O preso cautelarmente por crime contra a dignidade sexual deve, ao ingressar no presídio, ser submetido à identificação do perfil genético.",
+     "gabarito": "C",
+     "comentario": "É a regra do art. 300-A do Código de Processo Penal.",
+     "dispositivo": "CPP, art. 300-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

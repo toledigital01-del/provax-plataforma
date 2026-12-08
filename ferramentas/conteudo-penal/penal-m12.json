@@ -1,0 +1,125 @@
+[
+ {
+  "aula": "07p",
+  "src": "CESPE — TJ-PB, Juiz Substituto — 2015",
+  "stem": "1. Constitui causa de aumento de pena o fato de o crime de incêndio ser praticado:",
+  "alts": [
+   "A) mediante utilização de explosivos.",
+   "B) em situação de violência doméstica ou familiar contra a mulher.",
+   "C) em estaleiro, fábrica ou oficina.",
+   "D) em canteiro de obras em área de grande densidade demográfica e populacional.",
+   "E) por motivo fútil ou torpe."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. É a previsão literal do art. 250, §1º, II, \"e\" — a majorante específica do incêndio em estaleiro, fábrica ou oficina. As demais alternativas não constam do rol legal desta majorante."
+ },
+ {
+  "aula": "07p",
+  "src": "FCC — TJ-SC, Juiz — 2015",
+  "stem": "2. Sobre os crimes de perigo comum previstos no Código Penal, é correto afirmar:",
+  "alts": [
+   "A) Todos os crimes de perigo comum admitem forma qualificada pelo resultado.",
+   "B) O crime de incêndio pode se consumar com o mero perigo de incêndio, independentemente de expor diretamente a risco à vida, integridade física ou patrimônio de outrem.",
+   "C) Os crimes de perigo comum não admitem forma tentada.",
+   "D) Os crimes de perigo comum não admitem forma culposa.",
+   "E) Os crimes de perigo comum exigem elemento subjetivo específico."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. É exatamente a previsão do art. 258. B: errada — incêndio é perigo concreto, exige risco real. C: errada — admite tentativa, exceto nas modalidades culposas. D: errada — a maioria admite culpa. E: errada — basta dolo genérico, sem finalidade específica."
+ },
+ {
+  "aula": "07p",
+  "src": "VUNESP — CRO-SP, Advogado Júnior — 2015",
+  "stem": "3. Em consultório odontológico, por imprudência na manutenção do fogão e das mangueiras, ocorre vazamento de gás seguido de explosão, causando danos materiais relevantes, sem nenhum dano à incolumidade física. Independentemente de quem seja o responsável, é correto afirmar que:",
+  "alts": [
+   "A) não houve ilícito algum.",
+   "B) apenas poderá haver responsabilização civil, por ser o fato penalmente atípico.",
+   "C) houve crime de explosão dolosa.",
+   "D) houve crime de explosão culposa.",
+   "E) houve crime de uso de gás tóxico ou asfixiante."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. A explosão resultou de imprudência (falta de manutenção adequada) — dolo não há. O art. 251, §3º prevê exatamente a modalidade culposa da explosão."
+ },
+ {
+  "aula": "07p",
+  "src": "VUNESP — Pref. Piracicaba, Procurador Jurídico — 2023",
+  "stem": "4. Caio, construtor, não conseguindo comprar um terreno, destrói parte da barragem de uma represa para desvalorizar a área, provocando alagamento que atinge a cidade e municípios vizinhos, causando mortes e danos patrimoniais incontáveis. Caio responderá:",
+  "alts": [
+   "A) apenas pelo crime de inundação (art. 254), já expor a perigo muitas pessoas já é causa prevista no tipo.",
+   "B) pelo crime de inundação em concurso material com homicídio e dano.",
+   "C) pelos crimes de homicídio, que absorvem o delito de inundação.",
+   "D) pelo crime de inundação, com o aumento de pena do art. 258 do CP.",
+   "E) por homicídio qualificado em concurso formal com inundação."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Caio responde por inundação dolosa (art. 254) com a pena em dobro pelo resultado morte, na forma do art. 258 — não há concurso de crimes, pois a morte das vítimas indeterminadas já está absorvida como agravação do próprio crime de perigo comum."
+ },
+ {
+  "aula": "07q",
+  "src": "VUNESP — SPTrans, Advogado Pleno — 2024",
+  "stem": "1. O crime de atentado contra a segurança de outro meio de transporte, do qual resulta desastre:",
+  "alts": [
+   "A) apenas é punido a título de dolo.",
+   "B) apenas é punido a título de culpa.",
+   "C) é punido tanto a título de dolo como a título de culpa.",
+   "D) se aplica apenas ao transporte marítimo, fluvial ou aéreo.",
+   "E) se caracteriza tanto se o transporte é público quanto se é privado."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. O art. 262 tem forma dolosa (caput) e forma culposa (§2º, se ocorre desastre). D: errada — isso é o art. 261 (marítimo/fluvial/aéreo), não o 262. E: errada — o art. 262 exige que o transporte seja público."
+ },
+ {
+  "aula": "07q",
+  "src": "CESPE — ABIN, Agente de Inteligência — 2008",
+  "stem": "2. Flávia arremessou projétil em ônibus destinado ao transporte público, enquanto o ônibus estava em movimento e com passageiros em seu interior. Nessa situação, a conduta de Flávia somente será considerada crime se tiver resultado em lesão corporal ou morte; caso contrário, será considerada apenas ilícito civil.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O crime do art. 264 já está consumado com o mero arremesso contra o veículo público em movimento — é crime de perigo abstrato. A lesão corporal ou morte apenas qualifica o delito (aumenta a pena); não são condição para a própria existência do crime."
+ },
+ {
+  "aula": "07r",
+  "src": "CESPE — ABIN, Agente de Inteligência — 2018",
+  "stem": "1. A conduta de disseminar germes patológicos com o objetivo de infectar plantas e animais não configura o crime de epidemia.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O art. 267 só se configura com a propagação de germes que infectam seres humanos. Doença que atinge apenas plantas ou animais é crime ambiental (art. 61, Lei 9.605/98), não epidemia do Código Penal."
+ },
+ {
+  "aula": "07r",
+  "src": "VUNESP — TJ-RJ, Juiz — 2012",
+  "stem": "2. O crime de infração de medida sanitária preventiva tem pena aumentada de um terço se o agente: I. é funcionário da saúde pública; II. praticou o ato com intenção de lucro; III. exerce profissão de médico, farmacêutico, dentista ou enfermeiro. Completa adequadamente a proposição o que se afirma apenas em:",
+  "alts": [
+   "A) I.",
+   "B) II.",
+   "C) III.",
+   "D) I e III."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. O parágrafo único do art. 268 só prevê a majorante para funcionário da saúde pública ou para quem exerce medicina/farmácia/odontologia/enfermagem — não há previsão de aumento por \"intenção de lucro\" neste tipo específico."
+ },
+ {
+  "aula": "07r",
+  "src": "VUNESP — Pref. Piracicaba, Procurador Jurídico — 2023",
+  "stem": "3. Com relação aos crimes contra a incolumidade pública, é correto afirmar que: para a configuração dos crimes de envenenamento de água potável e corrupção ou poluição de água potável, é necessário que o sujeito tenha a intenção de atingir alguém em específico com sua ação.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Não se exige intenção de atingir pessoa específica — pelo contrário, são crimes que podem ser praticados contra grupo indeterminado de pessoas (crime vago, cujo sujeito passivo é a coletividade)."
+ },
+ {
+  "aula": "07s",
+  "src": "VUNESP — Pref. Piracicaba, Procurador Jurídico — 2023",
+  "stem": "1. Com relação aos crimes contra a incolumidade pública, é correto afirmar que: o delito de omissão de notificação de doença constitui-se em lei penal em branco, e admite tentativa.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É mesmo norma penal em branco, mas não admite tentativa: é crime omissivo puro — ou o médico se omite da notificação (consumado) ou não há crime, sem meio-termo possível."
+ },
+ {
+  "aula": "07s",
+  "src": "CESPE — ABIN, Agente de Inteligência — 2018",
+  "stem": "2. Após anos de trabalho como auxiliar de enfermagem, Marcos abriu um consultório médico e passou a realizar consultas, a ministrar medicamentos aos seus pacientes e a realizar pequenas intervenções cirúrgicas. Nessa situação, Marcos pratica o crime de exercício ilegal da profissão.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Não existe o tipo genérico \"exercício ilegal da profissão\" no CP. Marcos pratica, especificamente, o crime de exercício ilegal da medicina (art. 282) — ele realiza consultas, ministra medicamentos e faz cirurgias, atos próprios de médico, sem ter essa habilitação."
+ }
+]

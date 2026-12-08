@@ -1,0 +1,1522 @@
+{
+ "id": "aula-09",
+ "numero": 9,
+ "titulo": "Crimes contra a pessoa",
+ "resumoAula": "Homicídio, feminicídio, suicídio, aborto, lesão corporal, perigo, honra, liberdade pessoal, domicílio e dispositivo informático, com as leis de 2024 a 2026.",
+ "edital": "Edital PRF 2021, Direito Penal, item 6 (crimes contra a pessoa)",
+ "tempoEstimadoMin": 190,
+ "radar": {
+  "baseadoEm": "Edital PRF 2021 (crimes contra a pessoa), texto atual do Código Penal e questões de prova da PRF e de outras carreiras.",
+  "peso": "Muito alto e extenso: homicídio, feminicídio, lesão, omissão de socorro, honra e liberdade pessoal. Muitas mudanças de lei em 2024, 2025 e 2026.",
+  "pegadinhasClassicas": [
+   "Feminicídio agora é crime autônomo (art. 121-A), de 20 a 40 anos.",
+   "Policial: parente consanguíneo até 3º grau; primo fica de fora.",
+   "Homicídio privilegiado-qualificado não é hediondo.",
+   "Induzimento ao suicídio se consuma sem lesão; menor de 14 morto é homicídio.",
+   "Lesão doméstica contra a mulher: ação pública incondicionada.",
+   "Retratação só em calúnia e difamação.",
+   "Tráfico de pessoas se consuma sem a exploração."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a109-b1",
+   "titulo": "Homicídio simples: vida, consumação e tentativa",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 121, caput",
+    "texto": "Art. 121. Matar alguem:\nPena - reclusão, de seis a vinte anos."
+   },
+   "explicacao": "Protege a **vida** depois de iniciado o **parto**; antes disso, a morte provocada é **aborto**. A morte se dá com a **encefálica** (critério da Lei nº 9.434/1997). É crime **comum**, **material** e de **forma livre**: pode ser por ação ou por **omissão imprópria** (o **garantidor** do art. 13, § 2º). Admite **tentativa**, punida com a pena do consumado **diminuída de 1/3 a 2/3** (art. 14, parágrafo único). Atos meramente **preparatórios** não configuram tentativa. O homicídio **simples** só é hediondo se praticado em **atividade típica de grupo de extermínio**. Os crimes **dolosos contra a vida** vão ao **Tribunal do Júri**.",
+   "resumo": [
+    "Antes do parto: aborto. Iniciado o parto: homicídio ou infanticídio.",
+    "Material, de forma livre, admite omissão imprópria.",
+    "Tentativa: redução de 1/3 a 2/3.",
+    "Simples é hediondo só em grupo de extermínio."
+   ],
+   "macete": "Começou o parto, mudou o crime.",
+   "pegadinhas": [
+    "Chamar de tentativa o que ainda é preparação.",
+    "Dizer que todo homicídio simples é hediondo.",
+    "Levar o homicídio culposo ao júri."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q01",
+     "tipo": "ce",
+     "enunciado": "Considere a seguinte situação hipotética. Joaquim, plenamente capaz, desferiu diversos golpes de facão contra Manoel, com o intuito de matá-lo, mas este, tendo sido socorrido e levado ao hospital, sobreviveu. Nessa situação hipotética, Joaquim responderá pela prática de homicídio tentado, com pena reduzida levando-se em conta a sanção prevista para o homicídio consumado.",
+     "gabarito": "C",
+     "comentario": "A tentativa é punida com a pena do crime consumado diminuída de um a dois terços.",
+     "dispositivo": "CP, art. 14, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2013"
+     }
+    },
+    {
+     "id": "a109-q02",
+     "tipo": "ce",
+     "enunciado": "Vitor, namorado de Ana, motivado por ciúmes, resolveu matar o ex-namorado dela, Bruno. Adquiriu, ilegalmente, uma arma de fogo para executar o crime e a guardou dentro de um armário em seu quarto. Vitor, então, mandou uma mensagem para Bruno pelo celular de Ana, fingindo ser ela e combinou de se encontrarem no dia seguinte. Bruno, pensando estar conversando com Ana, aceitou o convite. Durante a noite, Vitor desistiu de executar o crime. No dia seguinte, foi ao shopping e lá foi preso, pois Bruno havia descoberto o plano e avisado à polícia. Acerca dessa situação hipotética, julgue o seguinte item. A polícia agiu de forma correta ao prender Vitor, que responderá por tentativa de homicídio.",
+     "gabarito": "E",
+     "comentario": "Vitor ficou nos atos preparatórios: a execução do homicídio não começou. Pode haver crime ligado à arma, mas não tentativa de homicídio.",
+     "dispositivo": "CP, art. 14, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2019 · 1ª prova"
+     }
+    },
+    {
+     "id": "a109-q03",
+     "tipo": "me",
+     "enunciado": "João, com intenção de matar, efetua vários disparos de arma de fogo contra Antônio, seu desafeto. Ferido, Antônio é internado em um hospital, no qual vem a falecer, não em razão dos ferimentos, mas queimado em um incêndio que destrói a enfermaria em que se encontrava. João será responsabilizado por:",
+     "gabarito": "B",
+     "comentario": "O incêndio é causa superveniente relativamente independente que, por si só, produziu a morte. João responde só pelo que fez: homicídio tentado.",
+     "dispositivo": "CP, art. 13, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Polícia Federal · Delegado · 2013"
+     },
+     "opcoes": [
+      "Homicídio consumado.",
+      "Homicídio tentado.",
+      "Lesão corporal.",
+      "Lesão corporal seguida de morte."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a109-b2",
+   "titulo": "Homicídio privilegiado",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 121, § 1º",
+    "texto": "§ 1º Se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir a pena de um sexto a um terço."
+   },
+   "explicacao": "O chamado **privilégio** é **causa de diminuição** (1/6 a 1/3). Hipóteses: **relevante valor social** (interesse coletivo), **relevante valor moral** (interesse pessoal nobre, como a compaixão) ou **domínio de violenta emoção, logo em seguida a injusta provocação** da vítima. Note os três requisitos da última: **domínio** (não mera influência, que é só atenuante), **imediatidade** e **provocação injusta**. São circunstâncias **pessoais**: **não se comunicam** a coautores. É possível o **homicídio privilegiado-qualificado** quando a qualificadora é **objetiva** (meio ou modo); nesse caso o crime **não é hediondo**.",
+   "resumo": [
+    "Redução de 1/6 a 1/3.",
+    "Valor social, valor moral ou violenta emoção.",
+    "Não se comunica ao coautor.",
+    "Compatível com qualificadora objetiva; não é hediondo."
+   ],
+   "macete": "Domínio + logo em seguida + injusta provocação.",
+   "pegadinhas": [
+    "Aceitar mera influência de emoção como privilégio.",
+    "Comunicar o motivo nobre ao pistoleiro.",
+    "Combinar privilégio com motivo torpe ou fútil."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q04",
+     "tipo": "me",
+     "enunciado": "Amarildo, ao constatar que sua filha foi estuprada por Terêncio, imbuído de relevante valor moral, contrata Ronaldo, pistoleiro profissional, para tirar a vida do estuprador. O serviço é executado. Em relação ao concurso de pessoas:",
+     "gabarito": "A",
+     "comentario": "O relevante valor moral é pessoal de Amarildo e não passa a Ronaldo, que matou mediante paga.",
+     "dispositivo": "CP, arts. 30 e 121, §§ 1º e 2º, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · VIII Exame de Ordem Unificado · 2012"
+     },
+     "opcoes": [
+      "Amarildo responde por homicídio privilegiado e Ronaldo por homicídio qualificado por motivo torpe.",
+      "Amarildo responde por homicídio privilegiado e Ronaldo por homicídio simples.",
+      "Ambos respondem por homicídio simples.",
+      "Ambos respondem por homicídio qualificado pelo motivo torpe."
+     ]
+    },
+    {
+     "id": "a109-q05",
+     "tipo": "me",
+     "enunciado": "José dispara cinco tiros de revólver contra Joaquim, jovem que acabara de estuprar sua filha. Por problema na mira, José erra o alvo e atinge Rubem, senhor de 80 anos, matando-o. José responderá:",
+     "gabarito": "D",
+     "comentario": "No erro na execução, responde como se tivesse atingido a vítima visada: homicídio privilegiado.",
+     "dispositivo": "CP, arts. 20, § 3º, 73 e 121, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · VI Exame de Ordem Unificado · 2012"
+     },
+     "opcoes": [
+      "Pelo homicídio de Rubem, agravado por ser a vítima maior de 60 anos.",
+      "Por tentativa de homicídio privilegiado de Joaquim e homicídio culposo de Rubem, agravado por idade.",
+      "Apenas por tentativa de homicídio privilegiado, por erro quanto à pessoa.",
+      "Apenas por homicídio privilegiado consumado, por erro na execução."
+     ]
+    },
+    {
+     "id": "a109-q06",
+     "tipo": "ce",
+     "enunciado": "É admissível o homicídio privilegiado-qualificado quando a qualificadora for de natureza objetiva, como o emprego de veneno.",
+     "gabarito": "C",
+     "comentario": "O privilégio é subjetivo e convive com qualificadora de meio ou de modo.",
+     "dispositivo": "CP, art. 121, §§ 1º e 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a109-b3",
+   "titulo": "Homicídio qualificado: motivos, meios, modos e conexão",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 121, § 2º, I a V",
+    "texto": "§ 2° Se o homicídio é cometido:\nI - mediante paga ou promessa de recompensa, ou por outro motivo torpe;\nII - por motivo futil;\nIII - com emprego de veneno, fogo, explosivo, asfixia, tortura ou outro meio insidioso ou cruel, ou de que possa resultar perigo comum;\nIV - à traição, de emboscada, ou mediante dissimulação ou outro recurso que dificulte ou torne impossivel a defesa do ofendido;\nV - para assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime:\nPena - reclusão, de doze a trinta anos."
+   },
+   "explicacao": "Separe: **I e II são motivos** (subjetivas): **torpe** é o motivo repugnante (a paga é exemplo); **fútil** é o desproporcional, insignificante. **III é meio**: veneno, fogo, explosivo, asfixia, tortura ou outro meio **insidioso, cruel** ou de **perigo comum**. **IV é modo**: traição, emboscada, dissimulação ou outro recurso que dificulte a defesa. **V é conexão**: para assegurar **execução, ocultação, impunidade ou vantagem** de outro crime. Ato praticado **depois da morte** não torna o meio cruel. **Vingança** e **ciúme** não são automaticamente torpes nem fúteis: depende do caso. Todo homicídio **qualificado** é **hediondo**.",
+   "resumo": [
+    "I e II: motivos.",
+    "III: meio. IV: modo. V: conexão.",
+    "Pena de 12 a 30 anos.",
+    "Qualificado é hediondo."
+   ],
+   "macete": "Motivo, meio, modo e conexão.",
+   "pegadinhas": [
+    "Tratar toda vingança como motivo torpe.",
+    "Ver meio cruel em mutilação de cadáver.",
+    "Confundir torpe (repugnante) com fútil (desproporcional)."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q07",
+     "tipo": "me",
+     "enunciado": "O homicídio é considerado qualificado se for praticado:",
+     "gabarito": "C",
+     "comentario": "É a qualificadora de conexão. Arma de fogo só qualifica se de uso restrito ou proibido.",
+     "dispositivo": "CP, art. 121, § 2º, V e VIII",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · GM São Cristóvão · 2023"
+     },
+     "opcoes": [
+      "por motivo grave.",
+      "com emprego de arma de fogo.",
+      "para assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime.",
+      "por domínio de violenta emoção, logo após injusta agressão da vítima."
+     ]
+    },
+    {
+     "id": "a109-q08",
+     "tipo": "ce",
+     "enunciado": "Antônio matou Cláudio, seu desafeto, desferindo várias facadas nas costas; após a morte, arrancou-lhe o órgão genital com uma faca de serra. Nessa situação, Antônio cometeu homicídio duplamente qualificado por meio cruel e emboscada.",
+     "gabarito": "E",
+     "comentario": "Facadas pelas costas não bastam para emboscada, e a mutilação posterior à morte não é meio cruel.",
+     "dispositivo": "CP, art. 121, § 2º, III e IV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RS, Defensor Público · 2022"
+     }
+    },
+    {
+     "id": "a109-q09",
+     "tipo": "ce",
+     "enunciado": "O homicídio praticado mediante promessa de recompensa é qualificado, e o motivo é considerado torpe pela própria lei.",
+     "gabarito": "C",
+     "comentario": "O inciso I cita a paga e a promessa como exemplos de motivo torpe.",
+     "dispositivo": "CP, art. 121, § 2º, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a109-b4",
+   "titulo": "Homicídio qualificado: agentes de segurança, arma, menor de 14 e escola",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 121, § 2º, VII a X",
+    "texto": "VII – contra:\na) autoridade ou agente descrito nos arts. 142 e 144 da Constituição Federal, integrantes do sistema prisional e da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até o terceiro grau, em razão dessa condição;\nb) membro do Poder Judiciário, do Ministério Público, da Defensoria Pública ou da Advocacia Pública, ou oficial de justiça, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente, inclusive por afinidade, até o terceiro grau, em razão dessa condição;\nVIII - com emprego de arma de fogo de uso restrito ou proibido;\nIX - contra menor de 14 (quatorze) anos;\nX - nas dependências de instituição de ensino."
+   },
+   "explicacao": "O inciso **VII-a** protege **policiais** (inclusive **PRF**, art. 144 da CF), militares, agentes prisionais e Força Nacional, **na função ou em razão dela**, e seus **cônjuge, companheiro ou parente consanguíneo até o 3º grau**, em razão dessa condição (**primo é 4º grau**: fica fora). A **alínea b** (juízes, promotores, defensores, advogados públicos e oficiais de justiça) alcança também parentes **por afinidade**. **VIII**: só arma de uso **restrito ou proibido**. **IX**: menor de **14**, com aumentos próprios (§ 2º-B). **X**: nas dependências de **instituição de ensino** (Lei nº 15.159/2025). A Lei nº 15.358/2026 ainda criou, no **§ 2º-D**, pena de **20 a 40 anos** para o homicídio doloso de integrante de **organização criminosa ultraviolenta**, grupo paramilitar ou milícia, no contexto dessa atuação.",
+   "resumo": [
+    "PRF está protegido pelo inciso VII.",
+    "Parente consanguíneo até o 3º grau, para agentes de segurança.",
+    "Arma comum não qualifica por si.",
+    "Menor de 14 e escola qualificam."
+   ],
+   "macete": "Farda e família até tio e sobrinho; primo fica de fora.",
+   "pegadinhas": [
+    "Incluir primo ou parente por afinidade na alínea a.",
+    "Qualificar por qualquer arma de fogo.",
+    "Dispensar o vínculo com a função."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q10",
+     "tipo": "ce",
+     "enunciado": "Considera-se crime hediondo o homicídio culposo na condução de veículo automotor, quando comprovada a embriaguez do condutor.",
+     "gabarito": "E",
+     "comentario": "O rol de crimes hediondos não inclui o homicídio culposo de trânsito.",
+     "dispositivo": "Lei nº 8.072/1990, art. 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2013"
+     }
+    },
+    {
+     "id": "a109-q11",
+     "tipo": "me",
+     "enunciado": "De acordo com o CP, caracteriza, obrigatoriamente, uma qualificadora do crime de homicídio o seu cometimento:",
+     "gabarito": "D",
+     "comentario": "Arma de fogo de uso restrito sempre qualifica. Primo é parente de quarto grau, e vingança não é torpe por definição.",
+     "dispositivo": "CP, art. 121, § 2º, VII e VIII",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Delegado · 2024"
+     },
+     "opcoes": [
+      "contra vítima menor de 14 anos, apenas quando praticado na modalidade culposa.",
+      "por motivo de vingança.",
+      "contra a mulher, apenas no caso de menosprezo ou discriminação em razão do seu gênero.",
+      "com emprego de arma de fogo de uso restrito.",
+      "contra primo de policial civil, em razão da função exercida."
+     ]
+    },
+    {
+     "id": "a109-q12",
+     "tipo": "ce",
+     "enunciado": "O reconhecimento da causa especial de diminuição de pena, quando coexistir com o homicídio qualificado, afastará o caráter hediondo do delito.",
+     "gabarito": "C",
+     "comentario": "No homicídio privilegiado-qualificado, a posição consolidada é que o crime não é hediondo.",
+     "dispositivo": "CP, art. 121, §§ 1º e 2º; Lei nº 8.072/1990",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RS, Defensor Público · 2022"
+     }
+    },
+    {
+     "id": "a109-q13",
+     "tipo": "ce",
+     "enunciado": "Considere que um criminoso mate, em razão da função, um policial rodoviário federal de folga. Nessa situação, o homicídio será qualificado.",
+     "gabarito": "C",
+     "comentario": "A lei alcança o crime no exercício da função ou em decorrência dela.",
+     "dispositivo": "CP, art. 121, § 2º, VII, a",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a109-b5",
+   "titulo": "Homicídio culposo, causas de aumento e perdão judicial",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 121, §§ 3º a 6º",
+    "texto": "§ 3º Se o homicídio é culposo: Pena - detenção, de um a três anos.\n§ 4o No homicídio culposo, a pena é aumentada de 1/3 (um terço), se o crime resulta de inobservância de regra técnica de profissão, arte ou ofício, ou se o agente deixa de prestar imediato socorro à vítima, não procura diminuir as conseqüências do seu ato, ou foge para evitar prisão em flagrante. Sendo doloso o homicídio, a pena é aumentada de 1/3 (um terço) se o crime é praticado contra pessoa menor de 14 (quatorze) ou maior de 60 (sessenta) anos.\n§ 5º - Na hipótese de homicídio culposo, o juiz poderá deixar de aplicar a pena, se as conseqüências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária.\n§ 6o A pena é aumentada de 1/3 (um terço) até a metade se o crime for praticado por milícia privada, sob o pretexto de prestação de serviço de segurança, ou por grupo de extermínio."
+   },
+   "explicacao": "**Culposo**: **detenção de 1 a 3 anos**. **Aumento de 1/3** no culposo: inobservância de **regra técnica**, **omissão de socorro imediato**, não procurar diminuir as consequências ou **fugir** do flagrante. No **doloso**, aumenta 1/3 se a vítima é **maior de 60** (para menor de 14, hoje há a qualificadora). **Perdão judicial**: **só no culposo**, quando o próprio agente é atingido de forma tão grave que a pena é desnecessária (Súmula 18 do STJ: a sentença é **declaratória** da extinção da punibilidade). **Milícia** ou **grupo de extermínio**: +1/3 até metade. Homicídio culposo **na direção de veículo** segue o **CTB** (art. 302).",
+   "resumo": [
+    "Culposo: detenção de 1 a 3 anos.",
+    "Aumento de 1/3: técnica, socorro, consequências, fuga.",
+    "Perdão judicial só no culposo.",
+    "No trânsito, aplica-se o CTB."
+   ],
+   "macete": "Culposo que piora depois: mais um terço.",
+   "pegadinhas": [
+    "Estender o perdão judicial ao homicídio doloso.",
+    "Aplicar o CP ao homicídio culposo na direção de veículo.",
+    "Confundir regra técnica com imperícia de quem não é profissional."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q14",
+     "tipo": "ce",
+     "enunciado": "Mateus, de quatorze anos de idade, filho de Leandro, policial rodoviário federal, sofria bullying na escola. Um dia, aproveitando-se de um descuido de seu pai, Mateus pegou a arma de fogo, que estava em cima da mesa, e a levou para a escola, com intuito de vingar-se de Pedro, um de seus colegas de sala. Ao chegar à aula, o adolescente ameaçou dar um tiro em Pedro, caso ele não parasse de perturbá-lo. Em seguida, efetuou um disparo fatal. De imediato, a diretora da escola chamou a polícia militar. Mateus empreendeu fuga ao escutar a sirene da viatura. Os policiais militares, então, iniciaram uma perseguição, alcançando Mateus duas quadras depois da escola, prendendo-o em flagrante. A respeito dessa situação hipotética, julgue o item que se segue. Leandro responderá pelo homicídio culposo de Pedro, em razão de omissão culposa, o que viola o dever garantidor em concurso com omissão de cautela.",
+     "gabarito": "E",
+     "comentario": "O descuido com a arma pode configurar omissão de cautela, mas não torna o pai autor do homicídio praticado dolosamente pelo filho.",
+     "dispositivo": "CP, art. 13; Lei nº 10.826/2003, art. 13",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2019 · 1ª prova"
+     }
+    },
+    {
+     "id": "a109-q15",
+     "tipo": "me",
+     "enunciado": "João, engenheiro civil, foi responsável por obra com escavação de um poço. Agindo com imperícia e negligência, realizou a obra sem observar seu dever de cuidado e as regras técnicas da profissão, provocando a morte de um pedreiro. Em tese, João:",
+     "gabarito": "E",
+     "comentario": "É homicídio culposo com aumento de um terço pela inobservância de regra técnica da profissão.",
+     "dispositivo": "CP, art. 121, §§ 3º e 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · ALERJ, Engenheiro · 2017"
+     },
+     "opcoes": [
+      "não deve ser processado por homicídio, restringindo-se a responsabilidade à esfera cível.",
+      "não deve ser processado, pois agiu no exercício da função, restando só a responsabilidade do poder público.",
+      "deve ser processado por homicídio doloso, por dolo eventual.",
+      "deve ser processado por homicídio culposo, com causa de diminuição de pena.",
+      "deve ser processado por homicídio culposo, com causa de aumento de pena."
+     ]
+    },
+    {
+     "id": "a109-q16",
+     "tipo": "me",
+     "enunciado": "Segundo o Código Penal, quando o crime de homicídio é culposo:",
+     "gabarito": "E",
+     "comentario": "O juiz pode deixar de aplicar a pena: é o perdão judicial do homicídio culposo.",
+     "dispositivo": "CP, art. 121, § 5º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · Prefeitura de Campinas-SP · 2019"
+     },
+     "opcoes": [
+      "a pena prevista é maior do que a do homicídio doloso.",
+      "não será admitido aumento de pena.",
+      "o agente ficará, necessariamente, sujeito à pena de reclusão.",
+      "o agente poderá ficar isento de pena se agir para compensar os familiares da vítima.",
+      "o juiz poderá deixar de aplicar a pena em hipótese determinada."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a109-b6",
+   "titulo": "Feminicídio e vicaricídio",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 121-A e 121-B",
+    "texto": "Art. 121-A. Matar mulher por razões da condição do sexo feminino:\nPena – reclusão, de 20 (vinte) a 40 (quarenta) anos.\n§ 1º Considera-se que há razões da condição do sexo feminino quando o crime envolve:\nI – violência doméstica e familiar;\nII – menosprezo ou discriminação à condição de mulher.\nArt. 121-B. Matar descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da mulher, com o fim específico de causar-lhe sofrimento, punição ou controle, no contexto de violência doméstica e familiar.\nPena – reclusão, de 20 (vinte) a 40 (quarenta) anos."
+   },
+   "explicacao": "Desde a **Lei nº 14.994/2024**, o feminicídio é **crime autônomo** (art. 121-A), não mais qualificadora, com pena de **20 a 40 anos**. Não basta a vítima ser mulher: exige **violência doméstica e familiar** ou **menosprezo ou discriminação**. **Aumento de 1/3 até a metade** (§ 2º): gestação ou **3 meses** após o parto, ou vítima mãe ou responsável por criança, adolescente ou pessoa com deficiência; vítima **menor de 14**, **maior de 60**, com deficiência ou doença degenerativa limitante; na presença **física ou virtual** de **descendente ou ascendente** da vítima; em **descumprimento de medida protetiva**; e nas circunstâncias dos incisos III, IV e VIII do art. 121, § 2º. As circunstâncias elementares **comunicam-se** a coautores. A **Lei nº 15.384/2026** criou o **vicaricídio**: matar filho, pai, dependente ou pessoa sob guarda da mulher **para fazê-la sofrer**, puni-la ou controlá-la. Os dois são **hediondos**.",
+   "resumo": [
+    "Feminicídio é crime próprio no art. 121-A.",
+    "Pena de 20 a 40 anos.",
+    "Violência doméstica ou menosprezo.",
+    "Vicaricídio: mata outro para atingir a mulher."
+   ],
+   "macete": "Mata a mulher: 121-A. Mata para ferir a mulher: 121-B.",
+   "pegadinhas": [
+    "Chamar o feminicídio de qualificadora no texto atual.",
+    "Trocar 3 meses por 6 após o parto.",
+    "Incluir irmão ou parente do autor na majorante da presença."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q17",
+     "tipo": "ce",
+     "enunciado": "O crime de feminicídio corresponde ao homicídio de uma mulher em qualquer situação, entendimento tido desde a implantação da Lei do Feminicídio em 2015.",
+     "gabarito": "E",
+     "comentario": "Nunca bastou a vítima ser mulher: exigem-se razões da condição do sexo feminino. Hoje a regra está no art. 121-A.",
+     "dispositivo": "CP, art. 121-A, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLC-AL · 2023"
+     }
+    },
+    {
+     "id": "a109-q18",
+     "tipo": "me",
+     "enunciado": "Nos termos do CP, a pena pelo crime de feminicídio é aumentada de um terço até a metade se o crime tiver sido praticado:",
+     "gabarito": "A",
+     "comentario": "Gestação e três meses após o parto aumentam a pena. As outras alternativas trocam a medida protetiva ou a pessoa presente.",
+     "dispositivo": "CP, art. 121-A, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · 2023"
+     },
+     "opcoes": [
+      "enquanto a vítima estava gestante ou nos três meses posteriores ao parto.",
+      "em descumprimento de medida protetiva referente ao dever de pagar alimentos provisórios.",
+      "na presença física de terceiros.",
+      "na presença virtual de descendentes do acusado.",
+      "em descumprimento de medida protetiva referente ao comparecimento a programas de reeducação."
+     ]
+    },
+    {
+     "id": "a109-q19",
+     "tipo": "me",
+     "enunciado": "O feminicídio tem aumento de pena se praticado:",
+     "gabarito": "B",
+     "comentario": "Doença degenerativa que acarrete condição limitante aumenta a pena. As outras trocam idades, prazo e parentes.",
+     "dispositivo": "CP, art. 121-A, § 2º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PB, Delegado · 2022"
+     },
+     "opcoes": [
+      "contra vítima menor de dezoito anos de idade.",
+      "contra vítima portadora de doença degenerativa que acarrete condição limitante.",
+      "durante a gestação ou nos seis meses após o parto.",
+      "na presença física ou virtual de descendente, ascendente ou irmão da vítima.",
+      "contra vítima com idade maior ou igual a sessenta e cinco anos."
+     ]
+    },
+    {
+     "id": "a109-q20",
+     "tipo": "me",
+     "enunciado": "No dia 01/03/2014, Vitor, 60 anos, desferiu um golpe de faca no peito de sua namorada Clara, 65 anos, causando-lhe a morte, após descobrir que ela mantinha relação extraconjugal com o vizinho. Foi instaurado inquérito, e no curso das investigações entrou em vigor a Lei 13.104/2015, que criou a qualificadora do feminicídio. As investigações só terminaram em 2021. A autoridade policial deverá indiciar Vitor pela prática de homicídio:",
+     "gabarito": "A",
+     "comentario": "A qualificadora criada em 2015 não retroage. Vale o aumento do homicídio doloso contra maior de 60 anos.",
+     "dispositivo": "CF, art. 5º, XL; CP, art. 121, § 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · PC-RN, Delegado · 2021"
+     },
+     "opcoes": [
+      "com causa de aumento de pena, sem a qualificadora pela condição de mulher da vítima.",
+      "sem qualquer causa de aumento e sem a qualificadora pela condição de mulher.",
+      "com a qualificadora pela condição de mulher, além de causa de aumento de pena.",
+      "com a qualificadora pela condição de mulher, sem qualquer causa de aumento.",
+      "com a qualificadora pela condição de mulher, além de causa de diminuição por relevante valor moral."
+     ]
+    },
+    {
+     "id": "a109-q21",
+     "tipo": "ce",
+     "enunciado": "Considere que um homem mate o filho de sua ex-companheira, no contexto de violência doméstica, com o fim específico de fazê-la sofrer. Nessa situação, a conduta se amolda ao vicaricídio.",
+     "gabarito": "C",
+     "comentario": "É o tipo do art. 121-B, criado em 2026.",
+     "dispositivo": "CP, art. 121-B",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a109-q22",
+     "tipo": "ce",
+     "enunciado": "No Código Penal vigente, o feminicídio é uma qualificadora do crime de homicídio, com pena de 12 a 30 anos.",
+     "gabarito": "E",
+     "comentario": "Desde 2024 é crime autônomo, com pena de 20 a 40 anos.",
+     "dispositivo": "CP, art. 121-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a109-b7",
+   "titulo": "Induzimento, instigação ou auxílio a suicídio ou automutilação",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 122",
+    "texto": "Art. 122. Induzir ou instigar alguém a suicidar-se ou a praticar automutilação ou prestar-lhe auxílio material para que o faça:\nPena - reclusão, de 6 (seis) meses a 2 (dois) anos.\n§ 1º Se da automutilação ou da tentativa de suicídio resulta lesão corporal de natureza grave ou gravíssima: Pena - reclusão, de 1 (um) a 3 (três) anos.\n§ 2º Se o suicídio se consuma ou se da automutilação resulta morte: Pena - reclusão, de 2 (dois) a 6 (seis) anos."
+   },
+   "explicacao": "Desde a **Lei nº 13.968/2019**, o crime é **formal**: consuma-se com o induzimento, a instigação ou o auxílio, **mesmo sem lesão**. **Induzir** cria a ideia; **instigar** reforça; **auxiliar** dá meio material. Se quem “ajuda” pratica o **ato que mata** (puxa o gatilho, abre o gás para o outro), é **homicídio**. Pena **duplicada**: motivo egoístico, torpe ou fútil; vítima **menor** ou com resistência diminuída. Internet ou transmissão em tempo real: **até o dobro**; líder ou administrador de grupo: **em dobro**. Vítima **menor de 14** ou sem discernimento: lesão **gravíssima** vira **art. 129, § 2º**; **morte** vira **homicídio**. Pela rede (caput e § 4º), é **hediondo**.",
+   "resumo": [
+    "Consuma-se sem resultado lesivo.",
+    "Quem executa o ato letal comete homicídio.",
+    "Menor de 14 que morre: homicídio.",
+    "Pela internet: aumento e hediondez."
+   ],
+   "macete": "Convenceu: 122. Executou: 121.",
+   "pegadinhas": [
+    "Exigir morte ou lesão grave para o crime existir.",
+    "Tratar como lesão corporal a instigação à automutilação.",
+    "Aplicar o art. 122 quando a vítima tem menos de 14 anos e morre."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q23",
+     "tipo": "ce",
+     "enunciado": "A instigação à prática da automutilação ou a prestação de auxílio material para que a vítima o faça configura o crime de lesão corporal, que pode variar conforme a gravidade da lesão.",
+     "gabarito": "E",
+     "comentario": "Há tipo específico no art. 122, que inclui a automutilação.",
+     "dispositivo": "CP, art. 122",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-AL, Delegado · 2023"
+     }
+    },
+    {
+     "id": "a109-q24",
+     "tipo": "me",
+     "enunciado": "Desolados após a morte dos pais, os irmãos Paulo (21) e Roberto (19) fazem um pacto de suicídio: fecham portas e janelas e Paulo abre a válvula de gás. Vizinhos arrombam o apartamento e salvam ambos. Paulo sofre lesão leve; Roberto, lesão gravíssima. É correto afirmar que:",
+     "gabarito": "B",
+     "comentario": "Paulo executou atos contra a vida do irmão: homicídio tentado. Roberto apenas induziu: art. 122.",
+     "dispositivo": "CP, arts. 121 e 122",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-ERJ, Delegado · 2022"
+     },
+     "opcoes": [
+      "nenhum dos dois pode ser responsabilizado, por se tratar de autolesões.",
+      "Paulo responde por homicídio tentado, e Roberto por induzimento ao suicídio simples.",
+      "Paulo responde por induzimento qualificado, e Roberto não pode ser responsabilizado.",
+      "ambos respondem por induzimento ao suicídio, Paulo na forma qualificada e Roberto na simples.",
+      "Paulo responde por homicídio tentado, e Roberto não pode ser responsabilizado."
+     ]
+    },
+    {
+     "id": "a109-q25",
+     "tipo": "ce",
+     "enunciado": "Considere que alguém induza uma criança de doze anos de idade ao suicídio, que se consuma. Nessa situação, o agente responderá por homicídio.",
+     "gabarito": "C",
+     "comentario": "Sendo a vítima menor de 14 anos, a morte é imputada como homicídio.",
+     "dispositivo": "CP, art. 122, § 7º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a109-q26",
+     "tipo": "ce",
+     "enunciado": "O crime de induzimento ao suicídio somente se consuma se a vítima morrer ou sofrer lesão corporal grave.",
+     "gabarito": "E",
+     "comentario": "Desde 2019, o caput se consuma sem resultado; lesão grave e morte são formas qualificadas.",
+     "dispositivo": "CP, art. 122",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a109-b8",
+   "titulo": "Infanticídio",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, art. 123",
+    "texto": "Art. 123 - Matar, sob a influência do estado puerperal, o próprio filho, durante o parto ou logo após:\nPena - detenção, de dois a seis anos."
+   },
+   "explicacao": "É crime **próprio** (a mãe) com dois elementos especiais: **estado puerperal** e tempo (**durante o parto ou logo após**). Só **doloso**. Pela comunicação das **elementares** (art. 30), quem **colabora**, sabendo do estado puerperal, também responde por **infanticídio**, segundo a doutrina majoritária. No **erro sobre a pessoa** (mata o filho alheio achando ser o seu), continua **infanticídio**. Antes do parto, o crime seria **aborto**.",
+   "resumo": [
+    "Mãe, estado puerperal, durante o parto ou logo após.",
+    "Só dolo.",
+    "Elementar se comunica ao partícipe.",
+    "Erro sobre a pessoa não muda o crime."
+   ],
+   "macete": "Puerpério passa para quem ajuda.",
+   "pegadinhas": [
+    "Admitir infanticídio culposo.",
+    "Dizer que o coautor responde necessariamente por homicídio.",
+    "Esquecer o limite “logo após”."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q27",
+     "tipo": "ce",
+     "enunciado": "O crime de infanticídio se caracteriza pela conduta de a mãe, em estado puerperal, durante o parto ou logo após ele, matar o próprio filho.",
+     "gabarito": "C",
+     "comentario": "É a descrição legal do crime.",
+     "dispositivo": "CP, art. 123",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLC-AL · 2023"
+     }
+    },
+    {
+     "id": "a109-q28",
+     "tipo": "me",
+     "enunciado": "Paloma, sob efeito do estado puerperal, logo após o parto, vai ao berçário acreditando encontrar seu filho recém-nascido e o sufoca até a morte. No dia seguinte, descobre-se que a criança morta não era seu filho, que se encontrava no berçário ao lado — Paloma se equivocou quanto à vítima. Paloma deverá responder pelo crime de:",
+     "gabarito": "C",
+     "comentario": "No erro sobre a pessoa, consideram-se as qualidades da vítima visada: o próprio filho.",
+     "dispositivo": "CP, arts. 20, § 3º, e 123",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · XVI Exame de Ordem Unificado · 2015"
+     },
+     "opcoes": [
+      "homicídio culposo.",
+      "homicídio doloso simples.",
+      "infanticídio.",
+      "homicídio doloso qualificado."
+     ]
+    },
+    {
+     "id": "a109-q29",
+     "tipo": "me",
+     "enunciado": "Lucas concorre para um infanticídio, auxiliando Julieta, parturiente, a matar o nascituro — o que efetivamente acontece. Lucas sabia, desde o início, que Julieta estava sob influência do estado puerperal. Considerando a doutrina do concurso de pessoas, é correto afirmar que, nesse caso:",
+     "gabarito": "A",
+     "comentario": "O estado puerperal é elementar e se comunica a quem o conhecia.",
+     "dispositivo": "CP, arts. 30 e 123",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · VIII Exame de Ordem Unificado · 2012"
+     },
+     "opcoes": [
+      "Lucas e Julieta responderão pelo crime de infanticídio.",
+      "Lucas, que não está influenciado pelo estado puerperal, responderá por homicídio, e Julieta por infanticídio.",
+      "ambos responderão por homicídio, ela na modalidade privilegiada em razão do estado puerperal.",
+      "Lucas responderá por homicídio qualificado pelo motivo fútil, e Julieta por infanticídio."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a109-b9",
+   "titulo": "Aborto",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 124 a 128",
+    "texto": "Art. 124 - Provocar aborto em si mesma ou consentir que outrem lho provoque: Pena - detenção, de um a três anos.\nArt. 125 - Provocar aborto, sem o consentimento da gestante: Pena - reclusão, de três a dez anos.\nArt. 126 - Provocar aborto com o consentimento da gestante: Pena - reclusão, de um a quatro anos.\nArt. 128 - Não se pune o aborto praticado por médico:\nI - se não há outro meio de salvar a vida da gestante;\nII - se a gravidez resulta de estupro e o aborto é precedido de consentimento da gestante ou, quando incapaz, de seu representante legal."
+   },
+   "explicacao": "Só há aborto **doloso**. **Art. 124**: a gestante (crime de mão própria: admite **participação**, não coautoria, na posição majoritária). **Art. 125**: terceiro **sem** consentimento (o mais grave). **Art. 126**: terceiro **com** consentimento, que não vale se a gestante **não é maior de 14**, é alienada ou débil mental, ou se obtido por fraude, ameaça ou violência. **Art. 127**: nos arts. 125 e 126, pena **aumentada de 1/3** se há lesão **grave** e **duplicada** se há **morte**. **Aborto legal** (por médico): **necessário** e **gravidez de estupro**, sem exigir ordem judicial. O **STF** (ADPF 54) considera **atípica** a interrupção da gestação de feto **anencéfalo**.",
+   "resumo": [
+    "Não existe aborto culposo.",
+    "125 é mais grave que 126.",
+    "Legal: risco de vida ou estupro, por médico.",
+    "Anencéfalo: atípico (ADPF 54)."
+   ],
+   "macete": "Médico salva ou gravidez de estupro; sem juiz.",
+   "pegadinhas": [
+    "Exigir boletim ou autorização judicial no aborto de estupro.",
+    "Aplicar o art. 127 ao autoaborto.",
+    "Punir aborto culposo."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q30",
+     "tipo": "ce",
+     "enunciado": "O crime de aborto qualificado prevê o aumento da pena em caso de lesão corporal grave ou morte da mãe em consequências de aborto.",
+     "gabarito": "C",
+     "comentario": "Lesão grave aumenta um terço; a morte duplica a pena.",
+     "dispositivo": "CP, art. 127",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLC-AL · 2023"
+     }
+    },
+    {
+     "id": "a109-q31",
+     "tipo": "ce",
+     "enunciado": "O aborto sentimental pode ser realizado quando o concepto for fruto de estupro, desde que exista ocorrência policial e autorização judicial.",
+     "gabarito": "E",
+     "comentario": "A lei não exige autorização judicial nem ocorrência policial.",
+     "dispositivo": "CP, art. 128, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLC-AL · 2023"
+     }
+    },
+    {
+     "id": "a109-q32",
+     "tipo": "ce",
+     "enunciado": "Assinale a alternativa correta quanto aos crimes contra a vida previstos no Código Penal: o crime de aborto provocado pela gestante ou com seu consentimento equipara-se e possui a mesma pena que o aborto provocado por terceiro.",
+     "gabarito": "E",
+     "comentario": "As penas são diferentes: o aborto por terceiro sem consentimento é muito mais grave.",
+     "dispositivo": "CP, arts. 124 a 126",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-CE, Escrivão · 2015"
+     }
+    },
+    {
+     "id": "a109-q33",
+     "tipo": "ce",
+     "enunciado": "O aborto provocado pela gestante, figura prevista no art. 124 do Código Penal, cuja pena é de detenção de 1 a 3 anos, admite coautoria.",
+     "gabarito": "E",
+     "comentario": "A doutrina majoritária não admite coautoria no autoaborto; admite participação.",
+     "dispositivo": "CP, art. 124",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-BA, Investigador · 2018"
+     }
+    },
+    {
+     "id": "a109-q34",
+     "tipo": "me",
+     "enunciado": "\"X\" recebe recomendação médica para repouso, sob risco de aborto. Precisa trabalhar e não consegue repousar, e acaba expelindo o feto, que não sobrevive. Em tese, \"X\":",
+     "gabarito": "A",
+     "comentario": "Sem dolo não há aborto, e o Código não pune a forma culposa.",
+     "dispositivo": "CP, arts. 18, parágrafo único, e 124",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-SP, Delegado · 2014"
+     },
+     "opcoes": [
+      "não praticou crime algum.",
+      "praticou aborto doloso.",
+      "praticou aborto culposo.",
+      "praticou lesão corporal qualificada pela aceleração do parto.",
+      "praticou o crime de desobediência."
+     ]
+    },
+    {
+     "id": "a109-q35",
+     "tipo": "me",
+     "enunciado": "Assinale a alternativa que traz as duas hipóteses de aborto legal, praticado por médico, expressamente previstas no art. 128 do CP:",
+     "gabarito": "C",
+     "comentario": "São as duas hipóteses do art. 128: salvar a gestante e gravidez de estupro com consentimento.",
+     "dispositivo": "CP, art. 128",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-SP, Atendente · 2014"
+     },
+     "opcoes": [
+      "doença incurável do feto com consentimento da gestante; má-formação que inviabilize a vida extrauterina.",
+      "má-formação que inviabilize a vida extrauterina; ausência de outro meio de salvar a gestante.",
+      "ausência de outro meio de salvar a vida da gestante; consentimento da gestante com gravidez resultante de estupro.",
+      "doença incurável do feto com consentimento da gestante; consentimento com gravidez resultante de estupro.",
+      "gestante menor de idade com autorização dos responsáveis; consentimento com gravidez resultante de estupro."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a109-b10",
+   "titulo": "Lesão corporal: leve, grave e gravíssima",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 129, §§ 1º e 2º",
+    "texto": "§ 1º Se resulta: I - Incapacidade para as ocupações habituais, por mais de trinta dias; II - perigo de vida; III - debilidade permanente de membro, sentido ou função; IV - aceleração de parto: Pena - reclusão, de um a cinco anos.\n§ 2° Se resulta: I - Incapacidade permanente para o trabalho; II - enfermidade incuravel; III perda ou inutilização do membro, sentido ou função; IV - deformidade permanente; V - aborto: Pena - reclusão, de dois a oito anos."
+   },
+   "explicacao": "A **leve** (caput: detenção de 3 meses a 1 ano) é a que não cai nos parágrafos. **Grave** (§ 1º): incapacidade para ocupações habituais por **mais de 30 dias**, **perigo de vida**, **debilidade** permanente e **aceleração de parto**. **Gravíssima** (§ 2º, nome da doutrina): incapacidade **permanente** para o trabalho, enfermidade **incurável**, **perda ou inutilização**, **deformidade permanente** e **aborto**. No aborto como resultado, há dolo de **lesionar** e **culpa** quanto ao aborto. A gravíssima e a seguida de morte contra **agentes de segurança** (e os outros grupos da lei) ou em **escola** são **hediondas**.",
+   "resumo": [
+    "Grave: PIDA (perigo, incapacidade + de 30 dias, debilidade, aceleração).",
+    "Gravíssima: PEIDA (permanente para o trabalho, enfermidade, inutilização, deformidade, aborto).",
+    "Debilidade é grave; perda é gravíssima.",
+    "Perigo de vida precisa ser real."
+   ],
+   "macete": "Acelerou o parto: grave. Abortou: gravíssima.",
+   "pegadinhas": [
+    "Dizer que 30 dias exatos já qualificam.",
+    "Colocar perda de membro como grave.",
+    "Confundir aceleração de parto com aborto."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q36",
+     "tipo": "me",
+     "enunciado": "Saulo se desentende com Viviane, no 8º mês de gestação, na fila de um supermercado, e lhe desfere um forte soco no rosto. Viviane cai com a barriga no chão, sofre lesão leve na face, mas perde o bebê em decorrência da queda. A conduta de Saulo configura:",
+     "gabarito": "B",
+     "comentario": "Dolo de lesionar e aborto culposo: lesão gravíssima pelo resultado.",
+     "dispositivo": "CP, art. 129, § 2º, V",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · PC-RN, Delegado · 2021"
+     },
+     "opcoes": [
+      "lesão corporal seguida de morte.",
+      "lesão corporal qualificada pelo aborto.",
+      "aborto na modalidade dolo eventual, apenas.",
+      "aborto culposo, com a lesão absorvida.",
+      "lesão corporal leve em concurso formal com aborto culposo."
+     ]
+    },
+    {
+     "id": "a109-q37",
+     "tipo": "me",
+     "enunciado": "José, ao descobrir a traição, dispara três vezes contra a cabeça de sua esposa Maria, mas logo em seguida a leva ao hospital, salvando-lhe a vida com o socorro rápido. Maria sofreu perigo de vida, mas se recuperou em 29 dias. José praticou:",
+     "gabarito": "C",
+     "comentario": "O socorro eficaz afasta a tentativa. Ele responde pelo que causou: lesão grave, pelo perigo de vida.",
+     "dispositivo": "CP, arts. 15 e 129, § 1º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · TJ-PA, Juiz · 2008"
+     },
+     "opcoes": [
+      "tentativa de homicídio.",
+      "nenhum crime, por legítima defesa.",
+      "lesão corporal grave.",
+      "lesão corporal leve.",
+      "lesão corporal seguida de morte."
+     ]
+    },
+    {
+     "id": "a109-q38",
+     "tipo": "me",
+     "enunciado": "Analise: I) Incapacidade para ocupações habituais por mais de 30 dias é grave. II) Perda ou inutilização de membro, sentido ou função é grave. III) Lesões que causem extrema dor são gravíssimas. IV) Lesões com qualquer alteração psíquica são leves. Está correto o que se afirma em:",
+     "gabarito": "B",
+     "comentario": "Só o item I está certo. Perda ou inutilização é gravíssima.",
+     "dispositivo": "CP, art. 129, §§ 1º e 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · POLITEC-AP, Perito · 2017"
+     },
+     "opcoes": [
+      "I, II, III e IV.",
+      "I, apenas.",
+      "IV, apenas.",
+      "III, apenas.",
+      "I e III, apenas."
+     ]
+    },
+    {
+     "id": "a109-q39",
+     "tipo": "me",
+     "enunciado": "É um resultado que caracteriza a lesão corporal grave (reclusão de 1 a 5 anos):",
+     "gabarito": "E",
+     "comentario": "Aceleração de parto é lesão grave. As outras opções usam prazos menores ou debilidade temporária.",
+     "dispositivo": "CP, art. 129, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-CE, Inspetor · 2015"
+     },
+     "opcoes": [
+      "incapacidade para ocupações habituais por mais de dez dias.",
+      "incapacidade para ocupações habituais por mais de vinte dias.",
+      "debilidade temporária de membro, sentido ou função.",
+      "incapacidade para ocupações habituais por mais de quinze dias.",
+      "aceleração de parto."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a109-b11",
+   "titulo": "Lesão: seguida de morte, culposa, privilégio, violência doméstica e ação penal",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 129, §§ 3º a 13",
+    "texto": "§ 3° Se resulta morte e as circunstâncias evidenciam que o agente não quís o resultado, nem assumiu o risco de produzí-lo: Pena - reclusão, de quatro a doze anos.\n§ 9º Se a lesão for praticada contra ascendente, descendente, irmão, cônjuge ou companheiro, pessoa com relação de trabalho doméstico ou com quem conviva ou tenha convivido, ou, ainda, prevalecendo-se o agente das relações domésticas, de trabalho doméstico, de coabitação ou de hospitalidade: Pena – reclusão, de 2 (dois) a 5 (cinco) anos.\n§ 13. Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino: Pena – reclusão, de 2 (dois) a 5 (cinco) anos."
+   },
+   "explicacao": "**Seguida de morte** é **preterdolo**: dolo na lesão, culpa na morte; **não admite tentativa** e **não vai ao júri**. **Privilégio** (§ 4º): como no homicídio. **Substituição por multa** (§ 5º), se a lesão não é grave: caso de privilégio ou **lesões recíprocas**. **Culposa** (§ 6º): sem graus. **Violência doméstica** (§ 9º) e lesão **contra a mulher por razões do sexo feminino** (§ 13): **2 a 5 anos** (o § 9º ganhou o trabalho doméstico em 2026). **§ 12**: aumento contra agentes de segurança, juízes, promotores e outros, e **em escolas**. **Ação penal**: leve e culposa dependem de **representação** (Lei nº 9.099/1995, art. 88); lesão em **violência doméstica contra a mulher** é **pública incondicionada** (Súmula 542 do STJ). Nesse contexto **não** cabe insignificância (Súmula 589).",
+   "resumo": [
+    "Seguida de morte: preterdolo.",
+    "Recíprocas não graves: pode virar multa.",
+    "Leve e culposa: representação.",
+    "Contra a mulher no lar: incondicionada."
+   ],
+   "macete": "Em casa contra a mulher, o Estado age sozinho.",
+   "pegadinhas": [
+    "Admitir tentativa de lesão seguida de morte.",
+    "Exigir representação na lesão doméstica contra a mulher.",
+    "Aplicar insignificância em violência doméstica."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q40",
+     "tipo": "me",
+     "enunciado": "Se da lesão corporal dolosa resulta morte e as circunstâncias evidenciam que o agente não quis o resultado morte, nem assumiu o risco de produzi-lo, configura(m)-se:",
+     "gabarito": "B",
+     "comentario": "Lesão dolosa com morte culposa é lesão corporal seguida de morte.",
+     "dispositivo": "CP, art. 129, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-CE, Delegado · 2015"
+     },
+     "opcoes": [
+      "lesão culposa e homicídio culposo, em concurso.",
+      "lesão corporal seguida de morte.",
+      "homicídio culposo qualificado pela lesão.",
+      "homicídio doloso (dolo eventual).",
+      "homicídio doloso (dolo indireto)."
+     ]
+    },
+    {
+     "id": "a109-q41",
+     "tipo": "me",
+     "enunciado": "B dispara fogos de artifício perto de um prédio residencial. Alertado de que havia janelas abertas e risco de atingir moradores, B responde que não há problema porque só moram torcedores do time rival. Um fogo explode dentro de uma residência e fere uma criança de 5 anos. A conduta de B configura:",
+     "gabarito": "C",
+     "comentario": "Alertado do risco, seguiu em frente: dolo eventual de lesionar.",
+     "dispositivo": "CP, arts. 18, I, e 129",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-CE, Escrivão · 2015"
+     },
+     "opcoes": [
+      "lesão corporal culposa, por negligência.",
+      "lesão corporal culposa, por imperícia.",
+      "lesão corporal dolosa.",
+      "lesão corporal culposa, por imprudência.",
+      "nenhum crime, por culpa exclusiva do pai da criança."
+     ]
+    },
+    {
+     "id": "a109-q42",
+     "tipo": "me",
+     "enunciado": "João e José se agrediram mutuamente, e as lesões recíprocas não são graves. Nessa hipótese, o art. 129, §5º do CP prevê que ambos podem:",
+     "gabarito": "E",
+     "comentario": "Lesões recíprocas não graves permitem trocar a detenção por multa.",
+     "dispositivo": "CP, art. 129, § 5º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-SP, Escrivão · 2014"
+     },
+     "opcoes": [
+      "ser beneficiados com exclusão da ilicitude.",
+      "ser beneficiados com perdão judicial.",
+      "ter a pena de reclusão substituída por prisão simples.",
+      "ser beneficiados com exclusão da culpabilidade.",
+      "ter a pena de detenção substituída por multa."
+     ]
+    },
+    {
+     "id": "a109-q43",
+     "tipo": "ce",
+     "enunciado": "A ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada.",
+     "gabarito": "C",
+     "comentario": "É o texto da súmula, no mesmo sentido da decisão do STF na ADI 4424.",
+     "dispositivo": "Súmula 542 do STJ",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a109-b12",
+   "titulo": "Periclitação, abandono, omissão de socorro, maus-tratos e rixa",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 130 a 137",
+    "texto": "Art. 135 - Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, à criança abandonada ou extraviada, ou à pessoa inválida ou ferida, ao desamparo ou em grave e iminente perigo; ou não pedir, nesses casos, o socorro da autoridade pública: Pena - detenção, de um a seis meses, ou multa.\nParágrafo único - A pena é aumentada de metade, se da omissão resulta lesão corporal de natureza grave, e triplicada, se resulta a morte."
+   },
+   "explicacao": "São crimes de **perigo** e **dolosos**. **132**: expor a perigo **direto e iminente** (subsidiário). **133**, abandono de incapaz: pena de **2 a 5 anos**; morte, **8 a 14** (Lei nº 15.163/2025); não há forma culposa. **134**: abandono de recém-nascido **para ocultar desonra própria**. **135**, omissão de socorro: **omissivo próprio**; se não dá para ajudar sem risco, deve **pedir socorro** à autoridade; lesão grave aumenta **metade**, morte **triplica**. **135-A**: exigir cheque-caução ou formulário para atendimento emergencial. **136**, maus-tratos: pessoa sob **autoridade, guarda ou vigilância**, para educação, ensino, tratamento ou custódia (**2 a 5 anos** desde 2025). **137**, rixa: participar de briga generalizada (**três ou mais**), salvo para separar; com morte ou lesão grave, **todos** respondem pela rixa qualificada. No **trânsito**, o condutor envolvido segue o CTB.",
+   "resumo": [
+    "Crimes de perigo: dolo.",
+    "Omissão: ajudar ou pedir socorro.",
+    "Abandono e maus-tratos: penas elevadas em 2025.",
+    "Rixa pede três ou mais."
+   ],
+   "macete": "Não pode salvar? Chame quem pode.",
+   "pegadinhas": [
+    "Criar abandono de incapaz culposo.",
+    "Achar que o risco pessoal libera até de chamar socorro.",
+    "Punir quem entra na briga só para separar."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q44",
+     "tipo": "me",
+     "enunciado": "Todos os crimes de periclitação da vida e da saúde são:",
+     "gabarito": "A",
+     "comentario": "O traço comum é o dolo. Há crime condicionado à representação, omissivo e de perigo abstrato no capítulo.",
+     "dispositivo": "CP, arts. 130 a 136",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-AM, Promotor de Justiça · 2023"
+     },
+     "opcoes": [
+      "dolosos.",
+      "processados mediante ação penal pública incondicionada.",
+      "da modalidade qualificada pelo resultado morte.",
+      "comissivos.",
+      "de perigo concreto."
+     ]
+    },
+    {
+     "id": "a109-q45",
+     "tipo": "ce",
+     "enunciado": "Lúcia, maior e capaz, esqueceu seu filho de 6 meses na cadeirinha do carro, no estacionamento do trabalho, por todo o turno — o bebê faleceu. Considerando que Lúcia praticou abandono de incapaz, na forma culposa, qualificado pelo resultado morte:",
+     "gabarito": "E",
+     "comentario": "Não há abandono de incapaz culposo. O esquecimento remete ao homicídio culposo.",
+     "dispositivo": "CP, arts. 121, § 3º, e 133",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-BA, Investigador · 2013"
+     }
+    },
+    {
+     "id": "a109-q46",
+     "tipo": "me",
+     "enunciado": "A respeito do crime de omissão de socorro, assinale a opção correta:",
+     "gabarito": "A",
+     "comentario": "É omissivo próprio e instantâneo. A criança abandonada é sujeito passivo expresso.",
+     "dispositivo": "CP, art. 135",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · II Exame de Ordem Unificado · 2009"
+     },
+     "opcoes": [
+      "A omissão de socorro classifica-se como crime omissivo próprio e instantâneo.",
+      "A criança abandonada pelos pais não pode ser sujeito passivo de omissão de socorro praticada por terceiros.",
+      "O crime de omissão de socorro é admitido na forma tentada.",
+      "É impossível ocorrer participação em sentido estrito no crime de omissão de socorro."
+     ]
+    },
+    {
+     "id": "a109-q47",
+     "tipo": "me",
+     "enunciado": "Cacau, em estado puerperal, para ocultar sua desonra, leva o recém-nascido para local diverso do parto e o deixa embaixo de uma árvore numa fazenda vizinha habitada, sem prestar assistência. Ninguém encontra a criança em 6 horas, e o bebê morre. A perícia confirma que Cacau era imputável. Cacau deverá responder por:",
+     "gabarito": "D",
+     "comentario": "O fim de ocultar desonra leva ao art. 134, na forma qualificada pela morte.",
+     "dispositivo": "CP, art. 134, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · XVIII Exame de Ordem Unificado · 2015"
+     },
+     "opcoes": [
+      "abandono de incapaz qualificado.",
+      "homicídio doloso.",
+      "infanticídio.",
+      "exposição ou abandono de recém-nascido qualificado."
+     ]
+    },
+    {
+     "id": "a109-q48",
+     "tipo": "me",
+     "enunciado": "Micaela, em estado puerperal após parir sozinha, corta o cordão umbilical, coloca o recém-nascido dentro de um saco plástico e o joga no lixo da rua. O bebê morre cerca de 2 horas depois. Micaela cometeu:",
+     "gabarito": "E",
+     "comentario": "Colocar o recém-nascido em saco no lixo revela dolo de matar, sob estado puerperal: infanticídio.",
+     "dispositivo": "CP, art. 123",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · AL-MS, Agente de Polícia · 2016"
+     },
+     "opcoes": [
+      "homicídio culposo.",
+      "homicídio doloso.",
+      "aborto.",
+      "lesão corporal seguida de morte.",
+      "infanticídio."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a109-b13",
+   "titulo": "Crimes contra a honra: calúnia, difamação e exceção da verdade",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 138 e 139",
+    "texto": "Art. 138 - Caluniar alguém, imputando-lhe falsamente fato definido como crime: Pena - detenção, de seis meses a dois anos, e multa.\nArt. 139 - Difamar alguém, imputando-lhe fato ofensivo à sua reputação: Pena - detenção, de três meses a um ano, e multa.\nParágrafo único - A exceção da verdade somente se admite se o ofendido é funcionário público e a ofensa é relativa ao exercício de suas funções."
+   },
+   "explicacao": "**Calúnia**: imputar **falsamente** um **fato** definido como **crime**. **Difamação**: imputar **fato** desonroso (inclusive **contravenção**), verdadeiro ou não. **Injúria**: **qualidade** negativa, sem fato. Calúnia e difamação atingem a honra **objetiva** e se consumam quando **terceiro** sabe. Quem **propala** calúnia sabendo falsa também responde; é punível a **calúnia contra os mortos**. **Exceção da verdade**: na **calúnia** é regra, **salvo** (a) crime de ação **privada** sem condenação irrecorrível; (b) contra **Presidente** ou chefe de governo estrangeiro; (c) ofendido **absolvido** por sentença irrecorrível. Na **difamação**, só contra **funcionário público** por ato ligado à função. Na **injúria**, **nunca**.",
+   "resumo": [
+    "Calúnia: fato criminoso falso.",
+    "Difamação: fato desonroso.",
+    "Injúria: xingamento ou qualidade.",
+    "Exceção da verdade: nunca na injúria."
+   ],
+   "macete": "Crime falso, fama, dignidade: calúnia, difamação, injúria.",
+   "pegadinhas": [
+    "Chamar de calúnia a imputação de contravenção.",
+    "Chamar de calúnia um xingamento genérico como “ladrão”.",
+    "Admitir exceção da verdade na injúria."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q49",
+     "tipo": "me",
+     "enunciado": "Um Senador, em seu blog pessoal, imputou a um delegado de polícia o fato de ter arquivado investigações sob sua condução para atender interesses políticos de aliados. Essa conduta constitui:",
+     "gabarito": "D",
+     "comentario": "Imputou falsamente um fato que é crime: calúnia.",
+     "dispositivo": "CP, art. 138",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · TJ-PI, Oficial de Justiça · 2015"
+     },
+     "opcoes": [
+      "exercício arbitrário ou abuso de poder.",
+      "exercício arbitrário das próprias razões.",
+      "difamação.",
+      "calúnia.",
+      "conduta atípica."
+     ]
+    },
+    {
+     "id": "a109-q50",
+     "tipo": "me",
+     "enunciado": "Admite-se a exceção da verdade no crime de:",
+     "gabarito": "C",
+     "comentario": "Na difamação, a prova da verdade cabe contra funcionário público por fato ligado à função.",
+     "dispositivo": "CP, arts. 138, § 3º, e 139, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRF1, Analista Judiciário · 2006"
+     },
+     "opcoes": [
+      "calúnia, se do crime imputado, embora de ação pública, o acusado for absolvido por sentença irrecorrível.",
+      "injúria, se a ofensa consistir em elementos de raça, cor, etnia, religião ou origem.",
+      "difamação, se o ofendido é funcionário público e a ofensa é relativa ao exercício de suas funções.",
+      "calúnia, se o crime foi cometido contra o Presidente da República ou funcionário público no exercício das funções.",
+      "calúnia, se constituindo o fato imputado crime de ação privada, o ofendido não foi condenado por sentença recorrível."
+     ]
+    },
+    {
+     "id": "a109-q51",
+     "tipo": "me",
+     "enunciado": "No tocante à exceção da verdade, assinale a alternativa INCORRETA:",
+     "gabarito": "E",
+     "comentario": "A exceção da verdade não é admitida na injúria.",
+     "dispositivo": "CP, arts. 138 a 140",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · PGM-SP, Procurador do Município · 2008"
+     },
+     "opcoes": [
+      "inaplicável no crime de calúnia se o fato imputado é de ação pública e o ofendido foi absolvido por sentença irrecorrível.",
+      "inaplicável no crime de calúnia se praticado contra chefe de governo estrangeiro.",
+      "inaplicável no crime de calúnia se o fato imputado é de ação privada e não houve propositura de queixa.",
+      "inaplicável no crime de difamação se a ofensa a funcionário público não é relativa ao exercício de suas funções.",
+      "aplicável, em qualquer circunstância, no crime de injúria."
+     ]
+    },
+    {
+     "id": "a109-q52",
+     "tipo": "me",
+     "enunciado": "Roberta afirma a Robson que presenciou Caio explorando jogo do bicho (contravenção penal). No dia seguinte, conta a João que Caio era um \"furtador\". Caio deverá imputar a Roberta a prática de:",
+     "gabarito": "B",
+     "comentario": "Jogo do bicho é contravenção: difamação. “Furtador” é qualidade, sem fato: injúria.",
+     "dispositivo": "CP, arts. 139 e 140",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · XXIII Exame de Ordem Unificado · 2017"
+     },
+     "opcoes": [
+      "1 crime de difamação e 1 crime de calúnia.",
+      "1 crime de difamação e 1 crime de injúria.",
+      "2 crimes de calúnia.",
+      "1 crime de calúnia e 1 crime de injúria."
+     ]
+    },
+    {
+     "id": "a109-q53",
+     "tipo": "me",
+     "enunciado": "Ana Maria, aluna de universidade federal, afirma que José, professor concursado, trai a esposa todo dia com uma gerente bancária. Ana Maria praticou:",
+     "gabarito": "D",
+     "comentario": "Adultério não é crime: difamação. E a ofensa não se liga à função pública.",
+     "dispositivo": "CP, art. 139, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · Exame de Ordem · 2012"
+     },
+     "opcoes": [
+      "calúnia (adultério é crime), cabendo exceção da verdade.",
+      "difamação, cabendo exceção da verdade, pois José é funcionário público.",
+      "calúnia, não cabendo exceção da verdade.",
+      "difamação, não cabendo exceção da verdade."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a109-b14",
+   "titulo": "Injúria, causas de aumento, retratação e ação penal",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 140 a 145",
+    "texto": "Art. 140 - Injuriar alguém, ofendendo-lhe a dignidade ou o decoro: Pena - detenção, de um a seis meses, ou multa.\n§ 3º Se a injúria consiste na utilização de elementos referentes a religião ou à condição de pessoa idosa ou com deficiência: Pena - reclusão, de 1 (um) a 3 (três) anos, e multa.\nArt. 143 - O querelado que, antes da sentença, se retrata cabalmente da calúnia ou da difamação, fica isento de pena."
+   },
+   "explicacao": "**Injúria** atinge a honra **subjetiva**. **Perdão judicial**: provocação **reprovável** e direta do ofendido ou **retorsão imediata**. **Injúria real**: violência ou vias de fato aviltantes. **§ 3º**: religião, pessoa idosa ou com deficiência. A injúria por **raça, cor, etnia ou procedência nacional** saiu do CP e hoje é crime da **Lei nº 7.716/1989** (art. 2º-A). **Aumento** (art. 141): **1/3** (Presidente, chefe estrangeiro, funcionário público em razão da função, várias pessoas, criança, adolescente, maior de 60 ou PcD); **dobro** se por paga ou contra a mulher por razões do sexo feminino; **triplo** em **redes sociais**. **Retratação**: só **calúnia e difamação**, **antes da sentença**. **Ação**: em regra **privada** (queixa); exceções: injúria real com lesão, Presidente (requisição do Ministro da Justiça), funcionário público e § 3º (representação). Para o **funcionário público**, o STF admite também a queixa (Súmula 714).",
+   "resumo": [
+    "Retratação não vale para injúria.",
+    "Redes sociais: pena em triplo.",
+    "Racial: Lei nº 7.716/1989.",
+    "Regra: ação privada."
+   ],
+   "macete": "Quem retrata fato se livra; xingamento não volta.",
+   "pegadinhas": [
+    "Aplicar a retratação à injúria.",
+    "Manter a injúria racial no art. 140.",
+    "Incluir governador no rol de aumento por cargo."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q54",
+     "tipo": "me",
+     "enunciado": "Carlos escreve carta à família de seu empregador Juca, afirmando que Juca seria um \"estelionatário e torturador\". Entrega a carta no correio, mas no dia seguinte se arrepende e tenta retirá-la, vendo porém o exato momento em que Juca e a esposa a leem. A conduta de Carlos configura:",
+     "gabarito": "A",
+     "comentario": "São ofensas sem fato determinado: injúria. A leitura pelos destinatários consumou o crime.",
+     "dispositivo": "CP, art. 140",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · TRT-SC, Analista Judiciário · 2017"
+     },
+     "opcoes": [
+      "injúria, consumada.",
+      "tentativa de injúria, por arrependimento eficaz.",
+      "tentativa de calúnia, por desistência voluntária.",
+      "tentativa de calúnia, por arrependimento eficaz.",
+      "calúnia, consumada."
+     ]
+    },
+    {
+     "id": "a109-q55",
+     "tipo": "me",
+     "enunciado": "Considere: I) Não é admissível exceção da verdade para a injúria. II) A retratação só é admissível em calúnia e difamação. III) O juiz pode deixar de aplicar a pena na difamação, no caso de retorsão imediata. Está correto o que se afirma em:",
+     "gabarito": "E",
+     "comentario": "Certos I e II. A retorsão imediata é perdão judicial só da injúria.",
+     "dispositivo": "CP, arts. 140, § 1º, e 143",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · PC-AP, Oficial · 2017"
+     },
+     "opcoes": [
+      "I, II e III.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "I, apenas.",
+      "I e II, apenas."
+     ]
+    },
+    {
+     "id": "a109-q56",
+     "tipo": "me",
+     "enunciado": "Poderá ser concedido perdão judicial para o autor do crime de injúria no caso de:",
+     "gabarito": "E",
+     "comentario": "A provocação reprovável e direta permite o perdão judicial. As demais são exclusões do art. 142.",
+     "dispositivo": "CP, arts. 140, § 1º, e 142",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRE-AC, Analista Judiciário · 2010"
+     },
+     "opcoes": [
+      "não ter resultado lesão corporal da injúria real.",
+      "ter sido a ofensa irrogada em juízo, na discussão da causa.",
+      "ter sido a opinião desfavorável emitida em crítica literária, artística ou científica.",
+      "ter sido o conceito desfavorável emitido por funcionário público no cumprimento do dever.",
+      "ter o ofendido, de forma reprovável, provocado diretamente a ofensa."
+     ]
+    },
+    {
+     "id": "a109-q57",
+     "tipo": "me",
+     "enunciado": "Dentre as hipóteses de formas qualificadas/majoradas dos crimes contra a honra, NÃO se incluem os crimes cometidos:",
+     "gabarito": "B",
+     "comentario": "O art. 141 cita o Presidente e o chefe de governo estrangeiro, não o governador.",
+     "dispositivo": "CP, art. 141",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · MPE-SE, Analista · 2010"
+     },
+     "opcoes": [
+      "mediante promessa de recompensa.",
+      "contra Governador de Estado.",
+      "contra chefe de governo estrangeiro.",
+      "na presença de várias pessoas.",
+      "contra funcionário público, em razão de suas funções."
+     ]
+    },
+    {
+     "id": "a109-q58",
+     "tipo": "me",
+     "enunciado": "A respeito dos crimes contra a honra, é correto afirmar que:",
+     "gabarito": "A",
+     "comentario": "A calúnia contra os mortos é punível.",
+     "dispositivo": "CP, art. 138, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRF1, Analista Judiciário · 2006"
+     },
+     "opcoes": [
+      "é punível a calúnia contra os mortos.",
+      "constitui difamação punível a ofensa irrogada pela parte em juízo, na defesa da causa.",
+      "é isento de pena o querelado que, antes da sentença, se retratar cabalmente da injúria.",
+      "a injúria só pode ser cometida por gesto e palavras, nunca pela prática de vias de fato.",
+      "admite-se a exceção da verdade no crime de injúria, se a vítima for funcionário público."
+     ]
+    },
+    {
+     "id": "a109-q59",
+     "tipo": "ce",
+     "enunciado": "Se o crime contra a honra é cometido ou divulgado em quaisquer modalidades das redes sociais, a pena aplica-se em triplo.",
+     "gabarito": "C",
+     "comentario": "É a regra incluída em 2019.",
+     "dispositivo": "CP, art. 141, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a109-b15",
+   "titulo": "Constrangimento, ameaça, perseguição, violência psicológica e bullying",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 146 a 147-C",
+    "texto": "Art. 147 - Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave: Pena - detenção, de um a seis meses, ou multa.\n§ 1º Se o crime é cometido contra a mulher por razões da condição do sexo feminino, aplica-se a pena em dobro.\n§ 2º Somente se procede mediante representação, exceto na hipótese prevista no § 1º deste artigo.\nArt. 147-A. Perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica, restringindo-lhe a capacidade de locomoção ou, de qualquer forma, invadindo ou perturbando sua esfera de liberdade ou privacidade."
+   },
+   "explicacao": "**Constrangimento ilegal** (146): violência ou grave ameaça para obrigar a **fazer ou não fazer**; é **material**. Pena em dobro e cumulativa com mais de três pessoas ou **armas**. Não é crime a intervenção médica por iminente perigo de vida nem impedir **suicídio**. **Ameaça** (147): prometer mal **injusto e grave** a pessoa **determinada**; é **formal**; contra a mulher por razões do sexo, pena em **dobro** e ação **incondicionada**. **Perseguição** (147-A): exige **reiteração**; aumento de metade contra criança, adolescente, idoso, mulher por razões do sexo, concurso ou arma; **representação**. **Violência psicológica contra a mulher** (147-B): exige **dano emocional**. **Bullying** (146-A): sistemático; o **virtual** tem reclusão. A Lei nº 15.358/2026 criou a ameaça no contexto de **organização criminosa** (147-C).",
+   "resumo": [
+    "Quer obrigar: constrangimento. Quer intimidar: ameaça.",
+    "Perseguição exige repetição.",
+    "Ameaça contra mulher: dobro e incondicionada.",
+    "Violência psicológica: dano emocional."
+   ],
+   "macete": "Uma vez ameaça; muitas vezes persegue.",
+   "pegadinhas": [
+    "Tratar como ameaça a violência usada para obrigar alguém a algo.",
+    "Ver perseguição em um único ato.",
+    "Exigir representação na ameaça contra a mulher por razões do sexo."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q60",
+     "tipo": "ce",
+     "enunciado": "Comete crime de ameaça o agente que, mediante grave ameaça, mandar que um passageiro de um ônibus mude de lugar, consumando-se o delito mesmo que a vítima não o obedeça.",
+     "gabarito": "E",
+     "comentario": "A grave ameaça serviu para obrigar a vítima: constrangimento ilegal, que pede o resultado.",
+     "dispositivo": "CP, art. 146",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-AL, Escrivão · 2021"
+     }
+    },
+    {
+     "id": "a109-q61",
+     "tipo": "ce",
+     "enunciado": "Não há crime de ameaça quando o agente promete um mal injusto e grave contra pessoas absolutamente indeterminadas.",
+     "gabarito": "C",
+     "comentario": "A ameaça exige vítima determinada.",
+     "dispositivo": "CP, art. 147",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-AL, Agente · 2021"
+     }
+    },
+    {
+     "id": "a109-q62",
+     "tipo": "me",
+     "enunciado": "Acerca do delito de perseguição (stalking) no Brasil, assinale a opção correta:",
+     "gabarito": "C",
+     "comentario": "Antes do art. 147-A, a conduta se enquadrava na contravenção de molestar ou perturbar.",
+     "dispositivo": "CP, art. 147-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLITEC-RO · 2022"
+     },
+     "opcoes": [
+      "A situação de perseguição não é considerada crime pelo direito brasileiro.",
+      "É necessário que o agente restrinja a capacidade de locomoção da vítima.",
+      "A perseguição era considerada contravenção penal.",
+      "No delito de perseguição, o único caso de aumento de pena diz respeito à faixa etária ou ao sexo da vítima.",
+      "É crime de ação penal pública incondicionada."
+     ]
+    },
+    {
+     "id": "a109-q63",
+     "tipo": "me",
+     "enunciado": "Bruno perturbou, por acinte, a tranquilidade de sua ex-companheira Kelly, fazendo, durante o expediente dela, uma única ligação para o telefone comercial, gritando e exigindo coisas relacionadas ao filho do ex-casal. Kelly ficou nervosa e preocupada. A conduta, baseada no gênero da vítima e no âmbito de relação íntima de afeto, configura:",
+     "gabarito": "B",
+     "comentario": "Uma única ligação, sem dano emocional demonstrado, não configura perseguição nem violência psicológica; a contravenção de perturbação foi revogada.",
+     "dispositivo": "CP, arts. 147-A e 147-B",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC, Remoção · 2023"
+     },
+     "opcoes": [
+      "violência psicológica contra a mulher.",
+      "conduta atípica.",
+      "ameaça.",
+      "perseguição (stalking).",
+      "contravenção penal de perturbação da tranquilidade."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a109-b16",
+   "titulo": "Sequestro, trabalho análogo ao de escravo e tráfico de pessoas",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 148 a 149-A",
+    "texto": "Art. 148 - Privar alguém de sua liberdade, mediante seqüestro ou cárcere privado: Pena - reclusão, de um a três anos.\nArt. 149-A. Agenciar, aliciar, recrutar, transportar, transferir, comprar, alojar ou acolher pessoa, mediante grave ameaça, violência, coação, fraude ou abuso, com a finalidade de: I - remover-lhe órgãos, tecidos ou partes do corpo; II - submetê-la a trabalho em condições análogas à de escravo; III - submetê-la a qualquer tipo de servidão; IV - adoção ilegal; ou V - exploração sexual.\nPena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa."
+   },
+   "explicacao": "**Sequestro e cárcere privado**: crime **permanente** (flagrante enquanto durar). **Qualificado** (2 a 5): vítima ascendente, descendente, cônjuge, companheiro ou **maior de 60**; **internação** em casa de saúde; mais de **15 dias**; contra **menor de 18**; **fins libidinosos**. Contra menor de 18 é **hediondo**. **Redução a condição análoga à de escravo** (149): trabalho forçado, **jornada exaustiva**, condições **degradantes** ou restrição por **dívida**; não exige prender a pessoa. **Tráfico de pessoas** (149-A): verbo + **meio** (ameaça, violência, coação, fraude ou abuso) + **finalidade**; consuma-se sem a exploração. Aumento de **1/3 até metade**: funcionário público, vítima **criança, adolescente, idosa ou PcD**, relações de parentesco ou autoridade, **retirada do território nacional**. Primário que não integra organização criminosa: redução de **1/3 a 2/3**. Contra **criança ou adolescente**, é hediondo.",
+   "resumo": [
+    "Sequestro é permanente.",
+    "Tráfico exige meio e finalidade específica.",
+    "Consuma-se sem a exploração.",
+    "Vítima adolescente aumenta a pena."
+   ],
+   "macete": "Tráfico: verbo, meio e fim.",
+   "pegadinhas": [
+    "Exigir a efetiva exploração para consumar o tráfico.",
+    "Exigir cerceamento de liberdade no art. 149 em todas as formas.",
+    "Esquecer o aumento por vítima adolescente."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q64",
+     "tipo": "ce",
+     "enunciado": "Abordado determinado veículo em região de fronteira internacional, os policiais rodoviários federais suspeitaram da conduta do motorista: ele conduzia duas adolescentes com as quais não tinha nenhum grau de parentesco. Ao ser questionado, o condutor do veículo confessou que fora pago para conduzi-las a um país vizinho, onde seriam exploradas sexualmente. As adolescentes informaram que estavam sendo transportadas sob grave ameaça e que não haviam consentido com a realização da viagem e muito menos com seus propósitos finais. Considerando a situação hipotética apresentada, julgue o item a seguir. A conduta do motorista do veículo se amolda ao tipo penal do tráfico de pessoas, em sua forma consumada, incidindo, nesse caso, causa de aumento de pena, em razão de as vítimas serem adolescentes.",
+     "gabarito": "C",
+     "comentario": "O transporte sob grave ameaça, para exploração sexual, já consuma o crime, com aumento pela idade das vítimas.",
+     "dispositivo": "CP, art. 149-A, V e § 1º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2019"
+     }
+    },
+    {
+     "id": "a109-q65",
+     "tipo": "ce",
+     "enunciado": "A conduta do filho que, contra a vontade do pai, o mantém internado em casa de saúde, privando-o de sua liberdade, é atípica.",
+     "gabarito": "E",
+     "comentario": "É sequestro ou cárcere privado qualificado: vítima ascendente e internação em casa de saúde.",
+     "dispositivo": "CP, art. 148, § 1º, I e II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RN, Escrivão · 2009"
+     }
+    },
+    {
+     "id": "a109-q66",
+     "tipo": "ce",
+     "enunciado": "O crime de redução a condição análoga à de escravo pode se configurar pela submissão do trabalhador a jornada exaustiva, ainda que ele não seja impedido de ir e vir.",
+     "gabarito": "C",
+     "comentario": "Jornada exaustiva e condições degradantes são formas autônomas do tipo.",
+     "dispositivo": "CP, art. 149",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a109-b17",
+   "titulo": "Domicílio, correspondência, segredos e dispositivo informático",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 150 a 154-B",
+    "texto": "Art. 150 - Entrar ou permanecer, clandestina ou astuciosamente, ou contra a vontade expressa ou tácita de quem de direito, em casa alheia ou em suas dependências: Pena - detenção, de um a três meses, ou multa.\n§ 4º - A expressão \"casa\" compreende: I - qualquer compartimento habitado; II - aposento ocupado de habitação coletiva; III - compartimento não aberto ao público, onde alguém exerce profissão ou atividade."
+   },
+   "explicacao": "**Violação de domicílio**: **entrar** ou **permanecer** contra a vontade; é de **mera conduta**. **Casa** inclui quarto ocupado de hotel e **escritório** ou consultório fechado ao público; não inclui bar, hospedaria aberta ou casa de jogo. Qualificada: noite, lugar ermo, violência, arma ou duas ou mais pessoas. Não há crime na entrada amparada pela **Constituição** (art. 5º, XI): **flagrante**, desastre, socorro ou, **durante o dia**, ordem judicial. Seguem: violação de **correspondência** (151) e **comercial** (152), divulgação de **segredo** (153) e violação de **segredo profissional** (154). **Invasão de dispositivo** (154-A): **1 a 4 anos**, **com ou sem** conexão à internet; **2 a 5** se obtém comunicações privadas, segredos ou controle remoto. Ação por **representação**, salvo contra a **administração pública** ou concessionárias.",
+   "resumo": [
+    "Casa inclui escritório fechado ao público.",
+    "Bar aberto não é casa.",
+    "Flagrante autoriza entrar a qualquer hora.",
+    "Invasão de dispositivo: em regra, representação."
+   ],
+   "macete": "Fechado ao público e usado por alguém: é casa.",
+   "pegadinhas": [
+    "Tratar bar ou recepção aberta como casa.",
+    "Exigir mandado em situação de flagrante.",
+    "Exigir internet para a invasão de dispositivo."
+   ],
+   "questoes": [
+    {
+     "id": "a109-q67",
+     "tipo": "me",
+     "enunciado": "Configura crime de violação de domicílio a conduta de, em horário comercial: I) ingressar em um bar sem a permissão de seu dono; II) entrar astuciosamente na recepção de uma pousada; III) invadir um consultório odontológico. Assinale a opção correta:",
+     "gabarito": "B",
+     "comentario": "Só o consultório, compartimento não aberto ao público, é casa para o Código.",
+     "dispositivo": "CP, art. 150, §§ 4º e 5º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-AC, Defensor Público · 2024"
+     },
+     "opcoes": [
+      "Apenas o item I está certo.",
+      "Apenas o item III está certo.",
+      "Apenas os itens I e II estão certos.",
+      "Apenas os itens II e III estão certos.",
+      "Todos os itens estão certos."
+     ]
+    },
+    {
+     "id": "a109-q68",
+     "tipo": "ce",
+     "enunciado": "A invasão de dispositivo informático de uso alheio somente configura crime se o aparelho estiver conectado à rede de computadores.",
+     "gabarito": "E",
+     "comentario": "A lei diz “conectado ou não à rede de computadores”.",
+     "dispositivo": "CP, art. 154-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a109-q69",
+     "tipo": "ce",
+     "enunciado": "Não constitui crime a entrada em casa alheia, a qualquer hora, quando algum crime está sendo ali praticado.",
+     "gabarito": "C",
+     "comentario": "É causa que exclui o crime, em linha com a exceção constitucional do flagrante.",
+     "dispositivo": "CP, art. 150, § 3º, II; CF, art. 5º, XI",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

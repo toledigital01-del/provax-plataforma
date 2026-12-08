@@ -1,0 +1,1851 @@
+{
+ "id": "aula-10",
+ "numero": 10,
+ "titulo": "Crimes contra o patrimônio",
+ "resumoAula": "Furto, roubo, latrocínio, extorsão, dano, apropriação indébita, estelionato, receptação e imunidades, com as leis de 2026.",
+ "edital": "Edital PRF 2021, Direito Penal, item 6 (crimes contra o patrimônio)",
+ "tempoEstimadoMin": 200,
+ "radar": {
+  "baseadoEm": "Questões da apostila e provas reais da Cebraspe, com a PRF em primeiro lugar, atualizadas pelas Leis nº 15.358, 15.397 e 15.517/2026.",
+  "peso": "Muito alto: é o grupo de crimes que mais aparece nas provas policiais.",
+  "pegadinhasClassicas": [
+   "Furto mediante fraude x estelionato.",
+   "Roubo x extorsão.",
+   "Latrocínio com morte e sem subtração é consumado.",
+   "Penas de furto, roubo, estelionato e receptação mudaram em 2026.",
+   "Imunidade não vale com violência nem contra pessoa de 60 anos ou mais."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a110-b1",
+   "titulo": "Furto: conduta, consumação e furto de uso",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 155, caput e § 3º",
+    "texto": "Art. 155 - Subtrair, para si ou para outrem, coisa alheia móvel:\nPena – reclusão, de 1 (um) a 6 (seis) anos, e multa.\n§ 3º - Equipara-se à coisa móvel a energia elétrica ou qualquer outra que tenha valor econômico."
+   },
+   "explicacao": "Furto é **subtrair coisa alheia móvel** para si ou para outrem, **sem violência ou grave ameaça**. A pena passou a ser de **1 a 6 anos e multa** (Lei nº 15.397/2026); a pena maior só vale para fatos **a partir da lei**. O **imóvel** não pode ser furtado; **energia elétrica** e outras com valor econômico equiparam-se a coisa móvel. O **“gato”** direto na rede é **furto**; **adulterar o medidor** para marcar menos é **estelionato** (STJ). **Consumação** (STJ, Tema 934): basta a **inversão da posse**, ainda que por pouco tempo e com perseguição, **dispensada a posse mansa e pacífica**. Câmeras ou segurança no local **não tornam o crime impossível** (Súmula 567 do STJ). O **furto de uso** (coisa infungível, usada e logo devolvida intacta) é **atípico**. A **insignificância** exige mínima ofensividade, nenhuma periculosidade social, reduzidíssima reprovabilidade e lesão inexpressiva.",
+   "resumo": [
+    "Pena: 1 a 6 anos e multa (Lei 15.397/2026).",
+    "Consuma com a inversão da posse, mesmo breve.",
+    "Monitoramento não torna o crime impossível.",
+    "Gato é furto; medidor adulterado é estelionato.",
+    "Furto de uso é atípico."
+   ],
+   "macete": "Pegou e teve a posse: consumou.",
+   "pegadinhas": [
+    "Exigir posse mansa e pacífica.",
+    "Usar a pena antiga (1 a 4 anos).",
+    "Falar em furto de imóvel."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q01",
+     "tipo": "me",
+     "enunciado": "NÃO pode ser objeto de furto:",
+     "gabarito": "A",
+     "comentario": "Só coisa móvel pode ser subtraída; a energia elétrica é equiparada a móvel pelo § 3º.",
+     "dispositivo": "CP, art. 155, caput e § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRF3, Técnico Judiciário · 2016"
+     },
+     "opcoes": [
+      "bem imóvel.",
+      "energia elétrica.",
+      "aeronave.",
+      "cavalo de raça.",
+      "caixa de refrigerantes."
+     ]
+    },
+    {
+     "id": "a110-q02",
+     "tipo": "me",
+     "enunciado": "Paulo fez uma ligação clandestina no relógio de seu vizinho e subtraiu energia elétrica para sua residência. Paulo:",
+     "gabarito": "C",
+     "comentario": "A ligação clandestina subtrai a energia, equiparada a coisa móvel.",
+     "dispositivo": "CP, art. 155, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRE-RN, Analista Judiciário · 2011"
+     },
+     "opcoes": [
+      "não responderá por crime contra o patrimônio, pois a energia elétrica é bem de uso comum.",
+      "responderá por crime de estelionato.",
+      "responderá por crime de furto.",
+      "responderá por crime de roubo.",
+      "responderá por crime de apropriação indébita."
+     ]
+    },
+    {
+     "id": "a110-q03",
+     "tipo": "me",
+     "enunciado": "O funcionário público que subtrai o \"CD-Player automotivo\" de um veículo particular regularmente estacionado na via pública comete crime de:",
+     "gabarito": "C",
+     "comentario": "O cargo é irrelevante quando o bem é particular e a função não facilitou a subtração: furto.",
+     "dispositivo": "CP, arts. 155 e 312, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRE-PR, Analista Judiciário · 2012"
+     },
+     "opcoes": [
+      "roubo.",
+      "peculato.",
+      "furto.",
+      "apropriação indébita.",
+      "roubo impróprio."
+     ]
+    },
+    {
+     "id": "a110-q04",
+     "tipo": "ce",
+     "enunciado": "A respeito de crimes contra a administração pública, crimes de abuso de autoridade, crimes resultantes de preconceitos de raça ou cor, e crimes contra o patrimônio, julgue o item a seguir, observando, no que couber, a jurisprudência dos tribunais superiores. É prescindível para a consumação do crime de furto a posse mansa, pacífica e desvigiada do bem subtraído, bastando a posse de fato da res furtiva.",
+     "gabarito": "C",
+     "comentario": "É a tese do Tema 934 do STJ: basta a posse de fato, ainda que breve.",
+     "dispositivo": "CP, art. 155; STJ, Tema 934",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRF 6ª Região · Técnico Judiciário · Agente de Polícia Judicial · 2025"
+     }
+    },
+    {
+     "id": "a110-q05",
+     "tipo": "ce",
+     "enunciado": "A existência de sistema de vigilância por câmeras em um supermercado torna impossível, por si só, a consumação do furto praticado em seu interior.",
+     "gabarito": "E",
+     "comentario": "Súmula 567 do STJ: o monitoramento, por si só, não torna impossível o crime.",
+     "dispositivo": "CP, art. 17; Súmula 567 do STJ",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a110-b2",
+   "titulo": "Repouso noturno e furto privilegiado",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 155, §§ 1º e 2º",
+    "texto": "§ 1º A pena aumenta-se de metade, se o crime é praticado durante o repouso noturno.\n§ 2º - Se o criminoso é primário, e é de pequeno valor a coisa furtada, o juiz pode substituir a pena de reclusão pela de detenção, diminuí-la de um a dois terços, ou aplicar somente a pena de multa."
+   },
+   "explicacao": "No **repouso noturno** a pena aumenta de **metade** (Lei nº 15.397/2026; antes era um terço). Para o STJ (**Tema 1144**), **não importa** se a vítima dormia, nem se o local é residência habitada ou não, comércio, via pública ou veículo: basta o furto no período de repouso. Mas a majorante **não incide no furto qualificado** (**Tema 1087**). O **privilégio** exige **primariedade** e **pequeno valor** da coisa (referência usual: um salário mínimo): o juiz pode trocar reclusão por **detenção**, **diminuir de 1/3 a 2/3** ou aplicar **só multa**. Cabe **furto privilegiado-qualificado** quando a qualificadora é **objetiva** (**Súmula 511** do STJ).",
+   "resumo": [
+    "Repouso noturno: + 1/2.",
+    "Vale com ou sem moradores, em loja ou na rua.",
+    "Não incide no furto qualificado.",
+    "Privilégio: primário + pequeno valor.",
+    "Privilégio convive com qualificadora objetiva."
+   ],
+   "macete": "Noite aumenta o simples; privilégio alcança até o qualificado objetivo.",
+   "pegadinhas": [
+    "Responder que o aumento noturno é de um terço.",
+    "Somar repouso noturno ao furto qualificado.",
+    "Negar privilégio no concurso de pessoas."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q06",
+     "tipo": "me",
+     "enunciado": "Durante a noite, uma pessoa adentrou clandestinamente em uma loja que comercializa aparelhos eletrônicos e subtraiu diversos celulares, mas foi detida em flagrante pela polícia. A partir dessa situação hipotética, assinale a opção correta em relação à causa de aumento de pena no caso de furto noturno, à luz do entendimento consolidado pelo Superior Tribunal de Justiça (STJ).",
+     "gabarito": "E",
+     "comentario": "Tema 1144 do STJ: são irrelevantes o tipo de local e a presença de pessoas. Basta o furto durante o repouso noturno.",
+     "dispositivo": "CP, art. 155, § 1º; STJ, Tema 1144",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Agente de Polícia · 2024"
+     },
+     "opcoes": [
+      "O fato de a ação delitiva ter ocorrido em estabelecimento comercial enseja, por si só, o aumento da pena aplicável ao furto noturno.",
+      "A presença de outra pessoa dentro do estabelecimento comercial no momento da ação delituosa seria causa de aumento de pena relativa ao furto noturno.",
+      "Para a incidência de causa de aumento de pena relativa ao furto noturno, é imprescindível a comprovação de falta de iluminação adequada no local de ocorrência do delito.",
+      "Para a incidência de causa de aumento de pena relativa ao furto noturno, é preciso representação da vítima.",
+      "A ocorrência do furto à noite e em situação de repouso configura causa de aumento de pena relativa ao furto noturno, independentemente de o local estar ou não habitado."
+     ]
+    },
+    {
+     "id": "a110-q07",
+     "tipo": "me",
+     "enunciado": "O art. 155, §2º do CP estabelece como requisitos para que, no furto, o juiz aplique somente a pena de multa, ser o criminoso:",
+     "gabarito": "B",
+     "comentario": "Os requisitos legais são apenas primariedade e pequeno valor.",
+     "dispositivo": "CP, art. 155, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-SP, Papiloscopista · 2013"
+     },
+     "opcoes": [
+      "confesso e de insignificante valor a coisa subtraída.",
+      "primário e de pequeno valor a coisa furtada.",
+      "não reincidente e portador de domicílio fixo e ocupação lícita.",
+      "menor de 21 anos ou maior de 70 anos, com restituição voluntária da coisa.",
+      "confesso e com restituição voluntária da coisa subtraída."
+     ]
+    },
+    {
+     "id": "a110-q08",
+     "tipo": "me",
+     "enunciado": "O crime de furto: I) tem pena aumentada se praticado por funcionário público; II) tem pena aumentada se praticado durante o repouso noturno; III) é qualificado se praticado mediante concurso de duas ou mais pessoas. É correto o que se afirma em:",
+     "gabarito": "D",
+     "comentario": "Não há aumento por ser o autor funcionário público. O repouso noturno aumenta a pena e o concurso de pessoas qualifica.",
+     "dispositivo": "CP, art. 155, §§ 1º e 4º, IV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · MPE-SP, Analista de Promotoria · 2010"
+     },
+     "opcoes": [
+      "II, apenas.",
+      "III, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I, II e III."
+     ]
+    },
+    {
+     "id": "a110-q09",
+     "tipo": "me",
+     "enunciado": "Gerson subtraiu para si energia elétrica alheia de pequeno valor, fazendo-o em concurso com Marcio, sendo ambos absolutamente primários. À luz da jurisprudência do STJ, classificam-se os fatos como furto:",
+     "gabarito": "D",
+     "comentario": "Concurso de pessoas é qualificadora objetiva; com agentes primários e coisa de pequeno valor, soma-se o privilégio.",
+     "dispositivo": "CP, art. 155, §§ 2º e 4º, IV; Súmula 511 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRF4, Oficial de Justiça · 2014"
+     },
+     "opcoes": [
+      "de bagatela.",
+      "privilegiado.",
+      "qualificado.",
+      "privilegiado-qualificado.",
+      "simples."
+     ]
+    },
+    {
+     "id": "a110-q10",
+     "tipo": "ce",
+     "enunciado": "Para fatos praticados sob a redação dada pela Lei nº 15.397/2026, a pena do furto simples cometido durante o repouso noturno é aumentada de metade.",
+     "gabarito": "C",
+     "comentario": "A Lei nº 15.397/2026 elevou o aumento de um terço para metade.",
+     "dispositivo": "CP, art. 155, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a110-b3",
+   "titulo": "Furto qualificado (art. 155, § 4º)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 155, § 4º",
+    "texto": "§ 4º A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se o crime é cometido:\nI - com destruição ou rompimento de obstáculo à subtração da coisa;\nII - com abuso de confiança, ou mediante fraude, escalada ou destreza;\nIII - com emprego de chave falsa;\nIV - mediante concurso de duas ou mais pessoas.\nV – contra quaisquer bens que comprometam o funcionamento de órgãos da União, de Estado, do Distrito Federal ou de Município ou de estabelecimentos públicos ou privados que prestem serviços essenciais."
+   },
+   "explicacao": "Pena de **2 a 8 anos e multa**. **I – rompimento de obstáculo**: destruir o que protege a coisa, **para** subtraí-la. **II – abuso de confiança** (relação que diminui a vigilância), **fraude** (engana para distrair e **ele próprio subtrai**), **escalada** (entrada anormal que exige esforço) e **destreza** (habilidade para tirar coisa junto ao corpo **sem a vítima perceber**). **III – chave falsa**: qualquer instrumento que abra a fechadura, como mixa ou grampo. **IV – concurso de duas ou mais pessoas**, ainda que uma seja inimputável. **V – bens que comprometam o funcionamento** de órgãos públicos ou de serviços essenciais (Lei nº 15.397/2026). **Súmula 442** do STJ: **não** se aplica ao furto qualificado pelo concurso o aumento do roubo.",
+   "resumo": [
+    "Pena: 2 a 8 anos e multa.",
+    "Fraude no furto: distrai e subtrai.",
+    "Chave falsa: qualquer instrumento que abra.",
+    "Súmula 442: nada de emprestar a majorante do roubo.",
+    "Inciso V (2026): bens de serviços essenciais."
+   ],
+   "macete": "Rompeu, confiou, fraudou, escalou, chaveou ou juntou: qualificou.",
+   "pegadinhas": [
+    "Chamar repouso noturno de qualificadora.",
+    "Aplicar ao furto a fração do roubo.",
+    "Qualificar por destreza quando a vítima percebe de pronto."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q11",
+     "tipo": "me",
+     "enunciado": "Qualifica o crime de furto, nos termos do art. 155, §4º do CP, ser o fato praticado:",
+     "gabarito": "D",
+     "comentario": "Abuso de confiança está no inciso II. Repouso noturno apenas aumenta a pena.",
+     "dispositivo": "CP, art. 155, §§ 1º e 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-SP, Escrivão · 2014"
+     },
+     "opcoes": [
+      "em local ermo ou de difícil acesso.",
+      "contra ascendente ou descendente.",
+      "durante o repouso noturno.",
+      "com abuso de confiança.",
+      "mediante emprego de arma de fogo."
+     ]
+    },
+    {
+     "id": "a110-q12",
+     "tipo": "me",
+     "enunciado": "Leonardo encontra uma cédula de R$ 50,00 sob a poltrona da sala da casa de seu amigo Fausto, lugar que habitualmente frequenta e, sem que o dono da casa perceba, dela se apodera. Leonardo pratica o crime de:",
+     "gabarito": "B",
+     "comentario": "A amizade e a frequência à casa reduziam a vigilância: furto qualificado pelo abuso de confiança.",
+     "dispositivo": "CP, art. 155, § 4º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · PC-AP, Oficial de Polícia Civil · 2017"
+     },
+     "opcoes": [
+      "apropriação de coisa achada.",
+      "furto qualificado.",
+      "estelionato.",
+      "furto simples.",
+      "apropriação indébita."
+     ]
+    },
+    {
+     "id": "a110-q13",
+     "tipo": "me",
+     "enunciado": "Pedro, fingindo interesse em comprar um anel, pede à vendedora que lhe mostre uma peça exposta na vitrine. Enquanto ela se distrai abrindo a vitrine, Pedro aproveita e guarda no bolso um dos anéis que estavam sobre a mesa, depois recusa a compra e vai embora. Pedro responderá por:",
+     "gabarito": "C",
+     "comentario": "A encenação serviu para distrair a vendedora; quem subtraiu foi o agente: furto mediante fraude.",
+     "dispositivo": "CP, art. 155, § 4º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TJ-PI, Assessor Jurídico · 2010"
+     },
+     "opcoes": [
+      "furto simples.",
+      "estelionato.",
+      "furto qualificado pela fraude.",
+      "apropriação indébita.",
+      "roubo."
+     ]
+    },
+    {
+     "id": "a110-q14",
+     "tipo": "me",
+     "enunciado": "Quem utiliza uma tesoura para fazer girar e abrir, sem danificar, a fechadura da porta de um veículo que, ato contínuo, subtrai para si, comete crime de furto:",
+     "gabarito": "E",
+     "comentario": "Chave falsa é qualquer objeto usado para abrir a fechadura sem a chave verdadeira.",
+     "dispositivo": "CP, art. 155, § 4º, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRT3, Analista Judiciário · 2009"
+     },
+     "opcoes": [
+      "qualificado pela fraude.",
+      "simples.",
+      "qualificado pela destreza.",
+      "qualificado pelo rompimento de obstáculo.",
+      "qualificado pelo emprego de chave falsa."
+     ]
+    },
+    {
+     "id": "a110-q15",
+     "tipo": "me",
+     "enunciado": "Se duas ou mais pessoas, agindo em conjunto e previamente ajustadas, subtraem, sem emprego de violência ou grave ameaça, uma televisão de terceira pessoa, elas praticam o crime de:",
+     "gabarito": "A",
+     "comentario": "O concurso de pessoas qualifica o furto; no roubo, apenas aumenta a pena.",
+     "dispositivo": "CP, arts. 155, § 4º, IV, e 157, § 2º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRE-SE, Analista Judiciário · 2007"
+     },
+     "opcoes": [
+      "furto qualificado.",
+      "furto simples.",
+      "estelionato.",
+      "apropriação indébita.",
+      "roubo qualificado."
+     ]
+    },
+    {
+     "id": "a110-q16",
+     "tipo": "me",
+     "enunciado": "Assinale a opção correta acerca do delito de furto.",
+     "gabarito": "B",
+     "comentario": "Tema 1087 do STJ: o repouso noturno não incide no furto qualificado. A Súmula 442 afasta a alternativa A e a Súmula 511 afasta a D. Destreza precisa ser empregada, e o rompimento posterior e sem relação com a subtração não qualifica.",
+     "dispositivo": "CP, art. 155, §§ 1º, 2º e 4º; STJ, Tema 1087",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-MA · Delegado de Polícia Civil · 2026"
+     },
+     "opcoes": [
+      "De acordo com o STJ, é admissível, no furto qualificado, a aplicação da majorante do roubo pelo concurso de duas ou mais pessoas, para o aumento de pena prevista para o crime de furto, em razão do princípio da proporcionalidade.",
+      "Conforme tese fixada pelo STJ no julgamento de tema de recursos repetitivos, a causa de aumento de pena relativa ao repouso noturno, prevista no Código Penal, não incide sobre as figuras qualificadas do furto.",
+      "Para a configuração da qualificadora da destreza, é suficiente que o agente possua especial habilidade manual reconhecida, sendo prescindível que essa habilidade seja efetivamente empregada no caso concreto para subtrair bens que a vítima trazia consigo sem perceber a ação criminosa.",
+      "Conforme entendimento do STJ, o reconhecimento do privilégio previsto no § 2.º do art. 155 do Código Penal é incompatível com o furto qualificado, ainda que presentes a primariedade do agente, o pequeno valor da coisa e a natureza objetiva da qualificadora.",
+      "A destruição ou o rompimento de obstáculo de coisa, quando praticado após a consumação do furto e sem qualquer relação com o meio de execução empregado para a subtração, configura a qualificadora prevista no Código Penal, absorvendo o crime de dano."
+     ]
+    },
+    {
+     "id": "a110-q17",
+     "tipo": "me",
+     "enunciado": "João arrombou a loja onde trabalha, e que pertence à sua mãe de 60 anos de idade, levando mercadorias avaliadas em milhares de reais. Na situação hipotética apresentada, pode-se afirmar que João",
+     "gabarito": "A",
+     "comentario": "A isenção entre ascendente e descendente não alcança vítima com 60 anos ou mais. João responde por furto com rompimento de obstáculo.",
+     "dispositivo": "CP, arts. 155, § 4º, I, 181, II, e 183, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RO · Delegado de Polícia · 2022"
+     },
+     "opcoes": [
+      "praticou furto com rompimento de obstáculo à subtração da coisa.",
+      "cometeu a infração penal de dano qualificado com prejuízo considerável para a vítima.",
+      "responderá por furto de coisa comum por sua condição de herdeiro necessário.",
+      "não responderá por crime contra o patrimônio, visto ser amparado por isenção de pena.",
+      "responderá pelo crime de apropriação indébita com aumento de pena em razão do emprego que exercia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a110-b4",
+   "titulo": "Qualificadoras especiais do furto e furto de coisa comum",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 155, §§ 4º-A a 12, e 156",
+    "texto": "§ 4º-A A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa, se houver emprego de explosivo ou de artefato análogo que cause perigo comum.\n§ 4º-B. A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se o furto mediante fraude é cometido por meio de dispositivo eletrônico ou informático, conectado ou não à rede de computadores, com ou sem a violação de mecanismo de segurança ou a utilização de programa malicioso, ou por qualquer outro meio fraudulento análogo.\n§ 4º-C. A pena prevista no § 4º-B deste artigo, considerada a relevância do resultado gravoso:\nI – aumenta-se de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado mediante a utilização de servidor mantido fora do território nacional;\nII – aumenta-se de 1/3 (um terço) ao dobro, se o crime é praticado contra idoso ou vulnerável.\n§ 5º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for de veículo automotor que venha a ser transportado para outro Estado ou para o exterior.\n§ 6º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:\nI – de semovente domesticável de produção, ainda que abatido ou dividido em partes no local da subtração, ou de animal doméstico;\nII – de aparelho de telefonia celular, de computador, inclusive portátil ou do tipo prancheta, ou de qualquer dispositivo eletrônico ou informático semelhante.\n§ 7º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:\nI – de substâncias explosivas ou de acessórios que, conjunta ou isoladamente, possibilitem sua fabricação, montagem ou emprego;\nII – de arma de fogo.\n§ 8º A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia ou para transferência de dados, bem como equipamentos ou materiais ferroviários ou metroviários, aplicável, em qualquer caso, o disposto no § 2º deste artigo.\n§ 9º A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa, se a subtração, para si ou para outrem, de coisa alheia móvel é cometida por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil.\n§ 10. A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for de petróleo e derivados, gás natural e suas frações recuperáveis, álcool etílico hidratado carburante e demais combustíveis fluidos carburantes, inclusive biocombustíveis, e óleos lubrificantes, removidos dos estabelecimentos de produção ou de quaisquer instalações de armazenamento e de transporte de combustíveis, incluídos dutos e unidades de transporte em qualquer modal.\nArt. 156 - Subtrair o condômino, co-herdeiro ou sócio, para si ou para outrem, a quem legitimamente a detém, a coisa comum:\nPena - detenção, de seis meses a dois anos, ou multa.\n§ 1º - Somente se procede mediante representação.\n§ 2º - Não é punível a subtração de coisa comum fungível, cujo valor não excede a quota a que tem direito o agente."
+   },
+   "explicacao": "Com **4 a 10 anos**: **explosivo** que cause perigo comum (§ 4º-A, **hediondo**); **fraude por meio eletrônico** (§ 4º-B), com aumentos para **servidor no exterior** e vítima **idosa ou vulnerável**; **veículo** que venha a ser levado a **outro Estado ou ao exterior** (§ 5º); **gado e animal doméstico**, **celular, computador** e semelhantes (§ 6º); **explosivos ou arma de fogo** como objeto (§ 7º); ação de **organização criminosa ultraviolenta, paramilitar ou milícia** (§ 9º); **combustíveis** (§ 10, com aumentos nos §§ 11 e 12). Com **2 a 8 anos**: **fios, cabos** e equipamentos de energia, telefonia, dados e ferroviários (§ 8º), admitido o privilégio. Cuidado: **furto com explosivo** (hediondo) é diferente de **furto de explosivo** (não é). O **furto de coisa comum** (condômino, coerdeiro, sócio) depende de **representação**.",
+   "resumo": [
+    "Explosivo como meio: § 4º-A, hediondo.",
+    "Celular e computador: 4 a 10 anos.",
+    "Furtar arma de fogo ou explosivo: 4 a 10 anos.",
+    "Fios e cabos: 2 a 8 anos.",
+    "Coisa comum: representação."
+   ],
+   "macete": "Com explosivo é hediondo; de explosivo, não.",
+   "pegadinhas": [
+    "Confundir o explosivo como meio com o explosivo como objeto.",
+    "Aplicar o § 5º quando o veículo não chega a sair do Estado.",
+    "Tratar furto de celular como furto simples em fatos atuais."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q18",
+     "tipo": "ce",
+     "enunciado": "A respeito da identificação criminal, do crime de tortura, do abuso de direito, da prevenção do uso indevido de drogas, da comercialização de armas de fogo e dos crimes hediondos, julgue o item que se segue. Caso três pessoas associadas, com divisão de tarefas, subtraiam substância explosiva, estará configurado crime hediondo.",
+     "gabarito": "E",
+     "comentario": "É hediondo o furto qualificado pelo **emprego** de explosivo. Subtrair substância explosiva é outra figura e não está no rol.",
+     "dispositivo": "CP, art. 155, §§ 4º-A e 7º, I; Lei nº 8.072/1990, art. 1º, IX",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2021"
+     }
+    },
+    {
+     "id": "a110-q19",
+     "tipo": "ce",
+     "enunciado": "Para fatos ocorridos sob a Lei nº 15.397/2026, a subtração de um aparelho de telefone celular, sem violência ou grave ameaça, configura furto qualificado, com pena de reclusão de 4 a 10 anos e multa.",
+     "gabarito": "C",
+     "comentario": "É a hipótese do art. 155, § 6º, II.",
+     "dispositivo": "CP, art. 155, § 6º, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a110-q20",
+     "tipo": "ce",
+     "enunciado": "O furto mediante fraude cometido por meio de dispositivo eletrônico tem a pena aumentada quando praticado contra idoso ou vulnerável.",
+     "gabarito": "C",
+     "comentario": "O aumento vai de um terço ao dobro.",
+     "dispositivo": "CP, art. 155, §§ 4º-B e 4º-C, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a110-q21",
+     "tipo": "ce",
+     "enunciado": "O furto de coisa comum, praticado por sócio contra os demais, é crime de ação penal pública incondicionada.",
+     "gabarito": "E",
+     "comentario": "Somente se procede mediante representação.",
+     "dispositivo": "CP, art. 156, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a110-b5",
+   "titulo": "Roubo próprio e impróprio; consumação",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 157, caput, §§ 1º e 1º-A",
+    "texto": "Art. 157 - Subtrair coisa móvel alheia, para si ou para outrem, mediante grave ameaça ou violência a pessoa, ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência:\nPena – reclusão, de 6 (seis) a 10 (dez) anos, e multa.\n§ 1º - Na mesma pena incorre quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça, a fim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro.\n§ 1º-A. A pena é de reclusão, de 6 (seis) a 12 (doze) anos, e multa, se a subtração for cometida contra quaisquer bens que comprometam o funcionamento de órgãos da União, de Estado, do Distrito Federal ou de Município ou de estabelecimentos públicos ou privados que prestem serviços públicos essenciais."
+   },
+   "explicacao": "Roubo é **subtrair** com **grave ameaça**, **violência** ou após reduzir a vítima à **impossibilidade de resistência** (violência imprópria, como o sonífero). Pena de **6 a 10 anos e multa** (Lei nº 15.397/2026; antes, 4 a 10). **Próprio**: o meio violento vem **antes ou durante** a subtração. **Impróprio** (§ 1º): **logo depois** de subtraída a coisa, há violência ou ameaça para **garantir a impunidade ou a detenção**; ali **não cabe violência imprópria**. O **§ 1º-A** pune com **6 a 12 anos** o roubo de bens que comprometam órgãos públicos ou serviços essenciais. **Consumação** (**Súmula 582** do STJ): inversão da posse com violência ou ameaça, ainda que breve e com perseguição imediata. **Roubo de uso é crime**, e a **insignificância não se aplica**.",
+   "resumo": [
+    "Pena: 6 a 10 anos e multa.",
+    "Próprio: violência antes ou durante.",
+    "Impróprio: violência logo depois da subtração.",
+    "Consuma com a inversão da posse.",
+    "Roubo de uso é punível."
+   ],
+   "macete": "Antes ou durante: próprio. Depois: impróprio.",
+   "pegadinhas": [
+    "Chamar de furto a subtração seguida de soco para fugir.",
+    "Dizer que violência só contra a coisa já é roubo.",
+    "Aceitar roubo de uso como atípico."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q22",
+     "tipo": "ce",
+     "enunciado": "Sobre aspectos legais dos procedimentos policiais, julgue o item a seguir. Violência contra coisa com o objetivo de subtrair coisa móvel alheia e que não atinja pessoa humana configura crime de roubo.",
+     "gabarito": "E",
+     "comentario": "O roubo exige violência ou grave ameaça **contra a pessoa**. Violência só contra a coisa leva ao furto, em regra qualificado.",
+     "dispositivo": "CP, arts. 155, § 4º, I, e 157",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2021 · 1ª prova"
+     }
+    },
+    {
+     "id": "a110-q23",
+     "tipo": "me",
+     "enunciado": "\"Subtrair coisa móvel alheia, para si ou para outrem, mediante grave ameaça ou violência a pessoa, ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência.\" O CP intitula esse tipo penal de:",
+     "gabarito": "C",
+     "comentario": "É a redação do art. 157, caput.",
+     "dispositivo": "CP, art. 157",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-SP, Desenhista · 2014"
+     },
+     "opcoes": [
+      "extorsão.",
+      "furto de coisa comum.",
+      "roubo.",
+      "furto qualificado.",
+      "furto."
+     ]
+    },
+    {
+     "id": "a110-q24",
+     "tipo": "me",
+     "enunciado": "Incorre na pena prevista para o crime de roubo quem:",
+     "gabarito": "C",
+     "comentario": "Violência ou ameaça logo após a subtração, para garantir a coisa ou a impunidade, é roubo impróprio.",
+     "dispositivo": "CP, art. 157, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · BCB, Técnico · 2006"
+     },
+     "opcoes": [
+      "subtrai coisa alheia móvel com abuso de confiança, ou mediante fraude, escalada ou destreza.",
+      "subtrai coisa alheia móvel com destruição ou rompimento de obstáculo.",
+      "emprega violência contra pessoa ou grave ameaça, logo após subtraída a coisa, a fim de assegurar a impunidade do crime.",
+      "apropria-se de coisa alheia móvel, de que tem a posse ou detenção em razão de ofício.",
+      "recebe, como garantia de dívida, documento que pode gerar procedimento criminal contra a vítima."
+     ]
+    },
+    {
+     "id": "a110-q25",
+     "tipo": "me",
+     "enunciado": "João puxou a bolsa de Antônia na via pública. Ela correu atrás exigindo a devolução; João então desferiu um soco no rosto dela, que caiu, permitindo sua fuga. Populares o perseguiram e detiveram. Antônia sofreu lesões leves e recuperou a bolsa. João praticou:",
+     "gabarito": "C",
+     "comentario": "O soco veio depois de subtraída a bolsa, para assegurar a fuga: roubo impróprio.",
+     "dispositivo": "CP, art. 157, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · MPE-SP, Analista de Promotoria · 2015"
+     },
+     "opcoes": [
+      "furto qualificado, pois subtraiu sem violência ou ameaça.",
+      "latrocínio, em razão das lesões provocadas.",
+      "roubo impróprio.",
+      "lesão corporal, já que a bolsa foi recuperada.",
+      "roubo próprio."
+     ]
+    },
+    {
+     "id": "a110-q26",
+     "tipo": "me",
+     "enunciado": "Com prévia intenção de vantagem patrimonial, o agente seduz a vítima, convida-a a um ato sexual e, durante o coito, a amarra ao leito, impossibilitando reação, para subtrair seus pertences (dinheiro, celular, automóvel). Comete crime de:",
+     "gabarito": "C",
+     "comentario": "Amarrar a vítima antes de subtrair é reduzi-la à impossibilidade de resistência: roubo próprio.",
+     "dispositivo": "CP, art. 157, caput",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-CE, Delegado · 2015"
+     },
+     "opcoes": [
+      "extorsão mediante sequestro.",
+      "extorsão.",
+      "roubo.",
+      "furto.",
+      "estelionato."
+     ]
+    },
+    {
+     "id": "a110-q27",
+     "tipo": "ce",
+     "enunciado": "João, com a intenção de subtrair um veículo, rendeu o motorista com o emprego de arma de fogo. Antes mesmo de ingressar no interior do veículo, o agente criminoso foi surpreendido pela polícia e, na tentativa de fuga, invadiu casa alheia, vindo a agredir um dos moradores. A partir da situação hipotética apresentada, julgue o item que se segue, com base no Código Penal. João deverá responder por tentativa de roubo, uma vez que a subtração não ocorreu por razões alheias à sua vontade.",
+     "gabarito": "C",
+     "comentario": "João usou a arma para render o motorista, mas foi impedido antes de obter a posse: tentativa. A agressão posterior na casa não consuma o roubo.",
+     "dispositivo": "CP, arts. 14, II, e 157",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TSE · Técnico Judiciário · Agente da Polícia Judicial · 2024"
+     }
+    },
+    {
+     "id": "a110-q28",
+     "tipo": "me",
+     "enunciado": "De acordo com o entendimento jurisprudencial do STJ, o agente que, mediante violência ou grave ameaça pelo uso de arma fogo, subtrai coisa alheia móvel para usá-la, sem intenção de tê-la como própria, ou seja, sem o ânimo de apossamento definitivo, configura",
+     "gabarito": "E",
+     "comentario": "Para o STJ, o roubo de uso é típico: houve a inversão da posse com grave ameaça. Roubo consumado.",
+     "dispositivo": "CP, art. 157; Súmula 582 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Delegado de Polícia · 2024"
+     },
+     "opcoes": [
+      "conduta atípica.",
+      "tentativa de roubo.",
+      "constrangimento ilegal.",
+      "furto consumado.",
+      "roubo consumado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a110-b6",
+   "titulo": "Roubo majorado",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 157, §§ 2º, 2º-A, 2º-B e 4º",
+    "texto": "§ 2º A pena aumenta-se de 1/3 (um terço) até metade:\nI – (revogado);\nII - se há o concurso de duas ou mais pessoas;\nIII - se a vítima está em serviço de transporte de valores e o agente conhece tal circunstância.\nIV - se a subtração for de veículo automotor que venha a ser transportado para outro Estado ou para o exterior;\nV - se o agente mantém a vítima em seu poder, restringindo sua liberdade.\nVI – se a subtração for de substâncias explosivas ou de acessórios que, conjunta ou isoladamente, possibilitem sua fabricação, montagem ou emprego.\nVII - se a violência ou grave ameaça é exercida com emprego de arma branca;\nVIII – se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia ou para transferência de dados, bem como equipamentos ou materiais ferroviários ou metroviários.\nIX – se a subtração for de aparelho de telefonia celular, de computador, inclusive portátil ou do tipo prancheta, ou de qualquer dispositivo eletrônico ou informático semelhante;\nX – se a subtração for de arma de fogo.\nXI – se a subtração for de petróleo e derivados, gás natural e suas frações recuperáveis, álcool etílico hidratado carburante e demais combustíveis fluidos carburantes, inclusive biocombustíveis, e óleos lubrificantes, removidos dos estabelecimentos de produção ou de quaisquer instalações de armazenamento e de transporte de combustíveis, incluídos dutos e unidades de transporte em qualquer modal.\n§ 2º-A A pena aumenta-se de 2/3 (dois terços):\nI – se a violência ou ameaça é exercida com emprego de arma de fogo;\nII – se há destruição ou rompimento de obstáculo mediante o emprego de explosivo ou de artefato análogo que cause perigo comum.\nIII – se do crime previsto no inciso XI do § 2º deste artigo resulta: a) suspensão ou paralisação das atividades do estabelecimento; b) desabastecimento; c) incêndio; d) poluição efetiva ou potencial ao meio ambiente; ou e) (VETADO).\n§ 2º-B. Se a violência ou grave ameaça é exercida com emprego de arma de fogo de uso restrito ou proibido, aplica-se em dobro a pena prevista no caput deste artigo."
+   },
+   "explicacao": "**§ 2º (de 1/3 até metade)**: concurso de pessoas; vítima em **transporte de valores** (sabendo); veículo levado a outro Estado ou ao exterior; **restrição da liberdade**; explosivos como objeto; **arma branca**; fios e cabos; **celular, computador**; **arma de fogo** como objeto; combustíveis. **§ 2º-A (2/3)**: ameaça ou violência com **arma de fogo**; destruição de obstáculo com **explosivo**. **§ 2º-B (dobro do caput)**: arma de fogo de **uso restrito ou proibido**. **Arma de brinquedo ou simulacro** não majora (a Súmula 174 do STJ foi cancelada), mas basta para a **grave ameaça**. A apreensão e a perícia da arma são **dispensáveis** se outras provas mostrarem o uso. **Súmula 443** do STJ: aumentar acima do mínimo exige **fundamentação concreta**, não basta contar majorantes. São **hediondos** o roubo com **restrição da liberdade** e com **arma de fogo**.",
+   "resumo": [
+    "§ 2º: 1/3 até metade.",
+    "Arma de fogo: + 2/3.",
+    "Uso restrito ou proibido: dobro.",
+    "Simulacro não majora.",
+    "Hediondo: restrição da liberdade e arma de fogo."
+   ],
+   "macete": "Branca soma até metade; fogo, dois terços; restrita, dobro.",
+   "pegadinhas": [
+    "Chamar majorante de qualificadora.",
+    "Aumentar por arma de brinquedo.",
+    "Tratar roubo com faca como hediondo."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q29",
+     "tipo": "me",
+     "enunciado": "O crime de roubo tem pena aumentada (art. 157, §§2º e 2º-A) se:",
+     "gabarito": "B",
+     "comentario": "É a hipótese do art. 157, § 2º, III.",
+     "dispositivo": "CP, art. 157, § 2º, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · EBSERH, Advogado · 2020"
+     },
+     "opcoes": [
+      "o bem subtraído é de propriedade de ente público.",
+      "a vítima está em serviço de transporte de valores e o agente conhece tal circunstância.",
+      "praticado em transporte público ou coletivo.",
+      "cometido por quem exerce cargo ou função pública.",
+      "cometido por ocupante de cargo em comissão de empresa pública."
+     ]
+    },
+    {
+     "id": "a110-q30",
+     "tipo": "me",
+     "enunciado": "Epicuro e Tales, com simulacro de arma de fogo, ameaçam o cobrador de um ônibus e subtraem dinheiro dele e de dois passageiros. Cometeram crime de:",
+     "gabarito": "E",
+     "comentario": "Três patrimônios atingidos no mesmo contexto: três roubos em concurso formal, aumentados pelo concurso de pessoas. O simulacro não majora.",
+     "dispositivo": "CP, arts. 70 e 157, § 2º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · DPE-PR, Defensor Público · 2012"
+     },
+     "opcoes": [
+      "roubo qualificado pelo uso de arma de fogo.",
+      "roubo qualificado em concurso material de crimes.",
+      "roubo simples em concurso material de crimes.",
+      "furto qualificado em concurso material de crimes.",
+      "roubo majorado em concurso de crimes."
+     ]
+    },
+    {
+     "id": "a110-q31",
+     "tipo": "me",
+     "enunciado": "Jeremias aproximou-se de um veículo parado no semáforo e, embora não portasse arma, fazendo gestos de que estaria armado, subtraiu a carteira do motorista. Jeremias responderá por:",
+     "gabarito": "D",
+     "comentario": "Simular estar armado é grave ameaça, mas sem arma não há majorante: roubo simples.",
+     "dispositivo": "CP, art. 157, caput",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRT8, Analista Judiciário · 2010"
+     },
+     "opcoes": [
+      "roubo qualificado pelo emprego de arma.",
+      "furto simples.",
+      "furto qualificado.",
+      "roubo simples.",
+      "apropriação indébita."
+     ]
+    },
+    {
+     "id": "a110-q32",
+     "tipo": "me",
+     "enunciado": "No que se refere ao roubo com emprego de arma, é correto afirmar:",
+     "gabarito": "C",
+     "comentario": "Arma de brinquedo não majora. A causa de aumento atua na terceira fase, comunica-se aos coautores e não é aplicada à pena do latrocínio.",
+     "dispositivo": "CP, arts. 30 e 157, §§ 2º-A e 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TJ-AP, Juiz · 2014"
+     },
+     "opcoes": [
+      "é circunstância qualificadora, computada na primeira fase da dosimetria.",
+      "o STJ orienta-se pela configuração dessa causa no emprego de arma de brinquedo.",
+      "a doutrina majoritária considera que arma de brinquedo não caracteriza essa causa.",
+      "seu efeito legal incide nas penas do latrocínio.",
+      "em princípio, não se comunica aos demais agentes."
+     ]
+    },
+    {
+     "id": "a110-q33",
+     "tipo": "ce",
+     "enunciado": "João, com a intenção de subtrair um veículo, rendeu o motorista com o emprego de arma de fogo. Antes mesmo de ingressar no interior do veículo, o agente criminoso foi surpreendido pela polícia e, na tentativa de fuga, invadiu casa alheia, vindo a agredir um dos moradores. A partir da situação hipotética apresentada, julgue o item que se segue, com base no Código Penal. Se a arma empregada para a prática do delito for de uso restrito ou proibido, a pena do roubo será aplicada em dobro.",
+     "gabarito": "C",
+     "comentario": "Com arma de uso restrito ou proibido, aplica-se em dobro a pena do caput.",
+     "dispositivo": "CP, art. 157, § 2º-B",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TSE · Técnico Judiciário · Agente da Polícia Judicial · 2024"
+     }
+    },
+    {
+     "id": "a110-q34",
+     "tipo": "ce",
+     "enunciado": "No roubo praticado com arma branca, a pena é aumentada de um terço até metade.",
+     "gabarito": "C",
+     "comentario": "A arma branca voltou ao rol com a Lei nº 13.964/2019.",
+     "dispositivo": "CP, art. 157, § 2º, VII",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a110-q35",
+     "tipo": "ce",
+     "enunciado": "Todo roubo majorado pelo concurso de duas ou mais pessoas é crime hediondo.",
+     "gabarito": "E",
+     "comentario": "O concurso de pessoas, sozinho, não torna o roubo hediondo.",
+     "dispositivo": "Lei nº 8.072/1990, art. 1º, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a110-b7",
+   "titulo": "Roubo qualificado pelo resultado e latrocínio",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 157, §§ 3º e 5º",
+    "texto": "§ 3º Se da violência resulta:\nI – lesão corporal grave, a pena é de reclusão de 7 (sete) a 18 (dezoito) anos, e multa;\nII – morte, a pena é de reclusão, de 24 (vinte e quatro) a 30 (trinta) anos, e multa."
+   },
+   "explicacao": "Se da **violência** resulta **lesão grave**: **7 a 18 anos**. Se resulta **morte** (**latrocínio**): **24 a 30 anos** (Lei nº 15.397/2026; antes, 20 a 30), e multa. Ambos são **hediondos**. O resultado pode vir de **dolo ou culpa**. Latrocínio é crime **patrimonial**: julgado pelo **juiz singular**, não pelo júri (**Súmula 603** do STF). Consumação pela **morte**: há latrocínio consumado mesmo **sem a subtração** (**Súmula 610** do STF). Morte **tentada** com subtração consumada ou tentada é **latrocínio tentado**. Se, por **erro na execução**, morre o **comparsa**, ainda há latrocínio. Se o crime é de organização criminosa ultraviolenta e há morte, a pena é de **20 a 40 anos** (§ 5º).",
+   "resumo": [
+    "Lesão grave: 7 a 18 anos.",
+    "Latrocínio: 24 a 30 anos.",
+    "Morte consumada = latrocínio consumado.",
+    "Competência do juiz singular.",
+    "Os dois resultados são hediondos."
+   ],
+   "macete": "No latrocínio quem manda é a morte.",
+   "pegadinhas": [
+    "Levar o latrocínio ao júri.",
+    "Chamar de tentado quando houve morte e nada foi levado.",
+    "Aplicar arrependimento posterior a crime com grave ameaça."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q36",
+     "tipo": "me",
+     "enunciado": "A e B, agindo em concurso, mediante grave ameaça com emprego de arma de fogo, abordam C, que reage após o anúncio do assalto. Ante a reação, B efetua um disparo contra C, mas por erro na execução, o projétil atinge o comparsa A, causando-lhe a morte. B então foge, sem realizar a subtração. Esse fato configura:",
+     "gabarito": "D",
+     "comentario": "A morte decorreu da violência do assalto; o erro na execução não muda o crime, e a Súmula 610 dispensa a subtração: latrocínio consumado.",
+     "dispositivo": "CP, arts. 73 e 157, § 3º, II; Súmula 610 do STF",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · TJ-SP, Juiz · 2013"
+     },
+     "opcoes": [
+      "roubo tentado e homicídio consumado, em concurso material.",
+      "latrocínio tentado.",
+      "homicídio consumado.",
+      "latrocínio consumado."
+     ]
+    },
+    {
+     "id": "a110-q37",
+     "tipo": "ce",
+     "enunciado": "Roberto, com arma de fogo em punho, abordou Mário, vigilante de um museu, tendo solicitado que ele abrisse a porta da sala principal da instituição. Para convencer Mário a fazer o que pedia, Roberto ameaçou matar a esposa de Mário, tendo afirmado ainda que ela estaria mantida como refém por um comparsa seu naquele exato momento. Aterrorizado e por acreditar plenamente na ameaça, Mário abriu a sala. Roberto então subtraiu uma valiosa obra de arte e empreendeu fuga. Ao sair do museu e caminhar apressadamente pela rua, Roberto avistou seu desafeto Lúcio na calçada oposta, contra quem desferiu disparo de arma de fogo com a intenção de matá-lo. Contudo, por um erro de pontaria, o tiro não atingiu Lúcio, mas Helena, uma pedestre alheia à situação, que faleceu imediatamente em decorrência do disparo. Três dias após os fatos, antes que a polícia ou o Ministério Público concluíssem as investigações, Roberto, com sentimento de profundo remorso por suas ações, dirigiu-se anonimamente à delegacia e devolveu, de forma voluntária, a obra de arte intacta. Posteriormente, ele foi identificado, capturado e levado a julgamento. Com base nessa situação hipotética e no disposto no Código Penal, julgue o item que se segue. A devolução voluntária e intacta da obra de arte por Roberto, ocorrida antes do recebimento da denúncia, configura arrependimento posterior, o que lhe assegura a redução da pena de um a dois terços em relação ao crime contra o patrimônio.",
+     "gabarito": "E",
+     "comentario": "O arrependimento posterior só vale para crimes **sem violência ou grave ameaça** à pessoa. Houve grave ameaça contra o vigilante.",
+     "dispositivo": "CP, art. 16",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-DF · Delegado de Polícia · 2026"
+     }
+    },
+    {
+     "id": "a110-q38",
+     "tipo": "ce",
+     "enunciado": "O latrocínio, por envolver o resultado morte, é julgado pelo Tribunal do Júri.",
+     "gabarito": "E",
+     "comentario": "É crime contra o patrimônio, de competência do juiz singular.",
+     "dispositivo": "Súmula 603 do STF",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a110-q39",
+     "tipo": "ce",
+     "enunciado": "Se o agente mata a vítima para roubá-la, mas foge sem conseguir levar nenhum bem, responde por latrocínio consumado.",
+     "gabarito": "C",
+     "comentario": "Súmula 610 do STF: há latrocínio quando o homicídio se consuma, ainda que não se realize a subtração.",
+     "dispositivo": "CP, art. 157, § 3º, II; Súmula 610 do STF",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a110-b8",
+   "titulo": "Extorsão, sequestro relâmpago e extorsão indireta",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 158 e 160",
+    "texto": "Art. 158 - Constranger alguém, mediante violência ou grave ameaça, e com o intuito de obter para si ou para outrem indevida vantagem econômica, a fazer, tolerar que se faça ou deixar de fazer alguma coisa:\nPena - reclusão, de quatro a dez anos, e multa.\n§ 1º - Se o crime é cometido por duas ou mais pessoas, ou com emprego de arma, aumenta-se a pena de um terço até metade.\n§ 2º - Aplica-se à extorsão praticada mediante violência o disposto no § 3º do artigo anterior.\n§ 3o Se o crime é cometido mediante a restrição da liberdade da vítima, e essa condição é necessária para a obtenção da vantagem econômica, a pena é de reclusão, de 6 (seis) a 12 (doze) anos, além da multa; se resulta lesão corporal grave ou morte, aplicam-se as penas previstas no art. 159, §§ 2o e 3o, respectivamente.\n§ 4º Se os crimes previstos neste artigo são cometidos por integrante de organização criminosa, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas, aplica-se em triplo a respectiva pena.\nArt. 160 - Exigir ou receber, como garantia de dívida, abusando da situação de alguém, documento que pode dar causa a procedimento criminal contra a vítima ou contra terceiro:\nPena - reclusão, de um a três anos, e multa."
+   },
+   "explicacao": "Extorsão é **constranger**, com violência ou grave ameaça, para obter **vantagem econômica indevida**, fazendo a vítima **fazer, tolerar ou deixar de fazer** algo. No **roubo** o agente toma a coisa; na extorsão a **colaboração da vítima é indispensável**. É crime **formal**: consuma-se **sem a obtenção da vantagem** (**Súmula 96** do STJ), mas depende do constrangimento. **§ 1º**: duas ou mais pessoas ou arma, aumento de **1/3 até metade**. **§ 3º** (**sequestro relâmpago**): restrição da liberdade necessária à vantagem, **6 a 12 anos**; com lesão grave ou morte, as penas do art. 159. A forma do § 3º é **hedionda**; a extorsão simples, mesmo armada, não. Funcionário que usa **violência ou grave ameaça** comete **extorsão**, não concussão. A **extorsão indireta** (art. 160) é exigir ou receber, como garantia de dívida e abusando da situação, **documento que possa gerar processo criminal**.",
+   "resumo": [
+    "Formal: a vantagem é exaurimento.",
+    "Precisa da colaboração da vítima.",
+    "§ 3º é hediondo.",
+    "Violência por funcionário: extorsão.",
+    "Indireta: documento como garantia."
+   ],
+   "macete": "Roubo tira; extorsão faz entregar.",
+   "pegadinhas": [
+    "Exigir a vantagem para consumar.",
+    "Chamar de roubo o cheque que a vítima precisa preencher.",
+    "Dizer que a extorsão armada é hedionda."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q40",
+     "tipo": "ce",
+     "enunciado": "Em cada um dos itens subseqüentes, é apresentada uma situação hipotética a respeito dos crimes contra o patrimônio e a administração pública, seguida de uma assertiva a ser julgada. Um indivíduo, mediante violência e grave ameaça exercida com o emprego de um revólver municiado, exigiu que a vítima preenchesse e assinasse um cheque no valor de R$ 4 mil, entregando-o posteriormente para ser sacado no banco. Nessa situação, o indivíduo praticou um crime de roubo, com a causa de aumento de pena devido ao emprego de arma.",
+     "gabarito": "E",
+     "comentario": "A vítima precisou **colaborar**, preenchendo e assinando o cheque: o crime é extorsão com emprego de arma, não roubo.",
+     "dispositivo": "CP, art. 158, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2004"
+     }
+    },
+    {
+     "id": "a110-q41",
+     "tipo": "me",
+     "enunciado": "A respeito dos crimes contra o patrimônio, assinale a opção correta.",
+     "gabarito": "D",
+     "comentario": "Na concussão o funcionário exige sem violência ou grave ameaça; havendo uma delas, o caso é de extorsão. As demais contrariam o roubo impróprio, a Súmula 610 do STF, o furto mediante fraude eletrônica e o requisito de facilitar a libertação na delação.",
+     "dispositivo": "CP, arts. 155, § 4º-B, 157, § 1º, 158, 159, § 4º, e 316",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2008"
+     },
+     "opcoes": [
+      "Considere a seguinte situação hipotética. Roberto tinha a intenção de praticar a subtração patrimonial não-violenta do automóvel de Geraldo. No entanto, durante a execução do crime, estando Roberto já dentro do veículo, Geraldo apareceu e foi correndo em direção ao veículo. Roberto, para assegurar a detenção do automóvel, ameaçou Geraldo gravemente, conseguindo, assim, cessar a ação da vítima e se evadir do local. Nessa situação, Roberto responderá pelos crimes de ameaça e furto, em concurso material.",
+      "Considere a seguinte situação hipotética. Fernando, pretendendo roubar, com emprego de arma de fogo municiada, R$ 20.000,00 que Alexandre acabara de sacar em banco, abordou-o no caminho para casa. Alexandre, no entanto, reagiu, e Fernando o matou mediante o disparo de seis tiros, empreendendo fuga em seguida, sem consumar a subtração patrimonial. Nessa situação, Fernando responderá por crime de latrocínio tentado.",
+      "Considere a seguinte situação hipotética. Renato, valendo-se de fraude eletrônica, conseguiu subtrair mais de R$ 3.000,00 da conta bancária de Ernane por meio do sistema de Internet banking da Caixa Econômica Federal. Nessa situação, Renato responderá por crime de estelionato.",
+      "Uma das distinções entre o crime de concussão e o de extorsão é que, no primeiro tipo penal, o funcionário público deve exigir a indevida vantagem sem o uso de violência ou de grave ameaça, que são elementos do segundo tipo penal referido.",
+      "No crime de extorsão mediante seqüestro, faz jus à delação premiada o co-autor que delatou os comparsas e indicou o local do cativeiro, ainda que reste comprovado que a vítima tenha sido liberada após configurada a expectativa de êxito da prática delituosa, isto é, após o recebimento do dinheiro exigido como preço do resgate."
+     ]
+    },
+    {
+     "id": "a110-q42",
+     "tipo": "me",
+     "enunciado": "Josefa descobre, em arquivos de um computador vendido por Mário, provas de que ele trai a esposa. Exige R$ 10.000,00 para não revelar os arquivos à esposa dele. Mário paga, mas avisa a polícia, que prende Josefa em flagrante. Josefa cometeu:",
+     "gabarito": "E",
+     "comentario": "A ameaça de revelar o segredo constrangeu a vítima a pagar: extorsão.",
+     "dispositivo": "CP, art. 158",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · MPE-SP, Analista de Promotoria · 2015"
+     },
+     "opcoes": [
+      "furto dos arquivos em concurso material com extorsão.",
+      "ameaça (art. 147).",
+      "nenhum crime, pois os arquivos chegaram a ela por descuido de Mário.",
+      "roubo tentado.",
+      "extorsão."
+     ]
+    },
+    {
+     "id": "a110-q43",
+     "tipo": "me",
+     "enunciado": "A respeito dos crimes contra o patrimônio, é correto afirmar que:",
+     "gabarito": "D",
+     "comentario": "A extorsão é formal (Súmula 96). Furto de uso é atípico, a morte sem subtração é latrocínio consumado e não há dano culposo.",
+     "dispositivo": "CP, art. 158; Súmula 96 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · TJ-MS, Juiz · 2015"
+     },
+     "opcoes": [
+      "no furto de uso de coisa infungível restituída imediatamente, há pena de detenção reduzida.",
+      "se o agente consuma o homicídio mas não subtrai bens por circunstâncias alheias, responde por homicídio qualificado consumado.",
+      "o dano admite modalidades dolosa e culposa.",
+      "o crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.",
+      "são causas exclusivas de aumento na apropriação indébita apenas depósito necessário ou razão de ofício."
+     ]
+    },
+    {
+     "id": "a110-q44",
+     "tipo": "me",
+     "enunciado": "Pedro empresta R$ 50.000,00 a João, mas exige, como garantia, que João confesse por escrito ter traído a esposa e fraudado a empresa onde trabalham. João cede para obter o empréstimo. A conduta de Pedro:",
+     "gabarito": "E",
+     "comentario": "Exigir, como garantia de dívida, escrito que pode gerar processo criminal é extorsão indireta.",
+     "dispositivo": "CP, art. 160",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-CE, Delegado · 2015"
+     },
+     "opcoes": [
+      "é isenta de pena, por consentimento da vítima.",
+      "configura exercício arbitrário das próprias razões.",
+      "é atípica, por ausência de previsão legal.",
+      "configura constrangimento ilegal.",
+      "configura extorsão indireta."
+     ]
+    },
+    {
+     "id": "a110-q45",
+     "tipo": "me",
+     "enunciado": "Quem exige, como garantia de dívida, abusando da situação de alguém, documento que pode dar causa a procedimento criminal contra a vítima, comete crime de extorsão:",
+     "gabarito": "D",
+     "comentario": "É a descrição do art. 160.",
+     "dispositivo": "CP, art. 160",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRT3, Analista Judiciário · 2009"
+     },
+     "opcoes": [
+      "mediante sequestro.",
+      "consumada, em seu tipo fundamental.",
+      "tentada, em seu tipo fundamental.",
+      "indireta.",
+      "qualificada, na forma tentada."
+     ]
+    },
+    {
+     "id": "a110-q46",
+     "tipo": "me",
+     "enunciado": "Durante uma reestruturação em determinada empresa, Diana, descontente com as atitudes de Bruno, seu colega de trabalho que exerce cargo de chefia, o chantageou para obter vantagens pessoais no trabalho. Diana, mediante grave ameaça, afirmou que divulgaria informações confidenciais sobre a vida pessoal de Bruno caso ele não lhe concedesse um cargo mais elevado na empresa. Nessa situação hipotética, Diana praticou o crime de",
+     "gabarito": "C",
+     "comentario": "Houve constrangimento por grave ameaça para obter vantagem indevida no trabalho: extorsão sem qualificadora.",
+     "dispositivo": "CP, art. 158",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Escrivão de Polícia · 2024"
+     },
+     "opcoes": [
+      "extorsão qualificada pelo meio grave de ameaça.",
+      "extorsão privilegiada por motivo de vingança.",
+      "extorsão comum.",
+      "extorsão mediante sequestro.",
+      "extorsão tentada."
+     ]
+    },
+    {
+     "id": "a110-q47",
+     "tipo": "ce",
+     "enunciado": "Julgue o próximo item de acordo com o Código Penal, a Lei Maria da Penha (Lei n.º 11.340/2006) e a jurisprudência dos tribunais superiores. No caso do crime de extorsão, tem-se por consumado o delito no momento em que o sujeito ativo exige da vítima o comportamento por esta indesejado, configurando mero exaurimento o efetivo constrangimento à vítima.",
+     "gabarito": "E",
+     "comentario": "O item inverteu: o **constrangimento** da vítima integra a consumação; exaurimento é a **obtenção da vantagem** (Súmula 96 do STJ).",
+     "dispositivo": "CP, art. 158; Súmula 96 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STJ · Analista Judiciário · Área Judiciária · 2024"
+     }
+    },
+    {
+     "id": "a110-q48",
+     "tipo": "ce",
+     "enunciado": "Em relação a crimes contra o patrimônio, julgue o item a seguir. A pena aplicável por crime de extorsão praticado com emprego de arma de fogo será cumprida em regime inicialmente fechado, por expressa previsão legal, ainda que o condenado seja réu primário e tenha bons antecedentes.",
+     "gabarito": "E",
+     "comentario": "Não há previsão legal de regime inicial fechado obrigatório para a extorsão com arma, que nem sequer é hedionda nessa forma. O regime segue o art. 33.",
+     "dispositivo": "CP, arts. 33 e 158, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRF 6ª Região · Analista Judiciário · Área Judiciária · 2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a110-b9",
+   "titulo": "Extorsão mediante sequestro",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 159",
+    "texto": "Art. 159 - Seqüestrar pessoa com o fim de obter, para si ou para outrem, qualquer vantagem, como condição ou preço do resgate:\nPena - reclusão, de oito a quinze anos.\n§ 1o Se o seqüestro dura mais de 24 (vinte e quatro) horas, se o seqüestrado é menor de 18 (dezoito) ou maior de 60 (sessenta) anos, ou se o crime é cometido por bando ou quadrilha.\nPena - reclusão, de doze a vinte anos.\n§ 2º - Se do fato resulta lesão corporal de natureza grave:\nPena - reclusão, de dezesseis a vinte e quatro anos.\n§ 3º - Se resulta a morte:\nPena - reclusão, de vinte e quatro a trinta anos.\n§ 4 º- Se o crime é cometido em concurso, o concorrente que o denunciar à autoridade, facilitando a libertação do seqüestrado, terá sua pena reduzida de um a dois terços.\n§ 5º Se os crimes previstos neste artigo são cometidos por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil, aumenta-se a respectiva pena em 2/3 (dois terços)."
+   },
+   "explicacao": "**Sequestrar pessoa** para obter **qualquer vantagem** como condição ou preço do resgate: **8 a 15 anos**. Consuma-se com a **privação da liberdade**, sem precisar do pagamento, e é crime **permanente**. Qualificadoras: **§ 1º (12 a 20)** mais de **24 horas**, vítima **menor de 18 ou maior de 60**, ou **bando/quadrilha** (hoje, associação criminosa); **§ 2º (16 a 24)** lesão grave; **§ 3º (24 a 30)** morte. **Todas as formas são hediondas.** A **delação** do **§ 4º** reduz de **1/3 a 2/3** a pena do concorrente que denunciar e **facilitar a libertação** do sequestrado. Organização criminosa ultraviolenta: aumento de **2/3** (§ 5º).",
+   "resumo": [
+    "Consuma com o sequestro; resgate é exaurimento.",
+    "Mais de 24 h, menor de 18 ou maior de 60: 12 a 20.",
+    "Morte: 24 a 30.",
+    "Delação precisa facilitar a libertação.",
+    "Hediondo em todas as formas."
+   ],
+   "macete": "Delatar sem libertar não reduz.",
+   "pegadinhas": [
+    "Falar em 48 horas ou 12 horas.",
+    "Reduzir a vantagem a resgate em dinheiro sem ler o tipo.",
+    "Exigir pagamento para consumar."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q49",
+     "tipo": "me",
+     "enunciado": "Mévio, endividado, sequestra o próprio pai (70 anos) para obter de seus irmãos R$ 100.000,00 de resgate, com ajuda de Caio. Após 13 horas, Caio se arrepende e denuncia o crime à polícia, que liberta a vítima. É correto afirmar que:",
+     "gabarito": "E",
+     "comentario": "A vítima tem mais de 60 anos, o que qualifica. A isenção entre parentes não vale em crime com violência nem contra pessoa com 60 anos ou mais.",
+     "dispositivo": "CP, arts. 159, § 1º, e 183, I e III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · IPSMI, Procurador · 2016"
+     },
+     "opcoes": [
+      "Mévio e Caio praticaram extorsão mediante sequestro qualificada, pois o crime durou mais de 12 horas.",
+      "Mévio é isento de pena, por ser crime contra o patrimônio em prejuízo de ascendente.",
+      "a ação penal, quanto a Mévio, é condicionada à representação, por ser crime contra ascendente.",
+      "Caio não faz jus à redução de pena, por se tratar de forma qualificada.",
+      "Mévio e Caio praticaram extorsão mediante sequestro qualificada, por se tratar de vítima idosa."
+     ]
+    },
+    {
+     "id": "a110-q50",
+     "tipo": "me",
+     "enunciado": "Quanto ao crime de extorsão mediante sequestro, é correto afirmar que:",
+     "gabarito": "A",
+     "comentario": "É a delação do § 4º. O tipo fala em qualquer vantagem, a morte qualifica no § 3º e o prazo é de 24 horas.",
+     "dispositivo": "CP, art. 159, §§ 1º, 3º e 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · TJ-SP, Juiz · 2015"
+     },
+     "opcoes": [
+      "se o crime é cometido em concurso, o concorrente que o denunciar à autoridade, facilitando a libertação do sequestrado, terá a pena reduzida de 1 a 2/3.",
+      "a vantagem almejada é necessariamente o pagamento do preço do resgate.",
+      "se resultar em morte da vítima, tipifica-se homicídio.",
+      "a pena é aumentada quando o sequestro superar, no mínimo, 48 horas."
+     ]
+    },
+    {
+     "id": "a110-q51",
+     "tipo": "ce",
+     "enunciado": "A extorsão mediante sequestro consuma-se com o pagamento do resgate.",
+     "gabarito": "E",
+     "comentario": "Consuma-se com a privação da liberdade com o fim de obter a vantagem.",
+     "dispositivo": "CP, art. 159",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a110-b10",
+   "titulo": "Usurpação e dano",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 161 a 167",
+    "texto": "Art. 163 - Destruir, inutilizar ou deteriorar coisa alheia:\nPena - detenção, de um a seis meses, ou multa. Dano qualificado\nParágrafo único - Se o crime é cometido:\nI - com violência à pessoa ou grave ameaça;\nII - com emprego de substância inflamável ou explosiva, se o fato não constitui crime mais grave\nIII - contra o patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos;\nIV - por motivo egoístico ou com prejuízo considerável para a vítima:\nPena - detenção, de seis meses a três anos, e multa, além da pena correspondente à violência.\nArt. 167 - Nos casos do art. 163, do inciso IV do seu parágrafo e do art. 164, somente se procede mediante queixa."
+   },
+   "explicacao": "Na **usurpação** estão a **alteração de limites**, a usurpação de águas e o **esbulho possessório** (invadir terreno ou edifício alheio, com violência, ameaça ou mais de duas pessoas em concurso). **Dano**: destruir, inutilizar ou deteriorar coisa alheia. **Só existe dano doloso**; o culposo é questão cível. É **qualificado** (6 meses a 3 anos de detenção, e multa) por **violência ou grave ameaça**; **substância inflamável ou explosiva**; contra o **patrimônio público**, de entidades da administração indireta ou de **concessionária de serviço público**; por **motivo egoístico** ou com **prejuízo considerável**. **Queixa** no dano simples, no qualificado do inciso IV e na introdução de animais. O STJ tem afastado o dano do **preso que quebra a cela apenas para fugir**, por falta de intenção de causar prejuízo.",
+   "resumo": [
+    "Não há dano culposo.",
+    "Patrimônio público qualifica.",
+    "Dano simples: queixa.",
+    "Violência qualifica e soma a pena dela.",
+    "Esbulho: violência, ameaça ou mais de duas pessoas."
+   ],
+   "macete": "Dano sem querer é só indenização.",
+   "pegadinhas": [
+    "Criar dano culposo.",
+    "Dizer que o dano simples é de ação pública.",
+    "Achar que a violência descaracteriza o dano."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q52",
+     "tipo": "me",
+     "enunciado": "Pedro, não observando seu dever objetivo de cuidado ao pedalar, choca-se com um telefone público e o destrói totalmente. Pedro:",
+     "gabarito": "D",
+     "comentario": "O dano só é punido a título de dolo. A batida por descuido gera apenas reparação civil.",
+     "dispositivo": "CP, arts. 18, parágrafo único, e 163",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · Exame de Ordem Unificado · 2011"
+     },
+     "opcoes": [
+      "deverá ser responsabilizado pelo crime de dano simples, somente.",
+      "deverá ser responsabilizado pelo crime de dano qualificado, somente.",
+      "deverá ser responsabilizado pelo crime de dano qualificado, sem prejuízo da obrigação de reparar o dano.",
+      "não será responsabilizado penalmente."
+     ]
+    },
+    {
+     "id": "a110-q53",
+     "tipo": "me",
+     "enunciado": "Entre outras possibilidades, o crime de dano do art. 163 do CP é qualificado se cometido:",
+     "gabarito": "E",
+     "comentario": "O patrimônio da União, do Estado e do Município está no inciso III do parágrafo único.",
+     "dispositivo": "CP, art. 163, parágrafo único, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · Pref. Andradina-SP · 2017"
+     },
+     "opcoes": [
+      "por motivo fútil.",
+      "por duas ou mais pessoas.",
+      "durante o repouso noturno.",
+      "em situação de calamidade pública.",
+      "contra o patrimônio da União, Estado ou Município."
+     ]
+    },
+    {
+     "id": "a110-q54",
+     "tipo": "me",
+     "enunciado": "Assinale a opção em que é corretamente citado tipo penal, previsto no CP, que se procede mediante ação penal privada.",
+     "gabarito": "C",
+     "comentario": "O dano simples se procede mediante queixa.",
+     "dispositivo": "CP, art. 167",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-PE · Titular de Serviços de Notas e de Registros · 2024"
+     },
+     "opcoes": [
+      "crime de violação do segredo profissional",
+      "crime de invasão de dispositivo informático",
+      "dano simples",
+      "estelionato na forma de defraudação de penhor",
+      "crime de alteração de limites"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a110-b11",
+   "titulo": "Apropriação indébita",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 168 a 170",
+    "texto": "Art. 168 - Apropriar-se de coisa alheia móvel, de que tem a posse ou a detenção:\nPena - reclusão, de um a quatro anos, e multa.\n§ 1º - A pena é aumentada de um terço, quando o agente recebeu a coisa:\nI - em depósito necessário;\nII - na qualidade de tutor, curador, síndico, liquidatário, inventariante, testamenteiro ou depositário judicial;\nIII - em razão de ofício, emprego ou profissão."
+   },
+   "explicacao": "O agente já tem a **posse ou a detenção legítima** (desvigiada) de coisa alheia móvel e **depois** passa a agir como dono. O **dolo é posterior** à posse; se já existia ao receber, com engano, é **estelionato**. Se a posse é **vigiada** e ele leva, é **furto**. Pena de **1 a 4 anos e multa**, aumentada de **1/3** se recebeu em **depósito necessário**; como tutor, curador, inventariante, depositário judicial e semelhantes; ou em razão de **ofício, emprego ou profissão**. Há **apropriação de coisa havida por erro**, de **tesouro** e de **coisa achada** (não restituir ou entregar em **15 dias**). Aplica-se o **privilégio** do furto (art. 170). Funcionário público que se apropria de bem que detém pelo cargo comete **peculato**. **Não há forma culposa**.",
+   "resumo": [
+    "Posse legítima antes; dolo depois.",
+    "Dolo desde o início com engano: estelionato.",
+    "Emprego, ofício ou profissão: + 1/3.",
+    "Coisa achada: prazo de 15 dias.",
+    "Admite privilégio."
+   ],
+   "macete": "Recebeu de boa-fé e depois ficou: apropriação.",
+   "pegadinhas": [
+    "Chamar de furto quem já tinha a posse desvigiada.",
+    "Admitir apropriação culposa.",
+    "Esquecer a profissão na causa de aumento."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q55",
+     "tipo": "me",
+     "enunciado": "Baco aluga 4 filmes numa locadora e os leva para casa. Passado o prazo, decide devolver só 3 e ficar definitivamente com o quarto. Essa conduta configura:",
+     "gabarito": "A",
+     "comentario": "A posse era legítima pela locação e a intenção de ficar surgiu depois: apropriação indébita.",
+     "dispositivo": "CP, art. 168",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-SP, Agente de Polícia · 2013"
+     },
+     "opcoes": [
+      "apropriação indébita.",
+      "furto.",
+      "roubo.",
+      "receptação.",
+      "peculato."
+     ]
+    },
+    {
+     "id": "a110-q56",
+     "tipo": "me",
+     "enunciado": "No tocante aos crimes contra o patrimônio, é correto afirmar que:",
+     "gabarito": "D",
+     "comentario": "O art. 170 estende o privilégio do furto. Coisa comum é crime (art. 156), extorsão não admite arrependimento posterior e não há dano culposo.",
+     "dispositivo": "CP, arts. 155, § 2º, e 170",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · BCB, Analista · 2006"
+     },
+     "opcoes": [
+      "a subtração de coisa comum não constitui crime.",
+      "é cabível o arrependimento posterior no crime de extorsão.",
+      "o dano culposo constitui infração de menor potencial ofensivo.",
+      "a apropriação indébita admite a figura privilegiada do delito.",
+      "no estelionato praticado em prejuízo de irmão, a ação penal é privada."
+     ]
+    },
+    {
+     "id": "a110-q57",
+     "tipo": "me",
+     "enunciado": "No crime de apropriação indébita:",
+     "gabarito": "C",
+     "comentario": "Vale o privilégio. O dolo é posterior, há casos de representação pelo art. 182, não existe forma culposa e a profissão também aumenta a pena.",
+     "dispositivo": "CP, arts. 168, § 1º, III, e 170",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRT18, Juiz · 2014"
+     },
+     "opcoes": [
+      "o dolo é antecedente à posse.",
+      "a ação penal é sempre pública incondicionada, independentemente da condição da vítima.",
+      "o juiz pode reduzir a pena se primário o criminoso e de pequeno valor a coisa apropriada.",
+      "é possível o perdão judicial no caso de apropriação indébita culposa.",
+      "há aumento da pena quando o agente recebe a coisa em razão de emprego, mas não de profissão."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a110-b12",
+   "titulo": "Apropriação indébita previdenciária",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, art. 168-A",
+    "texto": "Art. 168-A. Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional:\nPena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.\n§ 1o Nas mesmas penas incorre quem deixar de:\nI – recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público;\nII – recolher contribuições devidas à previdência social que tenham integrado despesas contábeis ou custos relativos à venda de produtos ou à prestação de serviços;\nIII - pagar benefício devido a segurado, quando as respectivas cotas ou valores já tiverem sido reembolsados à empresa pela previdência social.\n§ 2o É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.\n§ 3o É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:\nI – tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios; ou\nII – o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais."
+   },
+   "explicacao": "**Deixar de repassar** à previdência as contribuições recolhidas dos contribuintes: **2 a 5 anos e multa**. É crime **omissivo**, de competência federal, e dispensa o fim de ficar com o dinheiro. Para o STJ (**Tema 1166**), a figura do desconto não repassado é **material** e só se consuma com a **constituição definitiva do crédito** na via administrativa. **Extinção da punibilidade** (§ 2º): declarar, confessar, **pagar e informar antes do início da ação fiscal**; legislação especial (Lei nº 10.684/2003) e a jurisprudência admitem também o pagamento integral posterior, então leia se a questão pede o texto do Código. **Perdão ou só multa** (§ 3º): primário e de bons antecedentes que **pague depois da ação fiscal e antes da denúncia**, ou **débito** até o mínimo para execução fiscal. O **devedor contumaz** fica fora da extinção do § 2º (§ 5º).",
+   "resumo": [
+    "Pena: 2 a 5 anos e multa.",
+    "Consuma com a constituição definitiva do crédito.",
+    "Pagamento antes da ação fiscal extingue a punibilidade.",
+    "Depois, antes da denúncia: perdão ou multa.",
+    "Devedor contumaz perde a extinção do § 2º."
+   ],
+   "macete": "Antes do fisco: extingue. Antes da denúncia: perdoa ou multa.",
+   "pegadinhas": [
+    "Dizer que consuma sem o crédito constituído.",
+    "Chamar a extinção de simples redução de pena.",
+    "Confundir com sonegação de contribuição."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q58",
+     "tipo": "me",
+     "enunciado": "No tocante ao crime de apropriação indébita previdenciária, é correto afirmar que o pagamento da contribuição, importância ou valor e dos acessórios, se realizado antes do início da ação fiscal:",
+     "gabarito": "B",
+     "comentario": "Pelo § 2º, o pagamento acompanhado da declaração e confissão, antes da ação fiscal, extingue a punibilidade.",
+     "dispositivo": "CP, art. 168-A, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · AFAP, Fiscal · 2019"
+     },
+     "opcoes": [
+      "apenas reduz a pena pela metade.",
+      "extingue a punibilidade.",
+      "é causa de diminuição de pena de 1/3 a 2/3.",
+      "configura arrependimento posterior comum.",
+      "não produz nenhum efeito penal."
+     ]
+    },
+    {
+     "id": "a110-q59",
+     "tipo": "me",
+     "enunciado": "No crime de apropriação indébita previdenciária, o juiz poderá deixar de aplicar a pena ou aplicar somente a de multa (perdão judicial) se o agente for primário e de bons antecedentes, desde que:",
+     "gabarito": "A",
+     "comentario": "É a hipótese do § 3º, I.",
+     "dispositivo": "CP, art. 168-A, § 3º, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRF5, Analista · 2012"
+     },
+     "opcoes": [
+      "tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios.",
+      "seja reincidente em qualquer crime patrimonial.",
+      "tenha agido mediante fraude qualificada.",
+      "o valor devido seja superior ao estabelecido para ajuizamento de execuções fiscais.",
+      "jamais tenha havido recolhimento, ainda que parcial."
+     ]
+    },
+    {
+     "id": "a110-q60",
+     "tipo": "me",
+     "enunciado": "É correto afirmar sobre o perdão judicial no crime de apropriação indébita previdenciária que, quando aplicado pelo juiz:",
+     "gabarito": "B",
+     "comentario": "O § 3º permite deixar de aplicar a pena ou aplicar somente a multa.",
+     "dispositivo": "CP, art. 168-A, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRT1, Juiz · 2012"
+     },
+     "opcoes": [
+      "extingue automaticamente a pretensão executória fiscal.",
+      "pode resultar na aplicação de somente a pena de multa, sem a pena privativa de liberdade.",
+      "exige confissão espontânea do agente perante a autoridade fiscal.",
+      "é vedado nos crimes continuados.",
+      "depende de representação da vítima."
+     ]
+    },
+    {
+     "id": "a110-q61",
+     "tipo": "ce",
+     "enunciado": "A respeito de crimes contra a seguridade e a previdência social e da extinção da punibilidade de seu agente, considerando a legislação previdenciária e o entendimento dos tribunais superiores, julgue o item que se segue. A consumação do crime de apropriação indébita previdenciária prescinde da constituição definitiva, na via administrativa, do crédito tributário.",
+     "gabarito": "E",
+     "comentario": "“Prescinde” significa dispensa. Pelo Tema 1166 do STJ, a consumação depende da constituição definitiva do crédito.",
+     "dispositivo": "CP, art. 168-A; STJ, Tema 1166",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Polícia Federal · Delegado de Polícia Federal · 2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a110-b13",
+   "titulo": "Estelionato: elementos e diferenças",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 171, caput e § 1º",
+    "texto": "Art. 171 - Obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil, ou qualquer outro meio fraudulento:\nPena – reclusão, de 1 (um) a 5 (cinco) anos, e multa.\n§ 1º - Se o criminoso é primário, e é de pequeno valor o prejuízo, o juiz pode aplicar a pena conforme o disposto no art. 155, § 2º."
+   },
+   "explicacao": "**Vantagem ilícita + prejuízo alheio**, obtidos **induzindo ou mantendo em erro** por artifício, ardil ou outra fraude. Pena de **1 a 5 anos e multa**. É **material**: exige a vantagem e o prejuízo. No **furto mediante fraude** o engano **distrai** a vítima e o agente **subtrai**; no estelionato a própria vítima, enganada, **entrega**. Fraude incapaz de enganar qualquer pessoa leva a **crime impossível**. **Súmula 17** do STJ: o **falso que se esgota no estelionato** é absorvido. Máquinas de jogo **programadas para lesar** apostadores indiscriminados: **crime contra a economia popular**. Primário e pequeno prejuízo: **privilégio** (§ 1º).",
+   "resumo": [
+    "Pena: 1 a 5 anos e multa.",
+    "Material: vantagem e prejuízo.",
+    "Vítima entrega: estelionato.",
+    "Falso exaurido é absorvido (Súmula 17).",
+    "Admite privilégio."
+   ],
+   "macete": "Se a vítima entrega, é estelionato; se o agente tira, é furto.",
+   "pegadinhas": [
+    "Inverter furto mediante fraude e estelionato.",
+    "Somar falso e estelionato quando o falso se esgotou.",
+    "Tratar máquina viciada como estelionato comum."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q62",
+     "tipo": "ce",
+     "enunciado": "Em se tratando do crime de furto mediante fraude, a vítima, ludibriada, entrega, voluntariamente, a coisa ao agente. No crime de estelionato, a fraude é apenas uma forma de reduzir a vigilância exercida pela vítima sobre a coisa, de forma a permitir a sua retirada.",
+     "gabarito": "E",
+     "comentario": "O item inverteu os conceitos: no furto mediante fraude o engano reduz a vigilância; no estelionato a vítima entrega voluntariamente.",
+     "dispositivo": "CP, arts. 155, § 4º, II, e 171",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2013"
+     }
+    },
+    {
+     "id": "a110-q63",
+     "tipo": "ce",
+     "enunciado": "Em cada um do item subseqüente, é apresentada uma situação hipotética a respeito dos crimes contra o patrimônio e a administração pública, seguida de uma assertiva a ser julgada. O proprietário de um bingo programou suas máquinas de videopôquer (pôquer eletrônico) para fraudar e lesionar os apostadores do seu estabelecimento. Nessa situação, o proprietário praticou o crime de estelionato básico.",
+     "gabarito": "E",
+     "comentario": "Máquinas programadas para lesar um número indeterminado de apostadores configuram crime contra a economia popular, e não estelionato.",
+     "dispositivo": "Lei nº 1.521/1951, art. 2º, IX",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2004"
+     }
+    },
+    {
+     "id": "a110-q64",
+     "tipo": "me",
+     "enunciado": "Nas proximidades de uma repartição municipal, um indivíduo abordou uma contribuinte que pretendia quitar seu IPTU e afirmou, falsamente, que ele poderia realizar o pagamento com desconto especial, desde que recebesse imediatamente o valor em espécie. Acreditando na informação, a contribuinte entregou-lhe o dinheiro. O indivíduo apropriou-se da quantia e deixou o local sem efetuar qualquer pagamento. Nesse caso hipotético, considerados os crimes contra o patrimônio, a conduta do referido indivíduo configura",
+     "gabarito": "E",
+     "comentario": "A contribuinte, enganada, entregou o dinheiro: estelionato.",
+     "dispositivo": "CP, art. 171",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Prefeitura de Porto Velho-RO · Assistente de Arrecadação · 2026"
+     },
+     "opcoes": [
+      "apropriação indébita, pois o agente recebeu licitamente a posse do dinheiro e somente depois decidiu incorporá-lo ao próprio patrimônio.",
+      "apropriação de coisa havida por erro, pois a quantia chegou ao poder do agente em razão de equívoco espontâneo da contribuinte.",
+      "extorsão, pois a promessa de obtenção de desconto tributário constrangeu a contribuinte a lhe entregar o dinheiro.",
+      "furto mediante fraude, pois o engano empregado pelo agente reduziu a vigilância da vítima e permitiu a retirada do dinheiro sem sua participação.",
+      "estelionato, pois o agente, mediante informação fraudulenta, induziu a contribuinte em erro e obteve a entrega voluntária do dinheiro."
+     ]
+    },
+    {
+     "id": "a110-q65",
+     "tipo": "me",
+     "enunciado": "Paulo postou-se em frente a um restaurante e apresentou-se como manobrista a um freguês que chegou para jantar. Entregou-lhe um papel com um número e recebeu deste as chaves do veículo, do qual se apossou, fugindo do local. Paulo responderá por crime de:",
+     "gabarito": "B",
+     "comentario": "A vítima entregou as chaves, enganada pelo falso manobrista: estelionato.",
+     "dispositivo": "CP, art. 171",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRT 8ª Região, Analista Judiciário · 2010"
+     },
+     "opcoes": [
+      "apropriação indébita.",
+      "estelionato.",
+      "furto qualificado pela fraude.",
+      "furto simples.",
+      "furto com abuso de confiança."
+     ]
+    },
+    {
+     "id": "a110-q66",
+     "tipo": "me",
+     "enunciado": "Paulo havia trabalhado como cobrador no asilo Alpha e, por isso, conhecia a lista das pessoas que contribuíam através de donativos para aquela entidade beneficente. Após ter deixado o emprego, Paulo procurou uma dessas pessoas e, dizendo-se funcionário do asilo Alpha, recebeu donativo de R$ 1.000,00, que consumiu em proveito próprio. Paulo responderá por crime de:",
+     "gabarito": "D",
+     "comentario": "Paulo mentiu que ainda era funcionário e recebeu o donativo entregue por erro: estelionato.",
+     "dispositivo": "CP, art. 171",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · Metrô-SP, Advogado · 2008"
+     },
+     "opcoes": [
+      "furto simples.",
+      "furto qualificado pela fraude.",
+      "apropriação indébita.",
+      "estelionato.",
+      "extorsão."
+     ]
+    },
+    {
+     "id": "a110-q67",
+     "tipo": "me",
+     "enunciado": "José encontrou um talonário de cheques na rua. Retirou uma das folhas, preencheu e a utilizou para pagar R$ 200,00 de combustível num posto de gasolina. Tal conduta configurou o delito de:",
+     "gabarito": "A",
+     "comentario": "A falsificação da folha de cheque serviu apenas ao golpe e é absorvida.",
+     "dispositivo": "CP, art. 171; Súmula 17 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · BCB, Técnico · 2006"
+     },
+     "opcoes": [
+      "estelionato.",
+      "furto qualificado mediante fraude.",
+      "venda de coisa alheia como própria.",
+      "receptação.",
+      "extorsão."
+     ]
+    },
+    {
+     "id": "a110-q68",
+     "tipo": "me",
+     "enunciado": "Segundo entendimento sumulado do Superior Tribunal de Justiça, se o agente, para obter vantagem ilícita em prejuízo alheio, falsifica documento público, responderá por:",
+     "gabarito": "A",
+     "comentario": "É a Súmula 17, que pressupõe o falso exaurido no estelionato, ponto que o enunciado não detalha.",
+     "dispositivo": "Súmula 17 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TCE-RO, Procurador · 2010"
+     },
+     "opcoes": [
+      "estelionato.",
+      "estelionato e falsificação de documento público, em concurso material.",
+      "falsificação de documento público.",
+      "estelionato e falsificação de documento público, em concurso formal.",
+      "estelionato e falsificação de documento público, em continuidade delitiva."
+     ]
+    },
+    {
+     "id": "a110-q69",
+     "tipo": "me",
+     "enunciado": "Alfredo, de posse de cheque em branco do empregador, falsifica a assinatura deste no título e o utiliza na compra de determinado bem, obtendo vantagem ilícita em prejuízo do comerciante. Na hipótese, segundo entendimento sumulado do STJ, Alfredo responde por:",
+     "gabarito": "B",
+     "comentario": "O cheque falsificado esgotou sua utilidade na compra: responde apenas por estelionato.",
+     "dispositivo": "CP, art. 171; Súmula 17 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TRT 23ª Região, Juiz · 2015"
+     },
+     "opcoes": [
+      "falsificação de documento público e estelionato, em concurso formal.",
+      "estelionato, apenas.",
+      "falsificação de documento público e estelionato, em concurso material.",
+      "estelionato e falsificação de documento particular, em concurso formal.",
+      "falsificação de documento público, apenas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a110-b14",
+   "titulo": "Estelionato: modalidades, fraude eletrônica, aumentos e ação penal",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 171, §§ 2º a 5º",
+    "texto": "VII – cede, gratuita ou onerosamente, conta bancária para que nela transitem recursos destinados ao financiamento de atividade criminosa ou que dela sejam fruto.\n§ 2º-A. A pena é de reclusão, de 4 (quatro) a 8 (oito) anos, e multa, se a fraude é cometida com a utilização de informações fornecidas pela vítima ou por terceiro induzido a erro por meio de redes sociais, contatos telefônicos, envio de correio eletrônico fraudulento, duplicação de dispositivo eletrônico ou aplicação de internet, ou por qualquer outro meio fraudulento análogo.\n§ 3º - A pena aumenta-se de um terço, se o crime é cometido em detrimento de entidade de direito público ou de instituto de economia popular, assistência social ou beneficência.\n§ 4º A pena aumenta-se de 1/3 (um terço) ao dobro, se o crime é cometido contra idoso ou vulnerável, considerada a relevância do resultado gravoso.\n§ 5º (Revogado)."
+   },
+   "explicacao": "O **§ 2º** equipara, entre outros: vender **coisa alheia como própria**; **fraude para receber seguro**; **cheque sem fundos** (exige fraude, Súmula 246 do STF) e, desde 2026, ceder **conta laranja** (VII). **Fraude eletrônica** (§ 2º-A): **4 a 8 anos**, com aumento se o servidor está fora do país. **+ 1/3** contra entidade de direito público, economia popular, assistência social ou beneficência (**Súmula 24** do STJ: vale para o INSS). **+ 1/3 até o dobro** contra **idoso ou vulnerável**. **Ação penal**: a **Lei nº 15.397/2026 revogou o § 5º**, e o estelionato voltou a ser de **ação pública incondicionada**, ressalvado o art. 182; para fatos **anteriores**, a mudança, por ser prejudicial ao acusado, não retroage. O art. 171-A pune a fraude com **ativos virtuais** e valores mobiliários (4 a 8 anos). No **estelionato previdenciário**, o saque de benefício após a morte repete o crime a cada saque, em continuidade.",
+   "resumo": [
+    "Conta laranja virou modalidade (2026).",
+    "Fraude eletrônica: 4 a 8 anos.",
+    "INSS: + 1/3.",
+    "Idoso ou vulnerável: + 1/3 ao dobro.",
+    "Ação pública incondicionada desde a Lei 15.397/2026."
+   ],
+   "macete": "Representação no estelionato ficou no passado, para fatos novos.",
+   "pegadinhas": [
+    "Responder que o estelionato ainda depende de representação para fatos atuais.",
+    "Extinguir a punibilidade do estelionato só pela devolução.",
+    "Esquecer o aumento contra entidade pública."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q70",
+     "tipo": "me",
+     "enunciado": "Atanásio Aparecido ocultou um veículo de sua propriedade e lavrou um boletim de ocorrência com o relato de que fora furtado, com o objetivo de receber o seguro, o que de fato ocorreu. O delito praticado por Atanásio é definido como:",
+     "gabarito": "B",
+     "comentario": "Ocultar coisa própria para receber o seguro é a modalidade do § 2º, V.",
+     "dispositivo": "CP, art. 171, § 2º, V",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · TJ-MG, Juiz · 2012"
+     },
+     "opcoes": [
+      "estelionato.",
+      "fraude para recebimento de indenização ou valor de seguro.",
+      "simulação para recebimento de valor de seguro.",
+      "estelionato qualificado."
+     ]
+    },
+    {
+     "id": "a110-q71",
+     "tipo": "me",
+     "enunciado": "O crime de fraude no pagamento por meio de cheque (art. 171, §2º, VI) tem expressa previsão de aumento de pena, na razão de um terço, se:",
+     "gabarito": "A",
+     "comentario": "O aumento de um terço do § 3º alcança o cheque sem fundos contra entidade de direito público.",
+     "dispositivo": "CP, art. 171, §§ 2º, VI, e 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-SP, Papiloscopista · 2013"
+     },
+     "opcoes": [
+      "cometido em detrimento de entidade de direito público.",
+      "cometido por funcionário público.",
+      "causa qualquer prejuízo à vítima.",
+      "consumado.",
+      "causa vultoso prejuízo à vítima."
+     ]
+    },
+    {
+     "id": "a110-q72",
+     "tipo": "ce",
+     "enunciado": "Maria não informou ao INSS o óbito de sua genitora e continuou a utilizar o cartão de benefício de titularidade da falecida pelo período de dez meses. Nessa situação, Maria praticou estelionato de natureza previdenciária, classificado, em decorrência de sua conduta, como crime permanente, de acordo com o entendimento do STJ.",
+     "gabarito": "E",
+     "comentario": "Quem saca o benefício após a morte do titular obtém nova vantagem a cada saque: não é crime permanente único, e admite continuidade delitiva.",
+     "dispositivo": "CP, arts. 71 e 171, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPU, Defensor Público Federal · 2017"
+     }
+    },
+    {
+     "id": "a110-q73",
+     "tipo": "me",
+     "enunciado": "Acerca do crime de estelionato, julgue os itens: I Em se tratando de crime de estelionato cometido contra a administração pública, não se aplica o princípio da insignificância. II Aplica-se a regra do concurso material de delitos a crime de estelionato previdenciário cometido por um só agente após o óbito do segurado, com saques mensais via cartão magnético. III Extingue-se a punibilidade do delito de estelionato previdenciário se o agente devolver a vantagem ilícita à Previdência antes do recebimento da denúncia.",
+     "gabarito": "A",
+     "comentario": "Só o item I está certo: não há insignificância contra a administração; os saques formam continuidade, não concurso material; e a devolução não extingue a punibilidade.",
+     "dispositivo": "CP, arts. 16, 71 e 171, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRE-BA, Analista Judiciário · 2017"
+     },
+     "opcoes": [
+      "Apenas o item I está certo.",
+      "Apenas o item II está certo.",
+      "Apenas os itens I e III estão certos.",
+      "Apenas os itens II e III estão certos.",
+      "Todos os itens estão certos."
+     ]
+    },
+    {
+     "id": "a110-q74",
+     "tipo": "ce",
+     "enunciado": "Acerca dos crimes contra a previdência e a seguridade social, julgue o item seguinte. A pena pelo crime de estelionato é aumentada de um terço se a conduta for cometida em detrimento do Instituto Nacional de Seguridade Social.",
+     "gabarito": "C",
+     "comentario": "O INSS é entidade de direito público.",
+     "dispositivo": "CP, art. 171, § 3º; Súmula 24 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPC-SC · Procurador de Contas · 2022"
+     }
+    },
+    {
+     "id": "a110-q75",
+     "tipo": "ce",
+     "enunciado": "Para fatos praticados após a Lei nº 15.397/2026, a ação penal no estelionato contra pessoa maior e capaz, sem relação de parentesco com o agente, continua condicionada à representação.",
+     "gabarito": "E",
+     "comentario": "O § 5º do art. 171 foi revogado: a ação é pública incondicionada.",
+     "dispositivo": "CP, arts. 100 e 171; Lei nº 15.397/2026, art. 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a110-q76",
+     "tipo": "ce",
+     "enunciado": "Ceder gratuitamente conta bancária para que nela transitem recursos destinados a financiar atividade criminosa é conduta equiparada ao estelionato.",
+     "gabarito": "C",
+     "comentario": "É a cessão de conta laranja, que alcança a cessão gratuita ou onerosa.",
+     "dispositivo": "CP, art. 171, § 2º, VII",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a110-b15",
+   "titulo": "Receptação",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 180 e 180-A",
+    "texto": "Art. 180 - Adquirir, receber, transportar, conduzir ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime, ou influir para que terceiro, de boa-fé, a adquira, receba ou oculte:\nPena – reclusão, de 2 (dois) a 6 (seis) anos, e multa.\n§ 1º - Adquirir, receber, transportar, conduzir, ocultar, ter em depósito, desmontar, montar, remontar, vender, expor à venda, ou de qualquer forma utilizar, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, coisa que deve saber ser produto de crime:\nPena - reclusão, de três a oito anos, e multa.\n§ 2º - Equipara-se à atividade comercial, para efeito do parágrafo anterior, qualquer forma de comércio irregular ou clandestino, inclusive o exercício em residência.\n§ 3º - Adquirir ou receber coisa que, por sua natureza ou pela desproporção entre o valor e o preço, ou pela condição de quem a oferece, deve presumir-se obtida por meio criminoso:\nPena - detenção, de um mês a um ano, ou multa, ou ambas as penas.\n§ 4º - A receptação é punível, ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa.\n§ 5º (Revogado).\n§ 6o Tratando-se de bens do patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos, aplica-se em dobro a pena prevista no caput deste artigo.\n§ 7º Se a receptação for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia, transferência de dados, ou de cargas transportadas em modais logísticos ferroviários ou metroviários, aplica-se em dobro a pena prevista no caput ou no § 1º deste artigo, conforme o caso.\n§8º Se os crimes previstos neste artigo são cometidos por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil, aumenta-se a respectiva pena em 2/3 (dois terços).\nArt. 180-A. Adquirir, receber, transportar, conduzir, ocultar, ter em depósito ou vender, com a finalidade de produção ou de comercialização, semovente domesticável de produção, ainda que abatido ou dividido em partes, ou animal doméstico, que sabe ou deve saber ser produto de crime:\nPena – reclusão, de 3 (três) a 8 (oito) anos, e multa."
+   },
+   "explicacao": "Adquirir, receber, transportar, conduzir ou ocultar **produto de crime** que **sabe** ser tal: **2 a 6 anos e multa** (Lei nº 15.397/2026). **Qualificada** (§ 1º), no **exercício de atividade comercial ou industrial**, inclusive clandestina ou em casa, com o que **deve saber** ser produto de crime: **3 a 8 anos**. **Culposa** (§ 3º): a natureza, o preço desproporcional ou quem oferece deveriam levantar suspeita. É punível **mesmo sem se conhecer ou punir o autor do crime anterior** (§ 4º). A **Lei nº 15.358/2026 revogou o § 5º**: acabaram, para fatos novos, o perdão judicial da culposa e o privilégio da dolosa. Pena em **dobro** para bens públicos e de concessionárias (§ 6º, sobre o caput) e para fios, cabos e cargas ferroviárias (§ 7º). Organização ultraviolenta: **+ 2/3**. **Receptação de animal** (180-A), para produção ou comércio: **3 a 8 anos**. Quem participou do crime anterior não responde pela receptação da mesma coisa.",
+   "resumo": [
+    "Dolosa: 2 a 6 anos.",
+    "Comercial: 3 a 8 anos, “deve saber”.",
+    "Independe de punir o crime anterior.",
+    "§ 5º revogado em 2026.",
+    "Animal para produção ou comércio: art. 180-A."
+   ],
+   "macete": "Sabia: simples. Comerciante que devia saber: qualificada. Devia desconfiar: culposa.",
+   "pegadinhas": [
+    "Exigir que o autor do crime anterior seja conhecido.",
+    "Chamar a receptação comercial de simples.",
+    "Aplicar perdão judicial na culposa a fato atual."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q77",
+     "tipo": "ce",
+     "enunciado": "Acerca dos institutos de direito penal, dos crimes em espécie e das disposições penais previstas no Estatuto do Desarmamento e no Estatuto do Estrangeiro, julgue o item seguinte. Em razão da conexidade entre o crime de receptação e o crime antecedente, não será penalmente responsabilizado o agente do crime de receptação quando desconhecido o autor do crime precedente.",
+     "gabarito": "E",
+     "comentario": "A receptação é punível ainda que desconhecido o autor do crime antecedente.",
+     "dispositivo": "CP, art. 180, § 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2015 · 3ª turma, 1ª prova"
+     }
+    },
+    {
+     "id": "a110-q78",
+     "tipo": "ce",
+     "enunciado": "Durante operação em rodovia federal, uma equipe da PRF abordou Pamela e solicitou a apresentação de sua carteira nacional de habilitação (CNH) e do certificado de registro e licenciamento de veículo (CRLV). Pamela entregou os documentos, mas estava muito nervosa, o que gerou desconfiança no policial, que, ao consultar o sistema, verificou que o veículo era clonado. Pamela alegou que tinha comprado o veículo de um amigo pelo preço de mercado e que não sabia que o carro era clonado. O policial, por sua vez, solicitou que Pamela saísse do veículo, mas ela se negou, então, o policial usou de força necessária para fazê-la cumprir a ordem. Em razão da conduta de Pamela, o policial realizou uma busca pessoal nela, fazendo comentários sobre o corpo dela. Após a revista pessoal, ele fez uma vistoria no veículo e revistou a mochila dela. Pamela ficou constrangida com a atitude do policial. Em seguida, ela foi presa em flagrante. A respeito dessa situação hipotética, julgue o item subsequente. Pamela deverá responder por receptação culposa, uso de documento falso e resistência.",
+     "gabarito": "E",
+     "comentario": "Pamela comprou pelo preço de mercado e não sabia da clonagem; não há, pelos dados, motivo para presumir a origem criminosa. A conclusão de receptação culposa cumulada com os demais crimes não se sustenta.",
+     "dispositivo": "CP, art. 180, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2019 · 1ª prova"
+     }
+    },
+    {
+     "id": "a110-q79",
+     "tipo": "ce",
+     "enunciado": "Julgue o item a seguir, referente aos crimes contra a administração pública, contra o patrimônio e contra a fé pública. Um comerciante que adquire maquinário proveniente de crime de roubo, estando ciente da origem ilícita do objeto, e o utiliza em seu próprio negócio incorre no crime de receptação qualificada, ainda que a atividade comercial por ele desenvolvida seja lícita e legalmente regulamentada.",
+     "gabarito": "C",
+     "comentario": "Usar no próprio negócio coisa que sabe ser produto de crime é receptação qualificada: quem sabe, com mais razão, está abrangido pelo “deve saber”.",
+     "dispositivo": "CP, art. 180, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STM · Técnico Judiciário · Agente de Polícia Judicial · 2025"
+     }
+    },
+    {
+     "id": "a110-q80",
+     "tipo": "ce",
+     "enunciado": "Em relação à aplicação da lei penal, ao tempo e lugar do crime, aos crimes contra o patrimônio e aos crimes contra a administração pública, julgue o item seguinte. Quem recebe para si, no exercício de atividade comercial ou industrial, coisa que deve saber ser produto de crime pratica o delito de receptação simples.",
+     "gabarito": "E",
+     "comentario": "No exercício de atividade comercial ou industrial, a receptação é a qualificada do § 1º.",
+     "dispositivo": "CP, art. 180, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · CGE-RJ · Auditor do Estado · 2024"
+     }
+    },
+    {
+     "id": "a110-q81",
+     "tipo": "me",
+     "enunciado": "No que concerne ao crime de receptação, analise: I. Não é punível se desconhecido o autor do crime de que proveio a coisa. II. Não é punível se isento de pena o autor do crime de que proveio a coisa. III. A pena para a figura simples dolosa (art. 180, caput) é aplicada em dobro caso se trate de bem da União. As assertivas estão, respectivamente:",
+     "gabarito": "E",
+     "comentario": "O § 4º torna a receptação punível mesmo com autor desconhecido ou isento de pena (I e II erradas); o § 6º dobra a pena do caput para bem da União.",
+     "dispositivo": "CP, art. 180, §§ 4º e 6º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · PC-SP, Papiloscopista · 2013"
+     },
+     "opcoes": [
+      "correta; correta; incorreta.",
+      "incorreta; correta; incorreta.",
+      "correta; correta; correta.",
+      "incorreta; incorreta; incorreta.",
+      "incorreta; incorreta; correta."
+     ]
+    },
+    {
+     "id": "a110-q82",
+     "tipo": "me",
+     "enunciado": "Paulo subtraiu um toca-fitas e vendeu o aparelho para João. João não sabia que se tratava de produto de furto, interessou-se pelo negócio porque o preço correspondia a 10% do valor de mercado. João cometeu crime de:",
+     "gabarito": "C",
+     "comentario": "O preço de um décimo do valor deveria gerar suspeita: receptação culposa.",
+     "dispositivo": "CP, art. 180, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · BCB, Técnico · 2006"
+     },
+     "opcoes": [
+      "estelionato.",
+      "receptação dolosa.",
+      "receptação culposa.",
+      "furto.",
+      "apropriação indébita."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a110-b16",
+   "titulo": "Imunidades e disposições gerais",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 181 a 183-A",
+    "texto": "Art. 181 - É isento de pena quem comete qualquer dos crimes previstos neste título, em prejuízo:\nI - do cônjuge, na constância da sociedade conjugal;\nII - de ascendente ou descendente, seja o parentesco legítimo ou ilegítimo, seja civil ou natural.\nArt. 182 - Somente se procede mediante representação, se o crime previsto neste título é cometido em prejuízo:\nI - do cônjuge desquitado ou judicialmente separado;\nII - de irmão, legítimo ou ilegítimo;\nIII - de tio ou sobrinho, com quem o agente coabita.\nArt. 183 - Não se aplica o disposto nos dois artigos anteriores:\nI - se o crime é de roubo ou de extorsão, ou, em geral, quando haja emprego de grave ameaça ou violência à pessoa;\nII - ao estranho que participa do crime.\nIII – se o crime é praticado contra pessoa com idade igual ou superior a 60 (sessenta) anos.\nArt. 183-A. Nos crimes de que trata este Título, quando cometidos contra as instituições financeiras e os prestadores de serviço de segurança privada, de que trata o Estatuto da Segurança Privada e da Segurança das Instituições Financeiras, as penas serão aumentadas de 1/3 (um terço) até o dobro."
+   },
+   "explicacao": "**Isenção de pena** (art. 181) nos crimes patrimoniais contra **cônjuge** na constância da sociedade conjugal ou contra **ascendente ou descendente**, inclusive por adoção. **Representação** (art. 182) contra cônjuge **separado**, **irmão**, ou **tio/sobrinho com quem o agente coabita**. As duas regras **não valem** (art. 183): no **roubo**, na **extorsão** ou com **violência ou grave ameaça**; para o **estranho** que participa; e quando a vítima tem **60 anos ou mais**. O **art. 183-A** aumenta de **1/3 até o dobro** as penas dos crimes patrimoniais contra **instituições financeiras** e prestadores de segurança privada.",
+   "resumo": [
+    "Cônjuge, ascendente e descendente: isenção.",
+    "Separado, irmão, tio ou sobrinho coabitante: representação.",
+    "Violência ou grave ameaça afasta tudo.",
+    "Estranho não aproveita.",
+    "Vítima com 60 anos ou mais: sem imunidade."
+   ],
+   "macete": "Linha reta isenta; lado pede representação; violência e 60+ derrubam.",
+   "pegadinhas": [
+    "Estender a isenção a irmão.",
+    "Aplicar imunidade em roubo contra o pai.",
+    "Esquecer que o coautor estranho responde."
+   ],
+   "questoes": [
+    {
+     "id": "a110-q83",
+     "tipo": "me",
+     "enunciado": "Em relação aos crimes contra o patrimônio, é correto afirmar que:",
+     "gabarito": "C",
+     "comentario": "A idade já aumenta o estelionato de forma específica, sem agravar de novo. A figura do semovente é qualificadora, e a vítima idosa afasta a isenção. A prova é anterior às mudanças de 2026.",
+     "dispositivo": "CP, arts. 61, II, “h”, 155, § 6º, 171, § 4º, e 183, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · TJ-SP, Juiz · 2017"
+     },
+     "opcoes": [
+      "constitui causa de aumento de pena do furto simples a subtração de semovente domesticável de produção, ainda que abatido ou dividido em partes no local da subtração.",
+      "é isento de pena quem comete furto em prejuízo de ascendente, independentemente da idade da vítima.",
+      "não incide a agravante de crime praticado contra maior de sessenta anos no caso de estelionato contra idoso.",
+      "admitem a figura privilegiada os crimes de furto, dano, apropriação indébita, estelionato e receptação."
+     ]
+    },
+    {
+     "id": "a110-q84",
+     "tipo": "me",
+     "enunciado": "Paula Rita convenceu sua mãe adotiva, Maria Aparecida, de 50 anos, a lhe outorgar procuração para movimentar sua conta bancária, sob o argumento de que poderia ajudá-la com pagamentos e saques. De posse da procuração, Paula Rita sacou todo o valor em aplicações financeiras de Maria Aparecida, R$ 150.000,00, apropriando-se do dinheiro. Assinale a alternativa correta.",
+     "gabarito": "A",
+     "comentario": "A mãe, de 50 anos, entregou a procuração enganada. A filha adotiva é descendente e fica isenta de pena.",
+     "dispositivo": "CP, arts. 171, 181, II, e 183, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FGV · OAB, Exame de Ordem · 2010"
+     },
+     "opcoes": [
+      "Paula Rita praticou estelionato e, por ser filha adotiva, é isenta de pena.",
+      "Paula Rita praticou furto mediante fraude e, por ser filha adotiva, é isenta de pena.",
+      "Paula Rita praticou estelionato e, apesar de ser filha adotiva, não é isenta de pena.",
+      "Paula Rita praticou furto mediante fraude e, apesar de ser filha adotiva, não é isenta de pena."
+     ]
+    },
+    {
+     "id": "a110-q85",
+     "tipo": "ce",
+     "enunciado": "Caio, com dezoito anos de idade, reside com seu pai, de cinquenta e oito anos, e com seu tio, de sessenta e um anos. Sem dinheiro para sair com os amigos, Caio subtraiu dinheiro de seu pai e, ainda, o aparelho celular do tio. Nessa situação, Caio será processado, mediante ação penal pública, por apenas um crime de furto.",
+     "gabarito": "C",
+     "comentario": "Contra o pai de 58 anos há isenção. Contra o tio de 61 anos não há imunidade nem exigência de representação: um furto, de ação pública.",
+     "dispositivo": "CP, arts. 181, II, 182, III, e 183, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPU, Defensor Público Federal · 2017"
+     }
+    },
+    {
+     "id": "a110-q86",
+     "tipo": "me",
+     "enunciado": "Em relação aos crimes contra o patrimônio, assinale a opção correta, com base no Código Penal.",
+     "gabarito": "C",
+     "comentario": "O furto qualificado não envolve violência à pessoa: há isenção contra o pai com menos de 60 anos.",
+     "dispositivo": "CP, arts. 181, II, e 183, I e III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-AC · Defensor Público · 2024"
+     },
+     "opcoes": [
+      "O agente que concorre para a prática do delito de extorsão mediante sequestro e, após a consumação do crime, oferece informações relevantes sobre o paradeiro da vítima, ainda que ela seja localizada sem vida, terá sua pena reduzida de um a dois terços.",
+      "O crime de fraude à execução é de ação penal pública condicionada à representação.",
+      "É isento de pena o agente do crime de furto qualificado cometido contra o próprio pai, desde que este não tenha idade igual ou superior a 60 anos.",
+      "O emprego de violência contra a pessoa, com a finalidade de inutilizar coisa alheia, descaracteriza o crime de dano.",
+      "A ação penal para apurar a prática do crime de estelionato contra a administração pública é condicionada à representação."
+     ]
+    },
+    {
+     "id": "a110-q87",
+     "tipo": "me",
+     "enunciado": "Será necessária representação para que se proceda à ação penal no crime de",
+     "gabarito": "A",
+     "comentario": "Contra irmão, procede-se mediante representação. Roubo e extorsão afastam as regras, o tio com 62 anos também, e entre cônjuges há isenção.",
+     "dispositivo": "CP, arts. 181 a 183",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RO · Defensor Público Substituto · 2023"
+     },
+     "opcoes": [
+      "receptação, cuja vítima seja o irmão do agente.",
+      "roubo praticado pelo filho contra o pai.",
+      "extorsão praticado pelo pai contra o filho homem.",
+      "furto praticado por sobrinho contra o tio que possua, à época dos fatos, sessenta e dois anos de idade.",
+      "estelionato praticado contra o cônjuge na constância da sociedade conjugal."
+     ]
+    }
+   ]
+  }
+ ]
+}

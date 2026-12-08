@@ -1,0 +1,684 @@
+[
+ {
+  "aula": "06a",
+  "src": "FCC — TRF3, Técnico Judiciário — 2016",
+  "stem": "1. NÃO pode ser objeto de furto:",
+  "alts": [
+   "A) bem imóvel.",
+   "B) energia elétrica.",
+   "C) aeronave.",
+   "D) cavalo de raça.",
+   "E) caixa de refrigerantes."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. O objeto do furto é coisa móvel — bem imóvel nunca pode ser furtado. Energia elétrica é equiparada a móvel por disposição expressa (art. 155, §3º)."
+ },
+ {
+  "aula": "06a",
+  "src": "FCC — TRE-RN, Analista Judiciário — 2011",
+  "stem": "2. Paulo fez uma ligação clandestina no relógio de seu vizinho e subtraiu energia elétrica para sua residência. Paulo:",
+  "alts": [
+   "A) não responderá por crime contra o patrimônio, pois a energia elétrica é bem de uso comum.",
+   "B) responderá por crime de estelionato.",
+   "C) responderá por crime de furto.",
+   "D) responderá por crime de roubo.",
+   "E) responderá por crime de apropriação indébita."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Ligação clandestina direta no relógio/poste é furto de energia (art. 155, §3º). Diferente seria adulterar o medidor para registrar consumo menor — aí o STJ entende ser estelionato."
+ },
+ {
+  "aula": "06a",
+  "src": "FCC — TRE-PR, Analista Judiciário — 2012",
+  "stem": "3. O funcionário público que subtrai o \"CD-Player automotivo\" de um veículo particular regularmente estacionado na via pública comete crime de:",
+  "alts": [
+   "A) roubo.",
+   "B) peculato.",
+   "C) furto.",
+   "D) apropriação indébita.",
+   "E) roubo impróprio."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. A condição de funcionário público é irrelevante aqui — só geraria peculato se ele se valesse das facilidades do cargo sobre bem da própria Administração. Subtrair bem particular, fora da função, é furto simples."
+ },
+ {
+  "aula": "06b",
+  "src": "VUNESP — PC-SP, Perito — 2013",
+  "stem": "1. O autor do crime de furto terá sua pena aumentada de um terço se o delito for praticado:",
+  "alts": [
+   "A) mediante emprego de chave falsa.",
+   "B) mediante concurso de duas ou mais pessoas.",
+   "C) mediante abuso de confiança, fraude, escalada ou destreza.",
+   "D) mediante destruição ou rompimento de obstáculo à subtração da coisa.",
+   "E) durante o repouso noturno."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. É a única majorante (aumento de pena) entre as alternativas — todas as demais são qualificadoras (alteram a pena em abstrato, não apenas um percentual)."
+ },
+ {
+  "aula": "06b",
+  "src": "VUNESP — PC-SP, Papiloscopista — 2013",
+  "stem": "2. O art. 155, §2º do CP estabelece como requisitos para que, no furto, o juiz aplique somente a pena de multa, ser o criminoso:",
+  "alts": [
+   "A) confesso e de insignificante valor a coisa subtraída.",
+   "B) primário e de pequeno valor a coisa furtada.",
+   "C) não reincidente e portador de domicílio fixo e ocupação lícita.",
+   "D) menor de 21 anos ou maior de 70 anos, com restituição voluntária da coisa.",
+   "E) confesso e com restituição voluntária da coisa subtraída."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Os dois requisitos legais são exatamente primariedade + pequeno valor da coisa — nada de confissão, idade ou restituição."
+ },
+ {
+  "aula": "06b",
+  "src": "VUNESP — MPE-SP, Analista de Promotoria — 2010",
+  "stem": "3. O crime de furto: I) tem pena aumentada se praticado por funcionário público; II) tem pena aumentada se praticado durante o repouso noturno; III) é qualificado se praticado mediante concurso de duas ou mais pessoas. É correto o que se afirma em:",
+  "alts": [
+   "A) II, apenas.",
+   "B) III, apenas.",
+   "C) I e II, apenas.",
+   "D) II e III, apenas.",
+   "E) I, II e III."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. I é falso: não há majorante por ser o agente funcionário público no furto. II e III estão corretos."
+ },
+ {
+  "aula": "06c",
+  "src": "VUNESP — PC-SP, Escrivão — 2014",
+  "stem": "1. Qualifica o crime de furto, nos termos do art. 155, §4º do CP, ser o fato praticado:",
+  "alts": [
+   "A) em local ermo ou de difícil acesso.",
+   "B) contra ascendente ou descendente.",
+   "C) durante o repouso noturno.",
+   "D) com abuso de confiança.",
+   "E) mediante emprego de arma de fogo."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. As demais alternativas não qualificam o furto — repouso noturno é majorante, e os demais itens sequer são previstos para o furto."
+ },
+ {
+  "aula": "06c",
+  "src": "FCC — PC-AP, Oficial de Polícia Civil — 2017",
+  "stem": "2. Leonardo encontra uma cédula de R$ 50,00 sob a poltrona da sala da casa de seu amigo Fausto, lugar que habitualmente frequenta e, sem que o dono da casa perceba, dela se apodera. Leonardo pratica o crime de:",
+  "alts": [
+   "A) apropriação de coisa achada.",
+   "B) furto qualificado.",
+   "C) estelionato.",
+   "D) furto simples.",
+   "E) apropriação indébita."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Furto qualificado pelo abuso de confiança (art. 155, §4º, II) — a amizade e a frequência na casa geraram menor vigilância de Fausto sobre seus pertences."
+ },
+ {
+  "aula": "06c",
+  "src": "FCC — TJ-PI, Assessor Jurídico — 2010",
+  "stem": "3. Pedro, fingindo interesse em comprar um anel, pede à vendedora que lhe mostre uma peça exposta na vitrine. Enquanto ela se distrai abrindo a vitrine, Pedro aproveita e guarda no bolso um dos anéis que estavam sobre a mesa, depois recusa a compra e vai embora. Pedro responderá por:",
+  "alts": [
+   "A) furto simples.",
+   "B) estelionato.",
+   "C) furto qualificado pela fraude.",
+   "D) apropriação indébita.",
+   "E) roubo."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Pedro usou a encenação de comprador para reduzir a vigilância da vendedora e, assim, subtrair o anel — furto mediante fraude, não estelionato (ele mesmo subtraiu, a vítima não entregou a coisa voluntariamente)."
+ },
+ {
+  "aula": "06c",
+  "src": "FCC — TRT3, Analista Judiciário — 2009",
+  "stem": "4. Quem utiliza uma tesoura para fazer girar e abrir, sem danificar, a fechadura da porta de um veículo que, ato contínuo, subtrai para si, comete crime de furto:",
+  "alts": [
+   "A) qualificado pela fraude.",
+   "B) simples.",
+   "C) qualificado pela destreza.",
+   "D) qualificado pelo rompimento de obstáculo.",
+   "E) qualificado pelo emprego de chave falsa."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. \"Chave falsa\" abrange qualquer objeto usado como mecanismo de abertura de fechadura sem destruí-la — inclusive uma tesoura, um grampo, uma mixa."
+ },
+ {
+  "aula": "06c",
+  "src": "FCC — TRE-SE, Analista Judiciário — 2007",
+  "stem": "5. Se duas ou mais pessoas, agindo em conjunto e previamente ajustadas, subtraem, sem emprego de violência ou grave ameaça, uma televisão de terceira pessoa, elas praticam o crime de:",
+  "alts": [
+   "A) furto qualificado.",
+   "B) furto simples.",
+   "C) estelionato.",
+   "D) apropriação indébita.",
+   "E) roubo qualificado."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. Concurso de duas ou mais pessoas qualifica o furto (art. 155, §4º, IV) — diferente do roubo, onde essa mesma circunstância é só majorante."
+ },
+ {
+  "aula": "06d",
+  "src": "FCC — TRF4, Oficial de Justiça — 2014",
+  "stem": "1. Gerson subtraiu para si energia elétrica alheia de pequeno valor, fazendo-o em concurso com Marcio, sendo ambos absolutamente primários. À luz da jurisprudência do STJ, classificam-se os fatos como furto:",
+  "alts": [
+   "A) de bagatela.",
+   "B) privilegiado.",
+   "C) qualificado.",
+   "D) privilegiado-qualificado.",
+   "E) simples."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. O furto é qualificado pelo concurso de pessoas (art. 155, §4º, IV) — uma qualificadora objetiva. Como ambos são primários e a coisa é de pequeno valor, cabe cumular com o privilégio (Súmula 511, STJ): furto privilegiado-qualificado."
+ },
+ {
+  "aula": "06e",
+  "src": "VUNESP — PC-SP, Desenhista — 2014",
+  "stem": "1. \"Subtrair coisa móvel alheia, para si ou para outrem, mediante grave ameaça ou violência a pessoa, ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência.\" O CP intitula esse tipo penal de:",
+  "alts": [
+   "A) extorsão.",
+   "B) furto de coisa comum.",
+   "C) roubo.",
+   "D) furto qualificado.",
+   "E) furto."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. É a transcrição literal do art. 157, caput — roubo."
+ },
+ {
+  "aula": "06e",
+  "src": "FCC — BCB, Técnico — 2006",
+  "stem": "2. Incorre na pena prevista para o crime de roubo quem:",
+  "alts": [
+   "A) subtrai coisa alheia móvel com abuso de confiança, ou mediante fraude, escalada ou destreza.",
+   "B) subtrai coisa alheia móvel com destruição ou rompimento de obstáculo.",
+   "C) emprega violência contra pessoa ou grave ameaça, logo após subtraída a coisa, a fim de assegurar a impunidade do crime.",
+   "D) apropria-se de coisa alheia móvel, de que tem a posse ou detenção em razão de ofício.",
+   "E) recebe, como garantia de dívida, documento que pode gerar procedimento criminal contra a vítima."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. É exatamente a figura do roubo impróprio (art. 157, §1º). As demais são qualificadoras do furto (A, B), apropriação indébita (D) e extorsão indireta (E)."
+ },
+ {
+  "aula": "06e",
+  "src": "VUNESP — MPE-SP, Analista de Promotoria — 2015",
+  "stem": "3. João puxou a bolsa de Antônia na via pública. Ela correu atrás exigindo a devolução; João então desferiu um soco no rosto dela, que caiu, permitindo sua fuga. Populares o perseguiram e detiveram. Antônia sofreu lesões leves e recuperou a bolsa. João praticou:",
+  "alts": [
+   "A) furto qualificado, pois subtraiu sem violência ou ameaça.",
+   "B) latrocínio, em razão das lesões provocadas.",
+   "C) roubo impróprio.",
+   "D) lesão corporal, já que a bolsa foi recuperada.",
+   "E) roubo próprio."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. A violência (o soco) veio depois da subtração da bolsa, com o fim de garantir a fuga com a coisa — roubo impróprio."
+ },
+ {
+  "aula": "06e",
+  "src": "VUNESP — PC-CE, Delegado — 2015",
+  "stem": "4. Com prévia intenção de vantagem patrimonial, o agente seduz a vítima, convida-a a um ato sexual e, durante o coito, a amarra ao leito, impossibilitando reação, para subtrair seus pertences (dinheiro, celular, automóvel). Comete crime de:",
+  "alts": [
+   "A) extorsão mediante sequestro.",
+   "B) extorsão.",
+   "C) roubo.",
+   "D) furto.",
+   "E) estelionato."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Amarrar a vítima para reduzi-la à impossibilidade de resistência é violência imprópria — roubo próprio (não impróprio, pois o meio foi empregado antes da subtração)."
+ },
+ {
+  "aula": "06f",
+  "src": "VUNESP — EBSERH, Advogado — 2020",
+  "stem": "1. O crime de roubo tem pena aumentada (art. 157, §§2º e 2º-A) se:",
+  "alts": [
+   "A) o bem subtraído é de propriedade de ente público.",
+   "B) a vítima está em serviço de transporte de valores e o agente conhece tal circunstância.",
+   "C) praticado em transporte público ou coletivo.",
+   "D) cometido por quem exerce cargo ou função pública.",
+   "E) cometido por ocupante de cargo em comissão de empresa pública."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. É a majorante do art. 157, §2º, III — única hipótese entre as alternativas."
+ },
+ {
+  "aula": "06f",
+  "src": "FCC — DPE-PR, Defensor Público — 2012",
+  "stem": "2. Epicuro e Tales, com simulacro de arma de fogo, ameaçam o cobrador de um ônibus e subtraem dinheiro dele e de dois passageiros. Cometeram crime de:",
+  "alts": [
+   "A) roubo qualificado pelo uso de arma de fogo.",
+   "B) roubo qualificado em concurso material de crimes.",
+   "C) roubo simples em concurso material de crimes.",
+   "D) furto qualificado em concurso material de crimes.",
+   "E) roubo majorado em concurso de crimes."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. São 3 roubos (cobrador + 2 passageiros), majorados pelo concurso de pessoas (art. 157, §2º, II), em concurso formal (uma única ação). O simulacro de arma não gera majorante adicional."
+ },
+ {
+  "aula": "06f",
+  "src": "FCC — TRT8, Analista Judiciário — 2010",
+  "stem": "3. Jeremias aproximou-se de um veículo parado no semáforo e, embora não portasse arma, fazendo gestos de que estaria armado, subtraiu a carteira do motorista. Jeremias responderá por:",
+  "alts": [
+   "A) roubo qualificado pelo emprego de arma.",
+   "B) furto simples.",
+   "C) furto qualificado.",
+   "D) roubo simples.",
+   "E) apropriação indébita."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Sem arma real, não há majorante — mas a grave ameaça (fingir estar armado) já basta para configurar roubo (próprio) simples."
+ },
+ {
+  "aula": "06f",
+  "src": "FCC — TJ-AP, Juiz — 2014",
+  "stem": "4. No que se refere ao roubo com emprego de arma, é correto afirmar:",
+  "alts": [
+   "A) é circunstância qualificadora, computada na primeira fase da dosimetria.",
+   "B) o STJ orienta-se pela configuração dessa causa no emprego de arma de brinquedo.",
+   "C) a doutrina majoritária considera que arma de brinquedo não caracteriza essa causa.",
+   "D) seu efeito legal incide nas penas do latrocínio.",
+   "E) em princípio, não se comunica aos demais agentes."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. É majorante (não qualificadora), aplicada na terceira fase; não se aplica ao latrocínio (que é tipo derivado autônomo); e, por ser circunstância objetiva, se comunica aos demais coautores (art. 30, CP)."
+ },
+ {
+  "aula": "06g",
+  "src": "VUNESP — TJ-SP, Juiz — 2013",
+  "stem": "1. A e B, agindo em concurso, mediante grave ameaça com emprego de arma de fogo, abordam C, que reage após o anúncio do assalto. Ante a reação, B efetua um disparo contra C, mas por erro na execução, o projétil atinge o comparsa A, causando-lhe a morte. B então foge, sem realizar a subtração. Esse fato configura:",
+  "alts": [
+   "A) roubo tentado e homicídio consumado, em concurso material.",
+   "B) latrocínio tentado.",
+   "C) homicídio consumado.",
+   "D) latrocínio consumado."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. O STF consolidou: o latrocínio se consuma com a morte, ainda que a subtração não ocorra. Mesmo tendo a vítima fatal sido o próprio comparsa (por erro na execução), o resultado morte decorreu diretamente da violência empregada durante a tentativa de roubo."
+ },
+ {
+  "aula": "06h",
+  "src": "VUNESP — MPE-SP, Analista de Promotoria — 2015",
+  "stem": "1. Josefa descobre, em arquivos de um computador vendido por Mário, provas de que ele trai a esposa. Exige R$ 10.000,00 para não revelar os arquivos à esposa dele. Mário paga, mas avisa a polícia, que prende Josefa em flagrante. Josefa cometeu:",
+  "alts": [
+   "A) furto dos arquivos em concurso material com extorsão.",
+   "B) ameaça (art. 147).",
+   "C) nenhum crime, pois os arquivos chegaram a ela por descuido de Mário.",
+   "D) roubo tentado.",
+   "E) extorsão."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. A grave ameaça (revelar a traição) constrangeu Mário a entregar a vantagem econômica — exatamente a definição do art. 158. Sua colaboração (pagar) era indispensável."
+ },
+ {
+  "aula": "06h",
+  "src": "VUNESP — TJ-MS, Juiz — 2015",
+  "stem": "2. A respeito dos crimes contra o patrimônio, é correto afirmar que:",
+  "alts": [
+   "A) no furto de uso de coisa infungível restituída imediatamente, há pena de detenção reduzida.",
+   "B) se o agente consuma o homicídio mas não subtrai bens por circunstâncias alheias, responde por homicídio qualificado consumado.",
+   "C) o dano admite modalidades dolosa e culposa.",
+   "D) o crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.",
+   "E) são causas exclusivas de aumento na apropriação indébita apenas depósito necessário ou razão de ofício."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Exatamente a Súmula 96, STJ — crime formal, consumação independe da vantagem. A: errada, furto de uso é impunível. B: errada, é latrocínio consumado (Súmula 610, STF). C: errada, dano não tem forma culposa."
+ },
+ {
+  "aula": "06h",
+  "src": "VUNESP — PC-CE, Delegado — 2015",
+  "stem": "3. Pedro empresta R$ 50.000,00 a João, mas exige, como garantia, que João confesse por escrito ter traído a esposa e fraudado a empresa onde trabalham. João cede para obter o empréstimo. A conduta de Pedro:",
+  "alts": [
+   "A) é isenta de pena, por consentimento da vítima.",
+   "B) configura exercício arbitrário das próprias razões.",
+   "C) é atípica, por ausência de previsão legal.",
+   "D) configura constrangimento ilegal.",
+   "E) configura extorsão indireta."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. Exigir documento que pode gerar processo criminal (confissão de fraude), como garantia de dívida, abusando da necessidade da vítima — art. 160."
+ },
+ {
+  "aula": "06h",
+  "src": "FCC — TRT3, Analista Judiciário — 2009",
+  "stem": "4. Quem exige, como garantia de dívida, abusando da situação de alguém, documento que pode dar causa a procedimento criminal contra a vítima, comete crime de extorsão:",
+  "alts": [
+   "A) mediante sequestro.",
+   "B) consumada, em seu tipo fundamental.",
+   "C) tentada, em seu tipo fundamental.",
+   "D) indireta.",
+   "E) qualificada, na forma tentada."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. É a extorsão indireta do art. 160 — tipo autônomo, não uma variação da extorsão simples."
+ },
+ {
+  "aula": "06i",
+  "src": "VUNESP — IPSMI, Procurador — 2016",
+  "stem": "1. Mévio, endividado, sequestra o próprio pai (70 anos) para obter de seus irmãos R$ 100.000,00 de resgate, com ajuda de Caio. Após 13 horas, Caio se arrepende e denuncia o crime à polícia, que liberta a vítima. É correto afirmar que:",
+  "alts": [
+   "A) Mévio e Caio praticaram extorsão mediante sequestro qualificada, pois o crime durou mais de 12 horas.",
+   "B) Mévio é isento de pena, por ser crime contra o patrimônio em prejuízo de ascendente.",
+   "C) a ação penal, quanto a Mévio, é condicionada à representação, por ser crime contra ascendente.",
+   "D) Caio não faz jus à redução de pena, por se tratar de forma qualificada.",
+   "E) Mévio e Caio praticaram extorsão mediante sequestro qualificada, por se tratar de vítima idosa."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. A qualificadora é por a vítima ter mais de 60 anos (art. 159, §1º) — o prazo de 24h sequer foi atingido (só 13h). B e C estão erradas: as isenções de pena entre parentes (art. 181-183) não se aplicam a crimes com violência/grave ameaça. D está errada: Caio, mesmo na forma qualificada, faz jus à redução de 1 a 2/3 (art. 159, §4º)."
+ },
+ {
+  "aula": "06i",
+  "src": "VUNESP — TJ-SP, Juiz — 2015",
+  "stem": "2. Quanto ao crime de extorsão mediante sequestro, é correto afirmar que:",
+  "alts": [
+   "A) se o crime é cometido em concurso, o concorrente que o denunciar à autoridade, facilitando a libertação do sequestrado, terá a pena reduzida de 1 a 2/3.",
+   "B) a vantagem almejada é necessariamente o pagamento do preço do resgate.",
+   "C) se resultar em morte da vítima, tipifica-se homicídio.",
+   "D) a pena é aumentada quando o sequestro superar, no mínimo, 48 horas."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. É a delação premiada do §4º. B é falsa: o tipo fala em \"qualquer vantagem\", não só resgate em dinheiro. C é falsa: há qualificadora específica pelo resultado morte (§3º), não vira homicídio. D é falsa: o prazo qualificador é de 24 horas, não 48."
+ },
+ {
+  "aula": "06j",
+  "src": "FGV — Exame de Ordem Unificado — 2011",
+  "stem": "1. Pedro, não observando seu dever objetivo de cuidado ao pedalar, choca-se com um telefone público e o destrói totalmente. Pedro:",
+  "alts": [
+   "A) deverá ser responsabilizado pelo crime de dano simples, somente.",
+   "B) deverá ser responsabilizado pelo crime de dano qualificado, somente.",
+   "C) deverá ser responsabilizado pelo crime de dano qualificado, sem prejuízo da obrigação de reparar o dano.",
+   "D) não será responsabilizado penalmente."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. O dano só é punível na forma dolosa — não há dano culposo no CP. A questão fica restrita à esfera cível (reparação)."
+ },
+ {
+  "aula": "06j",
+  "src": "VUNESP — Pref. Andradina-SP — 2017",
+  "stem": "2. Entre outras possibilidades, o crime de dano do art. 163 do CP é qualificado se cometido:",
+  "alts": [
+   "A) por motivo fútil.",
+   "B) por duas ou mais pessoas.",
+   "C) durante o repouso noturno.",
+   "D) em situação de calamidade pública.",
+   "E) contra o patrimônio da União, Estado ou Município."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. É a única hipótese prevista no rol taxativo do parágrafo único do art. 163. As demais não existem como qualificadoras do dano."
+ },
+ {
+  "aula": "06j",
+  "src": "FCC — TRT4, Juiz do Trabalho — 2012",
+  "stem": "3. Dentre os crimes contra o patrimônio, ainda que primário o agente e de pequeno valor a coisa ou o prejuízo, NÃO admite a imposição exclusiva de pena de multa:",
+  "alts": [
+   "A) o estelionato.",
+   "B) o furto.",
+   "C) a receptação dolosa.",
+   "D) a apropriação indébita.",
+   "E) o dano culposo."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. \"Dano culposo\" sequer é crime — é fato atípico, já que o art. 163 só admite a forma dolosa. Todos os demais crimes citados têm previsão expressa de substituição por multa (arts. 155, §2º; 168-A; 170; 171, §1º; 180, §5º)."
+ },
+ {
+  "aula": "06k",
+  "src": "VUNESP — PC-SP, Agente de Polícia — 2013",
+  "stem": "1. Baco aluga 4 filmes numa locadora e os leva para casa. Passado o prazo, decide devolver só 3 e ficar definitivamente com o quarto. Essa conduta configura:",
+  "alts": [
+   "A) apropriação indébita.",
+   "B) furto.",
+   "C) roubo.",
+   "D) receptação.",
+   "E) peculato."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. Baco tinha posse legítima (locação) e só depois decidiu se apropriar — a intenção de ficar com a coisa surgiu após já ter a posse."
+ },
+ {
+  "aula": "06k",
+  "src": "FCC — BCB, Analista — 2006",
+  "stem": "2. No tocante aos crimes contra o patrimônio, é correto afirmar que:",
+  "alts": [
+   "A) a subtração de coisa comum não constitui crime.",
+   "B) é cabível o arrependimento posterior no crime de extorsão.",
+   "C) o dano culposo constitui infração de menor potencial ofensivo.",
+   "D) a apropriação indébita admite a figura privilegiada do delito.",
+   "E) no estelionato praticado em prejuízo de irmão, a ação penal é privada."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. O art. 170 remete ao furto privilegiado. A: errada, furto de coisa comum é crime (art. 156). B: errada, extorsão tem violência/grave ameaça, incompatível com arrependimento posterior (que exige ausência de violência à pessoa). C: errada, dano culposo nem é crime. E: errada, é ação pública condicionada, não privada (art. 182, II)."
+ },
+ {
+  "aula": "06k",
+  "src": "FCC — TRT18, Juiz — 2014",
+  "stem": "3. No crime de apropriação indébita:",
+  "alts": [
+   "A) o dolo é antecedente à posse.",
+   "B) a ação penal é sempre pública incondicionada, independentemente da condição da vítima.",
+   "C) o juiz pode reduzir a pena se primário o criminoso e de pequeno valor a coisa apropriada.",
+   "D) é possível o perdão judicial no caso de apropriação indébita culposa.",
+   "E) há aumento da pena quando o agente recebe a coisa em razão de emprego, mas não de profissão."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. É o privilégio do art. 170. A: errada, o dolo é posterior à posse. B: errada, há hipóteses de ação condicionada (art. 182). D: errada, não existe apropriação indébita culposa. E: errada, tanto emprego quanto profissão geram a majorante (art. 168, §1º, III)."
+ },
+ {
+  "aula": "06l",
+  "src": "FCC — AFAP, Fiscal — 2019",
+  "stem": "1. No tocante ao crime de apropriação indébita previdenciária, é correto afirmar que o pagamento da contribuição, importância ou valor e dos acessórios, se realizado antes do início da ação fiscal:",
+  "alts": [
+   "A) apenas reduz a pena pela metade.",
+   "B) extingue a punibilidade.",
+   "C) é causa de diminuição de pena de 1/3 a 2/3.",
+   "D) configura arrependimento posterior comum.",
+   "E) não produz nenhum efeito penal."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. O §2º do art. 168-A é expresso: o pagamento extingue a punibilidade — não é mera redução de pena."
+ },
+ {
+  "aula": "06l",
+  "src": "FCC — TRF5, Analista — 2012",
+  "stem": "2. No crime de apropriação indébita previdenciária, o juiz poderá deixar de aplicar a pena ou aplicar somente a de multa (perdão judicial) se o agente for primário e de bons antecedentes, desde que:",
+  "alts": [
+   "A) tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios.",
+   "B) seja reincidente em qualquer crime patrimonial.",
+   "C) tenha agido mediante fraude qualificada.",
+   "D) o valor devido seja superior ao estabelecido para ajuizamento de execuções fiscais.",
+   "E) jamais tenha havido recolhimento, ainda que parcial."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. É uma das condições alternativas do §3º, I: promover o pagamento mesmo depois de iniciada a ação fiscal, mas antes da denúncia."
+ },
+ {
+  "aula": "06l",
+  "src": "FCC — TRT1, Juiz — 2012",
+  "stem": "3. É correto afirmar sobre o perdão judicial no crime de apropriação indébita previdenciária que, quando aplicado pelo juiz:",
+  "alts": [
+   "A) extingue automaticamente a pretensão executória fiscal.",
+   "B) pode resultar na aplicação de somente a pena de multa, sem a pena privativa de liberdade.",
+   "C) exige confissão espontânea do agente perante a autoridade fiscal.",
+   "D) é vedado nos crimes continuados.",
+   "E) depende de representação da vítima."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. O §3º permite ao juiz, alternativamente, deixar de aplicar a pena inteiramente ou aplicar somente a multa — essa segunda opção é o que a questão descreve."
+ },
+ {
+  "aula": "06m",
+  "src": "FCC — TRT 8ª Região, Analista Judiciário — 2010",
+  "stem": "1. Paulo postou-se em frente a um restaurante e apresentou-se como manobrista a um freguês que chegou para jantar. Entregou-lhe um papel com um número e recebeu deste as chaves do veículo, do qual se apossou, fugindo do local. Paulo responderá por crime de:",
+  "alts": [
+   "A) apropriação indébita.",
+   "B) estelionato.",
+   "C) furto qualificado pela fraude.",
+   "D) furto simples.",
+   "E) furto com abuso de confiança."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. No furto qualificado por fraude, o agente emprega o ardil para diminuir a vigilância da vítima e, então, subtrair o bem. Aqui não houve subtração: a vítima entregou voluntariamente as chaves, enganada pela fraude de Paulo — isso é estelionato."
+ },
+ {
+  "aula": "06m",
+  "src": "FCC — Metrô-SP, Advogado — 2008",
+  "stem": "2. Paulo havia trabalhado como cobrador no asilo Alpha e, por isso, conhecia a lista das pessoas que contribuíam através de donativos para aquela entidade beneficente. Após ter deixado o emprego, Paulo procurou uma dessas pessoas e, dizendo-se funcionário do asilo Alpha, recebeu donativo de R$ 1.000,00, que consumiu em proveito próprio. Paulo responderá por crime de:",
+  "alts": [
+   "A) furto simples.",
+   "B) furto qualificado pela fraude.",
+   "C) apropriação indébita.",
+   "D) estelionato.",
+   "E) extorsão."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Não há apropriação indébita porque Paulo nunca teve posse legítima do dinheiro — ele mentiu sobre ainda ser funcionário para obter a doação. A vítima entregou o dinheiro enganada pela fraude: estelionato."
+ },
+ {
+  "aula": "06n",
+  "src": "FCC — BCB, Técnico — 2006",
+  "stem": "1. José encontrou um talonário de cheques na rua. Retirou uma das folhas, preencheu e a utilizou para pagar R$ 200,00 de combustível num posto de gasolina. Tal conduta configurou o delito de:",
+  "alts": [
+   "A) estelionato.",
+   "B) furto qualificado mediante fraude.",
+   "C) venda de coisa alheia como própria.",
+   "D) receptação.",
+   "E) extorsão."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. Embora José tenha falsificado o cheque (documento), essa falsificação foi mero crime-meio: sua potencialidade lesiva se exauriu no estelionato praticado contra o posto. Pela Súmula 17/STJ, responde só por estelionato."
+ },
+ {
+  "aula": "06n",
+  "src": "FCC — TCE-RO, Procurador — 2010",
+  "stem": "2. Segundo entendimento sumulado do Superior Tribunal de Justiça, se o agente, para obter vantagem ilícita em prejuízo alheio, falsifica documento público, responderá por:",
+  "alts": [
+   "A) estelionato.",
+   "B) estelionato e falsificação de documento público, em concurso material.",
+   "C) falsificação de documento público.",
+   "D) estelionato e falsificação de documento público, em concurso formal.",
+   "E) estelionato e falsificação de documento público, em continuidade delitiva."
+  ],
+  "gab": "",
+  "com": "Gabarito oficial: Letra A. Aplicação direta da Súmula 17. A rigor, a resposta só está correta se o falso se exauriu no estelionato — a questão não deixou isso explícito, mas o gabarito oficial manteve a letra A."
+ },
+ {
+  "aula": "06n",
+  "src": "FCC — TRT 23ª Região, Juiz — 2015",
+  "stem": "3. Alfredo, de posse de cheque em branco do empregador, falsifica a assinatura deste no título e o utiliza na compra de determinado bem, obtendo vantagem ilícita em prejuízo do comerciante. Na hipótese, segundo entendimento sumulado do STJ, Alfredo responde por:",
+  "alts": [
+   "A) falsificação de documento público e estelionato, em concurso formal.",
+   "B) estelionato, apenas.",
+   "C) falsificação de documento público e estelionato, em concurso material.",
+   "D) estelionato e falsificação de documento particular, em concurso formal.",
+   "E) falsificação de documento público, apenas."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. O cheque falsificado esgotou sua potencialidade lesiva na própria compra — não serve mais para nada depois disso. Pela Súmula 17, o estelionato absorve a falsidade: Alfredo responde só por estelionato."
+ },
+ {
+  "aula": "06o",
+  "src": "VUNESP — TJ-MG, Juiz — 2012",
+  "stem": "1. Atanásio Aparecido ocultou um veículo de sua propriedade e lavrou um boletim de ocorrência com o relato de que fora furtado, com o objetivo de receber o seguro, o que de fato ocorreu. O delito praticado por Atanásio é definido como:",
+  "alts": [
+   "A) estelionato.",
+   "B) fraude para recebimento de indenização ou valor de seguro.",
+   "C) simulação para recebimento de valor de seguro.",
+   "D) estelionato qualificado."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. É a forma equiparada do art. 171, §2º, V — ocultar coisa própria com o intuito de haver indenização de seguro."
+ },
+ {
+  "aula": "06o",
+  "src": "VUNESP — PC-SP, Papiloscopista — 2013",
+  "stem": "2. O crime de fraude no pagamento por meio de cheque (art. 171, §2º, VI) tem expressa previsão de aumento de pena, na razão de um terço, se:",
+  "alts": [
+   "A) cometido em detrimento de entidade de direito público.",
+   "B) cometido por funcionário público.",
+   "C) causa qualquer prejuízo à vítima.",
+   "D) consumado.",
+   "E) causa vultoso prejuízo à vítima."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. É a majorante do art. 171, §3º: a pena aumenta-se de 1/3 se o crime (qualquer modalidade do estelionato, inclusive o cheque sem fundos) é cometido contra entidade de direito público ou instituto de economia popular, assistência social ou beneficência."
+ },
+ {
+  "aula": "06p",
+  "src": "VUNESP — TJ-SP, Juiz — 2017",
+  "stem": "1. Em relação aos crimes contra o patrimônio, é correto afirmar que:",
+  "alts": [
+   "A) constitui causa de aumento de pena do furto simples a subtração de semovente domesticável de produção, ainda que abatido ou dividido em partes no local da subtração.",
+   "B) é isento de pena quem comete furto em prejuízo de ascendente, independentemente da idade da vítima.",
+   "C) não incide a agravante de crime praticado contra maior de sessenta anos no caso de estelionato contra idoso.",
+   "D) admitem a figura privilegiada os crimes de furto, dano, apropriação indébita, estelionato e receptação."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Como a idade da vítima já é majorante específica do estelionato (art. 171, §4º), não pode também ser usada como agravante genérica — seria bis in idem. A: errada, é qualificadora (art. 155, §6º), não causa de aumento. B: errada, não se aplica a isenção se a vítima tem 60+ (art. 183, III). D: errada, dano não admite privilégio."
+ },
+ {
+  "aula": "06q",
+  "src": "CESPE — DPU, Defensor Público Federal — 2017",
+  "stem": "1. Maria não informou ao INSS o óbito de sua genitora e continuou a utilizar o cartão de benefício de titularidade da falecida pelo período de dez meses. Nessa situação, Maria praticou estelionato de natureza previdenciária, classificado, em decorrência de sua conduta, como crime permanente, de acordo com o entendimento do STJ.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Maria não era a beneficiária original — não houve fraude na concessão, só no saque após o óbito. A cada saque há uma nova vantagem indevida: um crime a cada saque (não é crime permanente único), admitindo-se continuidade delitiva entre eles."
+ },
+ {
+  "aula": "06q",
+  "src": "CESPE — TRE-BA, Analista Judiciário — 2017",
+  "stem": "2. Acerca do crime de estelionato, julgue os itens: I Em se tratando de crime de estelionato cometido contra a administração pública, não se aplica o princípio da insignificância. II Aplica-se a regra do concurso material de delitos a crime de estelionato previdenciário cometido por um só agente após o óbito do segurado, com saques mensais via cartão magnético. III Extingue-se a punibilidade do delito de estelionato previdenciário se o agente devolver a vantagem ilícita à Previdência antes do recebimento da denúncia.",
+  "alts": [
+   "A) Apenas o item I está certo.",
+   "B) Apenas o item II está certo.",
+   "C) Apenas os itens I e III estão certos.",
+   "D) Apenas os itens II e III estão certos.",
+   "E) Todos os itens estão certos."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. I correto — insignificância inaplicável contra a Administração Pública. II errado — não é concurso material; é um crime a cada saque, mas comportando continuidade delitiva (art. 71, CP), não concurso material. III errado — a devolução antes da denúncia não extingue a punibilidade nesse delito (só pode gerar arrependimento posterior/redução de pena)."
+ },
+ {
+  "aula": "06r",
+  "src": "VUNESP — PC-SP, Papiloscopista — 2013",
+  "stem": "1. No que concerne ao crime de receptação, analise: I. Não é punível se desconhecido o autor do crime de que proveio a coisa. II. Não é punível se isento de pena o autor do crime de que proveio a coisa. III. A pena para a figura simples dolosa (art. 180, caput) é aplicada em dobro caso se trate de bem da União. As assertivas estão, respectivamente:",
+  "alts": [
+   "A) correta; correta; incorreta.",
+   "B) incorreta; correta; incorreta.",
+   "C) correta; correta; correta.",
+   "D) incorreta; incorreta; incorreta.",
+   "E) incorreta; incorreta; correta."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. I e II erradas — o §4º é expresso: a receptação é punível ainda que desconhecido ou isento de pena o autor do crime antecedente. III correta — é exatamente a previsão do §6º: pena em dobro se o bem for do patrimônio da União/Estado/Município/autarquia etc."
+ },
+ {
+  "aula": "06r",
+  "src": "FCC — BCB, Técnico — 2006",
+  "stem": "2. Paulo subtraiu um toca-fitas e vendeu o aparelho para João. João não sabia que se tratava de produto de furto, interessou-se pelo negócio porque o preço correspondia a 10% do valor de mercado. João cometeu crime de:",
+  "alts": [
+   "A) estelionato.",
+   "B) receptação dolosa.",
+   "C) receptação culposa.",
+   "D) furto.",
+   "E) apropriação indébita."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. João não sabia da origem criminosa, mas a desproporção entre preço e valor de mercado (10%) deveria ter despertado sua desconfiança — é a hipótese do art. 180, §3º: receptação culposa."
+ },
+ {
+  "aula": "06s",
+  "src": "FGV — OAB, Exame de Ordem — 2010",
+  "stem": "1. Paula Rita convenceu sua mãe adotiva, Maria Aparecida, de 50 anos, a lhe outorgar procuração para movimentar sua conta bancária, sob o argumento de que poderia ajudá-la com pagamentos e saques. De posse da procuração, Paula Rita sacou todo o valor em aplicações financeiras de Maria Aparecida, R$ 150.000,00, apropriando-se do dinheiro. Assinale a alternativa correta.",
+  "alts": [
+   "A) Paula Rita praticou estelionato e, por ser filha adotiva, é isenta de pena.",
+   "B) Paula Rita praticou furto mediante fraude e, por ser filha adotiva, é isenta de pena.",
+   "C) Paula Rita praticou estelionato e, apesar de ser filha adotiva, não é isenta de pena.",
+   "D) Paula Rita praticou furto mediante fraude e, apesar de ser filha adotiva, não é isenta de pena."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. Houve estelionato (a mãe entregou a procuração enganada pelo discurso de Paula Rita). Como Maria Aparecida tem 50 anos — menos de 60 —, a exceção do art. 183, III não incide: Paula Rita é isenta de pena por ser filha, ainda que adotiva (art. 181, II)."
+ },
+ {
+  "aula": "06s",
+  "src": "CESPE — DPU, Defensor Público Federal — 2017",
+  "stem": "2. Caio, com dezoito anos de idade, reside com seu pai, de cinquenta e oito anos, e com seu tio, de sessenta e um anos. Sem dinheiro para sair com os amigos, Caio subtraiu dinheiro de seu pai e, ainda, o aparelho celular do tio. Nessa situação, Caio será processado, mediante ação penal pública, por apenas um crime de furto.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Em relação ao furto contra o pai (58 anos, logo a exceção do idoso não se aplica), Caio é isento de pena (art. 181, II). Já o furto contra o tio, com quem coabita, seria em tese de ação condicionada (art. 182, III) — mas como o tio tem 61 anos, incide a exceção do art. 183, III: a ação é pública incondicionada. Caio só responde (e só é processado) pelo furto contra o tio."
+ }
+]

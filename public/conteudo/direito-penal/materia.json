@@ -74,14 +74,14 @@
      "numero": 7,
      "titulo": "Ilicitude e suas excludentes",
      "peso": 4,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-08",
      "numero": 8,
      "titulo": "Culpabilidade, imputabilidade e erro de proibição",
      "peso": 4,
-     "status": "breve"
+     "status": "pronta"
     }
    ]
   },
@@ -95,28 +95,28 @@
      "numero": 9,
      "titulo": "Crimes contra a pessoa",
      "peso": 4,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-10",
      "numero": 10,
      "titulo": "Crimes contra o patrimônio",
      "peso": 5,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-11",
      "numero": 11,
      "titulo": "Crimes contra a dignidade sexual",
      "peso": 2,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-12",
      "numero": 12,
      "titulo": "Crimes contra a incolumidade pública",
      "peso": 2,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-13",
@@ -171,6 +171,42 @@
    "arquivo": "aula-06.json",
    "numero": 6,
    "titulo": "Punibilidade e sua extinção"
+  },
+  {
+   "id": "aula-07",
+   "arquivo": "aula-07.json",
+   "numero": 7,
+   "titulo": "Ilicitude e suas excludentes"
+  },
+  {
+   "id": "aula-08",
+   "arquivo": "aula-08.json",
+   "numero": 8,
+   "titulo": "Culpabilidade, imputabilidade e erro de proibição"
+  },
+  {
+   "id": "aula-09",
+   "arquivo": "aula-09.json",
+   "numero": 9,
+   "titulo": "Crimes contra a pessoa"
+  },
+  {
+   "id": "aula-10",
+   "arquivo": "aula-10.json",
+   "numero": 10,
+   "titulo": "Crimes contra o patrimônio"
+  },
+  {
+   "id": "aula-11",
+   "arquivo": "aula-11.json",
+   "numero": 11,
+   "titulo": "Crimes contra a dignidade sexual"
+  },
+  {
+   "id": "aula-12",
+   "arquivo": "aula-12.json",
+   "numero": 12,
+   "titulo": "Crimes contra a incolumidade pública"
   }
  ]
 }

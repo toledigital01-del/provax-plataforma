@@ -1,0 +1,278 @@
+[
+ {
+  "aula": "03a",
+  "src": "CESPE — MPE-SC — 2023",
+  "stem": "1. O CP adota a teoria limitada da culpabilidade, a qual distingue entre o erro incidente sobre os pressupostos fáticos de uma causa de justificação do erro incidente sobre os limites da norma permissiva.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. O erro sobre pressupostos fáticos é tratado como erro de tipo permissivo; o erro sobre os limites da norma permissiva, como erro de proibição indireto. A teoria extremada (não adotada) trataria ambos como erro de proibição indireto."
+ },
+ {
+  "aula": "03a",
+  "src": "CESPE — MPE-PI, Promotor de Justiça Substituto — 2019",
+  "stem": "2. Em relação à estrutura analítica do crime, o juízo da culpabilidade avalia:",
+  "alts": [
+   "A) a prática da conduta.",
+   "B) as condições pessoais da vítima.",
+   "C) a existência do injusto penal.",
+   "D) a reprovabilidade da conduta.",
+   "E) a contrariedade do fato ao direito."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. A culpabilidade é o juízo de reprovação sobre a conduta, considerando as circunstâncias do agente ao tempo do fato (imputabilidade, potencial consciência da ilicitude, exigibilidade de conduta diversa)."
+ },
+ {
+  "aula": "03b",
+  "src": "CESPE — POLC-AL — 2023",
+  "stem": "1. No Código Penal, adota-se o critério biopsicológico no tocante aos menores de 18 anos de idade.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. Quanto à menoridade, o CP adota o critério biológico — basta a idade inferior a 18 anos, independentemente da capacidade mental. O biopsicológico é adotado nos demais casos (doença mental)."
+ },
+ {
+  "aula": "03b",
+  "src": "CESPE — TCDF — 2021",
+  "stem": "2. No tocante às pessoas doentes mentais, o Código Penal adota o sistema biopsicológico como critério para identificação da inimputabilidade.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. Não basta a doença (fator biológico) — é preciso aferir se o agente era, ao tempo do fato, inteiramente incapaz (fator psicológico)."
+ },
+ {
+  "aula": "03b",
+  "src": "CESPE — TJ-PA — 2020",
+  "stem": "3. A respeito da imputabilidade penal, julgue os itens: I) Os maiores de dezesseis anos que ainda não alcançaram a maioridade são relativamente incapazes quanto à responsabilidade criminal. II) Emoção ou paixão não são causas de exclusão da imputabilidade penal. III) A embriaguez culposa anterior ao crime é causa de diminuição de pena, mas não torna o agente inimputável. IV) O deficiente mental inteiramente incapaz de entender o caráter ilícito do fato é inimputável. Estão certos apenas:",
+  "alts": [
+   "A) I e II.",
+   "B) I e III.",
+   "C) II e IV.",
+   "D) I, III e IV.",
+   "E) II, III e IV."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. I é falso (menores de 18 são inimputáveis, sem meio-termo de \"relativa incapacidade\"). III é falso (embriaguez culposa não gera redução de pena nem afasta imputabilidade — é irrelevante). II e IV estão corretos."
+ },
+ {
+  "aula": "03b",
+  "src": "CESPE — PC-MA, Escrivão — 2018",
+  "stem": "4. A imputabilidade é definida como:",
+  "alts": [
+   "A) a capacidade mental, inerente ao ser humano, de, ao tempo da ação ou da omissão, entender o caráter ilícito do fato e de determinar-se de acordo com esse entendimento.",
+   "B) a contrariedade entre o fato típico praticado por alguém e o ordenamento jurídico, capaz de lesionar ou expor a perigo de lesão bens jurídicos penalmente protegidos.",
+   "C) a reprovabilidade ou o juízo de censura que incide sobre a formação e a exteriorização da vontade do responsável pela conduta criminosa.",
+   "D) a obediência às formas e aos procedimentos exigidos na criação da lei penal.",
+   "E) a necessidade de que a conduta reprovável se encaixe no modelo descrito na lei penal vigente no momento da ação ou da omissão."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. As demais alternativas descrevem outros institutos: B é ilicitude, C é culpabilidade (em sentido amplo), E é tipicidade formal."
+ },
+ {
+  "aula": "03c",
+  "src": "CESPE — TJ-ES, Judiciária — 2023",
+  "stem": "1. É isento de pena o agente que, por embriaguez completa culposa, era, ao tempo da ação, inteiramente incapaz de entender o caráter ilícito do fato.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. A embriaguez voluntária ou culposa não afasta a imputabilidade, mesmo sendo completa. Só a embriaguez acidental completa (caso fortuito/força maior) isenta de pena."
+ },
+ {
+  "aula": "03c",
+  "src": "CESPE — PC-RO, Delegado — 2022",
+  "stem": "2. De acordo com o CP, a embriaguez completa e fortuita é:",
+  "alts": [
+   "A) atenuante de pena.",
+   "B) causa de isenção de pena.",
+   "C) causa de diminuição de pena.",
+   "D) excludente da ilicitude.",
+   "E) indiferente na imputabilidade penal."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Art. 28, §1º: embriaguez completa proveniente de caso fortuito ou força maior isenta de pena."
+ },
+ {
+  "aula": "03c",
+  "src": "CESPE — STJ, Técnico Judiciário — 2018",
+  "stem": "3. A embriaguez completa provocada por caso fortuito é causa de inimputabilidade do agente.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. Caso fortuito é uma das duas espécies de embriaguez acidental (a outra é força maior); sendo completa, exclui a imputabilidade."
+ },
+ {
+  "aula": "03c",
+  "src": "CESPE — PC-MA, Médico Legista — 2018",
+  "stem": "4. Luiz cometeu um crime e alegou embriaguez. Reconhecida a hipótese de exclusão da imputabilidade, deveu-se ao fato de se tratar de embriaguez:",
+  "alts": [
+   "A) acidental ou fortuita incompleta.",
+   "B) preordenada.",
+   "C) não acidental culposa.",
+   "D) não acidental voluntária.",
+   "E) acidental ou fortuita completa."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. Só a embriaguez acidental/fortuita completa exclui a imputabilidade — a incompleta apenas reduz a pena."
+ },
+ {
+  "aula": "03c",
+  "src": "CESPE — PC-PE, Polícia Científica — 2016",
+  "stem": "5. Constitui causa que exclui a imputabilidade a:",
+  "alts": [
+   "A) embriaguez preordenada completa proveniente da ingestão de álcool.",
+   "B) embriaguez acidental completa proveniente da ingestão de álcool.",
+   "C) embriaguez culposa completa proveniente da ingestão de álcool.",
+   "D) emoção.",
+   "E) paixão."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Preordenada é agravante; culposa não afasta imputabilidade; emoção e paixão nunca excluem imputabilidade (art. 28, I). Só a acidental completa exclui."
+ },
+ {
+  "aula": "03d",
+  "src": "CESPE — Pref. Camaçari — 2024",
+  "stem": "1. Aldo e Charles, ambos imputáveis, no roubo a uma agência bancária, amarraram o gerente, ameaçaram-no e o torturaram fisicamente, obrigando-o, de forma irresistível, a abrir o cofre. Nessa situação, o gerente agiu:",
+  "alts": [
+   "A) sob coação física absoluta, afastando-se a tipicidade de sua conduta.",
+   "B) sob coação moral irresistível, excluindo-se a sua culpabilidade.",
+   "C) sob violenta emoção, que constitui causa de exclusão da imputabilidade.",
+   "D) em estado de necessidade, afastando-se a antijuridicidade da sua conduta.",
+   "E) em legítima defesa, excluindo-se a antijuridicidade da sua conduta."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. O gerente agiu com vontade viciada pela ameaça e tortura — coação moral irresistível, que exclui a culpabilidade (art. 22, CP). Só os autores da coação respondem."
+ },
+ {
+  "aula": "03d",
+  "src": "CESPE — PM-SC — 2023 (adaptada)",
+  "stem": "2. O agente que agir sob coação irresistível, seja moral ou física, praticará uma conduta típica e antijurídica, mas não culpável, ficando isento de pena.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. Só a coação moral irresistível exclui a culpabilidade. A coação física irresistível exclui o próprio fato típico, por ausência de conduta voluntária."
+ },
+ {
+  "aula": "03d",
+  "src": "CESPE — DPE-RO, Defensor Público — 2023",
+  "stem": "3. Considera-se causa excludente da culpabilidade:",
+  "alts": [
+   "A) inexigibilidade de conduta diversa.",
+   "B) estado de necessidade.",
+   "C) consentimento do ofendido.",
+   "D) estrito cumprimento do dever legal.",
+   "E) exercício regular de direito."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. As demais são causas de exclusão da ilicitude. Só a inexigibilidade de conduta diversa exclui a culpabilidade."
+ },
+ {
+  "aula": "03d",
+  "src": "CESPE — MPU, Analista — 2018",
+  "stem": "4. Joaquim, penalmente imputável, praticou, sob absoluta e irresistível coação física, crime de extrema gravidade e hediondez. Nessa situação, Joaquim não é passível de punição, porquanto a coação física, desde que absoluta, é causa excludente da culpabilidade.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. A coação física irresistível é causa de exclusão do fato típico (ausência de conduta), não da culpabilidade."
+ },
+ {
+  "aula": "03d",
+  "src": "CESPE — PC-MA, Investigador — 2018",
+  "stem": "5. A prática de crime em decorrência de coação moral irresistível configura:",
+  "alts": [
+   "A) inexigibilidade de conduta diversa.",
+   "B) excludente de antijuridicidade.",
+   "C) inimputabilidade penal.",
+   "D) circunstância atenuante de pena.",
+   "E) atipicidade da conduta."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. A coação moral irresistível afasta a culpabilidade por inexigibilidade de conduta diversa — o Direito não podia exigir postura diferente do agente."
+ },
+ {
+  "aula": "03e",
+  "src": "CESPE — PM-SC — 2023 (adaptada)",
+  "stem": "1. O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo e a culpa.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. O erro de tipo sempre exclui o dolo, mas permite a punição por crime culposo, se previsto em lei (art. 20, caput) — não exclui automaticamente a culpa."
+ },
+ {
+  "aula": "03e",
+  "src": "CESPE — TJ-SC, Juiz Substituto — 2019 (adaptada)",
+  "stem": "2. O erro sobre elemento constitutivo do tipo penal exclui o dolo, se inevitável, ou diminui a pena de um sexto a um terço, se evitável.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. A redução de 1/6 a 1/3 é regime do erro de proibição (art. 21), não do erro de tipo. No erro de tipo: se inevitável, exclui dolo e culpa; se evitável, exclui apenas o dolo e autoriza punição culposa, se prevista em lei."
+ },
+ {
+  "aula": "03e",
+  "src": "CESPE — DPE-DF, Defensor Público — 2019",
+  "stem": "3. Para a teoria limitada da culpabilidade, o erro de agente que recaia sobre pressupostos fáticos de uma causa de justificação configura erro de tipo permissivo.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. A teoria limitada da culpabilidade, adotada pelo CP, trata o erro sobre pressupostos fáticos de uma causa de justificação como erro de tipo permissivo — regime do erro de tipo, e não do erro de proibição."
+ },
+ {
+  "aula": "03f",
+  "src": "CESPE — TJDFT — 2023",
+  "stem": "1. A respeito do excludente de ilicitude, assinale a opção correta.",
+  "alts": [
+   "A) Não é passível de punição a pessoa que agir por erro sobre elemento constitutivo de crime.",
+   "B) O erro quanto à pessoa contra quem o crime foi praticado não isenta de pena o agente, embora se desconsiderem, nesse caso, as qualidades da vítima.",
+   "C) Se o fato delituoso for cometido em obediência a ordem de superior hierárquico, só será punível o autor da ordem.",
+   "D) O erro derivado de culpa não permite punição, uma vez que as circunstâncias tornam legítima a ação.",
+   "E) O erro sobre a ilicitude do fato, se inevitável, diminuirá a pena a ser aplicada."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. O erro quanto à pessoa não isenta de pena — considera-se a vítima visada, não a atingida (art. 20, §3º). C está errada porque a obediência hierárquica só isenta se a ordem não for manifestamente ilegal. E está errada: se inevitável, o erro de proibição isenta de pena (não apenas diminui)."
+ },
+ {
+  "aula": "03f",
+  "src": "CESPE — PC-AL, Delegado — 2023",
+  "stem": "2. Caracteriza erro de proibição direto o fato de o agente supor ser lícita uma conduta que é proibida no ordenamento jurídico; diferentemente do delito putativo, que é caracterizado pelo fato de o agente praticar uma conduta que acredita ser proibida, mas que, na verdade, é um indiferente penal.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. Exatamente a distinção: erro de proibição direto (crê ser lícito o que é proibido) é o oposto do delito putativo (crê ser proibido o que é indiferente penal)."
+ },
+ {
+  "aula": "03f",
+  "src": "CESPE — STM, Analista Judiciário — 2018",
+  "stem": "3. A descriminante putativa por erro de proibição, na hipótese de suposição errônea acerca de causa excludente de ilicitude, é considerada erro de proibição indireto e gera as mesmas consequências do erro de proibição direto.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. O erro sobre a existência/limites jurídicos de uma causa de justificação é erro de proibição indireto, com o mesmo regime do direto: se inevitável, exclui a culpabilidade; se evitável, reduz a pena de 1/6 a 1/3."
+ },
+ {
+  "aula": "03f",
+  "src": "CESPE — TJDFT, Oficial de Justiça — 2015",
+  "stem": "4. O erro de proibição pode ser direto — o autor erra sobre a existência ou os limites da proposição permissiva —, indireto — o erro do agente recai sobre o conteúdo proibitivo de uma norma penal — e mandamental — quando incide sobre o mandamento referente aos crimes omissivos, próprios ou impróprios.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. A questão inverte os conceitos: o erro de proibição direto recai sobre a existência/limites de uma norma incriminadora; o indireto recai sobre a existência/limites de uma causa de justificação (descriminante)."
+ },
+ {
+  "aula": "03g",
+  "src": "CESPE — MPE-SC — 2023",
+  "stem": "1. No caso de aberratio causae, há erro de tipo acidental e o CP determina para tal caso a responsabilização do agente pelo resultado efetivamente produzido, em adoção da teoria da concretização.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. A doutrina majoritária de fato responsabiliza o agente pelo nexo causal efetivamente ocorrido — mas isso decorre de construção doutrinária (teoria unitária), não de previsão legal expressa. O CP não trata do erro sobre o nexo causal."
+ },
+ {
+  "aula": "03g",
+  "src": "CESPE — PM-SC — 2023 (adaptada)",
+  "stem": "2. Ocorre aberratio ictus quando o acidente ou erro no emprego dos meios executórios faz com que se atinja um bem jurídico diferente do pretendido.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. Isso descreve a aberratio criminis (resultado diverso do pretendido, art. 74) — relação coisa × pessoa. A aberratio ictus (art. 73) é relação pessoa × pessoa: atinge pessoa diversa da visada."
+ },
+ {
+  "aula": "03g",
+  "src": "CESPE — TJ-SC, Juiz Substituto — 2019",
+  "stem": "3. No chamado aberratio ictus, quando, por acidente ou erro no uso dos meios de execução, em vez de vitimar a pessoa que pretendia ofender, o agente atingir pessoa diversa, consideram-se as condições e qualidades não da vítima, mas da pessoa que o agente pretendia atingir.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. Aplica-se a teoria da equivalência (art. 20, §3º, por força do art. 73): consideram-se as condições pessoais da vítima visada, não da efetivamente atingida."
+ },
+ {
+  "aula": "03g",
+  "src": "CESPE — TJDFT, Analista Judiciário — 2015",
+  "stem": "4. Segundo o Código Penal, no caso de erro de execução, devem-se considerar, para fins de aplicação da pena, tanto as condições ou qualidades da pessoa contra a qual se deseja praticar o delito quanto as condições ou qualidades da pessoa contra a qual efetivamente se praticou o crime.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. No erro de execução consideram-se apenas as condições da vítima visada — as da vítima efetivamente atingida são irrelevantes (art. 73 c/c art. 20, §3º)."
+ }
+]

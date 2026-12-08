@@ -92,6 +92,174 @@
   {
    "id": "marcos",
    "nome": "Prescrição: marcos e espécies"
+  },
+  {
+   "id": "ilicitude",
+   "nome": "Ilicitude"
+  },
+  {
+   "id": "necessidade",
+   "nome": "Estado de necessidade"
+  },
+  {
+   "id": "legdefesa",
+   "nome": "Legítima defesa"
+  },
+  {
+   "id": "justificantes",
+   "nome": "Dever legal, direito, consentimento e excesso"
+  },
+  {
+   "id": "reprov",
+   "nome": "Culpabilidade"
+  },
+  {
+   "id": "imputa",
+   "nome": "Imputabilidade"
+  },
+  {
+   "id": "embriaguez",
+   "nome": "Emoção e embriaguez"
+  },
+  {
+   "id": "errop",
+   "nome": "Erro de proibição"
+  },
+  {
+   "id": "inexig",
+   "nome": "Coação e obediência"
+  },
+  {
+   "id": "homicidio",
+   "nome": "Homicídio"
+  },
+  {
+   "id": "femin",
+   "nome": "Feminicídio, suicídio, infanticídio e aborto"
+  },
+  {
+   "id": "lesao",
+   "nome": "Lesão e perigo"
+  },
+  {
+   "id": "honra",
+   "nome": "Crimes contra a honra"
+  },
+  {
+   "id": "liberdade",
+   "nome": "Liberdade pessoal e domicílio"
+  },
+  {
+   "id": "furto",
+   "nome": "Furto"
+  },
+  {
+   "id": "roubo",
+   "nome": "Roubo e latrocínio"
+  },
+  {
+   "id": "extorsao",
+   "nome": "Extorsão"
+  },
+  {
+   "id": "danoaprop",
+   "nome": "Dano e apropriação"
+  },
+  {
+   "id": "estelio",
+   "nome": "Estelionato"
+  },
+  {
+   "id": "recept",
+   "nome": "Receptação e imunidades"
+  },
+  {
+   "id": "sxestupro",
+   "nome": "Estupro"
+  },
+  {
+   "id": "sxvuln",
+   "nome": "Estupro de vulnerável"
+  },
+  {
+   "id": "sxfraude",
+   "nome": "Violação sexual mediante fraude"
+  },
+  {
+   "id": "sximportun",
+   "nome": "Importunação sexual"
+  },
+  {
+   "id": "sxassedio",
+   "nome": "Assédio sexual"
+  },
+  {
+   "id": "sxintim",
+   "nome": "Cenas íntimas"
+  },
+  {
+   "id": "sxlasciv",
+   "nome": "Corrupção de menores e lascívia"
+  },
+  {
+   "id": "sxexplor",
+   "nome": "Exploração sexual"
+  },
+  {
+   "id": "sxleno",
+   "nome": "Lenocínio e tráfico"
+  },
+  {
+   "id": "sxacao",
+   "nome": "Ação penal e aumentos"
+  },
+  {
+   "id": "sxobsc",
+   "nome": "Ato obsceno"
+  },
+  {
+   "id": "sxlei",
+   "nome": "Lei 15.280/2025"
+  },
+  {
+   "id": "icincend",
+   "nome": "Incêndio"
+  },
+  {
+   "id": "icexplos",
+   "nome": "Explosão e explosivos"
+  },
+  {
+   "id": "icoutros",
+   "nome": "Inundação e outros perigos"
+  },
+  {
+   "id": "icqualif",
+   "nome": "Resultado lesão ou morte (art. 258)"
+  },
+  {
+   "id": "ictransp",
+   "nome": "Segurança dos transportes"
+  },
+  {
+   "id": "icservico",
+   "nome": "Projétil e serviços públicos"
+  },
+  {
+   "id": "icepidem",
+   "nome": "Epidemia e medida sanitária"
+  },
+  {
+   "id": "icagua",
+   "nome": "Água e alimentos"
+  },
+  {
+   "id": "icmedic",
+   "nome": "Medicamentos (art. 273)"
+  },
+  {
+   "id": "icmedicina",
+   "nome": "Exercício ilegal da medicina"
   }
  ],
  "cartoes": [
@@ -1246,6 +1414,1356 @@
    "aula": "aula-06",
    "bloco": 10,
    "fonte": "Aula 6 · Prescrição da pretensão executória"
+  },
+  {
+   "id": "c9129",
+   "tema": "ilicitude",
+   "p": "Quais as excludentes do art. 23?",
+   "r": "Estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito.",
+   "aula": "aula-07",
+   "bloco": 1,
+   "fonte": "Aula 7 · Ilicitude: conceito e causas de exclusão"
+  },
+  {
+   "id": "c9130",
+   "tema": "ilicitude",
+   "p": "Relação entre fato típico e ilicitude?",
+   "r": "O fato típico é indício de ilicitude (ratio cognoscendi).",
+   "aula": "aula-07",
+   "bloco": 1,
+   "fonte": "Aula 7 · Ilicitude: conceito e causas de exclusão"
+  },
+  {
+   "id": "c9131",
+   "tema": "necessidade",
+   "p": "Requisitos do estado de necessidade?",
+   "r": "Perigo atual, não provocado pela vontade, inevitável, direito próprio ou alheio e sacrifício não exigível.",
+   "aula": "aula-07",
+   "bloco": 2,
+   "fonte": "Aula 7 · Estado de necessidade: requisitos"
+  },
+  {
+   "id": "c9132",
+   "tema": "necessidade",
+   "p": "Cão ataca sozinho x cão atiçado pelo dono?",
+   "r": "Sozinho: estado de necessidade. Atiçado: legítima defesa.",
+   "aula": "aula-07",
+   "bloco": 2,
+   "fonte": "Aula 7 · Estado de necessidade: requisitos"
+  },
+  {
+   "id": "c9133",
+   "tema": "necessidade",
+   "p": "Quem não pode alegar estado de necessidade?",
+   "r": "Quem tinha o dever legal de enfrentar o perigo.",
+   "aula": "aula-07",
+   "bloco": 3,
+   "fonte": "Aula 7 · Estado de necessidade: dever de enfrentar, redução e classificações"
+  },
+  {
+   "id": "c9134",
+   "tema": "necessidade",
+   "p": "Se era exigível o sacrifício do bem ameaçado?",
+   "r": "Não há excludente; a pena pode ser reduzida de 1/3 a 2/3.",
+   "aula": "aula-07",
+   "bloco": 3,
+   "fonte": "Aula 7 · Estado de necessidade: dever de enfrentar, redução e classificações"
+  },
+  {
+   "id": "c9135",
+   "tema": "legdefesa",
+   "p": "Requisitos da legítima defesa?",
+   "r": "Agressão injusta, atual ou iminente, a direito próprio ou de outrem, repelida com os meios necessários usados moderadamente.",
+   "aula": "aula-07",
+   "bloco": 4,
+   "fonte": "Aula 7 · Legítima defesa: requisitos"
+  },
+  {
+   "id": "c9136",
+   "tema": "legdefesa",
+   "p": "Cabe legítima defesa contra inimputável?",
+   "r": "Sim. A agressão precisa ser injusta, não culpável.",
+   "aula": "aula-07",
+   "bloco": 4,
+   "fonte": "Aula 7 · Legítima defesa: requisitos"
+  },
+  {
+   "id": "c9137",
+   "tema": "legdefesa",
+   "p": "Existe legítima defesa real recíproca?",
+   "r": "Não. Existe a sucessiva, contra o excesso.",
+   "aula": "aula-07",
+   "bloco": 5,
+   "fonte": "Aula 7 · Legítima defesa: situações especiais, ofendículos e defesa da honra"
+  },
+  {
+   "id": "c9138",
+   "tema": "legdefesa",
+   "p": "Legítima defesa da honra em feminicídio?",
+   "r": "Inconstitucional (STF, ADPF 779).",
+   "aula": "aula-07",
+   "bloco": 5,
+   "fonte": "Aula 7 · Legítima defesa: situações especiais, ofendículos e defesa da honra"
+  },
+  {
+   "id": "c9139",
+   "tema": "legdefesa",
+   "p": "O que diz o parágrafo único do art. 25?",
+   "r": "É legítima defesa o agente de segurança que repele agressão ou risco de agressão a refém, observados os requisitos do caput.",
+   "aula": "aula-07",
+   "bloco": 6,
+   "fonte": "Aula 7 · Agente de segurança pública e uso da força"
+  },
+  {
+   "id": "c9140",
+   "tema": "legdefesa",
+   "p": "Arma de fogo contra veículo que fura bloqueio?",
+   "r": "Não é legítima, salvo risco de morte ou lesão (Lei nº 13.060/2014).",
+   "aula": "aula-07",
+   "bloco": 6,
+   "fonte": "Aula 7 · Agente de segurança pública e uso da força"
+  },
+  {
+   "id": "c9141",
+   "tema": "justificantes",
+   "p": "Prisão em flagrante pelo policial e pelo particular?",
+   "r": "Policial: estrito cumprimento do dever legal. Particular: exercício regular de direito.",
+   "aula": "aula-07",
+   "bloco": 7,
+   "fonte": "Aula 7 · Estrito cumprimento do dever legal"
+  },
+  {
+   "id": "c9142",
+   "tema": "justificantes",
+   "p": "Dever legal justifica crime culposo?",
+   "r": "Não.",
+   "aula": "aula-07",
+   "bloco": 7,
+   "fonte": "Aula 7 · Estrito cumprimento do dever legal"
+  },
+  {
+   "id": "c9143",
+   "tema": "justificantes",
+   "p": "Requisitos do consentimento do ofendido?",
+   "r": "Bem disponível, ofendido capaz, consentimento livre, anterior ou simultâneo ao fato.",
+   "aula": "aula-07",
+   "bloco": 8,
+   "fonte": "Aula 7 · Exercício regular de direito e consentimento do ofendido"
+  },
+  {
+   "id": "c9144",
+   "tema": "justificantes",
+   "p": "Qual excesso é punível?",
+   "r": "O doloso e o culposo, em qualquer excludente.",
+   "aula": "aula-07",
+   "bloco": 9,
+   "fonte": "Aula 7 · Excesso punível"
+  },
+  {
+   "id": "c9145",
+   "tema": "justificantes",
+   "p": "Excesso intensivo x extensivo?",
+   "r": "Intensivo: no meio ou na intensidade. Extensivo: no tempo, depois de cessada a situação.",
+   "aula": "aula-07",
+   "bloco": 9,
+   "fonte": "Aula 7 · Excesso punível"
+  },
+  {
+   "id": "c9146",
+   "tema": "reprov",
+   "p": "Elementos da culpabilidade?",
+   "r": "Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.",
+   "aula": "aula-08",
+   "bloco": 1,
+   "fonte": "Aula 8 · Culpabilidade: conceito, teorias e elementos"
+  },
+  {
+   "id": "c9147",
+   "tema": "reprov",
+   "p": "Onde ficam dolo e culpa no finalismo?",
+   "r": "No fato típico.",
+   "aula": "aula-08",
+   "bloco": 1,
+   "fonte": "Aula 8 · Culpabilidade: conceito, teorias e elementos"
+  },
+  {
+   "id": "c9148",
+   "tema": "imputa",
+   "p": "Critério para a menoridade penal?",
+   "r": "Biológico.",
+   "aula": "aula-08",
+   "bloco": 2,
+   "fonte": "Aula 8 · Imputabilidade: critérios e menoridade"
+  },
+  {
+   "id": "c9149",
+   "tema": "imputa",
+   "p": "O que diz a Súmula 605 do STJ?",
+   "r": "A maioridade penal não impede a apuração do ato infracional nem a medida socioeducativa em curso, até os 21 anos.",
+   "aula": "aula-08",
+   "bloco": 2,
+   "fonte": "Aula 8 · Imputabilidade: critérios e menoridade"
+  },
+  {
+   "id": "c9150",
+   "tema": "imputa",
+   "p": "Critério para doença mental?",
+   "r": "Biopsicológico: causa, incapacidade e momento da conduta.",
+   "aula": "aula-08",
+   "bloco": 3,
+   "fonte": "Aula 8 · Doença mental, semi-imputabilidade e medida de segurança"
+  },
+  {
+   "id": "c9151",
+   "tema": "imputa",
+   "p": "Consequência da semi-imputabilidade?",
+   "r": "Condenação com pena reduzida de 1/3 a 2/3, substituível por medida de segurança.",
+   "aula": "aula-08",
+   "bloco": 3,
+   "fonte": "Aula 8 · Doença mental, semi-imputabilidade e medida de segurança"
+  },
+  {
+   "id": "c9152",
+   "tema": "imputa",
+   "p": "Limite da medida de segurança para o STJ?",
+   "r": "O máximo da pena abstratamente cominada (Súmula 527).",
+   "aula": "aula-08",
+   "bloco": 3,
+   "fonte": "Aula 8 · Doença mental, semi-imputabilidade e medida de segurança"
+  },
+  {
+   "id": "c9153",
+   "tema": "embriaguez",
+   "p": "Emoção e paixão excluem a imputabilidade?",
+   "r": "Não.",
+   "aula": "aula-08",
+   "bloco": 4,
+   "fonte": "Aula 8 · Emoção, paixão e embriaguez voluntária ou culposa"
+  },
+  {
+   "id": "c9154",
+   "tema": "embriaguez",
+   "p": "Teoria que pune o embriagado voluntário?",
+   "r": "Actio libera in causa.",
+   "aula": "aula-08",
+   "bloco": 4,
+   "fonte": "Aula 8 · Emoção, paixão e embriaguez voluntária ou culposa"
+  },
+  {
+   "id": "c9155",
+   "tema": "embriaguez",
+   "p": "Embriaguez completa por caso fortuito ou força maior?",
+   "r": "Com incapacidade inteira, isenta de pena.",
+   "aula": "aula-08",
+   "bloco": 5,
+   "fonte": "Aula 8 · Embriaguez acidental, preordenada e patológica"
+  },
+  {
+   "id": "c9156",
+   "tema": "embriaguez",
+   "p": "Embriaguez preordenada?",
+   "r": "Não exclui e agrava a pena.",
+   "aula": "aula-08",
+   "bloco": 5,
+   "fonte": "Aula 8 · Embriaguez acidental, preordenada e patológica"
+  },
+  {
+   "id": "c9157",
+   "tema": "errop",
+   "p": "Efeitos do erro de proibição?",
+   "r": "Inevitável: isenta de pena. Evitável: diminui de 1/6 a 1/3.",
+   "aula": "aula-08",
+   "bloco": 6,
+   "fonte": "Aula 8 · Potencial consciência da ilicitude e erro de proibição"
+  },
+  {
+   "id": "c9158",
+   "tema": "errop",
+   "p": "Erro de proibição direto x indireto?",
+   "r": "Direto: sobre a norma proibitiva. Indireto: sobre a existência ou os limites de uma justificante.",
+   "aula": "aula-08",
+   "bloco": 6,
+   "fonte": "Aula 8 · Potencial consciência da ilicitude e erro de proibição"
+  },
+  {
+   "id": "c9159",
+   "tema": "errop",
+   "p": "Teoria limitada: erro sobre os fatos de uma justificante?",
+   "r": "É erro de tipo permissivo.",
+   "aula": "aula-08",
+   "bloco": 7,
+   "fonte": "Aula 8 · Descriminantes putativas e teorias da culpabilidade"
+  },
+  {
+   "id": "c9160",
+   "tema": "inexig",
+   "p": "Coação moral x física irresistível?",
+   "r": "Moral: exclui a culpabilidade. Física: exclui a conduta e a tipicidade.",
+   "aula": "aula-08",
+   "bloco": 8,
+   "fonte": "Aula 8 · Coação irresistível: moral e física"
+  },
+  {
+   "id": "c9161",
+   "tema": "inexig",
+   "p": "Requisitos da obediência hierárquica?",
+   "r": "Ordem de superior de direito público, não manifestamente ilegal, cumprida estritamente.",
+   "aula": "aula-08",
+   "bloco": 9,
+   "fonte": "Aula 8 · Obediência hierárquica"
+  },
+  {
+   "id": "c9162",
+   "tema": "inexig",
+   "p": "Causas legais de inexigibilidade de conduta diversa?",
+   "r": "Coação moral irresistível e obediência hierárquica.",
+   "aula": "aula-08",
+   "bloco": 10,
+   "fonte": "Aula 8 · Inexigibilidade de conduta diversa e causas supralegais"
+  },
+  {
+   "id": "c9163",
+   "tema": "homicidio",
+   "p": "Quando o homicídio simples é hediondo?",
+   "r": "Quando praticado em atividade típica de grupo de extermínio.",
+   "aula": "aula-09",
+   "bloco": 1,
+   "fonte": "Aula 9 · Homicídio simples: vida, consumação e tentativa"
+  },
+  {
+   "id": "c9164",
+   "tema": "homicidio",
+   "p": "Hipóteses do homicídio privilegiado?",
+   "r": "Relevante valor social ou moral, ou domínio de violenta emoção logo após injusta provocação.",
+   "aula": "aula-09",
+   "bloco": 2,
+   "fonte": "Aula 9 · Homicídio privilegiado"
+  },
+  {
+   "id": "c9165",
+   "tema": "homicidio",
+   "p": "Redução do homicídio privilegiado?",
+   "r": "De 1/6 a 1/3.",
+   "aula": "aula-09",
+   "bloco": 2,
+   "fonte": "Aula 9 · Homicídio privilegiado"
+  },
+  {
+   "id": "c9166",
+   "tema": "homicidio",
+   "p": "Quais qualificadoras do art. 121 são motivos?",
+   "r": "Torpe (inclusive paga) e fútil.",
+   "aula": "aula-09",
+   "bloco": 3,
+   "fonte": "Aula 9 · Homicídio qualificado: motivos, meios, modos e conexão"
+  },
+  {
+   "id": "c9167",
+   "tema": "homicidio",
+   "p": "Parentes de policial alcançados pela qualificadora?",
+   "r": "Cônjuge, companheiro e parente consanguíneo até o 3º grau, em razão da condição.",
+   "aula": "aula-09",
+   "bloco": 4,
+   "fonte": "Aula 9 · Homicídio qualificado: agentes de segurança, arma, menor de 14 e escola"
+  },
+  {
+   "id": "c9168",
+   "tema": "homicidio",
+   "p": "Que arma de fogo qualifica o homicídio?",
+   "r": "A de uso restrito ou proibido.",
+   "aula": "aula-09",
+   "bloco": 4,
+   "fonte": "Aula 9 · Homicídio qualificado: agentes de segurança, arma, menor de 14 e escola"
+  },
+  {
+   "id": "c9169",
+   "tema": "homicidio",
+   "p": "Em qual homicídio cabe perdão judicial?",
+   "r": "No culposo.",
+   "aula": "aula-09",
+   "bloco": 5,
+   "fonte": "Aula 9 · Homicídio culposo, causas de aumento e perdão judicial"
+  },
+  {
+   "id": "c9170",
+   "tema": "femin",
+   "p": "Pena e artigo do feminicídio?",
+   "r": "Art. 121-A, reclusão de 20 a 40 anos.",
+   "aula": "aula-09",
+   "bloco": 6,
+   "fonte": "Aula 9 · Feminicídio e vicaricídio"
+  },
+  {
+   "id": "c9171",
+   "tema": "femin",
+   "p": "O que é vicaricídio?",
+   "r": "Matar descendente, ascendente, dependente ou pessoa sob guarda da mulher para fazê-la sofrer, puni-la ou controlá-la (art. 121-B).",
+   "aula": "aula-09",
+   "bloco": 6,
+   "fonte": "Aula 9 · Feminicídio e vicaricídio"
+  },
+  {
+   "id": "c9172",
+   "tema": "femin",
+   "p": "Suicídio consumado de menor de 14 induzido por alguém?",
+   "r": "O agente responde por homicídio.",
+   "aula": "aula-09",
+   "bloco": 7,
+   "fonte": "Aula 9 · Induzimento, instigação ou auxílio a suicídio ou automutilação"
+  },
+  {
+   "id": "c9173",
+   "tema": "femin",
+   "p": "Elementos do infanticídio?",
+   "r": "Mãe, estado puerperal, próprio filho, durante o parto ou logo após.",
+   "aula": "aula-09",
+   "bloco": 8,
+   "fonte": "Aula 9 · Infanticídio"
+  },
+  {
+   "id": "c9174",
+   "tema": "femin",
+   "p": "Hipóteses de aborto legal?",
+   "r": "Risco de vida da gestante e gravidez resultante de estupro, por médico; anencefalia (ADPF 54).",
+   "aula": "aula-09",
+   "bloco": 9,
+   "fonte": "Aula 9 · Aborto"
+  },
+  {
+   "id": "c9175",
+   "tema": "lesao",
+   "p": "Lesão grave (§ 1º)?",
+   "r": "Incapacidade por mais de 30 dias, perigo de vida, debilidade permanente, aceleração de parto.",
+   "aula": "aula-09",
+   "bloco": 10,
+   "fonte": "Aula 9 · Lesão corporal: leve, grave e gravíssima"
+  },
+  {
+   "id": "c9176",
+   "tema": "lesao",
+   "p": "Lesão gravíssima (§ 2º)?",
+   "r": "Incapacidade permanente para o trabalho, enfermidade incurável, perda ou inutilização, deformidade permanente, aborto.",
+   "aula": "aula-09",
+   "bloco": 10,
+   "fonte": "Aula 9 · Lesão corporal: leve, grave e gravíssima"
+  },
+  {
+   "id": "c9177",
+   "tema": "lesao",
+   "p": "Ação penal na lesão doméstica contra a mulher?",
+   "r": "Pública incondicionada (Súmula 542 do STJ).",
+   "aula": "aula-09",
+   "bloco": 11,
+   "fonte": "Aula 9 · Lesão: seguida de morte, culposa, privilégio, violência doméstica e ação penal"
+  },
+  {
+   "id": "c9178",
+   "tema": "lesao",
+   "p": "Aumentos da omissão de socorro?",
+   "r": "Metade se resulta lesão grave; triplo se resulta morte.",
+   "aula": "aula-09",
+   "bloco": 12,
+   "fonte": "Aula 9 · Periclitação, abandono, omissão de socorro, maus-tratos e rixa"
+  },
+  {
+   "id": "c9179",
+   "tema": "lesao",
+   "p": "Quem não responde pela rixa?",
+   "r": "Quem entra só para separar.",
+   "aula": "aula-09",
+   "bloco": 12,
+   "fonte": "Aula 9 · Periclitação, abandono, omissão de socorro, maus-tratos e rixa"
+  },
+  {
+   "id": "c9180",
+   "tema": "honra",
+   "p": "Calúnia x difamação x injúria?",
+   "r": "Fato criminoso falso; fato desonroso; ofensa à dignidade sem fato.",
+   "aula": "aula-09",
+   "bloco": 13,
+   "fonte": "Aula 9 · Crimes contra a honra: calúnia, difamação e exceção da verdade"
+  },
+  {
+   "id": "c9181",
+   "tema": "honra",
+   "p": "Exceção da verdade na difamação?",
+   "r": "Só contra funcionário público, por ofensa ligada à função.",
+   "aula": "aula-09",
+   "bloco": 13,
+   "fonte": "Aula 9 · Crimes contra a honra: calúnia, difamação e exceção da verdade"
+  },
+  {
+   "id": "c9182",
+   "tema": "honra",
+   "p": "Em quais crimes contra a honra cabe retratação?",
+   "r": "Calúnia e difamação, antes da sentença.",
+   "aula": "aula-09",
+   "bloco": 14,
+   "fonte": "Aula 9 · Injúria, causas de aumento, retratação e ação penal"
+  },
+  {
+   "id": "c9183",
+   "tema": "honra",
+   "p": "Pena quando o crime contra a honra é em rede social?",
+   "r": "Em triplo.",
+   "aula": "aula-09",
+   "bloco": 14,
+   "fonte": "Aula 9 · Injúria, causas de aumento, retratação e ação penal"
+  },
+  {
+   "id": "c9184",
+   "tema": "liberdade",
+   "p": "Perseguição exige o quê?",
+   "r": "Reiteração; a ação depende de representação.",
+   "aula": "aula-09",
+   "bloco": 15,
+   "fonte": "Aula 9 · Constrangimento, ameaça, perseguição, violência psicológica e bullying"
+  },
+  {
+   "id": "c9185",
+   "tema": "liberdade",
+   "p": "Ameaça contra mulher por razões do sexo feminino?",
+   "r": "Pena em dobro e ação pública incondicionada.",
+   "aula": "aula-09",
+   "bloco": 15,
+   "fonte": "Aula 9 · Constrangimento, ameaça, perseguição, violência psicológica e bullying"
+  },
+  {
+   "id": "c9186",
+   "tema": "liberdade",
+   "p": "Finalidades do tráfico de pessoas?",
+   "r": "Remover órgãos, trabalho análogo a escravo, servidão, adoção ilegal ou exploração sexual.",
+   "aula": "aula-09",
+   "bloco": 16,
+   "fonte": "Aula 9 · Sequestro, trabalho análogo ao de escravo e tráfico de pessoas"
+  },
+  {
+   "id": "c9187",
+   "tema": "liberdade",
+   "p": "Sequestro é qualificado em quais casos?",
+   "r": "Parentes ou maior de 60, internação, mais de 15 dias, menor de 18, fins libidinosos.",
+   "aula": "aula-09",
+   "bloco": 16,
+   "fonte": "Aula 9 · Sequestro, trabalho análogo ao de escravo e tráfico de pessoas"
+  },
+  {
+   "id": "c9188",
+   "tema": "liberdade",
+   "p": "Escritório fechado ao público é “casa”?",
+   "r": "Sim.",
+   "aula": "aula-09",
+   "bloco": 17,
+   "fonte": "Aula 9 · Domicílio, correspondência, segredos e dispositivo informático"
+  },
+  {
+   "id": "c9189",
+   "tema": "liberdade",
+   "p": "Ação penal na invasão de dispositivo?",
+   "r": "Representação, salvo contra a administração pública ou concessionárias.",
+   "aula": "aula-09",
+   "bloco": 17,
+   "fonte": "Aula 9 · Domicílio, correspondência, segredos e dispositivo informático"
+  },
+  {
+   "id": "c9190",
+   "tema": "furto",
+   "p": "Quando o furto se consuma?",
+   "r": "Com a inversão da posse, ainda que breve e com perseguição (STJ, Tema 934).",
+   "aula": "aula-10",
+   "bloco": 1,
+   "fonte": "Aula 10 · Furto: conduta, consumação e furto de uso"
+  },
+  {
+   "id": "c9191",
+   "tema": "furto",
+   "p": "Pena do furto simples desde a Lei 15.397/2026?",
+   "r": "Reclusão de 1 a 6 anos e multa.",
+   "aula": "aula-10",
+   "bloco": 1,
+   "fonte": "Aula 10 · Furto: conduta, consumação e furto de uso"
+  },
+  {
+   "id": "c9192",
+   "tema": "furto",
+   "p": "Aumento do repouso noturno?",
+   "r": "Metade; não incide no furto qualificado (Tema 1087).",
+   "aula": "aula-10",
+   "bloco": 2,
+   "fonte": "Aula 10 · Repouso noturno e furto privilegiado"
+  },
+  {
+   "id": "c9193",
+   "tema": "furto",
+   "p": "Requisitos do furto privilegiado?",
+   "r": "Primariedade e pequeno valor da coisa.",
+   "aula": "aula-10",
+   "bloco": 2,
+   "fonte": "Aula 10 · Repouso noturno e furto privilegiado"
+  },
+  {
+   "id": "c9194",
+   "tema": "furto",
+   "p": "O que diz a Súmula 442 do STJ?",
+   "r": "Não se aplica ao furto qualificado pelo concurso a majorante do roubo.",
+   "aula": "aula-10",
+   "bloco": 3,
+   "fonte": "Aula 10 · Furto qualificado (art. 155, § 4º)"
+  },
+  {
+   "id": "c9195",
+   "tema": "furto",
+   "p": "Furto de explosivo é hediondo?",
+   "r": "Não. Hediondo é o furto com emprego de explosivo (§ 4º-A).",
+   "aula": "aula-10",
+   "bloco": 4,
+   "fonte": "Aula 10 · Qualificadoras especiais do furto e furto de coisa comum"
+  },
+  {
+   "id": "c9196",
+   "tema": "furto",
+   "p": "Pena do furto de celular (2026)?",
+   "r": "4 a 10 anos e multa.",
+   "aula": "aula-10",
+   "bloco": 4,
+   "fonte": "Aula 10 · Qualificadoras especiais do furto e furto de coisa comum"
+  },
+  {
+   "id": "c9197",
+   "tema": "roubo",
+   "p": "Diferença entre roubo próprio e impróprio?",
+   "r": "No impróprio a violência vem logo depois da subtração, para garantir a coisa ou a impunidade.",
+   "aula": "aula-10",
+   "bloco": 5,
+   "fonte": "Aula 10 · Roubo próprio e impróprio; consumação"
+  },
+  {
+   "id": "c9198",
+   "tema": "roubo",
+   "p": "Pena do roubo simples desde 2026?",
+   "r": "6 a 10 anos e multa.",
+   "aula": "aula-10",
+   "bloco": 5,
+   "fonte": "Aula 10 · Roubo próprio e impróprio; consumação"
+  },
+  {
+   "id": "c9199",
+   "tema": "roubo",
+   "p": "Aumento por arma de fogo?",
+   "r": "2/3; dobro do caput se de uso restrito ou proibido.",
+   "aula": "aula-10",
+   "bloco": 6,
+   "fonte": "Aula 10 · Roubo majorado"
+  },
+  {
+   "id": "c9200",
+   "tema": "roubo",
+   "p": "Arma de brinquedo majora o roubo?",
+   "r": "Não, mas configura grave ameaça.",
+   "aula": "aula-10",
+   "bloco": 6,
+   "fonte": "Aula 10 · Roubo majorado"
+  },
+  {
+   "id": "c9201",
+   "tema": "roubo",
+   "p": "Pena do latrocínio?",
+   "r": "24 a 30 anos e multa.",
+   "aula": "aula-10",
+   "bloco": 7,
+   "fonte": "Aula 10 · Roubo qualificado pelo resultado e latrocínio"
+  },
+  {
+   "id": "c9202",
+   "tema": "roubo",
+   "p": "Morte sem subtração?",
+   "r": "Latrocínio consumado (Súmula 610 do STF).",
+   "aula": "aula-10",
+   "bloco": 7,
+   "fonte": "Aula 10 · Roubo qualificado pelo resultado e latrocínio"
+  },
+  {
+   "id": "c9203",
+   "tema": "extorsao",
+   "p": "Extorsão exige a vantagem para consumar?",
+   "r": "Não (Súmula 96 do STJ).",
+   "aula": "aula-10",
+   "bloco": 8,
+   "fonte": "Aula 10 · Extorsão, sequestro relâmpago e extorsão indireta"
+  },
+  {
+   "id": "c9204",
+   "tema": "extorsao",
+   "p": "O que é extorsão indireta?",
+   "r": "Exigir ou receber, como garantia de dívida, documento que pode gerar processo criminal.",
+   "aula": "aula-10",
+   "bloco": 8,
+   "fonte": "Aula 10 · Extorsão, sequestro relâmpago e extorsão indireta"
+  },
+  {
+   "id": "c9205",
+   "tema": "extorsao",
+   "p": "Qualificadoras do § 1º do art. 159?",
+   "r": "Mais de 24 horas, menor de 18 ou maior de 60, bando ou quadrilha.",
+   "aula": "aula-10",
+   "bloco": 9,
+   "fonte": "Aula 10 · Extorsão mediante sequestro"
+  },
+  {
+   "id": "c9206",
+   "tema": "danoaprop",
+   "p": "Existe dano culposo no Código Penal?",
+   "r": "Não.",
+   "aula": "aula-10",
+   "bloco": 10,
+   "fonte": "Aula 10 · Usurpação e dano"
+  },
+  {
+   "id": "c9207",
+   "tema": "danoaprop",
+   "p": "Ação penal no dano simples?",
+   "r": "Privada, mediante queixa.",
+   "aula": "aula-10",
+   "bloco": 10,
+   "fonte": "Aula 10 · Usurpação e dano"
+  },
+  {
+   "id": "c9208",
+   "tema": "danoaprop",
+   "p": "Quando nasce o dolo na apropriação indébita?",
+   "r": "Depois de obtida a posse legítima.",
+   "aula": "aula-10",
+   "bloco": 11,
+   "fonte": "Aula 10 · Apropriação indébita"
+  },
+  {
+   "id": "c9209",
+   "tema": "danoaprop",
+   "p": "Pagamento antes da ação fiscal no art. 168-A?",
+   "r": "Com declaração e confissão, extingue a punibilidade.",
+   "aula": "aula-10",
+   "bloco": 12,
+   "fonte": "Aula 10 · Apropriação indébita previdenciária"
+  },
+  {
+   "id": "c9210",
+   "tema": "estelio",
+   "p": "Furto mediante fraude x estelionato?",
+   "r": "No furto o agente subtrai; no estelionato a vítima entrega.",
+   "aula": "aula-10",
+   "bloco": 13,
+   "fonte": "Aula 10 · Estelionato: elementos e diferenças"
+  },
+  {
+   "id": "c9211",
+   "tema": "estelio",
+   "p": "Súmula 17 do STJ?",
+   "r": "O falso que se exaure no estelionato é por ele absorvido.",
+   "aula": "aula-10",
+   "bloco": 13,
+   "fonte": "Aula 10 · Estelionato: elementos e diferenças"
+  },
+  {
+   "id": "c9212",
+   "tema": "estelio",
+   "p": "Ação penal no estelionato após a Lei 15.397/2026?",
+   "r": "Pública incondicionada, ressalvado o art. 182.",
+   "aula": "aula-10",
+   "bloco": 14,
+   "fonte": "Aula 10 · Estelionato: modalidades, fraude eletrônica, aumentos e ação penal"
+  },
+  {
+   "id": "c9213",
+   "tema": "estelio",
+   "p": "Pena da fraude eletrônica?",
+   "r": "4 a 8 anos e multa.",
+   "aula": "aula-10",
+   "bloco": 14,
+   "fonte": "Aula 10 · Estelionato: modalidades, fraude eletrônica, aumentos e ação penal"
+  },
+  {
+   "id": "c9214",
+   "tema": "recept",
+   "p": "Pena da receptação simples dolosa (2026)?",
+   "r": "2 a 6 anos e multa.",
+   "aula": "aula-10",
+   "bloco": 15,
+   "fonte": "Aula 10 · Receptação"
+  },
+  {
+   "id": "c9215",
+   "tema": "recept",
+   "p": "Receptação depende de punir o crime anterior?",
+   "r": "Não.",
+   "aula": "aula-10",
+   "bloco": 15,
+   "fonte": "Aula 10 · Receptação"
+  },
+  {
+   "id": "c9216",
+   "tema": "recept",
+   "p": "Contra quem há isenção de pena?",
+   "r": "Cônjuge na constância do casamento, ascendente ou descendente.",
+   "aula": "aula-10",
+   "bloco": 16,
+   "fonte": "Aula 10 · Imunidades e disposições gerais"
+  },
+  {
+   "id": "c9217",
+   "tema": "recept",
+   "p": "Quando as imunidades não se aplicam?",
+   "r": "Violência ou grave ameaça, estranho participante e vítima com 60 anos ou mais.",
+   "aula": "aula-10",
+   "bloco": 16,
+   "fonte": "Aula 10 · Imunidades e disposições gerais"
+  },
+  {
+   "id": "c9218",
+   "tema": "sxestupro",
+   "p": "Pena do estupro simples?",
+   "r": "Reclusão de 6 a 10 anos.",
+   "aula": "aula-11",
+   "bloco": 1,
+   "fonte": "Aula 11 · Estupro: conduta, consumação e penas"
+  },
+  {
+   "id": "c9219",
+   "tema": "sxestupro",
+   "p": "Quando o estupro vai de 8 a 12 anos?",
+   "r": "Se há lesão grave ou a vítima tem mais de 14 e menos de 18 anos.",
+   "aula": "aula-11",
+   "bloco": 1,
+   "fonte": "Aula 11 · Estupro: conduta, consumação e penas"
+  },
+  {
+   "id": "c9220",
+   "tema": "sxestupro",
+   "p": "O estupro exige contato físico?",
+   "r": "Não. O STJ aceita ato libidinoso sem contato, como a contemplação lasciva, se houver constrangimento.",
+   "aula": "aula-11",
+   "bloco": 1,
+   "fonte": "Aula 11 · Estupro: conduta, consumação e penas"
+  },
+  {
+   "id": "c9221",
+   "tema": "sxestupro",
+   "p": "Conjunção carnal e outro ato libidinoso, no mesmo contexto e contra a mesma vítima?",
+   "r": "Crime único (tipo misto alternativo).",
+   "aula": "aula-11",
+   "bloco": 1,
+   "fonte": "Aula 11 · Estupro: conduta, consumação e penas"
+  },
+  {
+   "id": "c9222",
+   "tema": "sxvuln",
+   "p": "Pena do estupro de vulnerável desde 2025?",
+   "r": "10 a 18 anos e multa (Lei 15.280/2025).",
+   "aula": "aula-11",
+   "bloco": 2,
+   "fonte": "Aula 11 · Estupro de vulnerável: menor de 14 anos"
+  },
+  {
+   "id": "c9223",
+   "tema": "sxvuln",
+   "p": "O que diz a Súmula 593 do STJ?",
+   "r": "Consentimento, experiência sexual anterior e namoro não afastam o estupro de vulnerável.",
+   "aula": "aula-11",
+   "bloco": 2,
+   "fonte": "Aula 11 · Estupro de vulnerável: menor de 14 anos"
+  },
+  {
+   "id": "c9224",
+   "tema": "sxvuln",
+   "p": "O que o § 4º-A do art. 217-A afirma?",
+   "r": "A presunção de vulnerabilidade é absoluta e inadmissível sua relativização (Lei 15.353/2026).",
+   "aula": "aula-11",
+   "bloco": 2,
+   "fonte": "Aula 11 · Estupro de vulnerável: menor de 14 anos"
+  },
+  {
+   "id": "c9225",
+   "tema": "sxvuln",
+   "p": "Vítima com 14 anos completos é vulnerável pela idade?",
+   "r": "Não. A idade vulnerável é menos de 14 anos.",
+   "aula": "aula-11",
+   "bloco": 2,
+   "fonte": "Aula 11 · Estupro de vulnerável: menor de 14 anos"
+  },
+  {
+   "id": "c9226",
+   "tema": "sxvuln",
+   "p": "Quem é vulnerável pelo § 1º do art. 217-A?",
+   "r": "Quem por enfermidade ou deficiência mental não tem discernimento, ou por qualquer causa não pode resistir.",
+   "aula": "aula-11",
+   "bloco": 3,
+   "fonte": "Aula 11 · Vulnerável por enfermidade, sono ou embriaguez (art. 217-A, § 1º)"
+  },
+  {
+   "id": "c9227",
+   "tema": "sxfraude",
+   "p": "Pena da violação sexual mediante fraude?",
+   "r": "2 a 6 anos; multa se há fim econômico.",
+   "aula": "aula-11",
+   "bloco": 4,
+   "fonte": "Aula 11 · Violação sexual mediante fraude"
+  },
+  {
+   "id": "c9228",
+   "tema": "sxfraude",
+   "p": "Diferença entre violação sexual mediante fraude e estupro?",
+   "r": "A fraude vicia a vontade sem violência ou grave ameaça.",
+   "aula": "aula-11",
+   "bloco": 4,
+   "fonte": "Aula 11 · Violação sexual mediante fraude"
+  },
+  {
+   "id": "c9229",
+   "tema": "sximportun",
+   "p": "Pena da importunação sexual?",
+   "r": "1 a 5 anos, se não for crime mais grave.",
+   "aula": "aula-11",
+   "bloco": 5,
+   "fonte": "Aula 11 · Importunação sexual"
+  },
+  {
+   "id": "c9230",
+   "tema": "sximportun",
+   "p": "Com violência ou grave ameaça, o ato libidinoso vira o quê?",
+   "r": "Estupro.",
+   "aula": "aula-11",
+   "bloco": 5,
+   "fonte": "Aula 11 · Importunação sexual"
+  },
+  {
+   "id": "c9231",
+   "tema": "sximportun",
+   "p": "Que contravenção a Lei 13.718/2018 revogou?",
+   "r": "A importunação ofensiva ao pudor (LCP, art. 61).",
+   "aula": "aula-11",
+   "bloco": 5,
+   "fonte": "Aula 11 · Importunação sexual"
+  },
+  {
+   "id": "c9232",
+   "tema": "sxassedio",
+   "p": "Pena do assédio sexual?",
+   "r": "Detenção de 1 a 2 anos, aumentada em até 1/3 se a vítima é menor de 18 anos.",
+   "aula": "aula-11",
+   "bloco": 6,
+   "fonte": "Aula 11 · Assédio sexual"
+  },
+  {
+   "id": "c9233",
+   "tema": "sxassedio",
+   "p": "O assédio sexual é crime formal ou material?",
+   "r": "Formal: consuma-se com o constrangimento.",
+   "aula": "aula-11",
+   "bloco": 6,
+   "fonte": "Aula 11 · Assédio sexual"
+  },
+  {
+   "id": "c9234",
+   "tema": "sxintim",
+   "p": "Diferença entre os arts. 216-B e 218-C?",
+   "r": "O 216-B pune registrar cena íntima sem autorização; o 218-C pune divulgar.",
+   "aula": "aula-11",
+   "bloco": 7,
+   "fonte": "Aula 11 · Registro e divulgação de cenas íntimas (arts. 216-B e 218-C)"
+  },
+  {
+   "id": "c9235",
+   "tema": "sxintim",
+   "p": "Pena do art. 218-C?",
+   "r": "4 a 10 anos e multa, se não houver crime mais grave.",
+   "aula": "aula-11",
+   "bloco": 7,
+   "fonte": "Aula 11 · Registro e divulgação de cenas íntimas (arts. 216-B e 218-C)"
+  },
+  {
+   "id": "c9236",
+   "tema": "sxlasciv",
+   "p": "Pena da corrupção de menores do art. 218?",
+   "r": "6 a 14 anos e multa.",
+   "aula": "aula-11",
+   "bloco": 8,
+   "fonte": "Aula 11 · Corrupção de menores e satisfação de lascívia (arts. 218 e 218-A)"
+  },
+  {
+   "id": "c9237",
+   "tema": "sxlasciv",
+   "p": "Pena do art. 218-A?",
+   "r": "5 a 12 anos e multa.",
+   "aula": "aula-11",
+   "bloco": 8,
+   "fonte": "Aula 11 · Corrupção de menores e satisfação de lascívia (arts. 218 e 218-A)"
+  },
+  {
+   "id": "c9238",
+   "tema": "sxexplor",
+   "p": "Pena do art. 218-B?",
+   "r": "7 a 16 anos e multa.",
+   "aula": "aula-11",
+   "bloco": 9,
+   "fonte": "Aula 11 · Exploração sexual de menor de 18 anos ou de vulnerável (art. 218-B)"
+  },
+  {
+   "id": "c9239",
+   "tema": "sxexplor",
+   "p": "Quem mais responde no art. 218-B, § 2º?",
+   "r": "O cliente que pratica ato sexual com maior de 14 e menor de 18 anos explorado, e o dono, gerente ou responsável pelo local.",
+   "aula": "aula-11",
+   "bloco": 9,
+   "fonte": "Aula 11 · Exploração sexual de menor de 18 anos ou de vulnerável (art. 218-B)"
+  },
+  {
+   "id": "c9240",
+   "tema": "sxleno",
+   "p": "A prostituição do adulto é crime?",
+   "r": "Não.",
+   "aula": "aula-11",
+   "bloco": 10,
+   "fonte": "Aula 11 · Lenocínio e tráfico de pessoas (arts. 227 a 232-A)"
+  },
+  {
+   "id": "c9241",
+   "tema": "sxleno",
+   "p": "Art. 229 exige intuito de lucro?",
+   "r": "Não. Exige que no local ocorra exploração sexual.",
+   "aula": "aula-11",
+   "bloco": 10,
+   "fonte": "Aula 11 · Lenocínio e tráfico de pessoas (arts. 227 a 232-A)"
+  },
+  {
+   "id": "c9242",
+   "tema": "sxleno",
+   "p": "Onde está o tráfico de pessoas hoje?",
+   "r": "No art. 149-A (arts. 231 e 231-A foram revogados).",
+   "aula": "aula-11",
+   "bloco": 10,
+   "fonte": "Aula 11 · Lenocínio e tráfico de pessoas (arts. 227 a 232-A)"
+  },
+  {
+   "id": "c9243",
+   "tema": "sxacao",
+   "p": "Ação penal nos crimes sexuais dos Capítulos I e II?",
+   "r": "Pública incondicionada (art. 225).",
+   "aula": "aula-11",
+   "bloco": 11,
+   "fonte": "Aula 11 · Ação penal, aumentos de pena e segredo de justiça (arts. 225, 226, 234-A e 234-B)"
+  },
+  {
+   "id": "c9244",
+   "tema": "sxacao",
+   "p": "Aumento do art. 226, II?",
+   "r": "De metade (ascendente, padrasto, tio, tutor, empregador…).",
+   "aula": "aula-11",
+   "bloco": 11,
+   "fonte": "Aula 11 · Ação penal, aumentos de pena e segredo de justiça (arts. 225, 226, 234-A e 234-B)"
+  },
+  {
+   "id": "c9245",
+   "tema": "sxacao",
+   "p": "Aumento se resulta gravidez (art. 234-A)?",
+   "r": "De metade a 2/3.",
+   "aula": "aula-11",
+   "bloco": 11,
+   "fonte": "Aula 11 · Ação penal, aumentos de pena e segredo de justiça (arts. 225, 226, 234-A e 234-B)"
+  },
+  {
+   "id": "c9246",
+   "tema": "sxobsc",
+   "p": "Pena do ato obsceno?",
+   "r": "Detenção de 3 meses a 1 ano, ou multa.",
+   "aula": "aula-11",
+   "bloco": 12,
+   "fonte": "Aula 11 · Ato obsceno e escrito obsceno (ultraje público ao pudor)"
+  },
+  {
+   "id": "c9247",
+   "tema": "sxlei",
+   "p": "Quais crimes sexuais são hediondos?",
+   "r": "Estupro, estupro de vulnerável e art. 218-B.",
+   "aula": "aula-11",
+   "bloco": 13,
+   "fonte": "Aula 11 · Lei nº 15.280/2025: o que mudou nos crimes sexuais"
+  },
+  {
+   "id": "c9248",
+   "tema": "sxlei",
+   "p": "Pena do art. 338-A (descumprir medida protetiva)?",
+   "r": "Reclusão de 2 a 5 anos e multa.",
+   "aula": "aula-11",
+   "bloco": 13,
+   "fonte": "Aula 11 · Lei nº 15.280/2025: o que mudou nos crimes sexuais"
+  },
+  {
+   "id": "c9249",
+   "tema": "icincend",
+   "p": "O incêndio é crime de perigo abstrato ou concreto?",
+   "r": "Concreto: precisa expor a perigo a vida, a integridade ou o patrimônio de outrem.",
+   "aula": "aula-12",
+   "bloco": 1,
+   "fonte": "Aula 12 · Incêndio (art. 250)"
+  },
+  {
+   "id": "c9250",
+   "tema": "icincend",
+   "p": "Pena do incêndio doloso?",
+   "r": "Reclusão de 3 a 6 anos e multa; + 1/3 com fim de lucro ou em lugar especial.",
+   "aula": "aula-12",
+   "bloco": 1,
+   "fonte": "Aula 12 · Incêndio (art. 250)"
+  },
+  {
+   "id": "c9251",
+   "tema": "icincend",
+   "p": "Pôr fogo no próprio bem pode ser incêndio?",
+   "r": "Sim, se expõe outras pessoas ou bens a perigo.",
+   "aula": "aula-12",
+   "bloco": 1,
+   "fonte": "Aula 12 · Incêndio (art. 250)"
+  },
+  {
+   "id": "c9252",
+   "tema": "icincend",
+   "p": "O incêndio exige finalidade especial?",
+   "r": "Não. A vantagem pecuniária só aumenta a pena.",
+   "aula": "aula-12",
+   "bloco": 1,
+   "fonte": "Aula 12 · Incêndio (art. 250)"
+  },
+  {
+   "id": "c9253",
+   "tema": "icexplos",
+   "p": "Explosão com substância que não é dinamite?",
+   "r": "Pena menor: 1 a 4 anos e multa (art. 251, § 1º).",
+   "aula": "aula-12",
+   "bloco": 2,
+   "fonte": "Aula 12 · Explosão, gás tóxico e explosivos sem licença (arts. 251 a 253)"
+  },
+  {
+   "id": "c9254",
+   "tema": "icexplos",
+   "p": "Adquirir explosivo sem licença?",
+   "r": "Art. 253, crime de perigo abstrato (6 meses a 2 anos e multa).",
+   "aula": "aula-12",
+   "bloco": 2,
+   "fonte": "Aula 12 · Explosão, gás tóxico e explosivos sem licença (arts. 251 a 253)"
+  },
+  {
+   "id": "c9255",
+   "tema": "icexplos",
+   "p": "A explosão é crime de dano?",
+   "r": "Não. É crime de perigo comum.",
+   "aula": "aula-12",
+   "bloco": 2,
+   "fonte": "Aula 12 · Explosão, gás tóxico e explosivos sem licença (arts. 251 a 253)"
+  },
+  {
+   "id": "c9256",
+   "tema": "icoutros",
+   "p": "Destruir dique sem que haja inundação?",
+   "r": "Perigo de inundação (art. 255).",
+   "aula": "aula-12",
+   "bloco": 3,
+   "fonte": "Aula 12 · Inundação, desabamento e outros perigos comuns (arts. 254 a 257 e 259)"
+  },
+  {
+   "id": "c9257",
+   "tema": "icoutros",
+   "p": "Esconder material de socorro durante incêndio?",
+   "r": "Art. 257: 2 a 5 anos e multa.",
+   "aula": "aula-12",
+   "bloco": 3,
+   "fonte": "Aula 12 · Inundação, desabamento e outros perigos comuns (arts. 254 a 257 e 259)"
+  },
+  {
+   "id": "c9258",
+   "tema": "icqualif",
+   "p": "Crime doloso de perigo comum com lesão grave?",
+   "r": "Pena aumentada de metade (art. 258).",
+   "aula": "aula-12",
+   "bloco": 4,
+   "fonte": "Aula 12 · Lesão ou morte nos crimes de perigo comum (arts. 258, 263 e 285)"
+  },
+  {
+   "id": "c9259",
+   "tema": "icqualif",
+   "p": "Crime doloso de perigo comum com morte?",
+   "r": "Pena aplicada em dobro (art. 258).",
+   "aula": "aula-12",
+   "bloco": 4,
+   "fonte": "Aula 12 · Lesão ou morte nos crimes de perigo comum (arts. 258, 263 e 285)"
+  },
+  {
+   "id": "c9260",
+   "tema": "icqualif",
+   "p": "Crime culposo de perigo comum com morte?",
+   "r": "Pena do homicídio culposo aumentada de um terço.",
+   "aula": "aula-12",
+   "bloco": 4,
+   "fonte": "Aula 12 · Lesão ou morte nos crimes de perigo comum (arts. 258, 263 e 285)"
+  },
+  {
+   "id": "c9261",
+   "tema": "icqualif",
+   "p": "O art. 258 vale para a epidemia?",
+   "r": "Não. O art. 285 exclui a epidemia, que tem regra própria.",
+   "aula": "aula-12",
+   "bloco": 4,
+   "fonte": "Aula 12 · Lesão ou morte nos crimes de perigo comum (arts. 258, 263 e 285)"
+  },
+  {
+   "id": "c9262",
+   "tema": "ictransp",
+   "p": "O que é estrada de ferro para o art. 260?",
+   "r": "Via de veículos de tração mecânica em trilhos ou por cabo aéreo.",
+   "aula": "aula-12",
+   "bloco": 5,
+   "fonte": "Aula 12 · Segurança dos meios de transporte (arts. 260 a 263)"
+  },
+  {
+   "id": "c9263",
+   "tema": "ictransp",
+   "p": "Destruir linha férrea e causar desastre?",
+   "r": "Art. 260, § 1º: 4 a 12 anos e multa.",
+   "aula": "aula-12",
+   "bloco": 5,
+   "fonte": "Aula 12 · Segurança dos meios de transporte (arts. 260 a 263)"
+  },
+  {
+   "id": "c9264",
+   "tema": "ictransp",
+   "p": "O art. 262 protege qual transporte?",
+   "r": "Outro meio de transporte público (fora ferrovia, barco e avião).",
+   "aula": "aula-12",
+   "bloco": 5,
+   "fonte": "Aula 12 · Segurança dos meios de transporte (arts. 260 a 263)"
+  },
+  {
+   "id": "c9265",
+   "tema": "icservico",
+   "p": "Quando se consuma o arremesso de projétil?",
+   "r": "Com o arremesso contra veículo público em movimento, sem precisar de lesão.",
+   "aula": "aula-12",
+   "bloco": 6,
+   "fonte": "Aula 12 · Arremesso de projétil e serviços de utilidade pública (arts. 264 a 266)"
+  },
+  {
+   "id": "c9266",
+   "tema": "icservico",
+   "p": "Arremesso de projétil com morte?",
+   "r": "Pena do homicídio culposo aumentada de um terço.",
+   "aula": "aula-12",
+   "bloco": 6,
+   "fonte": "Aula 12 · Arremesso de projétil e serviços de utilidade pública (arts. 264 a 266)"
+  },
+  {
+   "id": "c9267",
+   "tema": "icservico",
+   "p": "Pena do art. 266 depois da Lei 15.397/2026?",
+   "r": "Reclusão de 2 a 4 anos e multa; dobra em calamidade ou com dano a equipamento de telecom.",
+   "aula": "aula-12",
+   "bloco": 6,
+   "fonte": "Aula 12 · Arremesso de projétil e serviços de utilidade pública (arts. 264 a 266)"
+  },
+  {
+   "id": "c9268",
+   "tema": "icepidem",
+   "p": "Epidemia com resultado morte?",
+   "r": "Pena em dobro; crime hediondo.",
+   "aula": "aula-12",
+   "bloco": 7,
+   "fonte": "Aula 12 · Epidemia, medida sanitária e notificação de doença (arts. 267 a 269)"
+  },
+  {
+   "id": "c9269",
+   "tema": "icepidem",
+   "p": "Quem comete a omissão de notificação de doença?",
+   "r": "Só o médico (crime próprio, omissivo próprio, sem tentativa).",
+   "aula": "aula-12",
+   "bloco": 7,
+   "fonte": "Aula 12 · Epidemia, medida sanitária e notificação de doença (arts. 267 a 269)"
+  },
+  {
+   "id": "c9270",
+   "tema": "icepidem",
+   "p": "Aumento do art. 268?",
+   "r": "+ 1/3 se funcionário da saúde pública ou médico, farmacêutico, dentista ou enfermeiro.",
+   "aula": "aula-12",
+   "bloco": 7,
+   "fonte": "Aula 12 · Epidemia, medida sanitária e notificação de doença (arts. 267 a 269)"
+  },
+  {
+   "id": "c9271",
+   "tema": "icagua",
+   "p": "Pena por adulterar alimento (art. 272)?",
+   "r": "Reclusão de 4 a 8 anos e multa; vale para bebidas; tem forma culposa.",
+   "aula": "aula-12",
+   "bloco": 8,
+   "fonte": "Aula 12 · Água, alimentos e substâncias nocivas (arts. 270 a 272 e 274 a 278)"
+  },
+  {
+   "id": "c9272",
+   "tema": "icagua",
+   "p": "Envenenamento de água potável exige vítima certa?",
+   "r": "Não. A vítima é a coletividade.",
+   "aula": "aula-12",
+   "bloco": 8,
+   "fonte": "Aula 12 · Água, alimentos e substâncias nocivas (arts. 270 a 272 e 274 a 278)"
+  },
+  {
+   "id": "c9273",
+   "tema": "icmedic",
+   "p": "Remédio registrado no exterior, sem registro na Anvisa?",
+   "r": "Crime do art. 273, § 1º-B, I.",
+   "aula": "aula-12",
+   "bloco": 9,
+   "fonte": "Aula 12 · Medicamentos falsificados ou sem registro (arts. 273 e 280)"
+  },
+  {
+   "id": "c9274",
+   "tema": "icmedic",
+   "p": "O que o STF decidiu no Tema 1003?",
+   "r": "Para o art. 273, § 1º-B, I, vale a pena original: 1 a 3 anos e multa.",
+   "aula": "aula-12",
+   "bloco": 9,
+   "fonte": "Aula 12 · Medicamentos falsificados ou sem registro (arts. 273 e 280)"
+  },
+  {
+   "id": "c9275",
+   "tema": "icmedic",
+   "p": "O art. 273 é hediondo?",
+   "r": "Sim, com seus parágrafos (Lei nº 8.072/1990).",
+   "aula": "aula-12",
+   "bloco": 9,
+   "fonte": "Aula 12 · Medicamentos falsificados ou sem registro (arts. 273 e 280)"
+  },
+  {
+   "id": "c9276",
+   "tema": "icmedicina",
+   "p": "Quem entra no art. 282?",
+   "r": "Médico, médico veterinário (Lei 15.425/2026), dentista e farmacêutico.",
+   "aula": "aula-12",
+   "bloco": 10,
+   "fonte": "Aula 12 · Exercício ilegal da medicina, charlatanismo e curandeirismo (arts. 282 a 284)"
+  },
+  {
+   "id": "c9277",
+   "tema": "icmedicina",
+   "p": "O lucro é elementar do art. 282?",
+   "r": "Não. Com fim de lucro, só se soma multa.",
+   "aula": "aula-12",
+   "bloco": 10,
+   "fonte": "Aula 12 · Exercício ilegal da medicina, charlatanismo e curandeirismo (arts. 282 a 284)"
+  },
+  {
+   "id": "c9278",
+   "tema": "icmedicina",
+   "p": "Charlatanismo x curandeirismo?",
+   "r": "Charlatão anuncia cura infalível sabendo que mente; curandeiro prescreve, benze ou diagnostica sem ser médico.",
+   "aula": "aula-12",
+   "bloco": 10,
+   "fonte": "Aula 12 · Exercício ilegal da medicina, charlatanismo e curandeirismo (arts. 282 a 284)"
   }
  ]
 }

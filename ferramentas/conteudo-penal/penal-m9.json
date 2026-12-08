@@ -1,0 +1,773 @@
+[
+ {
+  "aula": "05a",
+  "src": "PC-AP, Delegado de Polícia — 2010",
+  "stem": "1. Carlos Cristiano é o único salva-vidas de um clube, com intervalo de almoço entre 12h e 13h. Certo dia, cansado, decide tirar um cochilo e só acorda às 15h, quando os sócios já tentavam reanimar uma criança que se afogara na parte funda da piscina. A criança morre. Carlos Cristiano praticou:",
+  "alts": [
+   "A) Homicídio culposo.",
+   "B) Nenhum crime.",
+   "C) Omissão de socorro.",
+   "D) Homicídio doloso, na modalidade de ação comissiva por omissão.",
+   "E) Homicídio doloso, na modalidade de ação omissiva."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Carlos tinha o dever de cuidado/vigilância (posição de garantidor, art. 13, §2º, \"a\") e, podendo agir, dolosamente se omitiu. Responde por homicídio doloso, na modalidade omissiva imprópria (comissiva por omissão)."
+ },
+ {
+  "aula": "05a",
+  "src": "Polícia Federal, Delegado — 2013",
+  "stem": "2. João, com intenção de matar, efetua vários disparos de arma de fogo contra Antônio, seu desafeto. Ferido, Antônio é internado em um hospital, no qual vem a falecer, não em razão dos ferimentos, mas queimado em um incêndio que destrói a enfermaria em que se encontrava. João será responsabilizado por:",
+  "alts": [
+   "A) Homicídio consumado.",
+   "B) Homicídio tentado.",
+   "C) Lesão corporal.",
+   "D) Lesão corporal seguida de morte."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. O incêndio é causa superveniente relativamente independente que, por si só, produziu o resultado morte (art. 13, §1º) — exclui a imputação do resultado, mas os fatos anteriores (os disparos) se imputam a João: homicídio tentado."
+ },
+ {
+  "aula": "05b",
+  "src": "FGV — VIII Exame de Ordem Unificado — 2012",
+  "stem": "1. Amarildo, ao constatar que sua filha foi estuprada por Terêncio, imbuído de relevante valor moral, contrata Ronaldo, pistoleiro profissional, para tirar a vida do estuprador. O serviço é executado. Em relação ao concurso de pessoas:",
+  "alts": [
+   "A) Amarildo responde por homicídio privilegiado e Ronaldo por homicídio qualificado por motivo torpe.",
+   "B) Amarildo responde por homicídio privilegiado e Ronaldo por homicídio simples.",
+   "C) Ambos respondem por homicídio simples.",
+   "D) Ambos respondem por homicídio qualificado pelo motivo torpe."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. O relevante valor moral (circunstância pessoal de Amarildo) não se comunica a Ronaldo, que executou mediante paga — motivo torpe, que qualifica o crime para ele."
+ },
+ {
+  "aula": "05b",
+  "src": "FGV — VI Exame de Ordem Unificado — 2012",
+  "stem": "2. José dispara cinco tiros de revólver contra Joaquim, jovem que acabara de estuprar sua filha. Por problema na mira, José erra o alvo e atinge Rubem, senhor de 80 anos, matando-o. José responderá:",
+  "alts": [
+   "A) Pelo homicídio de Rubem, agravado por ser a vítima maior de 60 anos.",
+   "B) Por tentativa de homicídio privilegiado de Joaquim e homicídio culposo de Rubem, agravado por idade.",
+   "C) Apenas por tentativa de homicídio privilegiado, por erro quanto à pessoa.",
+   "D) Apenas por homicídio privilegiado consumado, por erro na execução."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Houve erro na execução (aberratio ictus, art. 73 c/c art. 20, §3º) — José responde como se tivesse atingido Joaquim, a vítima visada. Como agiu sob domínio de violenta emoção após injusta provocação (o estupro da filha), o homicídio é privilegiado, e consumado (Rubem morreu)."
+ },
+ {
+  "aula": "05c",
+  "src": "FGV — X Exame de Ordem Unificado",
+  "stem": "1. José e Maria, irmãos consanguíneos separados na maternidade, descobrem o parentesco após se envolverem romanticamente. Jorge pretendia matar sua irmã Ana para ficar como único beneficiário de uma herança. Ao atirar contra o carro em que acreditava estar Ana (mas que levava seu namorado ao volante), Jorge mata o namorado por erro sobre a pessoa. É correto afirmar que Jorge praticou:",
+  "alts": [
+   "A) tentativa de homicídio qualificado contra Ana e homicídio culposo contra o namorado.",
+   "B) apenas homicídio doloso qualificado, sem a agravante de parentesco, já que foi o namorado quem morreu.",
+   "C) tentativa de homicídio qualificado contra Ana e homicídio qualificado contra o namorado.",
+   "D) apenas homicídio doloso qualificado, e a pena ainda será agravada pelo fato de Ana ser sua irmã."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Por erro sobre a pessoa (art. 20, §3º), Jorge responde como se tivesse atingido Ana: homicídio doloso consumado, qualificado pelo motivo torpe (ambição mesquinha pela herança), com a pena ainda agravada por ter sido praticado contra irmã — consideram-se as condições da vítima visada, não da efetivamente atingida."
+ },
+ {
+  "aula": "05d",
+  "src": "CESPE — GM São Cristóvão — 2023",
+  "stem": "1. O homicídio é considerado qualificado se for praticado:",
+  "alts": [
+   "A) por motivo grave.",
+   "B) com emprego de arma de fogo.",
+   "C) para assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime.",
+   "D) por domínio de violenta emoção, logo após injusta agressão da vítima."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. É a qualificadora da conexão (art. 121, §2º, V). A letra B é pegadinha clássica: só qualifica com arma de fogo de uso restrito ou proibido, não qualquer arma de fogo."
+ },
+ {
+  "aula": "05d",
+  "src": "CESPE — DPE-RS, Defensor Público — 2022",
+  "stem": "2. Antônio matou Cláudio, seu desafeto, desferindo várias facadas nas costas; após a morte, arrancou-lhe o órgão genital com uma faca de serra. Nessa situação, Antônio cometeu homicídio duplamente qualificado por meio cruel e emboscada.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. As facadas pelas costas, por si só, não configuram emboscada (exige atuação de surpresa específica). E o ato de mutilar o cadáver ocorreu depois da morte, não serviu como meio para matar — não há meio cruel."
+ },
+ {
+  "aula": "05e",
+  "src": "CESPE — PC-PE, Delegado — 2024",
+  "stem": "1. De acordo com o CP, caracteriza, obrigatoriamente, uma qualificadora do crime de homicídio o seu cometimento:",
+  "alts": [
+   "A) contra vítima menor de 14 anos, apenas quando praticado na modalidade culposa.",
+   "B) por motivo de vingança.",
+   "C) contra a mulher, apenas no caso de menosprezo ou discriminação em razão do seu gênero.",
+   "D) com emprego de arma de fogo de uso restrito.",
+   "E) contra primo de policial civil, em razão da função exercida."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. A: errada, a qualificadora do menor de 14 só se aplica ao doloso, nunca ao culposo. B: errada, vingança pode ou não ser torpe, não é automático. C: errada, o feminicídio também abrange violência doméstica e familiar, não só menosprezo de gênero. E: errada, primo é parente de quarto grau — fora do limite de terceiro grau do inciso VII."
+ },
+ {
+  "aula": "05e",
+  "src": "CESPE — DPE-RS, Defensor Público — 2022",
+  "stem": "2. O reconhecimento da causa especial de diminuição de pena, quando coexistir com o homicídio qualificado, afastará o caráter hediondo do delito.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. No homicídio qualificado-privilegiado, o privilégio (subjetivo) prepondera sobre a qualificadora, afastando a hediondez do delito — entendimento pacífico do STJ."
+ },
+ {
+  "aula": "05f",
+  "src": "FGV — ALERJ, Engenheiro — 2017",
+  "stem": "1. João, engenheiro civil, foi responsável por obra com escavação de um poço. Agindo com imperícia e negligência, realizou a obra sem observar seu dever de cuidado e as regras técnicas da profissão, provocando a morte de um pedreiro. Em tese, João:",
+  "alts": [
+   "A) não deve ser processado por homicídio, restringindo-se a responsabilidade à esfera cível.",
+   "B) não deve ser processado, pois agiu no exercício da função, restando só a responsabilidade do poder público.",
+   "C) deve ser processado por homicídio doloso, por dolo eventual.",
+   "D) deve ser processado por homicídio culposo, com causa de diminuição de pena.",
+   "E) deve ser processado por homicídio culposo, com causa de aumento de pena."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. João responde por homicídio culposo (art. 121, §3º), com a pena aumentada em 1/3 por o crime resultar de inobservância de regra técnica de profissão (art. 121, §4º, 1ª parte)."
+ },
+ {
+  "aula": "05f",
+  "src": "VUNESP — Prefeitura de Campinas-SP — 2019",
+  "stem": "2. Segundo o Código Penal, quando o crime de homicídio é culposo:",
+  "alts": [
+   "A) a pena prevista é maior do que a do homicídio doloso.",
+   "B) não será admitido aumento de pena.",
+   "C) o agente ficará, necessariamente, sujeito à pena de reclusão.",
+   "D) o agente poderá ficar isento de pena se agir para compensar os familiares da vítima.",
+   "E) o juiz poderá deixar de aplicar a pena em hipótese determinada."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. É o perdão judicial (art. 121, §5º): quando as consequências do crime atingem o próprio agente de forma tão grave que a sanção se torna desnecessária. A pena do culposo (detenção, 1 a 3 anos) é menor que a do doloso, e há sim causas de aumento (art. 121, §4º)."
+ },
+ {
+  "aula": "05g",
+  "src": "FGV — PC-RN, Delegado — 2021",
+  "stem": "1. No dia 01/03/2014, Vitor, 60 anos, desferiu um golpe de faca no peito de sua namorada Clara, 65 anos, causando-lhe a morte, após descobrir que ela mantinha relação extraconjugal com o vizinho. Foi instaurado inquérito, e no curso das investigações entrou em vigor a Lei 13.104/2015, que criou a qualificadora do feminicídio. As investigações só terminaram em 2021. A autoridade policial deverá indiciar Vitor pela prática de homicídio:",
+  "alts": [
+   "A) com causa de aumento de pena, sem a qualificadora pela condição de mulher da vítima.",
+   "B) sem qualquer causa de aumento e sem a qualificadora pela condição de mulher.",
+   "C) com a qualificadora pela condição de mulher, além de causa de aumento de pena.",
+   "D) com a qualificadora pela condição de mulher, sem qualquer causa de aumento.",
+   "E) com a qualificadora pela condição de mulher, além de causa de diminuição por relevante valor moral."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. A lei penal não retroage para prejudicar — a qualificadora do feminicídio (criada em 2015) não se aplica a fato de 2014. Mas como Clara tinha mais de 60 anos, incide a majorante do então art. 121, §4º (hoje mantida para o homicídio doloso em geral): aumento de 1/3."
+ },
+ {
+  "aula": "05h",
+  "src": "CESPE — POLC-AL — 2023",
+  "stem": "1. O crime de feminicídio corresponde ao homicídio de uma mulher em qualquer situação, entendimento tido desde a implantação da Lei do Feminicídio em 2015.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. Nunca bastou a vítima ser mulher — sempre foi exigido que o crime ocorresse por razões da condição do sexo feminino (violência doméstica/familiar ou menosprezo/discriminação de gênero)."
+ },
+ {
+  "aula": "05h",
+  "src": "CESPE — POLC-AL — 2023",
+  "stem": "2. Não caracteriza bis in idem o reconhecimento das qualificadoras de motivo torpe e de feminicídio no crime de homicídio praticado contra mulher em situação de violência doméstica e familiar.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. O STJ entende que o motivo torpe (subjetivo) e o feminicídio (objetivo) têm naturezas distintas e podem coexistir sem bis in idem. Hoje, com o feminicídio como crime autônomo (art. 121-A), o torpe funciona como agravante genérica (art. 61, II, \"a\")."
+ },
+ {
+  "aula": "05h",
+  "src": "CESPE — PM-SC — 2023",
+  "stem": "3. Nos termos do CP, a pena pelo crime de feminicídio é aumentada de um terço até a metade se o crime tiver sido praticado:",
+  "alts": [
+   "A) enquanto a vítima estava gestante ou nos três meses posteriores ao parto.",
+   "B) em descumprimento de medida protetiva referente ao dever de pagar alimentos provisórios.",
+   "C) na presença física de terceiros.",
+   "D) na presença virtual de descendentes do acusado.",
+   "E) em descumprimento de medida protetiva referente ao comparecimento a programas de reeducação."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. As demais alternativas trocam detalhes decisivos: a majorante é na presença de descendente/ascendente da vítima (não do acusado), e só certas medidas protetivas específicas (incisos I a III do art. 22 da Lei Maria da Penha) geram o aumento."
+ },
+ {
+  "aula": "05h",
+  "src": "CESPE — PC-PB, Delegado — 2022",
+  "stem": "4. O feminicídio tem aumento de pena se praticado:",
+  "alts": [
+   "A) contra vítima menor de dezoito anos de idade.",
+   "B) contra vítima portadora de doença degenerativa que acarrete condição limitante.",
+   "C) durante a gestação ou nos seis meses após o parto.",
+   "D) na presença física ou virtual de descendente, ascendente ou irmão da vítima.",
+   "E) contra vítima com idade maior ou igual a sessenta e cinco anos."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. As demais alteram números: o marco etário é 14 ou 60 anos (não 18 nem 65), o prazo pós-parto é de 3 meses (não 6), e a majorante da presença é só de descendente ou ascendente (não irmão)."
+ },
+ {
+  "aula": "05i",
+  "src": "CESPE — PC-AL, Delegado — 2023",
+  "stem": "1. A instigação à prática da automutilação ou a prestação de auxílio material para que a vítima o faça configura o crime de lesão corporal, que pode variar conforme a gravidade da lesão.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. Essa conduta configura o crime específico do art. 122 (induzimento, instigação ou auxílio a suicídio ou automutilação), não lesão corporal."
+ },
+ {
+  "aula": "05i",
+  "src": "CESPE — PC-ERJ, Delegado — 2022",
+  "stem": "2. Desolados após a morte dos pais, os irmãos Paulo (21) e Roberto (19) fazem um pacto de suicídio: fecham portas e janelas e Paulo abre a válvula de gás. Vizinhos arrombam o apartamento e salvam ambos. Paulo sofre lesão leve; Roberto, lesão gravíssima. É correto afirmar que:",
+  "alts": [
+   "A) nenhum dos dois pode ser responsabilizado, por se tratar de autolesões.",
+   "B) Paulo responde por homicídio tentado, e Roberto por induzimento ao suicídio simples.",
+   "C) Paulo responde por induzimento qualificado, e Roberto não pode ser responsabilizado.",
+   "D) ambos respondem por induzimento ao suicídio, Paulo na forma qualificada e Roberto na simples.",
+   "E) Paulo responde por homicídio tentado, e Roberto não pode ser responsabilizado."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Paulo praticou atos executórios de homicídio (abriu a válvula) contra a vida do irmão: homicídio tentado. Roberto apenas induziu Paulo a se matar: art. 122, caput (forma simples, já que a lesão gravíssima foi sofrida por ELE, não por quem ele induziu)."
+ },
+ {
+  "aula": "05i",
+  "src": "FGV — X Exame de Ordem Unificado",
+  "stem": "3. José e Maria, irmãos que descobriram o parentesco após se envolverem romanticamente, decidem se matar juntos: trancam o apartamento e José abre o registro de gás. Ambos desmaiam; vizinhos os resgatam a tempo, mas ambos sofrem lesões corporais graves. É correto afirmar que:",
+  "alts": [
+   "A) José responde por tentativa de homicídio, e Maria por instigação/auxílio ao suicídio.",
+   "B) José responde por lesão corporal grave, e Maria não responde por nada.",
+   "C) ambos respondem por instigação ou auxílio ao suicídio, em concurso de agentes.",
+   "D) ambos respondem por tentativa de homicídio."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. José praticou atos executórios de homicídio (abriu o registro) — tentativa de homicídio (também quanto à própria vida, mas isso não gera punição). Maria apenas instigou/auxiliou José: responde pelo art. 122, qualificado pela lesão grave que José sofreu (§1º)."
+ },
+ {
+  "aula": "05i",
+  "src": "FGV — XIII Exame de Ordem Unificado",
+  "stem": "4. Maria, 22 anos, desabafa com o amigo Manoel sobre desejo de morrer. Manoel, que secretamente deseja vê-la morta, a instiga a se matar. Maria pula a janela, mas sua queda é amortecida por uma lona, sofrendo apenas escoriações leves. Manoel:",
+  "alts": [
+   "A) responde pelo crime em sua forma consumada.",
+   "B) responde pelo crime em sua forma tentada.",
+   "C) não possui responsabilidade jurídico-penal, pois Maria não morreu nem sofreu lesão grave.",
+   "D) seria responsabilizado por homicídio se Maria morresse depois, mesmo que ele se arrependesse."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Nota: esta questão é de 2014, anterior à Lei 13.968/19 — na época, o crime só era punível se ocorresse morte ou pelo menos lesão grave. Hoje, pela redação atual, o simples ato de instigar já consumaria o crime na forma simples (crime formal), mesmo sem qualquer lesão à vítima."
+ },
+ {
+  "aula": "05j",
+  "src": "CESPE — POLC-AL — 2023",
+  "stem": "1. O crime de infanticídio se caracteriza pela conduta de a mãe, em estado puerperal, durante o parto ou logo após ele, matar o próprio filho.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. Transcrição quase literal do art. 123 do CP."
+ },
+ {
+  "aula": "05j",
+  "src": "FGV — XVI Exame de Ordem Unificado — 2015",
+  "stem": "2. Paloma, sob efeito do estado puerperal, logo após o parto, vai ao berçário acreditando encontrar seu filho recém-nascido e o sufoca até a morte. No dia seguinte, descobre-se que a criança morta não era seu filho, que se encontrava no berçário ao lado — Paloma se equivocou quanto à vítima. Paloma deverá responder pelo crime de:",
+  "alts": [
+   "A) homicídio culposo.",
+   "B) homicídio doloso simples.",
+   "C) infanticídio.",
+   "D) homicídio doloso qualificado."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Erro sobre a pessoa (art. 20, §3º) — Paloma responde como se tivesse atingido a vítima visada, o próprio filho: infanticídio."
+ },
+ {
+  "aula": "05j",
+  "src": "FGV — VIII Exame de Ordem Unificado — 2012",
+  "stem": "3. Lucas concorre para um infanticídio, auxiliando Julieta, parturiente, a matar o nascituro — o que efetivamente acontece. Lucas sabia, desde o início, que Julieta estava sob influência do estado puerperal. Considerando a doutrina do concurso de pessoas, é correto afirmar que, nesse caso:",
+  "alts": [
+   "A) Lucas e Julieta responderão pelo crime de infanticídio.",
+   "B) Lucas, que não está influenciado pelo estado puerperal, responderá por homicídio, e Julieta por infanticídio.",
+   "C) ambos responderão por homicídio, ela na modalidade privilegiada em razão do estado puerperal.",
+   "D) Lucas responderá por homicídio qualificado pelo motivo fútil, e Julieta por infanticídio."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. O estado puerperal é elementar do tipo e se comunica a quem, como Lucas, tinha ciência dela (art. 30, CP) — ambos respondem por infanticídio, ainda que só Julieta seja mãe e esteja sob a influência do estado."
+ },
+ {
+  "aula": "05k",
+  "src": "VUNESP — PC-CE, Escrivão — 2015",
+  "stem": "1. Assinale a alternativa correta quanto aos crimes contra a vida previstos no Código Penal: o crime de aborto provocado pela gestante ou com seu consentimento equipara-se e possui a mesma pena que o aborto provocado por terceiro.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. O autoaborto (art. 124) tem pena de detenção, 1 a 3 anos. O aborto por terceiro sem consentimento (art. 125) tem reclusão, 3 a 10 anos. O aborto por terceiro com consentimento (art. 126) tem reclusão, 1 a 4 anos. São três penas bem diferentes."
+ },
+ {
+  "aula": "05k",
+  "src": "VUNESP — PC-BA, Investigador — 2018",
+  "stem": "2. O aborto provocado pela gestante, figura prevista no art. 124 do Código Penal, cuja pena é de detenção de 1 a 3 anos, admite coautoria.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. A doutrina majoritária sustenta ser incabível a coautoria no autoaborto, por ser crime de mão própria — mas é perfeitamente possível a participação (induzir, instigar a gestante)."
+ },
+ {
+  "aula": "05l",
+  "src": "CESPE — POLC-AL — 2023",
+  "stem": "1. O crime de aborto qualificado prevê o aumento da pena em caso de lesão corporal grave ou morte da mãe em consequências de aborto.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. Art. 127: lesão grave aumenta a pena em 1/3; morte duplica a pena do art. 125 ou 126."
+ },
+ {
+  "aula": "05l",
+  "src": "VUNESP — PC-SP, Delegado — 2014",
+  "stem": "2. \"X\" recebe recomendação médica para repouso, sob risco de aborto. Precisa trabalhar e não consegue repousar, e acaba expelindo o feto, que não sobrevive. Em tese, \"X\":",
+  "alts": [
+   "A) não praticou crime algum.",
+   "B) praticou aborto doloso.",
+   "C) praticou aborto culposo.",
+   "D) praticou lesão corporal qualificada pela aceleração do parto.",
+   "E) praticou o crime de desobediência."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. Sem dolo (direto ou eventual) de provocar o aborto — ela sabia do risco, mas acreditava que trabalhar não a prejudicaria (culpa consciente). Como não existe aborto culposo no CP, não há crime algum."
+ },
+ {
+  "aula": "05m",
+  "src": "CESPE — POLC-AL — 2023",
+  "stem": "1. O aborto sentimental pode ser realizado quando o concepto for fruto de estupro, desde que exista ocorrência policial e autorização judicial.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. Não se exige autorização judicial — basta que o médico tenha elementos seguros da ocorrência do estupro."
+ },
+ {
+  "aula": "05m",
+  "src": "VUNESP — PC-SP, Atendente — 2014",
+  "stem": "2. Assinale a alternativa que traz as duas hipóteses de aborto legal, praticado por médico, expressamente previstas no art. 128 do CP:",
+  "alts": [
+   "A) doença incurável do feto com consentimento da gestante; má-formação que inviabilize a vida extrauterina.",
+   "B) má-formação que inviabilize a vida extrauterina; ausência de outro meio de salvar a gestante.",
+   "C) ausência de outro meio de salvar a vida da gestante; consentimento da gestante com gravidez resultante de estupro.",
+   "D) doença incurável do feto com consentimento da gestante; consentimento com gravidez resultante de estupro.",
+   "E) gestante menor de idade com autorização dos responsáveis; consentimento com gravidez resultante de estupro."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. São exatamente as duas hipóteses do art. 128, I e II — aborto necessário e aborto sentimental. As demais alternativas inventam hipóteses que o CP não prevê (a anencefalia é jurisprudencial, não legal)."
+ },
+ {
+  "aula": "05m",
+  "src": "FGV — DPE-RJ, Técnico Superior Jurídico — 2014",
+  "stem": "3. No que toca ao delito de aborto e seus permissivos legais, é correto afirmar que:",
+  "alts": [
+   "A) não é admissível na legislação pátria, diante do direito à vida consagrado na Constituição.",
+   "B) é amplamente admissível, diante da supremacia da disposição da mulher sobre seu corpo.",
+   "C) é excepcionalmente admissível, no caso de aborto terapêutico ou aborto humanitário (ou piedoso).",
+   "D) é excepcionalmente admissível, no caso de aborto eugênico ou aborto humanitário.",
+   "E) é amplamente admissível por política de saúde pública, mesmo sem o consentimento da gestante."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. As duas exceções legais (art. 128) são o aborto terapêutico/necessário e o aborto humanitário/sentimental. O STF também passou a admitir o aborto de anencéfalos (ADPF 54), mas a questão pede as exceções previstas na lei."
+ },
+ {
+  "aula": "05n",
+  "src": "FGV — PC-RN, Delegado — 2021",
+  "stem": "1. Saulo se desentende com Viviane, no 8º mês de gestação, na fila de um supermercado, e lhe desfere um forte soco no rosto. Viviane cai com a barriga no chão, sofre lesão leve na face, mas perde o bebê em decorrência da queda. A conduta de Saulo configura:",
+  "alts": [
+   "A) lesão corporal seguida de morte.",
+   "B) lesão corporal qualificada pelo aborto.",
+   "C) aborto na modalidade dolo eventual, apenas.",
+   "D) aborto culposo, com a lesão absorvida.",
+   "E) lesão corporal leve em concurso formal com aborto culposo."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Saulo tinha dolo de lesionar (não de abortar) e, culposamente, causou o aborto — lesão corporal dolosa qualificada pelo resultado aborto (art. 129, §2º, V)."
+ },
+ {
+  "aula": "05n",
+  "src": "FGV — TJ-PA, Juiz — 2008",
+  "stem": "2. José, ao descobrir a traição, dispara três vezes contra a cabeça de sua esposa Maria, mas logo em seguida a leva ao hospital, salvando-lhe a vida com o socorro rápido. Maria sofreu perigo de vida, mas se recuperou em 29 dias. José praticou:",
+  "alts": [
+   "A) tentativa de homicídio.",
+   "B) nenhum crime, por legítima defesa.",
+   "C) lesão corporal grave.",
+   "D) lesão corporal leve.",
+   "E) lesão corporal seguida de morte."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Por arrependimento eficaz (art. 15), José responde apenas pelos atos praticados — lesões. Embora a incapacidade tenha durado só 29 dias (menos de 31), o perigo de vida já basta, isoladamente, para configurar a lesão grave."
+ },
+ {
+  "aula": "05n",
+  "src": "FCC — POLITEC-AP, Perito — 2017",
+  "stem": "3. Analise: I) Incapacidade para ocupações habituais por mais de 30 dias é grave. II) Perda ou inutilização de membro, sentido ou função é grave. III) Lesões que causem extrema dor são gravíssimas. IV) Lesões com qualquer alteração psíquica são leves. Está correto o que se afirma em:",
+  "alts": [
+   "A) I, II, III e IV.",
+   "B) I, apenas.",
+   "C) IV, apenas.",
+   "D) III, apenas.",
+   "E) I e III, apenas."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Só o item I está correto. II está errado: perda/inutilização é gravíssima, não grave. III está errado: extrema dor não qualifica nada, por si só. IV está errado: depende da natureza da alteração psíquica."
+ },
+ {
+  "aula": "05n",
+  "src": "VUNESP — PC-CE, Inspetor — 2015",
+  "stem": "4. É um resultado que caracteriza a lesão corporal grave (reclusão de 1 a 5 anos):",
+  "alts": [
+   "A) incapacidade para ocupações habituais por mais de dez dias.",
+   "B) incapacidade para ocupações habituais por mais de vinte dias.",
+   "C) debilidade temporária de membro, sentido ou função.",
+   "D) incapacidade para ocupações habituais por mais de quinze dias.",
+   "E) aceleração de parto."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. Só a aceleração de parto está na lista do art. 129, §1º. As demais alternativas usam prazos de incapacidade menores que o exigido (31 dias) e debilidade temporária (que não qualifica nada — só a permanente qualifica)."
+ },
+ {
+  "aula": "05o",
+  "src": "FGV — DPE-DF, Analista — 2014",
+  "stem": "1. André, 20 anos, manuseava sem cuidado uma arma de fogo de seu pai Mário, quando esta disparou acidentalmente e atingiu uma funcionária da casa (que sobreviveu, apenas ferida). Mário, acreditando que ela tinha morrido, ocultou o corpo. Sobre as condutas:",
+  "alts": [
+   "A) Mário por ocultação de cadáver, André por lesão corporal culposa.",
+   "B) Mário por ocultação de cadáver, André por homicídio tentado.",
+   "C) Mário por ocultação de cadáver tentada, André por lesão corporal tentada.",
+   "D) Mário por ocultação de cadáver, André por homicídio tentado.",
+   "E) Mário não deve ser punido, e André deve responder por lesão corporal culposa."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. Mário não comete crime (crime impossível — a vítima não era cadáver). André, por manuseio descuidado (imprudência), responde por lesão corporal culposa (art. 129, §6º) — não houve morte, não houve dolo."
+ },
+ {
+  "aula": "05o",
+  "src": "VUNESP — PC-CE, Delegado — 2015",
+  "stem": "2. Se da lesão corporal dolosa resulta morte e as circunstâncias evidenciam que o agente não quis o resultado morte, nem assumiu o risco de produzi-lo, configura(m)-se:",
+  "alts": [
+   "A) lesão culposa e homicídio culposo, em concurso.",
+   "B) lesão corporal seguida de morte.",
+   "C) homicídio culposo qualificado pela lesão.",
+   "D) homicídio doloso (dolo eventual).",
+   "E) homicídio doloso (dolo indireto)."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. É a definição literal do art. 129, §3º — lesão dolosa + resultado morte culposo = lesão corporal seguida de morte."
+ },
+ {
+  "aula": "05o",
+  "src": "VUNESP — PC-CE, Escrivão — 2015",
+  "stem": "3. B dispara fogos de artifício perto de um prédio residencial. Alertado de que havia janelas abertas e risco de atingir moradores, B responde que não há problema porque só moram torcedores do time rival. Um fogo explode dentro de uma residência e fere uma criança de 5 anos. A conduta de B configura:",
+  "alts": [
+   "A) lesão corporal culposa, por negligência.",
+   "B) lesão corporal culposa, por imperícia.",
+   "C) lesão corporal dolosa.",
+   "D) lesão corporal culposa, por imprudência.",
+   "E) nenhum crime, por culpa exclusiva do pai da criança."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. B foi alertado do risco concreto e, mesmo assim, continuou — assumiu o risco (dolo eventual). Responde por lesão corporal dolosa, não culposa."
+ },
+ {
+  "aula": "05p",
+  "src": "FGV — MPE-MS, Analista — 2013",
+  "stem": "1. O agente, insatisfeito com brigas com o vizinho, atira contra ele com arma que tinha apenas uma bala, atingindo-o na barriga. Lembrando que a vítima era pai de duas crianças, arrepende-se e a leva ao hospital, salvando-lhe a vida. O Ministério Público deve:",
+  "alts": [
+   "A) denunciar por lesão corporal, pois o arrependimento posterior impede resposta pelo resultado inicial.",
+   "B) denunciar por lesão corporal, pois houve arrependimento eficaz.",
+   "C) denunciar por lesão corporal, pois houve desistência voluntária.",
+   "D) denunciar por tentativa de homicídio.",
+   "E) requerer o arquivamento, por atipicidade."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Arrependimento eficaz (art. 15) — o agente, após terminar a execução, evita o resultado mais grave. Não é desistência voluntária porque, com apenas uma bala já disparada, não havia mais o que \"desistir\" de prosseguir."
+ },
+ {
+  "aula": "05p",
+  "src": "VUNESP — PC-SP, Escrivão — 2014",
+  "stem": "2. João e José se agrediram mutuamente, e as lesões recíprocas não são graves. Nessa hipótese, o art. 129, §5º do CP prevê que ambos podem:",
+  "alts": [
+   "A) ser beneficiados com exclusão da ilicitude.",
+   "B) ser beneficiados com perdão judicial.",
+   "C) ter a pena de reclusão substituída por prisão simples.",
+   "D) ser beneficiados com exclusão da culpabilidade.",
+   "E) ter a pena de detenção substituída por multa."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. Art. 129, §5º, II: lesões recíprocas (não graves) autorizam a substituição da pena de detenção por multa."
+ },
+ {
+  "aula": "05p",
+  "src": "FCC — MPE-SE, Analista — 2013",
+  "stem": "3. Segundo o entendimento jurisprudencial preponderante, a lesão corporal respectivamente simples e qualificada (art. 129 e parágrafos) é crime de ação penal:",
+  "alts": [
+   "A) pública incondicionada e privada.",
+   "B) pública condicionada à representação e privada.",
+   "C) pública condicionada à representação e incondicionada.",
+   "D) privada e pública condicionada à representação.",
+   "E) pública e exclusivamente condicionada à representação."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. A lesão simples (leve) é condicionada à representação (art. 88, Lei 9.099/95); a qualificada permanece incondicionada, já que o CP nada diz em contrário para ela."
+ },
+ {
+  "aula": "05q",
+  "src": "CESPE — MPE-AM, Promotor de Justiça — 2023",
+  "stem": "1. Todos os crimes de periclitação da vida e da saúde são:",
+  "alts": [
+   "A) dolosos.",
+   "B) processados mediante ação penal pública incondicionada.",
+   "C) da modalidade qualificada pelo resultado morte.",
+   "D) comissivos.",
+   "E) de perigo concreto."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. Só o dolo é comum a todos. B é falsa (perigo de contágio venéreo é condicionado); C é falsa (perigo de contágio venéreo não tem forma qualificada por morte); D é falsa (omissão de socorro é omissivo puro); E é falsa (perigo de contágio venéreo é de perigo abstrato)."
+ },
+ {
+  "aula": "05r",
+  "src": "CESPE — PC-BA, Investigador — 2013",
+  "stem": "1. Lúcia, maior e capaz, esqueceu seu filho de 6 meses na cadeirinha do carro, no estacionamento do trabalho, por todo o turno — o bebê faleceu. Considerando que Lúcia praticou abandono de incapaz, na forma culposa, qualificado pelo resultado morte:",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. O abandono de incapaz não admite forma culposa — exige dolo de abandonar. Como Lúcia não teve a intenção de abandonar o filho (foi esquecimento), o caso é de homicídio culposo (art. 121, §3º), não de abandono de incapaz."
+ },
+ {
+  "aula": "05r",
+  "src": "FGV — XVIII Exame de Ordem Unificado — 2015",
+  "stem": "2. Cacau, em estado puerperal, para ocultar sua desonra, leva o recém-nascido para local diverso do parto e o deixa embaixo de uma árvore numa fazenda vizinha habitada, sem prestar assistência. Ninguém encontra a criança em 6 horas, e o bebê morre. A perícia confirma que Cacau era imputável. Cacau deverá responder por:",
+  "alts": [
+   "A) abandono de incapaz qualificado.",
+   "B) homicídio doloso.",
+   "C) infanticídio.",
+   "D) exposição ou abandono de recém-nascido qualificado."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. A finalidade específica (ocultar desonra) configura o art. 134, não o 133. Como a morte decorreu de culpa (o abandono foi doloso, mas não a morte), aplica-se a forma qualificada do art. 134, §2º. Não é infanticídio porque faltou o dolo de matar."
+ },
+ {
+  "aula": "05r",
+  "src": "FCC — AL-MS, Agente de Polícia — 2016",
+  "stem": "3. Micaela, em estado puerperal após parir sozinha, corta o cordão umbilical, coloca o recém-nascido dentro de um saco plástico e o joga no lixo da rua. O bebê morre cerca de 2 horas depois. Micaela cometeu:",
+  "alts": [
+   "A) homicídio culposo.",
+   "B) homicídio doloso.",
+   "C) aborto.",
+   "D) lesão corporal seguida de morte.",
+   "E) infanticídio."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. Embora a questão não afirme dolo direto de matar, colocar o bebê num saco plástico e jogá-lo no lixo (em vez de simplesmente abandoná-lo em local visível) indica dolo eventual quanto à morte — suficiente para configurar infanticídio, já que ocorreu durante o estado puerperal."
+ },
+ {
+  "aula": "05s",
+  "src": "CESPE — II Exame de Ordem Unificado — 2009",
+  "stem": "1. A respeito do crime de omissão de socorro, assinale a opção correta:",
+  "alts": [
+   "A) A omissão de socorro classifica-se como crime omissivo próprio e instantâneo.",
+   "B) A criança abandonada pelos pais não pode ser sujeito passivo de omissão de socorro praticada por terceiros.",
+   "C) O crime de omissão de socorro é admitido na forma tentada.",
+   "D) É impossível ocorrer participação em sentido estrito no crime de omissão de socorro."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. Crime omissivo próprio, que se consuma num único ato (unissubsistente/instantâneo). B é falsa (a criança abandonada é justamente um dos sujeitos passivos expressamente previstos). C é falsa (não admite tentativa). D é falsa (participação é possível, só a coautoria é que não)."
+ },
+ {
+  "aula": "05t",
+  "src": "FGV — TJ-PI, Oficial de Justiça — 2015",
+  "stem": "1. Um Senador, em seu blog pessoal, imputou a um delegado de polícia o fato de ter arquivado investigações sob sua condução para atender interesses políticos de aliados. Essa conduta constitui:",
+  "alts": [
+   "A) exercício arbitrário ou abuso de poder.",
+   "B) exercício arbitrário das próprias razões.",
+   "C) difamação.",
+   "D) calúnia.",
+   "E) conduta atípica."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. O senador imputou falsamente ao delegado um fato definido como crime (prevaricação) — calúnia. Não há imunidade parlamentar, pois a conduta não tem relação com o exercício do mandato."
+ },
+ {
+  "aula": "05t",
+  "src": "FCC — TRF1, Analista Judiciário — 2006",
+  "stem": "2. Admite-se a exceção da verdade no crime de:",
+  "alts": [
+   "A) calúnia, se do crime imputado, embora de ação pública, o acusado for absolvido por sentença irrecorrível.",
+   "B) injúria, se a ofensa consistir em elementos de raça, cor, etnia, religião ou origem.",
+   "C) difamação, se o ofendido é funcionário público e a ofensa é relativa ao exercício de suas funções.",
+   "D) calúnia, se o crime foi cometido contra o Presidente da República ou funcionário público no exercício das funções.",
+   "E) calúnia, se constituindo o fato imputado crime de ação privada, o ofendido não foi condenado por sentença recorrível."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. A: errada, essa é justamente uma das hipóteses em que a exceção não cabe na calúnia. B: errada, na injúria nunca cabe. D: errada, contra o Presidente a exceção nunca cabe na calúnia. C é a única hipótese correta: na difamação, cabe só contra funcionário público e sobre o exercício da função."
+ },
+ {
+  "aula": "05t",
+  "src": "FCC — PGM-SP, Procurador do Município — 2008",
+  "stem": "3. No tocante à exceção da verdade, assinale a alternativa INCORRETA:",
+  "alts": [
+   "A) inaplicável no crime de calúnia se o fato imputado é de ação pública e o ofendido foi absolvido por sentença irrecorrível.",
+   "B) inaplicável no crime de calúnia se praticado contra chefe de governo estrangeiro.",
+   "C) inaplicável no crime de calúnia se o fato imputado é de ação privada e não houve propositura de queixa.",
+   "D) inaplicável no crime de difamação se a ofensa a funcionário público não é relativa ao exercício de suas funções.",
+   "E) aplicável, em qualquer circunstância, no crime de injúria."
+  ],
+  "gab": "Gabarito: Letra E (a incorreta).",
+  "com": "Gabarito: Letra E (a incorreta). A exceção da verdade nunca é admitida no crime de injúria, em circunstância alguma — ao contrário do que diz a alternativa E. Todas as demais (A a D) descrevem corretamente o regime da calúnia e da difamação."
+ },
+ {
+  "aula": "05u",
+  "src": "FGV — TRT-SC, Analista Judiciário — 2017",
+  "stem": "1. Carlos escreve carta à família de seu empregador Juca, afirmando que Juca seria um \"estelionatário e torturador\". Entrega a carta no correio, mas no dia seguinte se arrepende e tenta retirá-la, vendo porém o exato momento em que Juca e a esposa a leem. A conduta de Carlos configura:",
+  "alts": [
+   "A) injúria, consumada.",
+   "B) tentativa de injúria, por arrependimento eficaz.",
+   "C) tentativa de calúnia, por desistência voluntária.",
+   "D) tentativa de calúnia, por arrependimento eficaz.",
+   "E) calúnia, consumada."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. \"Estelionatário\" e \"torturador\" são conceitos depreciativos, não a imputação de um fato específico e determinado — logo, injúria, não calúnia. E, como a carta chegou ao conhecimento dos destinatários, o crime está consumado (o arrependimento de Carlos não foi eficaz)."
+ },
+ {
+  "aula": "05u",
+  "src": "FGV — XXIII Exame de Ordem Unificado — 2017",
+  "stem": "2. Roberta afirma a Robson que presenciou Caio explorando jogo do bicho (contravenção penal). No dia seguinte, conta a João que Caio era um \"furtador\". Caio deverá imputar a Roberta a prática de:",
+  "alts": [
+   "A) 1 crime de difamação e 1 crime de calúnia.",
+   "B) 1 crime de difamação e 1 crime de injúria.",
+   "C) 2 crimes de calúnia.",
+   "D) 1 crime de calúnia e 1 crime de injúria."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Jogo do bicho é contravenção, não crime — logo, imputar esse fato é difamação, não calúnia. Chamar alguém de \"furtador\" sem apontar um fato específico é injúria."
+ },
+ {
+  "aula": "05u",
+  "src": "FGV — Exame de Ordem — 2012",
+  "stem": "3. Ana Maria, aluna de universidade federal, afirma que José, professor concursado, trai a esposa todo dia com uma gerente bancária. Ana Maria praticou:",
+  "alts": [
+   "A) calúnia (adultério é crime), cabendo exceção da verdade.",
+   "B) difamação, cabendo exceção da verdade, pois José é funcionário público.",
+   "C) calúnia, não cabendo exceção da verdade.",
+   "D) difamação, não cabendo exceção da verdade."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Adultério não é crime no Brasil — é fato desabonador, não criminoso: difamação. A exceção da verdade na difamação só cabe se a ofensa for relativa ao exercício da função pública — o caso narrado (traição conjugal) nada tem a ver com a função de professor de José."
+ },
+ {
+  "aula": "05v",
+  "src": "FGV — PC-RN, Delegado — 2021",
+  "stem": "1. Roberto, em loja de grife, afirma na presença de 15 clientes que o mau atendimento só poderia ter sido causado por uma \"negrinha que deveria estar comendo banana\", referindo-se à vendedora Joana. Joana nada conta a ninguém, mas a proprietária da loja comparece à polícia e narra os fatos. O delegado:",
+  "alts": [
+   "A) deverá instaurar inquérito, pois é injúria racial sem causa de aumento, de ação pública incondicionada.",
+   "B) não poderá instaurar inquérito, pois é injúria racial majorada, que exige representação da vítima.",
+   "C) deverá instaurar inquérito, pois é racismo, de ação pública incondicionada.",
+   "D) não poderá instaurar inquérito, pois é injúria racial simples, de ação privada.",
+   "E) deverá instaurar inquérito, pois é injúria racial majorada, de ação pública incondicionada."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Injúria qualificada pelo preconceito (à época, ainda no art. 140, §3º), majorada pela presença de várias pessoas (art. 141, III), mas de ação penal pública condicionada à representação — sem a manifestação de Joana, o delegado não pode instaurar inquérito de ofício."
+ },
+ {
+  "aula": "05v",
+  "src": "FCC — PC-AP, Oficial — 2017",
+  "stem": "2. Considere: I) Não é admissível exceção da verdade para a injúria. II) A retratação só é admissível em calúnia e difamação. III) O juiz pode deixar de aplicar a pena na difamação, no caso de retorsão imediata. Está correto o que se afirma em:",
+  "alts": [
+   "A) I, II e III.",
+   "B) I e III, apenas.",
+   "C) II e III, apenas.",
+   "D) I, apenas.",
+   "E) I e II, apenas."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. I e II corretos. III está errado: a retorsão imediata como causa de perdão judicial só se aplica à injúria (art. 140, §1º, II), não à difamação."
+ },
+ {
+  "aula": "05v",
+  "src": "FCC — TRE-AC, Analista Judiciário — 2010",
+  "stem": "3. Poderá ser concedido perdão judicial para o autor do crime de injúria no caso de:",
+  "alts": [
+   "A) não ter resultado lesão corporal da injúria real.",
+   "B) ter sido a ofensa irrogada em juízo, na discussão da causa.",
+   "C) ter sido a opinião desfavorável emitida em crítica literária, artística ou científica.",
+   "D) ter sido o conceito desfavorável emitido por funcionário público no cumprimento do dever.",
+   "E) ter o ofendido, de forma reprovável, provocado diretamente a ofensa."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. É a hipótese de provocação (art. 140, §1º, I). As letras B, C e D descrevem causas de exclusão do crime (art. 142), não de perdão judicial — distinção técnica que a banca explora."
+ },
+ {
+  "aula": "05v",
+  "src": "FCC — MPE-SE, Analista — 2010",
+  "stem": "4. Dentre as hipóteses de formas qualificadas/majoradas dos crimes contra a honra, NÃO se incluem os crimes cometidos:",
+  "alts": [
+   "A) mediante promessa de recompensa.",
+   "B) contra Governador de Estado.",
+   "C) contra chefe de governo estrangeiro.",
+   "D) na presença de várias pessoas.",
+   "E) contra funcionário público, em razão de suas funções."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. O art. 141 lista Presidente da República e chefe de governo estrangeiro — não Governador de Estado, que fica de fora do rol taxativo."
+ },
+ {
+  "aula": "05v",
+  "src": "FCC — TRF1, Analista Judiciário — 2006",
+  "stem": "5. A respeito dos crimes contra a honra, é correto afirmar que:",
+  "alts": [
+   "A) é punível a calúnia contra os mortos.",
+   "B) constitui difamação punível a ofensa irrogada pela parte em juízo, na defesa da causa.",
+   "C) é isento de pena o querelado que, antes da sentença, se retratar cabalmente da injúria.",
+   "D) a injúria só pode ser cometida por gesto e palavras, nunca pela prática de vias de fato.",
+   "E) admite-se a exceção da verdade no crime de injúria, se a vítima for funcionário público."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. B é falsa: ofensa em juízo na defesa da causa é excludente (art. 142, I). C é falsa: a retratação não vale para injúria. D é falsa: existe a injúria real, por vias de fato. E é falsa: a exceção da verdade nunca cabe na injúria."
+ },
+ {
+  "aula": "05w",
+  "src": "CESPE — PC-AL, Escrivão — 2021",
+  "stem": "1. Comete crime de ameaça o agente que, mediante grave ameaça, mandar que um passageiro de um ônibus mude de lugar, consumando-se o delito mesmo que a vítima não o obedeça.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. É constrangimento ilegal (art. 146), não ameaça — a grave ameaça aqui é o meio para forçar a mudança de lugar. E o crime só se consuma quando a vítima cede à coação, não antes."
+ },
+ {
+  "aula": "05w",
+  "src": "CESPE — PC-AL, Agente — 2021",
+  "stem": "2. Não há crime de ameaça quando o agente promete um mal injusto e grave contra pessoas absolutamente indeterminadas.",
+  "alts": null,
+  "gab": "Gabarito: CERTO.",
+  "com": "Gabarito: CERTO. A ameaça é crime contra a pessoa — exige vítima certa e determinada, capaz de compreender o mal prometido. Promessa de mal contra um grupo indeterminado não configura o tipo."
+ },
+ {
+  "aula": "05x",
+  "src": "CESPE — POLITEC-RO — 2022",
+  "stem": "1. Acerca do delito de perseguição (stalking) no Brasil, assinale a opção correta:",
+  "alts": [
+   "A) A situação de perseguição não é considerada crime pelo direito brasileiro.",
+   "B) É necessário que o agente restrinja a capacidade de locomoção da vítima.",
+   "C) A perseguição era considerada contravenção penal.",
+   "D) No delito de perseguição, o único caso de aumento de pena diz respeito à faixa etária ou ao sexo da vítima.",
+   "E) É crime de ação penal pública incondicionada."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Antes do art. 147-A, a perseguição era a contravenção de \"molestamento\" (revogado art. 65, LCP). B é falsa (há três formas alternativas, não só restringir locomoção). D é falsa (há também a majorante de concurso de pessoas/arma). E é falsa (é ação penal condicionada à representação)."
+ },
+ {
+  "aula": "05x",
+  "src": "CESPE — TJ-SC, Remoção — 2023",
+  "stem": "2. Bruno perturbou, por acinte, a tranquilidade de sua ex-companheira Kelly, fazendo, durante o expediente dela, uma única ligação para o telefone comercial, gritando e exigindo coisas relacionadas ao filho do ex-casal. Kelly ficou nervosa e preocupada. A conduta, baseada no gênero da vítima e no âmbito de relação íntima de afeto, configura:",
+  "alts": [
+   "A) violência psicológica contra a mulher.",
+   "B) conduta atípica.",
+   "C) ameaça.",
+   "D) perseguição (stalking).",
+   "E) contravenção penal de perturbação da tranquilidade."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Uma única ligação grosseira, sem comprovação de dano emocional efetivo que prejudique o desenvolvimento da vítima, não basta para violência psicológica (que exige o resultado dano). E, por ser ato isolado, também não configura stalking (que exige reiteração)."
+ },
+ {
+  "aula": "05y",
+  "src": "CESPE — PC-RN, Escrivão — 2009",
+  "stem": "1. A conduta do filho que, contra a vontade do pai, o mantém internado em casa de saúde, privando-o de sua liberdade, é atípica.",
+  "alts": null,
+  "gab": "Gabarito: ERRADO.",
+  "com": "Gabarito: ERRADO. Configura sequestro ou cárcere privado qualificado (art. 148, §1º, I e II) — a vítima é ascendente do agente, e o crime foi praticado mediante internação em casa de saúde, duas hipóteses expressas de qualificadora."
+ },
+ {
+  "aula": "05z",
+  "src": "CESPE — DPE-AC, Defensor Público — 2024",
+  "stem": "1. Configura crime de violação de domicílio a conduta de, em horário comercial: I) ingressar em um bar sem a permissão de seu dono; II) entrar astuciosamente na recepção de uma pousada; III) invadir um consultório odontológico. Assinale a opção correta:",
+  "alts": [
+   "A) Apenas o item I está certo.",
+   "B) Apenas o item III está certo.",
+   "C) Apenas os itens I e II estão certos.",
+   "D) Apenas os itens II e III estão certos.",
+   "E) Todos os itens estão certos."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Bar e recepção de pousada não são \"casa\" — são espaços abertos ao público (taverna/habitação coletiva aberta). Só o consultório odontológico se enquadra: compartimento não aberto ao público, onde alguém exerce profissão (art. 150, §4º, III)."
+ }
+]

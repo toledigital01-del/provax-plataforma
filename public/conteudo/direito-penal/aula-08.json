@@ -1,0 +1,776 @@
+{
+ "id": "aula-08",
+ "numero": 8,
+ "titulo": "Culpabilidade, imputabilidade e erro de proibição",
+ "resumoAula": "Elementos da culpabilidade, menoridade, doença mental, embriaguez, erro de proibição, coação e obediência hierárquica.",
+ "edital": "Edital PRF 2021, Direito Penal, item 5 (culpabilidade: elementos e causas de exclusão; imputabilidade penal; erro de proibição)",
+ "tempoEstimadoMin": 115,
+ "radar": {
+  "baseadoEm": "Edital PRF 2021 (culpabilidade: elementos, causas de exclusão, imputabilidade e erro de proibição) e questões Cebraspe do concurso e do curso de formação da PRF e de outras carreiras.",
+  "peso": "Muito alto: embriaguez, coação, obediência hierárquica e erro de proibição são cobrados com casos práticos.",
+  "pegadinhasClassicas": [
+   "Embriaguez voluntária ou culposa não isenta, mesmo completa.",
+   "Embriaguez acidental completa isenta; incompleta reduz de 1/3 a 2/3.",
+   "Coação moral irresistível exclui a culpabilidade; a física exclui a tipicidade.",
+   "Obediência hierárquica só com ordem não manifestamente ilegal e hierarquia pública.",
+   "Erro de proibição evitável reduz de 1/6 a 1/3; não exclui o dolo.",
+   "Menoridade segue o critério biológico; doença mental, o biopsicológico."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a108-b1",
+   "titulo": "Culpabilidade: conceito, teorias e elementos",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 21, 22, 26 a 28",
+    "texto": "Art. 21 - O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.\nArt. 22 - Se o fato é cometido sob coação irresistível ou em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível o autor da coação ou da ordem."
+   },
+   "explicacao": "**Culpabilidade** é o **juízo de reprovação** sobre quem praticou um fato típico e ilícito **podendo agir de outro modo**. Na teoria **tripartida**, é o terceiro elemento do crime. Evoluiu assim: **psicológica** (dolo e culpa estavam nela); **psicológico-normativa** (soma a exigibilidade de conduta diversa); e **normativa pura**, ligada ao **finalismo**, em que dolo e culpa vão para o **fato típico**. Na normativa pura, sobram **três elementos**: **imputabilidade**, **potencial consciência da ilicitude** e **exigibilidade de conduta diversa**. Faltando qualquer um, o agente é **isento de pena**. Quando o Código diz “é isento de pena”, em regra trata de culpabilidade; “não há crime”, de ilicitude.",
+   "resumo": [
+    "Culpabilidade é reprovação.",
+    "Teoria normativa pura: dolo e culpa estão no fato típico.",
+    "Elementos: imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.",
+    "Faltou um elemento: isento de pena."
+   ],
+   "macete": "IPE: Imputabilidade, Potencial consciência, Exigibilidade.",
+   "pegadinhas": [
+    "Colocar dolo e culpa como elementos da culpabilidade no finalismo.",
+    "Exigir consciência atual da ilicitude (basta a potencial).",
+    "Confundir isenção de pena com exclusão da ilicitude."
+   ],
+   "questoes": [
+    {
+     "id": "a108-q01",
+     "tipo": "me",
+     "enunciado": "Em relação à estrutura analítica do crime, o juízo da culpabilidade avalia:",
+     "gabarito": "D",
+     "comentario": "A culpabilidade é o juízo de reprovabilidade. As outras alternativas tratam de conduta, vítima, injusto e ilicitude.",
+     "dispositivo": "CP, arts. 21, 22 e 26",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-PI, Promotor de Justiça Substituto · 2019"
+     },
+     "opcoes": [
+      "a prática da conduta.",
+      "as condições pessoais da vítima.",
+      "a existência do injusto penal.",
+      "a reprovabilidade da conduta.",
+      "a contrariedade do fato ao direito."
+     ]
+    },
+    {
+     "id": "a108-q02",
+     "tipo": "ce",
+     "enunciado": "Para a teoria normativa pura da culpabilidade, o dolo e a culpa são elementos da culpabilidade.",
+     "gabarito": "E",
+     "comentario": "No finalismo, dolo e culpa passam ao fato típico. A culpabilidade fica só com elementos normativos.",
+     "dispositivo": "Teoria do crime",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a108-q03",
+     "tipo": "ce",
+     "enunciado": "São elementos da culpabilidade a imputabilidade, a potencial consciência da ilicitude e a exigibilidade de conduta diversa.",
+     "gabarito": "C",
+     "comentario": "São os três elementos da teoria normativa pura.",
+     "dispositivo": "CP, arts. 21, 22 e 26",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a108-b2",
+   "titulo": "Imputabilidade: critérios e menoridade",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 228; CP, art. 27",
+    "texto": "Art. 27 - Os menores de 18 (dezoito) anos são penalmente inimputáveis, ficando sujeitos às normas estabelecidas na legislação especial."
+   },
+   "explicacao": "**Imputabilidade** é a capacidade de **entender** o caráter ilícito do fato **e** de **determinar-se** de acordo com esse entendimento. Há três critérios: **biológico** (basta a condição da pessoa), **psicológico** (basta a incapacidade no momento) e **biopsicológico** (exige a causa **e** o efeito). Para a **menoridade**, vale o **biológico**: menor de 18 é inimputável, ainda que entenda tudo, e responde por **ato infracional** pelo **ECA**. A idade se mede no **tempo da ação ou omissão** (art. 4º); em **crime permanente**, quem completa 18 anos enquanto o crime dura responde penalmente. A menoridade se prova por **documento hábil** (**Súmula 74 do STJ**). A maioridade posterior **não** encerra a apuração do ato infracional nem a medida socioeducativa, até os **21 anos** (**Súmula 605 do STJ**).",
+   "resumo": [
+    "Capacidade de entender e de se determinar.",
+    "Menoridade: critério biológico.",
+    "Idade no momento da conduta.",
+    "Súmulas 74 e 605 do STJ."
+   ],
+   "macete": "Menor: basta a certidão. Doente: precisa da perícia.",
+   "pegadinhas": [
+    "Aplicar o critério biopsicológico à menoridade.",
+    "Olhar a idade na data do resultado.",
+    "Dizer que a emancipação civil torna o menor imputável."
+   ],
+   "questoes": [
+    {
+     "id": "a108-q04",
+     "tipo": "ce",
+     "enunciado": "No Código Penal, adota-se o critério biopsicológico no tocante aos menores de 18 anos de idade.",
+     "gabarito": "E",
+     "comentario": "Para a menoridade o critério é o biológico. O biopsicológico vale para doença mental.",
+     "dispositivo": "CP, arts. 26 e 27",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLC-AL · 2023"
+     }
+    },
+    {
+     "id": "a108-q05",
+     "tipo": "me",
+     "enunciado": "A imputabilidade é definida como:",
+     "gabarito": "A",
+     "comentario": "É a definição do art. 26, lida pelo lado positivo: entender e determinar-se.",
+     "dispositivo": "CP, art. 26",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-MA, Escrivão · 2018"
+     },
+     "opcoes": [
+      "a capacidade mental, inerente ao ser humano, de, ao tempo da ação ou da omissão, entender o caráter ilícito do fato e de determinar-se de acordo com esse entendimento.",
+      "a contrariedade entre o fato típico praticado por alguém e o ordenamento jurídico, capaz de lesionar ou expor a perigo de lesão bens jurídicos penalmente protegidos.",
+      "a reprovabilidade ou o juízo de censura que incide sobre a formação e a exteriorização da vontade do responsável pela conduta criminosa.",
+      "a obediência às formas e aos procedimentos exigidos na criação da lei penal.",
+      "a necessidade de que a conduta reprovável se encaixe no modelo descrito na lei penal vigente no momento da ação ou da omissão."
+     ]
+    },
+    {
+     "id": "a108-q06",
+     "tipo": "ce",
+     "enunciado": "Considere que um adolescente atire em alguém na véspera de completar dezoito anos e que a vítima morra uma semana depois. Nessa situação, ele responderá penalmente pelo homicídio, porque o resultado ocorreu quando já era maior.",
+     "gabarito": "E",
+     "comentario": "O tempo do crime é o da ação. Na ação ele era inimputável.",
+     "dispositivo": "CP, arts. 4º e 27",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a108-q07",
+     "tipo": "ce",
+     "enunciado": "Para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento hábil.",
+     "gabarito": "C",
+     "comentario": "É o texto da súmula.",
+     "dispositivo": "Súmula 74 do STJ",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a108-b3",
+   "titulo": "Doença mental, semi-imputabilidade e medida de segurança",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 26",
+    "texto": "Art. 26 - É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.\nParágrafo único - A pena pode ser reduzida de um a dois terços, se o agente, em virtude de perturbação de saúde mental ou por desenvolvimento mental incompleto ou retardado não era inteiramente capaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento."
+   },
+   "explicacao": "Aqui o critério é **biopsicológico**: precisa da **causa** (doença ou desenvolvimento mental incompleto ou retardado), do **efeito** (incapacidade **inteira** de entender **ou** de se determinar) e do **momento** (ao tempo da conduta). O inimputável recebe **absolvição imprópria**, com **medida de segurança** (arts. 96 a 99). O **semi-imputável** (parágrafo único) é **condenado**, com pena **reduzida de 1/3 a 2/3**, que o juiz pode **substituir** por medida de segurança se houver necessidade de tratamento (art. 98). O **STJ** limita a duração da medida de segurança ao **máximo da pena em abstrato** do crime (**Súmula 527**). Na **Lei de Drogas**, há regra própria para dependência ou efeito de droga por caso fortuito ou força maior (arts. 45 e 46 da Lei nº 11.343/2006).",
+   "resumo": [
+    "Causa + efeito + momento.",
+    "Inimputável: absolvição imprópria e medida de segurança.",
+    "Semi-imputável: condenação com redução de 1/3 a 2/3.",
+    "Súmula 527: limite é a pena máxima em abstrato."
+   ],
+   "macete": "Inteiramente incapaz: isento. Não inteiramente capaz: reduz.",
+   "pegadinhas": [
+    "Isentar de pena o semi-imputável.",
+    "Bastar o diagnóstico, sem ver a capacidade no momento.",
+    "Dizer que a medida de segurança não tem limite, segundo o STJ."
+   ],
+   "questoes": [
+    {
+     "id": "a108-q08",
+     "tipo": "ce",
+     "enunciado": "No tocante às pessoas doentes mentais, o Código Penal adota o sistema biopsicológico como critério para identificação da inimputabilidade.",
+     "gabarito": "C",
+     "comentario": "Doença mental sozinha não basta: é preciso a incapacidade ao tempo do fato.",
+     "dispositivo": "CP, art. 26",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCDF · 2021"
+     }
+    },
+    {
+     "id": "a108-q09",
+     "tipo": "ce",
+     "enunciado": "O agente que, por perturbação de saúde mental, não era inteiramente capaz de entender o caráter ilícito do fato é isento de pena.",
+     "gabarito": "E",
+     "comentario": "É semi-imputabilidade: há condenação e a pena pode ser reduzida de um a dois terços.",
+     "dispositivo": "CP, art. 26, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a108-q10",
+     "tipo": "ce",
+     "enunciado": "Segundo o STJ, o tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.",
+     "gabarito": "C",
+     "comentario": "É o texto da súmula.",
+     "dispositivo": "Súmula 527 do STJ",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a108-b4",
+   "titulo": "Emoção, paixão e embriaguez voluntária ou culposa",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 28, I e II",
+    "texto": "Art. 28 - Não excluem a imputabilidade penal:\nI - a emoção ou a paixão;\nII - a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos."
+   },
+   "explicacao": "**Emoção** e **paixão** **não excluem** a imputabilidade. A emoção pode, em certos casos, **reduzir** a pena: é **atenuante** quando se age sob influência de violenta emoção provocada por ato injusto da vítima (art. 65, III, c) e é **privilégio** no homicídio e na lesão quando se age **sob o domínio** de violenta emoção, **logo em seguida** a injusta provocação. A **embriaguez voluntária** (quis beber) ou **culposa** (bebeu demais por descuido) **também não exclui**, mesmo **completa**. A explicação é a **actio libera in causa**: a pessoa era livre quando decidiu beber, e a análise da capacidade recua para esse momento.",
+   "resumo": [
+    "Emoção e paixão nunca excluem.",
+    "Embriaguez voluntária ou culposa não exclui, mesmo completa.",
+    "Actio libera in causa.",
+    "Violenta emoção pode atenuar ou privilegiar."
+   ],
+   "macete": "Bebeu porque quis, responde.",
+   "pegadinhas": [
+    "Isentar o embriagado voluntário que ficou totalmente incapaz.",
+    "Dar redução de pena para embriaguez culposa.",
+    "Tratar paixão como doença mental."
+   ],
+   "questoes": [
+    {
+     "id": "a108-q11",
+     "tipo": "ce",
+     "enunciado": "Considere que um condutor de um veículo, após embriagar-se voluntariamente, colocou-se em estado de absoluta incapacidade de determinação e discernimento, dando causa a acidente de trânsito com vítimas fatais. Nessa situação, apesar de típica e antijurídica a conduta, não se verifica culpabilidade do agente em razão da inimputabilidade temporária ao momento do crime.",
+     "gabarito": "E",
+     "comentario": "A embriaguez voluntária não exclui a imputabilidade, ainda que completa.",
+     "dispositivo": "CP, art. 28, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2014 · 1ª prova"
+     }
+    },
+    {
+     "id": "a108-q12",
+     "tipo": "me",
+     "enunciado": "A respeito da imputabilidade penal, julgue os itens: I) Os maiores de dezesseis anos que ainda não alcançaram a maioridade são relativamente incapazes quanto à responsabilidade criminal. II) Emoção ou paixão não são causas de exclusão da imputabilidade penal. III) A embriaguez culposa anterior ao crime é causa de diminuição de pena, mas não torna o agente inimputável. IV) O deficiente mental inteiramente incapaz de entender o caráter ilícito do fato é inimputável. Estão certos apenas:",
+     "gabarito": "C",
+     "comentario": "Estão certos II (emoção e paixão não excluem) e IV (inteiramente incapaz é inimputável). Menor de 18 é inimputável, e embriaguez culposa não reduz pena.",
+     "dispositivo": "CP, arts. 26 a 28",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-PA · 2020"
+     },
+     "opcoes": [
+      "I e II.",
+      "I e III.",
+      "II e IV.",
+      "I, III e IV.",
+      "II, III e IV."
+     ]
+    },
+    {
+     "id": "a108-q13",
+     "tipo": "ce",
+     "enunciado": "É isento de pena o agente que, por embriaguez completa culposa, era, ao tempo da ação, inteiramente incapaz de entender o caráter ilícito do fato.",
+     "gabarito": "E",
+     "comentario": "Embriaguez culposa não isenta, mesmo completa.",
+     "dispositivo": "CP, art. 28, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-ES, Judiciária · 2023"
+     }
+    },
+    {
+     "id": "a108-q14",
+     "tipo": "me",
+     "enunciado": "Constitui causa que exclui a imputabilidade a:",
+     "gabarito": "B",
+     "comentario": "Só a embriaguez acidental completa exclui. Preordenada, culposa, emoção e paixão não excluem.",
+     "dispositivo": "CP, art. 28",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE, Polícia Científica · 2016"
+     },
+     "opcoes": [
+      "embriaguez preordenada completa proveniente da ingestão de álcool.",
+      "embriaguez acidental completa proveniente da ingestão de álcool.",
+      "embriaguez culposa completa proveniente da ingestão de álcool.",
+      "emoção.",
+      "paixão."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a108-b5",
+   "titulo": "Embriaguez acidental, preordenada e patológica",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 28, §§ 1º e 2º",
+    "texto": "§ 1º - É isento de pena o agente que, por embriaguez completa, proveniente de caso fortuito ou força maior, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.\n§ 2º - A pena pode ser reduzida de um a dois terços, se o agente, por embriaguez, proveniente de caso fortuito ou força maior, não possuía, ao tempo da ação ou da omissão, a plena capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento."
+   },
+   "explicacao": "A **embriaguez acidental** vem de **caso fortuito** (a pessoa não sabia o efeito do que ingeria) ou de **força maior** (foi **forçada** a ingerir). Se for **completa** e deixar o agente **inteiramente incapaz**: **isento de pena** (§ 1º). Se ele ficar **sem a plena capacidade**: pena **reduzida de 1/3 a 2/3** (§ 2º). A **preordenada** é a de quem bebe **para** criar coragem e cometer o crime: não exclui e ainda **agrava** a pena (art. 61, II, l). A **patológica** (alcoolismo doentio) é tratada como **doença mental**, pelo art. 26.",
+   "resumo": [
+    "Acidental completa e incapacidade inteira: isenta.",
+    "Acidental com capacidade reduzida: diminui de 1/3 a 2/3.",
+    "Preordenada: agrava.",
+    "Patológica: art. 26."
+   ],
+   "macete": "Só o acaso ou a força isentam.",
+   "pegadinhas": [
+    "Dizer que a embriaguez fortuita incompleta isenta.",
+    "Tratar a preordenada como atenuante.",
+    "Esquecer que a acidental também precisa tirar a capacidade."
+   ],
+   "questoes": [
+    {
+     "id": "a108-q15",
+     "tipo": "ce",
+     "enunciado": "Considere que um indivíduo penalmente capaz, em total estado de embriaguez, decorrente de caso fortuito, atropele um pedestre, causando-lhe a morte. Nessa situação, a embriaguez não excluía imputabilidade penal do agente.",
+     "gabarito": "E",
+     "comentario": "Embriaguez completa por caso fortuito, com incapacidade total, isenta de pena.",
+     "dispositivo": "CP, art. 28, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2013"
+     }
+    },
+    {
+     "id": "a108-q16",
+     "tipo": "me",
+     "enunciado": "De acordo com o CP, a embriaguez completa e fortuita é:",
+     "gabarito": "B",
+     "comentario": "Embriaguez completa e fortuita é causa de isenção de pena.",
+     "dispositivo": "CP, art. 28, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RO, Delegado · 2022"
+     },
+     "opcoes": [
+      "atenuante de pena.",
+      "causa de isenção de pena.",
+      "causa de diminuição de pena.",
+      "excludente da ilicitude.",
+      "indiferente na imputabilidade penal."
+     ]
+    },
+    {
+     "id": "a108-q17",
+     "tipo": "ce",
+     "enunciado": "A embriaguez completa provocada por caso fortuito é causa de inimputabilidade do agente.",
+     "gabarito": "C",
+     "comentario": "Sendo completa e por caso fortuito, afasta a imputabilidade.",
+     "dispositivo": "CP, art. 28, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STJ, Técnico Judiciário · 2018"
+     }
+    },
+    {
+     "id": "a108-q18",
+     "tipo": "me",
+     "enunciado": "Luiz cometeu um crime e alegou embriaguez. Reconhecida a hipótese de exclusão da imputabilidade, deveu-se ao fato de se tratar de embriaguez:",
+     "gabarito": "E",
+     "comentario": "Só a acidental e completa exclui. A incompleta apenas reduz.",
+     "dispositivo": "CP, art. 28, §§ 1º e 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-MA, Médico Legista · 2018"
+     },
+     "opcoes": [
+      "acidental ou fortuita incompleta.",
+      "preordenada.",
+      "não acidental culposa.",
+      "não acidental voluntária.",
+      "acidental ou fortuita completa."
+     ]
+    },
+    {
+     "id": "a108-q19",
+     "tipo": "ce",
+     "enunciado": "A embriaguez preordenada não exclui a imputabilidade e constitui circunstância agravante.",
+     "gabarito": "C",
+     "comentario": "Quem bebe para delinquir responde e tem a pena agravada.",
+     "dispositivo": "CP, arts. 28, II, e 61, II, l",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a108-b6",
+   "titulo": "Potencial consciência da ilicitude e erro de proibição",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 21",
+    "texto": "Art. 21 - O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.\nParágrafo único - Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência."
+   },
+   "explicacao": "No **erro de proibição**, a pessoa **sabe o que faz**, mas acredita que é **permitido**. Não se confunde com **desconhecer a lei**, que é inescusável (e pode ser só atenuante, art. 65, II). **Inevitável** (escusável): **isenta de pena**, pois falta a potencial consciência. **Evitável** (inescusável): há crime e culpabilidade, com **redução de 1/6 a 1/3**. Espécies: **direto** (erra sobre a **norma proibitiva**: acha que a conduta não é proibida), **indireto** ou **de permissão** (sabe que é proibida, mas erra sobre a **existência ou os limites** de uma justificante) e **mandamental** (erra sobre o **dever de agir** nos crimes omissivos). **Delito putativo** é o contrário: a pessoa acha que comete crime e o fato é **irrelevante penal**. No **erro de tipo**, o engano é sobre um **elemento do tipo** e exclui o **dolo**.",
+   "resumo": [
+    "Inevitável: isenta. Evitável: diminui de 1/6 a 1/3.",
+    "Direto, indireto e mandamental.",
+    "Desconhecer a lei não escusa.",
+    "Erro de proibição não exclui o dolo."
+   ],
+   "macete": "Tipo: não sei o que faço. Proibição: sei, mas acho que pode.",
+   "pegadinhas": [
+    "Dizer que o erro de proibição exclui o dolo.",
+    "Trocar a fração (1/6 a 1/3) pela do art. 26 (1/3 a 2/3).",
+    "Inverter direto e indireto."
+   ],
+   "questoes": [
+    {
+     "id": "a108-q20",
+     "tipo": "ce",
+     "enunciado": "Caracteriza erro de proibição direto o fato de o agente supor ser lícita uma conduta que é proibida no ordenamento jurídico; diferentemente do delito putativo, que é caracterizado pelo fato de o agente praticar uma conduta que acredita ser proibida, mas que, na verdade, é um indiferente penal.",
+     "gabarito": "C",
+     "comentario": "No erro de proibição direto, o agente crê lícito o que é proibido. No delito putativo, crê proibido o que é indiferente.",
+     "dispositivo": "CP, art. 21",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-AL, Delegado · 2023"
+     }
+    },
+    {
+     "id": "a108-q21",
+     "tipo": "ce",
+     "enunciado": "O erro de proibição pode ser direto — o autor erra sobre a existência ou os limites da proposição permissiva —, indireto — o erro do agente recai sobre o conteúdo proibitivo de uma norma penal — e mandamental — quando incide sobre o mandamento referente aos crimes omissivos, próprios ou impróprios.",
+     "gabarito": "E",
+     "comentario": "Os conceitos estão invertidos: o direto recai sobre a norma proibitiva; o indireto, sobre a causa de justificação.",
+     "dispositivo": "CP, art. 21",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJDFT, Oficial de Justiça · 2015"
+     }
+    },
+    {
+     "id": "a108-q22",
+     "tipo": "ce",
+     "enunciado": "O erro sobre a ilicitude do fato, se evitável, exclui o dolo e permite a punição por crime culposo.",
+     "gabarito": "E",
+     "comentario": "Essa é a regra do erro de tipo. No erro de proibição evitável, o crime continua doloso, com pena diminuída de um sexto a um terço.",
+     "dispositivo": "CP, arts. 20 e 21",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a108-b7",
+   "titulo": "Descriminantes putativas e teorias da culpabilidade",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, art. 20, § 1º",
+    "texto": "§ 1º - É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo."
+   },
+   "explicacao": "**Descriminante putativa** é a justificante **imaginada**. O erro pode recair sobre: os **pressupostos de fato** (achou que seria agredido), a **existência** de uma justificante ou os seus **limites**. Os dois últimos são **erro de proibição indireto** (art. 21). O primeiro divide as teorias: para a **extremada** da culpabilidade, também é erro de proibição; para a **limitada**, adotada pela **Exposição de Motivos** e pela posição majoritária, é **erro de tipo permissivo**: se inevitável, isenta; se evitável, pune-se o **crime culposo**, se previsto (art. 20, § 1º).",
+   "resumo": [
+    "Putativa: justificante só na cabeça do agente.",
+    "Erro sobre fatos: art. 20, § 1º.",
+    "Erro sobre existência ou limites: art. 21.",
+    "O CP segue a teoria limitada."
+   ],
+   "macete": "Errou o fato: tipo. Errou o direito: proibição.",
+   "pegadinhas": [
+    "Atribuir ao CP a teoria extremada.",
+    "Excluir a ilicitude quando a defesa é só imaginada.",
+    "Tratar o erro sobre os limites como erro de tipo."
+   ],
+   "questoes": [
+    {
+     "id": "a108-q23",
+     "tipo": "ce",
+     "enunciado": "O CP adota a teoria limitada da culpabilidade, a qual distingue entre o erro incidente sobre os pressupostos fáticos de uma causa de justificação do erro incidente sobre os limites da norma permissiva.",
+     "gabarito": "C",
+     "comentario": "A teoria limitada separa o erro sobre os fatos (tipo permissivo) do erro sobre a norma permissiva (proibição indireto).",
+     "dispositivo": "CP, arts. 20, § 1º, e 21",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SC · 2023"
+     }
+    },
+    {
+     "id": "a108-q24",
+     "tipo": "ce",
+     "enunciado": "A descriminante putativa por erro de proibição, na hipótese de suposição errônea acerca de causa excludente de ilicitude, é considerada erro de proibição indireto e gera as mesmas consequências do erro de proibição direto.",
+     "gabarito": "C",
+     "comentario": "Erro sobre a norma permissiva é erro de proibição indireto, com os mesmos efeitos do direto.",
+     "dispositivo": "CP, art. 21",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STM, Analista Judiciário · 2018"
+     }
+    },
+    {
+     "id": "a108-q25",
+     "tipo": "ce",
+     "enunciado": "Considere que alguém, acreditando que a lei autoriza matar o cônjuge flagrado em adultério, pratique o homicídio. Nessa situação, há erro de tipo permissivo.",
+     "gabarito": "E",
+     "comentario": "O erro é sobre a existência de uma justificante: erro de proibição indireto, em regra evitável.",
+     "dispositivo": "CP, art. 21",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a108-b8",
+   "titulo": "Coação irresistível: moral e física",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 22",
+    "texto": "Art. 22 - Se o fato é cometido sob coação irresistível ou em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível o autor da coação ou da ordem."
+   },
+   "explicacao": "Na **coação moral irresistível** há **grave ameaça**: a pessoa age com vontade, mas **viciada**. O fato é **típico e ilícito**, porém **não culpável** (inexigibilidade de conduta diversa); responde o **coator**, como **autor mediato**. Na **coação física irresistível** não há **vontade** nenhuma (a mão é conduzida à força): falta **conduta**, e o fato é **atípico**. Se a coação moral for **resistível**, os dois respondem: o coagido com **atenuante** (art. 65, III, c) e o coator com **agravante** (art. 62, II).",
+   "resumo": [
+    "Moral irresistível: exclui a culpabilidade.",
+    "Física irresistível: exclui a conduta e a tipicidade.",
+    "Só o coator é punido.",
+    "Resistível: atenuante para o coagido."
+   ],
+   "macete": "Moral mexe na culpa; física apaga a conduta.",
+   "pegadinhas": [
+    "Dizer que a coação física exclui a culpabilidade.",
+    "Isentar quem sofreu coação resistível.",
+    "Tratar a coação moral como excludente de ilicitude."
+   ],
+   "questoes": [
+    {
+     "id": "a108-q26",
+     "tipo": "me",
+     "enunciado": "Aldo e Charles, ambos imputáveis, no roubo a uma agência bancária, amarraram o gerente, ameaçaram-no e o torturaram fisicamente, obrigando-o, de forma irresistível, a abrir o cofre. Nessa situação, o gerente agiu:",
+     "gabarito": "B",
+     "comentario": "O gerente teve a vontade viciada por ameaça e tortura: coação moral irresistível, que afasta a culpabilidade.",
+     "dispositivo": "CP, art. 22",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Pref. Camaçari · 2024"
+     },
+     "opcoes": [
+      "sob coação física absoluta, afastando-se a tipicidade de sua conduta.",
+      "sob coação moral irresistível, excluindo-se a sua culpabilidade.",
+      "sob violenta emoção, que constitui causa de exclusão da imputabilidade.",
+      "em estado de necessidade, afastando-se a antijuridicidade da sua conduta.",
+      "em legítima defesa, excluindo-se a antijuridicidade da sua conduta."
+     ]
+    },
+    {
+     "id": "a108-q27",
+     "tipo": "ce",
+     "enunciado": "O agente que agir sob coação irresistível, seja moral ou física, praticará uma conduta típica e antijurídica, mas não culpável, ficando isento de pena.",
+     "gabarito": "E",
+     "comentario": "Só a coação moral deixa o fato típico e ilícito sem culpabilidade. A física afasta a própria conduta.",
+     "dispositivo": "CP, art. 22",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · 2023 · adaptada"
+     }
+    },
+    {
+     "id": "a108-q28",
+     "tipo": "ce",
+     "enunciado": "Joaquim, penalmente imputável, praticou, sob absoluta e irresistível coação física, crime de extrema gravidade e hediondez. Nessa situação, Joaquim não é passível de punição, porquanto a coação física, desde que absoluta, é causa excludente da culpabilidade.",
+     "gabarito": "E",
+     "comentario": "A coação física absoluta exclui o fato típico, não a culpabilidade.",
+     "dispositivo": "CP, art. 22",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPU, Analista · 2018"
+     }
+    },
+    {
+     "id": "a108-q29",
+     "tipo": "me",
+     "enunciado": "A prática de crime em decorrência de coação moral irresistível configura:",
+     "gabarito": "A",
+     "comentario": "A coação moral irresistível é caso de inexigibilidade de conduta diversa.",
+     "dispositivo": "CP, art. 22",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-MA, Investigador · 2018"
+     },
+     "opcoes": [
+      "inexigibilidade de conduta diversa.",
+      "excludente de antijuridicidade.",
+      "inimputabilidade penal.",
+      "circunstância atenuante de pena.",
+      "atipicidade da conduta."
+     ]
+    },
+    {
+     "id": "a108-q30",
+     "tipo": "ce",
+     "enunciado": "Considere que um homem, fisicamente muito mais forte, segure a mão de um escrivão e o force a assinar um documento falso. Nessa situação, o escrivão pratica fato típico e ilícito, mas não culpável.",
+     "gabarito": "E",
+     "comentario": "É coação física irresistível: não há vontade nem conduta do escrivão, e o fato é atípico em relação a ele.",
+     "dispositivo": "CP, arts. 13 e 22",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a108-b9",
+   "titulo": "Obediência hierárquica",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 22",
+    "texto": "Art. 22 - Se o fato é cometido sob coação irresistível ou em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível o autor da coação ou da ordem."
+   },
+   "explicacao": "Requisitos: **ordem de superior hierárquico**; relação de **direito público** (não vale entre patrão e empregado, pai e filho ou líder religioso e fiel); ordem **não manifestamente ilegal**; e **estrito** cumprimento dela. Preenchidos, o subordinado é **isento de pena** e responde só quem **mandou**. Se a ordem for **manifestamente ilegal**, os **dois** respondem, e o subordinado pode ter a **atenuante** do art. 65, III, c. Se a ordem for **legal**, não há problema de culpabilidade: quem a cumpre age em **estrito cumprimento do dever legal**.",
+   "resumo": [
+    "Hierarquia de direito público.",
+    "Ordem não manifestamente ilegal.",
+    "Cumprimento estrito.",
+    "Só o superior é punido."
+   ],
+   "macete": "Ordem legal: não há crime. Ilegal disfarçada: não há culpa. Escancarada: os dois respondem.",
+   "pegadinhas": [
+    "Aplicar a obediência hierárquica a empregado de empresa privada.",
+    "Isentar quem cumpre ordem manifestamente ilegal.",
+    "Chamar a obediência hierárquica de excludente de ilicitude."
+   ],
+   "questoes": [
+    {
+     "id": "a108-q31",
+     "tipo": "ce",
+     "enunciado": "Considere que um PRF, obedecendo ordem de superior hierárquico, não manifestamente ilegal, tenha cometido um crime. Nessa situação, apesar de ser imputável e de ter potencial consciência da ilicitude de sua conduta, o policial não deverá ser apenado, haja vista a ausência de um dos elementos da culpabilidade.",
+     "gabarito": "C",
+     "comentario": "Falta a exigibilidade de conduta diversa; só o autor da ordem é punível.",
+     "dispositivo": "CP, art. 22",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2014 · 1ª prova"
+     }
+    },
+    {
+     "id": "a108-q32",
+     "tipo": "me",
+     "enunciado": "A respeito do excludente de ilicitude, assinale a opção correta.",
+     "gabarito": "B",
+     "comentario": "No erro sobre a pessoa não há isenção e valem as qualidades da vítima visada. A obediência só isenta se a ordem não for manifestamente ilegal.",
+     "dispositivo": "CP, arts. 20, § 3º, e 22",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJDFT · 2023"
+     },
+     "opcoes": [
+      "Não é passível de punição a pessoa que agir por erro sobre elemento constitutivo de crime.",
+      "O erro quanto à pessoa contra quem o crime foi praticado não isenta de pena o agente, embora se desconsiderem, nesse caso, as qualidades da vítima.",
+      "Se o fato delituoso for cometido em obediência a ordem de superior hierárquico, só será punível o autor da ordem.",
+      "O erro derivado de culpa não permite punição, uma vez que as circunstâncias tornam legítima a ação.",
+      "O erro sobre a ilicitude do fato, se inevitável, diminuirá a pena a ser aplicada."
+     ]
+    },
+    {
+     "id": "a108-q33",
+     "tipo": "ce",
+     "enunciado": "Considere que o empregado de uma empresa privada pratique um crime cumprindo ordem do gerente. Nessa situação, ele será isento de pena por obediência hierárquica.",
+     "gabarito": "E",
+     "comentario": "A excludente pressupõe hierarquia de direito público.",
+     "dispositivo": "CP, art. 22",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a108-q34",
+     "tipo": "ce",
+     "enunciado": "Se a ordem do superior for manifestamente ilegal, respondem pelo crime tanto quem a deu quanto quem a cumpriu.",
+     "gabarito": "C",
+     "comentario": "Sem o requisito legal, não há isenção; o subordinado pode ter a atenuante.",
+     "dispositivo": "CP, arts. 22 e 65, III, c",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a108-b10",
+   "titulo": "Inexigibilidade de conduta diversa e causas supralegais",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, art. 22",
+    "texto": "Art. 22 - Se o fato é cometido sob coação irresistível ou em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível o autor da coação ou da ordem."
+   },
+   "explicacao": "Só é reprovável quem **podia ter agido de outro modo**. As causas **legais** de inexigibilidade são a **coação moral irresistível** e a **obediência hierárquica**. Além delas, a doutrina majoritária admite causas **supralegais**, quando as circunstâncias tornam desumano exigir outra conduta; o exemplo mais citado é o do empresário em **crise financeira grave e comprovada** que deixa de repassar contribuições previdenciárias. Não confunda com as excludentes de **ilicitude** (art. 23), em que **não há crime**. Resumo das causas que afastam a culpabilidade: **inimputabilidade** (arts. 26, 27 e 28, § 1º), **erro de proibição inevitável** (art. 21) e **inexigibilidade** (art. 22 e supralegais).",
+   "resumo": [
+    "Legais: coação moral irresistível e obediência hierárquica.",
+    "A doutrina admite causas supralegais.",
+    "Três caminhos: imputabilidade, consciência e exigibilidade.",
+    "Culpabilidade: isenta de pena."
+   ],
+   "macete": "Se não dava para exigir outra coisa, não dá para reprovar.",
+   "pegadinhas": [
+    "Dizer que estado de necessidade exclui a culpabilidade no CP comum.",
+    "Negar qualquer causa supralegal.",
+    "Misturar consentimento do ofendido com inexigibilidade."
+   ],
+   "questoes": [
+    {
+     "id": "a108-q35",
+     "tipo": "me",
+     "enunciado": "Considera-se causa excludente da culpabilidade:",
+     "gabarito": "A",
+     "comentario": "As demais alternativas excluem a ilicitude.",
+     "dispositivo": "CP, arts. 22 e 23",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RO, Defensor Público · 2023"
+     },
+     "opcoes": [
+      "inexigibilidade de conduta diversa.",
+      "estado de necessidade.",
+      "consentimento do ofendido.",
+      "estrito cumprimento do dever legal.",
+      "exercício regular de direito."
+     ]
+    },
+    {
+     "id": "a108-q36",
+     "tipo": "ce",
+     "enunciado": "A doutrina admite a inexigibilidade de conduta diversa como causa supralegal de exclusão da culpabilidade.",
+     "gabarito": "C",
+     "comentario": "É a posição majoritária, para além das hipóteses do art. 22.",
+     "dispositivo": "CP, art. 22",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a108-q37",
+     "tipo": "ce",
+     "enunciado": "O erro de proibição inevitável, a coação moral irresistível e a embriaguez voluntária completa são causas de exclusão da culpabilidade.",
+     "gabarito": "E",
+     "comentario": "A embriaguez voluntária não exclui a imputabilidade.",
+     "dispositivo": "CP, arts. 21, 22 e 28, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

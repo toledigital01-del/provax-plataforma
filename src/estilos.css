@@ -1717,6 +1717,7 @@ a.aula-linha:focus-visible { outline: 3px solid var(--foco); outline-offset: -3p
 
   /* aula: blocos em duas colunas */
   .lista-blocos { grid-template-columns: 1fr 1fr; }
+  .lista-blocos > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 
   /* simulado: regras e atalho à esquerda, configuração à direita */
   .sim-grade { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 0 2rem; align-items: start; }

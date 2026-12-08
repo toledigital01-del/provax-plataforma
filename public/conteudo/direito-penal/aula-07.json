@@ -1,0 +1,743 @@
+{
+ "id": "aula-07",
+ "numero": 7,
+ "titulo": "Ilicitude e suas excludentes",
+ "resumoAula": "Estado de necessidade, legítima defesa, dever legal, exercício de direito, consentimento e excesso, com foco na atividade policial.",
+ "edital": "Edital PRF 2021, Direito Penal, item 4 (ilicitude: causas de exclusão e excesso punível)",
+ "tempoEstimadoMin": 105,
+ "radar": {
+  "baseadoEm": "Edital PRF 2021 (ilicitude: causas de exclusão e excesso punível) e questões Cebraspe do concurso e do curso de formação da PRF e de outras carreiras.",
+  "peso": "Muito alto: é o tema que a banca mais liga à abordagem policial (prisão, resistência, uso da força e disparo).",
+  "pegadinhasClassicas": [
+   "Prisão em flagrante pelo policial é estrito cumprimento do dever legal; pelo particular, exercício regular de direito.",
+   "Imobilizar quem resiste à prisão não é, por si, legítima defesa.",
+   "Estado de necessidade pede perigo atual; legítima defesa, agressão atual ou iminente.",
+   "Não existe legítima defesa real contra legítima defesa real.",
+   "Excesso é punível, doloso ou culposo, em qualquer excludente.",
+   "Veículo que fura bloqueio: arma só com risco de morte ou lesão."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a107-b1",
+   "titulo": "Ilicitude: conceito e causas de exclusão",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 23",
+    "texto": "Art. 23 - Não há crime quando o agente pratica o fato:\nI - em estado de necessidade;\nII - em legítima defesa;\nIII - em estrito cumprimento de dever legal ou no exercício regular de direito."
+   },
+   "explicacao": "**Ilicitude** (antijuridicidade) é a **contrariedade** entre o fato típico e o ordenamento. O fato típico é **indício** de ilicitude (teoria da indiciariedade, a **ratio cognoscendi**): presume-se ilícito, **salvo** se houver uma **justificante**. Ela é **objetiva**: olha o fato, não a capacidade do agente (isso é culpabilidade). As quatro causas **gerais** estão no art. 23. Há causas **especiais** na Parte Especial (aborto necessário, art. 128, I) e uma causa **supralegal**, o **consentimento do ofendido**. Presente a excludente, **não há crime**. Para reconhecê-la, a doutrina majoritária exige também o **elemento subjetivo**: o agente precisa **saber** que age na situação justificante.",
+   "resumo": [
+    "Fato típico é indício de ilicitude.",
+    "Art. 23: estado de necessidade, legítima defesa, dever legal e exercício de direito.",
+    "Há causas especiais e uma supralegal.",
+    "Excluída a ilicitude, não há crime."
+   ],
+   "macete": "LEEE: Legítima defesa, Estado de necessidade, Estrito dever, Exercício de direito.",
+   "pegadinhas": [
+    "Dizer que a excludente de ilicitude isenta de pena, mas mantém o crime.",
+    "Misturar inimputabilidade e embriaguez com excludentes de ilicitude.",
+    "Chamar a ilicitude de subjetiva."
+   ],
+   "questoes": [
+    {
+     "id": "a107-q01",
+     "tipo": "ce",
+     "enunciado": "Consideram-se excludentes de antijuridicidade do sujeito ativo o estado de necessidade, a legítima defesa e o estrito cumprimento do dever legal.",
+     "gabarito": "C",
+     "comentario": "As três estão no art. 23. A lista não diz que são as únicas.",
+     "dispositivo": "CP, art. 23",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2015 · 2ª turma, 1ª prova"
+     }
+    },
+    {
+     "id": "a107-q02",
+     "tipo": "ce",
+     "enunciado": "A conduta de um policial rodoviário federal de, no exercício da função, atirar e causar lesão corporal em alguém poderá não ser considerada crime se ele comprovar alguma causa de exclusão de antijuridicidade.",
+     "gabarito": "C",
+     "comentario": "Presente uma justificante, o fato é típico, mas não é ilícito: não há crime.",
+     "dispositivo": "CP, art. 23",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2020 · 3ª turma, 2ª prova"
+     }
+    },
+    {
+     "id": "a107-q03",
+     "tipo": "ce",
+     "enunciado": "No sistema penal brasileiro, a ilicitude é subjetiva, uma vez que sua configuração depende da capacidade de avaliação do agente acerca do caráter criminoso da conduta.",
+     "gabarito": "E",
+     "comentario": "A ilicitude é objetiva. A capacidade de entender o caráter criminoso pertence à culpabilidade.",
+     "dispositivo": "CP, arts. 23 e 26",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · CNJ, Analista · 2024"
+     }
+    },
+    {
+     "id": "a107-q04",
+     "tipo": "me",
+     "enunciado": "Segundo o Código Penal, é excludente de ilicitude:",
+     "gabarito": "B",
+     "comentario": "Só o estado de necessidade está no art. 23. As demais dizem respeito à culpabilidade.",
+     "dispositivo": "CP, art. 23, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Proc. Pref. Natal (PGM) · 2023"
+     },
+     "opcoes": [
+      "erro de proibição",
+      "estado de necessidade",
+      "doença mental",
+      "embriaguez acidental",
+      "menoridade penal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a107-b2",
+   "titulo": "Estado de necessidade: requisitos",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 24",
+    "texto": "Art. 24 - Considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se."
+   },
+   "explicacao": "No **estado de necessidade**, há **dois interesses legítimos em perigo** e um precisa ser sacrificado. Requisitos: **perigo atual** (a lei não fala em iminente); **não provocado por vontade** do agente (a posição majoritária afasta quem causou **dolosamente**); **inevitável** por outro meio; **direito próprio ou alheio**; e **sacrifício não exigível**, ou seja, proporção entre o que se salva e o que se perde. O perigo pode vir da **natureza**, de um **animal** que ataca sozinho ou de **conduta humana**. Cão que ataca por conta própria gera **estado de necessidade**; cão **atiçado** pelo dono é instrumento de agressão e gera **legítima defesa**.",
+   "resumo": [
+    "Perigo atual, não provocado pela vontade e inevitável.",
+    "Salva direito próprio ou alheio.",
+    "Sacrifício não razoavelmente exigível.",
+    "Animal que ataca sozinho: necessidade. Atiçado: legítima defesa."
+   ],
+   "macete": "Perigo se evita; agressão se repele.",
+   "pegadinhas": [
+    "Tratar o ataque espontâneo de animal como legítima defesa.",
+    "Dispensar a inevitabilidade.",
+    "Reconhecer a excludente a quem provocou o perigo de propósito."
+   ],
+   "questoes": [
+    {
+     "id": "a107-q05",
+     "tipo": "ce",
+     "enunciado": "O Código Penal Brasileiro (CPB) não considera crime o policial rodoviário federal infringir a legislação agindo em estado de necessidade ou em estrito cumprimento do dever legal.",
+     "gabarito": "C",
+     "comentario": "Nas duas hipóteses a lei diz que não há crime.",
+     "dispositivo": "CP, art. 23, I e III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2015 · 2ª turma, 2ª prova"
+     }
+    },
+    {
+     "id": "a107-q06",
+     "tipo": "me",
+     "enunciado": "Pedro e sua filha de cinco anos estavam caminhando pela rua quando foram surpreendidos com a chegada de um cachorro de grande porte, sem coleira, indo na direção deles. Ao perceber que o cão começaria o ataque contra sua filha, Pedro atirou uma pedra na cabeça do animal, que veio a falecer. Pedro agiu em:",
+     "gabarito": "E",
+     "comentario": "O cão atacou sozinho: não há agressão humana, há perigo atual. O caso é de estado de necessidade, que exclui a ilicitude.",
+     "dispositivo": "CP, arts. 23, I, e 24",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PB · 2022"
+     },
+     "opcoes": [
+      "legítima defesa de terceiro, excluindo a culpabilidade da conduta",
+      "legítima defesa de terceiro, excluindo a ilicitude da conduta",
+      "legítima defesa de terceiro, excluindo a tipicidade da conduta",
+      "estado de necessidade, excluindo a culpabilidade da conduta",
+      "estado de necessidade, excluindo a ilicitude da conduta"
+     ]
+    },
+    {
+     "id": "a107-q07",
+     "tipo": "me",
+     "enunciado": "André, verificando que sua esposa Francisca estava correndo risco de morte, invadiu, munido de faca, o posto de saúde local e de lá subtraiu ataduras, gazes e medicamentos. Configurada a ação típica, o juiz o absolveu por entender presente uma das causas excludentes de ilicitude, que é:",
+     "gabarito": "B",
+     "comentario": "Sacrificou-se patrimônio para salvar uma vida em risco: estado de necessidade.",
+     "dispositivo": "CP, art. 24",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PB · 2022"
+     },
+     "opcoes": [
+      "a legítima defesa",
+      "o estado de necessidade",
+      "o consentimento do ofendido",
+      "o exercício regular de direito",
+      "o estrito cumprimento de dever legal"
+     ]
+    },
+    {
+     "id": "a107-q08",
+     "tipo": "ce",
+     "enunciado": "Para a configuração do estado de necessidade, o Código Penal exige perigo atual ou iminente, que o agente não tenha provocado por sua vontade.",
+     "gabarito": "E",
+     "comentario": "O art. 24 fala apenas em perigo atual. “Atual ou iminente” é a fórmula da legítima defesa. Na prova de letra de lei, cuidado com a troca.",
+     "dispositivo": "CP, arts. 24 e 25",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a107-b3",
+   "titulo": "Estado de necessidade: dever de enfrentar, redução e classificações",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, art. 24, §§ 1º e 2º",
+    "texto": "Art. 24, § 1º - Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.\n§ 2º - Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena poderá ser reduzida de um a dois terços."
+   },
+   "explicacao": "Quem tem **dever legal** de enfrentar o perigo (bombeiro, policial) **não pode** alegar a excludente enquanto o enfrentamento for possível: a lei não exige heroísmo inútil, mas também não aceita fuga cômoda. O CP adotou a **teoria unitária**: só existe estado de necessidade **justificante** (bem salvo de valor **igual ou maior**). Se era **razoável exigir** o sacrifício do bem ameaçado, não há excludente: há **redução de 1/3 a 2/3**. Classificações: **defensivo** (atinge quem causou o perigo) e **agressivo** (atinge inocente, que pode cobrar indenização no cível); **real** e **putativo**; **próprio** e **de terceiro**. É possível o estado de necessidade **recíproco** (dois náufragos e uma tábua). A excludente do fato **se comunica** aos que participam dele.",
+   "resumo": [
+    "Dever legal de enfrentar: não pode alegar.",
+    "Teoria unitária: o CP não prevê a necessidade exculpante.",
+    "Sacrifício exigível: pena reduzida de 1/3 a 2/3.",
+    "Recíproco é admitido."
+   ],
+   "macete": "Unitária: ou justifica, ou só reduz.",
+   "pegadinhas": [
+    "Dizer que o CP adotou a teoria diferenciadora.",
+    "Negar o estado de necessidade recíproco.",
+    "Transformar a redução do § 2º em isenção de pena."
+   ],
+   "questoes": [
+    {
+     "id": "a107-q09",
+     "tipo": "me",
+     "enunciado": "A respeito do estado de necessidade, assinale a opção correta:",
+     "gabarito": "D",
+     "comentario": "A excludente se comunica a quem participa do fato. O recíproco é admitido, a inevitabilidade é requisito e o CP não prevê a modalidade exculpante.",
+     "dispositivo": "CP, arts. 23, I, e 24",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · SEFAZ-RS, Técnico · 2018"
+     },
+     "opcoes": [
+      "o estado de necessidade recíproco não é aceito no direito brasileiro",
+      "o código penal brasileiro admite o estado de necessidade exculpante como causa excludente de ilicitude",
+      "considera-se em estado de necessidade aquele que ofende bem jurídico de terceiros, ainda que haja outro modo de evitar a lesão",
+      "havendo mais de um agente, o estado de necessidade de um se estende aos demais",
+      "no estado de necessidade justificante, o bem jurídico sacrificado é de maior valor que o bem jurídico preservado"
+     ]
+    },
+    {
+     "id": "a107-q10",
+     "tipo": "ce",
+     "enunciado": "Aquele que tinha o dever legal de enfrentar o perigo não pode alegar estado de necessidade.",
+     "gabarito": "C",
+     "comentario": "É o texto da lei.",
+     "dispositivo": "CP, art. 24, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q11",
+     "tipo": "ce",
+     "enunciado": "Quando for razoável exigir-se o sacrifício do direito ameaçado, o agente ficará isento de pena.",
+     "gabarito": "E",
+     "comentario": "Não há isenção: a pena pode ser reduzida de um a dois terços.",
+     "dispositivo": "CP, art. 24, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q12",
+     "tipo": "ce",
+     "enunciado": "No estado de necessidade agressivo, a conduta do agente atinge bem de pessoa que não provocou a situação de perigo.",
+     "gabarito": "C",
+     "comentario": "No defensivo, atinge-se quem causou o perigo; no agressivo, um terceiro inocente.",
+     "dispositivo": "CP, art. 24; Código Civil, arts. 929 e 930",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a107-b4",
+   "titulo": "Legítima defesa: requisitos",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 25",
+    "texto": "Art. 25 - Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem."
+   },
+   "explicacao": "Requisitos: **agressão humana injusta**; **atual ou iminente**; a **direito próprio ou de terceiro**; **meios necessários**; **uso moderado**; e a **vontade de se defender**. Agressão **passada** é vingança; agressão **futura** não autoriza. A agressão precisa ser **injusta** (ilícita), mas **não precisa ser culpável**: cabe legítima defesa contra **inimputável**. **Não se exige fuga**: ao contrário do estado de necessidade, a lei não pede que o agredido procure outra saída. **Meio necessário** é o menos lesivo **entre os disponíveis** que seja eficaz; mesmo desproporcional, pode ser necessário se for o único.",
+   "resumo": [
+    "Agressão injusta, atual ou iminente, a direito seu ou de outrem.",
+    "Meios necessários usados com moderação.",
+    "Cabe contra inimputável.",
+    "Não se exige fuga."
+   ],
+   "macete": "Injusta, agora ou já vindo, com o necessário e sem exagero.",
+   "pegadinhas": [
+    "Admitir defesa contra agressão passada.",
+    "Exigir que o agredido fuja.",
+    "Negar legítima defesa contra inimputável."
+   ],
+   "questoes": [
+    {
+     "id": "a107-q13",
+     "tipo": "ce",
+     "enunciado": "Para que a conduta de um policial seja considerada em legítima defesa, ele deve usar moderadamente dos meios necessários para repelir injusta agressão, que pode ser atual ou iminente.",
+     "gabarito": "C",
+     "comentario": "São os requisitos do art. 25: moderação, meios necessários e agressão injusta, atual ou iminente.",
+     "dispositivo": "CP, art. 25",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2019"
+     }
+    },
+    {
+     "id": "a107-q14",
+     "tipo": "ce",
+     "enunciado": "Suponha que determinado policial rodoviário federal, em atuação em rodovia federal, tenha disparado arma de fogo contra determinada pessoa com a alegação de legítima defesa. Nessa situação, para que a legítima defesa seja configurada, a agressão contra o policial deverá ter sido injusta, mas também atual ou iminente.",
+     "gabarito": "C",
+     "comentario": "Os dois requisitos são cumulativos.",
+     "dispositivo": "CP, art. 25",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2021 · 1ª prova"
+     }
+    },
+    {
+     "id": "a107-q15",
+     "tipo": "me",
+     "enunciado": "Francisco estava em uma festa, e foi agredido injustamente por outro convidado, o qual praticava artes marciais. Imediatamente, a fim de repelir as agressões, Francisco arremessou uma cadeira na cabeça de seu agressor, que desmaiou. A conduta de Francisco:",
+     "gabarito": "D",
+     "comentario": "Agressão injusta e atual, reação para repeli-la: legítima defesa, que exclui a ilicitude.",
+     "dispositivo": "CP, arts. 23, II, e 25",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RO · 2022"
+     },
+     "opcoes": [
+      "caracteriza estado de necessidade, causa excludente de culpabilidade",
+      "é atípica",
+      "configura legítima defesa, o que exclui a culpabilidade",
+      "configura legítima defesa, causa excludente de ilicitude",
+      "é exercício regular de direito, o que exclui a antijuridicidade"
+     ]
+    },
+    {
+     "id": "a107-q16",
+     "tipo": "ce",
+     "enunciado": "A legítima defesa é admitida contra quem pratica a agressão, física ou moral, mesmo que o agressor esteja acobertado por uma causa de exclusão da culpabilidade.",
+     "gabarito": "C",
+     "comentario": "Basta a agressão ser injusta. Ainda que o agressor não seja culpável, a defesa é legítima.",
+     "dispositivo": "CP, art. 25",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · IBAMA · 2022"
+     }
+    },
+    {
+     "id": "a107-q17",
+     "tipo": "ce",
+     "enunciado": "Age em legítima defesa quem, dois dias depois de agredido, procura o agressor e o fere para revidar.",
+     "gabarito": "E",
+     "comentario": "A agressão já passou. Revide posterior é vingança.",
+     "dispositivo": "CP, art. 25",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a107-b5",
+   "titulo": "Legítima defesa: situações especiais, ofendículos e defesa da honra",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 25; STF, ADPF 779",
+    "texto": "Art. 25 - Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem."
+   },
+   "explicacao": "**Real contra real não existe**: se um se defende legitimamente, a conduta dele não é injusta. **Sucessiva**: o primeiro agressor reage ao **excesso** de quem se defendia, e isso é admitido. **Putativa**: o agente **imagina** a agressão; cabe legítima defesa **real** contra ela, e podem coexistir duas putativas. O erro inevitável na putativa **isenta de pena**; o evitável leva à pena do crime culposo, se previsto (art. 20, § 1º). **Ofendículos** (cacos no muro, cerca elétrica) são aceitos quando visíveis e moderados: exercício regular de direito enquanto instalados e **legítima defesa preordenada** quando funcionam contra o invasor. A tese da **legítima defesa da honra** em feminicídio ou agressão contra a mulher é **inconstitucional** (STF, ADPF 779) e usá-la gera **nulidade**.",
+   "resumo": [
+    "Não há legítima defesa real recíproca.",
+    "Sucessiva: contra o excesso.",
+    "Ofendículos moderados excluem a ilicitude.",
+    "Defesa da honra é inconstitucional (ADPF 779)."
+   ],
+   "macete": "Contra defesa legítima não se defende; contra excesso, sim.",
+   "pegadinhas": [
+    "Admitir legítima defesa real contra legítima defesa real.",
+    "Tratar ofendículo como estado de necessidade.",
+    "Aceitar a tese da honra no Tribunal do Júri."
+   ],
+   "questoes": [
+    {
+     "id": "a107-q18",
+     "tipo": "me",
+     "enunciado": "Em relação às excludentes de ilicitude, assinale a opção correta:",
+     "gabarito": "C",
+     "comentario": "Quem reage a uma defesa legítima não enfrenta agressão injusta. A sucessiva nasce do excesso, os ofendículos não são estado de necessidade, o excesso culposo também se pune e a putativa segue o art. 20, § 1º.",
+     "dispositivo": "CP, arts. 20, § 1º, 23, parágrafo único, e 25",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RO · 2022"
+     },
+     "opcoes": [
+      "a legítima defesa sucessiva é a que se origina após a agressão inicial e excede a causa",
+      "os ofendículos são artefatos utilizados para defesa do bem jurídico e configuram estado de necessidade",
+      "o Código Penal não admite a legítima defesa real recíproca",
+      "na legítima defesa, o excesso será punido apenas na modalidade dolosa",
+      "na legítima defesa putativa, o agente responderá pelo crime doloso na modalidade tentada"
+     ]
+    },
+    {
+     "id": "a107-q19",
+     "tipo": "ce",
+     "enunciado": "Segundo a classificação doutrinária dominante, os ofendículos, desde que instalados com moderação, caracterizam situação de exclusão de antijuridicidade.",
+     "gabarito": "C",
+     "comentario": "Instalados com moderação, os ofendículos ficam do lado das excludentes de ilicitude.",
+     "dispositivo": "CP, arts. 23 e 25",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCDF · 2021"
+     }
+    },
+    {
+     "id": "a107-q20",
+     "tipo": "ce",
+     "enunciado": "A tese da legítima defesa da honra pode ser invocada pela defesa em plenário do Tribunal do Júri, em razão da plenitude de defesa.",
+     "gabarito": "E",
+     "comentario": "O STF a declarou inconstitucional e proibiu seu uso direto ou indireto, sob pena de nulidade.",
+     "dispositivo": "STF, ADPF 779",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q21",
+     "tipo": "ce",
+     "enunciado": "É admitida a legítima defesa sucessiva, em que o agressor inicial repele o excesso praticado por quem originalmente se defendia.",
+     "gabarito": "C",
+     "comentario": "O excesso é agressão injusta e pode ser repelido.",
+     "dispositivo": "CP, arts. 23, parágrafo único, e 25",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q22",
+     "tipo": "ce",
+     "enunciado": "É possível a legítima defesa real contra quem age em legítima defesa putativa.",
+     "gabarito": "C",
+     "comentario": "Quem se imagina agredido sem estar pratica, contra o outro, uma agressão injusta.",
+     "dispositivo": "CP, arts. 20, § 1º, e 25",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a107-b6",
+   "titulo": "Agente de segurança pública e uso da força",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 25, parágrafo único; Lei nº 13.060/2014, art. 2º",
+    "texto": "CP, art. 25, parágrafo único - Observados os requisitos previstos no caput deste artigo, considera-se também em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.\nLei nº 13.060/2014, art. 2º, parágrafo único - Não é legítimo o uso de arma de fogo: I - contra pessoa em fuga que esteja desarmada ou que não represente risco imediato de morte ou de lesão aos agentes de segurança pública ou a terceiros; e II - contra veículo que desrespeite bloqueio policial em via pública, exceto quando o ato represente risco de morte ou lesão aos agentes de segurança pública ou a terceiros."
+   },
+   "explicacao": "O parágrafo único do art. 25, incluído em **2019**, deixa claro que o agente de segurança que repele agressão **ou risco de agressão** a **refém** age em legítima defesa, **desde que observados os requisitos do caput**: não é licença para atirar. Para o policial rodoviário, a **Lei nº 13.060/2014** manda **priorizar instrumentos de menor potencial ofensivo** (legalidade, necessidade, razoabilidade e proporcionalidade) e diz que **não é legítimo atirar** em **pessoa em fuga desarmada** ou sem risco imediato, nem em **veículo que fura bloqueio**, salvo se o ato trouxer **risco de morte ou lesão**. Havendo ferimentos, é obrigatória a **assistência médica** imediata e a comunicação à família.",
+   "resumo": [
+    "Refém: legítima defesa, com os requisitos do caput.",
+    "Não atirar em fugitivo desarmado e sem risco.",
+    "Não atirar em veículo que fura bloqueio, salvo risco de morte ou lesão.",
+    "Feriu: socorrer e avisar a família."
+   ],
+   "macete": "Fugiu ou furou o bloqueio sem risco: arma não.",
+   "pegadinhas": [
+    "Dizer que o parágrafo único dispensa moderação.",
+    "Considerar sempre legítimo o disparo contra veículo que fura bloqueio.",
+    "Autorizar disparo contra fugitivo desarmado."
+   ],
+   "questoes": [
+    {
+     "id": "a107-q23",
+     "tipo": "ce",
+     "enunciado": "Não é legítimo o uso de arma de fogo contra veículo que desrespeite bloqueio policial em via pública, exceto quando o ato represente risco de morte ou lesão aos agentes de segurança pública ou a terceiros.",
+     "gabarito": "C",
+     "comentario": "É o texto da lei.",
+     "dispositivo": "Lei nº 13.060/2014, art. 2º, parágrafo único, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q24",
+     "tipo": "ce",
+     "enunciado": "É legítimo o uso de arma de fogo contra pessoa em fuga desarmada, desde que ela tenha acabado de praticar crime grave.",
+     "gabarito": "E",
+     "comentario": "A gravidade do crime anterior não basta: fugitivo desarmado e sem risco imediato não pode ser alvo.",
+     "dispositivo": "Lei nº 13.060/2014, art. 2º, parágrafo único, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q25",
+     "tipo": "ce",
+     "enunciado": "O agente de segurança pública que repele risco de agressão a vítima mantida refém age em legítima defesa independentemente dos requisitos de moderação e necessidade.",
+     "gabarito": "E",
+     "comentario": "O parágrafo começa por “observados os requisitos previstos no caput”.",
+     "dispositivo": "CP, art. 25, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q26",
+     "tipo": "ce",
+     "enunciado": "Considere que um agente de segurança pública, usando moderadamente do meio necessário, atinja sequestrador que está prestes a agredir a pessoa mantida refém. Nessa situação, o agente atua em legítima defesa.",
+     "gabarito": "C",
+     "comentario": "Há risco de agressão a refém e foram respeitados os requisitos.",
+     "dispositivo": "CP, art. 25, caput e parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a107-b7",
+   "titulo": "Estrito cumprimento do dever legal",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 23, III; CPP, arts. 284, 292 e 301",
+    "texto": "CP, art. 23, III - em estrito cumprimento de dever legal ou no exercício regular de direito.\nCPP, art. 301 - Qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender quem quer que seja encontrado em flagrante delito."
+   },
+   "explicacao": "Há **dever** imposto por **lei em sentido amplo** (inclusive decreto ou regulamento) e o agente **fica nos limites** dele. Beneficia sobretudo o **funcionário público**, mas também o **particular** com dever legal. No **flagrante**, o policial **deve** prender (**flagrante obrigatório**): estrito cumprimento do dever legal. O cidadão **pode** prender (**facultativo**): exercício regular de direito. A força para vencer **resistência** à prisão ou à ordem legal, na medida **indispensável**, está coberta pelo dever (CPP, arts. 284 e 292). Se o resistente **agride** o policial, a reação passa a ser **legítima defesa**. A excludente **não combina com crime culposo** e **não autoriza matar**: o disparo letal só se justifica por legítima defesa.",
+   "resumo": [
+    "Dever previsto em lei, cumprido nos limites.",
+    "Flagrante do policial: dever. Do povo: direito.",
+    "Força contra resistência passiva: dever legal.",
+    "Não vale em crime culposo nem justifica matar por si."
+   ],
+   "macete": "Polícia deve; povo pode.",
+   "pegadinhas": [
+    "Classificar a prisão feita pelo policial como exercício de direito.",
+    "Chamar de legítima defesa a imobilização para efetivar prisão.",
+    "Justificar crime culposo pelo dever legal."
+   ],
+   "questoes": [
+    {
+     "id": "a107-q27",
+     "tipo": "ce",
+     "enunciado": "Policiais rodoviários federais abordaram, em ponto de bloqueio, veículo conduzido pelo suposto autor de um homicídio e lhe deram voz de prisão. Quanto ao sujeito ativo da prisão, o flagrante é classificado como obrigatório, hipótese em que a ação de prender e as eventuais consequências físicas dela advindas em razão do uso da força se encontram abrigadas pela excludente de ilicitude denominada exercício regular de direito.",
+     "gabarito": "E",
+     "comentario": "O flagrante é obrigatório para o policial, e por isso a excludente é o estrito cumprimento do dever legal.",
+     "dispositivo": "CP, art. 23, III; CPP, art. 301",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a107-q28",
+     "tipo": "ce",
+     "enunciado": "Age em legítima defesa o policial rodoviário federal que, aplicando técnicas de defesa policial, causa escoriações em um infrator que resiste à prisão.",
+     "gabarito": "E",
+     "comentario": "Imobilizar quem resiste, para efetivar a prisão, é cumprir o dever legal. Não se descreveu agressão a repelir.",
+     "dispositivo": "CP, art. 23, III; CPP, art. 292",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2020 · 3ª turma, 1ª prova"
+     }
+    },
+    {
+     "id": "a107-q29",
+     "tipo": "ce",
+     "enunciado": "Durante operação em rodovia federal, uma equipe da PRF abordou Pamela e, ao consultar o sistema, o policial verificou que o veículo era clonado. Ele solicitou que Pamela saísse do veículo, mas ela se negou, e o policial usou de força necessária para fazê-la cumprir a ordem. Julgue: ao usar a força para retirar Pamela, o policial agiu sem excesso, amparado pelo estrito cumprimento do dever legal.",
+     "gabarito": "C",
+     "comentario": "A força necessária para fazer cumprir ordem legal resistida está dentro do dever. O item trata só desse ato.",
+     "dispositivo": "CP, art. 23, III; CPP, art. 292",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2019 · 1ª prova · adaptada"
+     }
+    },
+    {
+     "id": "a107-q30",
+     "tipo": "ce",
+     "enunciado": "Admite-se a excludente de antijuridicidade do estrito cumprimento de dever legal nos crimes culposos.",
+     "gabarito": "E",
+     "comentario": "Nenhuma lei impõe o dever de agir com imprudência, negligência ou imperícia.",
+     "dispositivo": "CP, arts. 18, II, e 23, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-ES, Judiciária · 2023"
+     }
+    },
+    {
+     "id": "a107-q31",
+     "tipo": "ce",
+     "enunciado": "O estrito cumprimento do dever legal exclui a culpabilidade da conduta, não sendo ela, portanto, punível.",
+     "gabarito": "E",
+     "comentario": "O dever legal exclui a ilicitude, não a culpabilidade.",
+     "dispositivo": "CP, art. 23, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-SC · 2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a107-b8",
+   "titulo": "Exercício regular de direito e consentimento do ofendido",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, art. 23, III",
+    "texto": "Art. 23, III - em estrito cumprimento de dever legal ou no exercício regular de direito."
+   },
+   "explicacao": "No **exercício regular de direito**, a ordem jurídica **faculta** a conduta: **prisão em flagrante pelo particular**, **esportes** dentro das regras, **intervenção médica** consentida, correção moderada dos pais sem violência, retenção por benfeitorias. O abuso retira a justificante. O **consentimento do ofendido** é causa **supralegal**: exige bem **disponível**, ofendido **capaz** e titular do bem, consentimento **livre** e dado **antes ou durante** o fato. Quando o **não consentimento** faz parte do tipo (violação de domicílio, estupro de pessoa maior e capaz), o consentimento **exclui a própria tipicidade**. A **vida** é indisponível: o consentimento não afasta o homicídio.",
+   "resumo": [
+    "Direito exercido dentro dos limites.",
+    "Consentimento: supralegal.",
+    "Bem disponível, ofendido capaz, consentimento livre, prévio ou simultâneo.",
+    "Dissenso no tipo: consentimento exclui a tipicidade."
+   ],
+   "macete": "Disponível, capaz, livre e antes do fim.",
+   "pegadinhas": [
+    "Aceitar consentimento posterior ao fato.",
+    "Admitir consentimento sobre a vida.",
+    "Dizer que o consentimento do ofendido está no art. 23."
+   ],
+   "questoes": [
+    {
+     "id": "a107-q32",
+     "tipo": "ce",
+     "enunciado": "Considere que um particular prenda em flagrante o autor de um furto, empregando apenas a força indispensável. Nessa situação, ele age em exercício regular de direito.",
+     "gabarito": "C",
+     "comentario": "Para o particular, prender em flagrante é faculdade.",
+     "dispositivo": "CP, art. 23, III; CPP, art. 301",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q33",
+     "tipo": "ce",
+     "enunciado": "O consentimento do ofendido é causa de exclusão da ilicitude expressamente prevista no art. 23 do Código Penal.",
+     "gabarito": "E",
+     "comentario": "É causa supralegal. O art. 23 não o menciona.",
+     "dispositivo": "CP, art. 23",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q34",
+     "tipo": "ce",
+     "enunciado": "Para excluir a ilicitude, o consentimento pode ser manifestado depois da lesão ao bem jurídico, desde que seja livre.",
+     "gabarito": "E",
+     "comentario": "Precisa ser anterior ou simultâneo à conduta.",
+     "dispositivo": "Doutrina: consentimento do ofendido",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q35",
+     "tipo": "ce",
+     "enunciado": "Quando o dissentimento da vítima integra o tipo penal, como na violação de domicílio, o consentimento válido afasta a própria tipicidade.",
+     "gabarito": "C",
+     "comentario": "Se a entrada é permitida, falta elemento do tipo.",
+     "dispositivo": "CP, art. 150",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a107-b9",
+   "titulo": "Excesso punível",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 23, parágrafo único",
+    "texto": "Art. 23, parágrafo único - O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo."
+   },
+   "explicacao": "Há **excesso** quando o agente começa **amparado** e **ultrapassa os limites**. Vale para as **quatro** excludentes. **Doloso**: continua porque **quer** (depois de dominar o agressor, segue batendo); responde pelo crime doloso. **Culposo**: excede por **falta de cuidado** ou erro evitável sobre os limites; responde por culpa, se houver o tipo culposo. O excesso **sem dolo nem culpa** não se pune. A doutrina fala ainda em excesso **exculpante**, por medo ou perturbação invencível, que não está no CP e afastaria a culpabilidade. Excesso **intensivo** é no **meio ou na intensidade**; **extensivo**, no **tempo** (continuar depois de cessada a agressão). O que foi feito **antes** do excesso **continua justificado**.",
+   "resumo": [
+    "Vale para todas as excludentes do art. 23.",
+    "Pune-se o excesso doloso e o culposo.",
+    "Intensivo: no grau. Extensivo: no tempo.",
+    "A parte anterior ao excesso segue justificada."
+   ],
+   "macete": "Passou do ponto, responde pelo que passou.",
+   "pegadinhas": [
+    "Punir só o excesso doloso.",
+    "Limitar o excesso à legítima defesa.",
+    "Perder toda a justificante por causa do excesso final."
+   ],
+   "questoes": [
+    {
+     "id": "a107-q36",
+     "tipo": "me",
+     "enunciado": "Considerando as disposições do Código Penal, assinale a opção correta:",
+     "gabarito": "D",
+     "comentario": "Todas as quatro excluem a ilicitude e em todas se pune o excesso doloso ou culposo. O dever legal não é exclusivo de servidor.",
+     "dispositivo": "CP, art. 23 e parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Proc. Pref. São Paulo (PGM) · 2023"
+     },
+     "opcoes": [
+      "o exercício legal de direito afasta a culpabilidade do agente e o excesso é punível se doloso ou culposo",
+      "o estado de necessidade afasta a ilicitude da conduta e o excesso só é punível se doloso",
+      "o estrito cumprimento de dever legal afasta a culpabilidade do agente e se aplica exclusivamente aos funcionários públicos",
+      "o exercício legal de direito afasta a ilicitude da conduta e o excesso é punível se doloso ou culposo",
+      "a legítima defesa afasta a ilicitude da conduta e o excesso só é punível se doloso"
+     ]
+    },
+    {
+     "id": "a107-q37",
+     "tipo": "ce",
+     "enunciado": "O excesso punível aplica-se exclusivamente à legítima defesa.",
+     "gabarito": "E",
+     "comentario": "A lei diz “em qualquer das hipóteses deste artigo”.",
+     "dispositivo": "CP, art. 23, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a107-q38",
+     "tipo": "ce",
+     "enunciado": "Considere que um policial, após dominar e algemar o agressor, continue a golpeá-lo deliberadamente. Nessa situação, o policial responderá pelo excesso doloso.",
+     "gabarito": "C",
+     "comentario": "Cessada a agressão, o que vem depois é excesso, e aqui é querido.",
+     "dispositivo": "CP, art. 23, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

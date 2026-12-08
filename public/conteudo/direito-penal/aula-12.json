@@ -1,0 +1,1065 @@
+{
+ "id": "aula-12",
+ "numero": 12,
+ "titulo": "Crimes contra a incolumidade pública",
+ "resumoAula": "Incêndio, explosão e outros perigos comuns, segurança dos transportes e dos serviços públicos, epidemia, alimentos, medicamentos e exercício ilegal da medicina, com as leis de 2026.",
+ "edital": "Edital PRF 2021, Direito Penal, item 6 (crimes contra a incolumidade pública)",
+ "tempoEstimadoMin": 180,
+ "radar": {
+  "baseadoEm": "Questões da apostila e provas reais da Cebraspe (com gabarito oficial), atualizadas pelas Leis nº 15.397/2026 e 15.425/2026 e pelo Tema 1003 do STF.",
+  "peso": "Médio: costuma aparecer em uma ou duas questões, quase sempre sobre incêndio, explosão, arremesso de projétil, medicamentos e exercício ilegal da medicina.",
+  "pegadinhasClassicas": [
+   "Incêndio é perigo concreto e dispensa fim de lucro.",
+   "Pedra em ônibus em movimento já é crime, sem ferir ninguém.",
+   "Lesão ou morte nos crimes de perigo comum: art. 258, não concurso.",
+   "Remédio sem registro na Anvisa é crime; o STF só reduziu a pena do § 1º-B, I.",
+   "Não existe “exercício ilegal da profissão” no CP; lucro só soma multa."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a112-b1",
+   "titulo": "Incêndio (art. 250)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 250",
+    "texto": "Art. 250 - Causar incêndio, expondo a perigo a vida, a integridade física ou o patrimônio de outrem:\nPena - reclusão, de três a seis anos, e multa.\n§ 1º - As penas aumentam-se de um terço:\nI - se o crime é cometido com intuito de obter vantagem pecuniária em proveito próprio ou alheio;\nII - se o incêndio é: a) em casa habitada ou destinada a habitação; b) em edifício público ou destinado a uso público ou a obra de assistência social ou de cultura; c) em embarcação, aeronave, comboio ou veículo de transporte coletivo; d) em estação ferroviária ou aeródromo; e) em estaleiro, fábrica ou oficina; f) em depósito de explosivo, combustível ou inflamável; g) em poço petrolífico ou galeria de mineração; h) em lavoura, pastagem, mata ou floresta.\n§ 2º - Se culposo o incêndio, é pena de detenção, de seis meses a dois anos."
+   },
+   "explicacao": "Os crimes contra a **incolumidade pública** (arts. 250 a 285) protegem a **segurança de todos**, e não de uma pessoa certa. Por isso a vítima é a **coletividade** (crime **vago**) e o centro do tipo é o **perigo comum**, que atinge um número **indeterminado** de pessoas ou bens. O **incêndio** é causar fogo **expondo a perigo** a vida, a integridade física ou o patrimônio **de outrem**. É crime de **perigo concreto**: precisa provar que o fogo criou risco real; fogo numa casa em ruínas, isolada e vazia, sem risco para ninguém, não é incêndio do art. 250 (pode ser dano). Queimar **bem próprio** também é crime, se o fogo expõe outras pessoas ou bens a perigo. Basta o **dolo de perigo**: não se exige finalidade especial. A **vantagem pecuniária** (como receber o seguro) e o **lugar** do fogo (casa habitada, edifício público, transporte coletivo, fábrica, oficina, depósito de combustível, lavoura, mata) **aumentam a pena de um terço**. Há forma **culposa** (§ 2º). Pena: **3 a 6 anos e multa**.",
+   "resumo": [
+    "Perigo comum: vítima é a coletividade.",
+    "Incêndio: perigo concreto, 3 a 6 anos e multa.",
+    "Bem próprio também, se expõe outros a perigo.",
+    "Vantagem pecuniária ou lugar especial: + 1/3.",
+    "Tem forma culposa: 6 meses a 2 anos."
+   ],
+   "macete": "Fogo sem perigo para ninguém não é incêndio; fogo com perigo, mesmo no que é seu, é.",
+   "pegadinhas": [
+    "Exigir finalidade de lucro ou de causar dano para haver incêndio.",
+    "Achar que pôr fogo no próprio bem nunca é crime.",
+    "Dizer que o incêndio não tem forma culposa."
+   ],
+   "questoes": [
+    {
+     "id": "a112-q01",
+     "tipo": "me",
+     "enunciado": "Constitui causa de aumento de pena o fato de o crime de incêndio ser praticado:",
+     "gabarito": "C",
+     "comentario": "É o art. 250, § 1º, II, “e”: incêndio em estaleiro, fábrica ou oficina aumenta a pena de um terço. Explosivos, violência doméstica, canteiro de obras e motivo fútil não estão nessa lista.",
+     "dispositivo": "CP, art. 250, § 1º, II, “e”",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-PB, Juiz Substituto · 2015"
+     },
+     "opcoes": [
+      "mediante utilização de explosivos.",
+      "em situação de violência doméstica ou familiar contra a mulher.",
+      "em estaleiro, fábrica ou oficina.",
+      "em canteiro de obras em área de grande densidade demográfica e populacional.",
+      "por motivo fútil ou torpe."
+     ]
+    },
+    {
+     "id": "a112-q02",
+     "tipo": "ce",
+     "enunciado": "Durante a madrugada, Rogério ateou fogo no galpão comercial de sua propriedade, no intuito de receber o prêmio do seguro do imóvel, onde funcionava uma oficina mecânica que continha produtos inflamáveis. O incêndio alastrou-se e atingiu edificações vizinhas, tendo colocado em risco a vida e o patrimônio de terceiros, razão por que os moradores tiveram de evacuar tais edificações. A partir dessa situação hipotética, julgue o item que se segue. Rogério praticou o crime de incêndio consumado, já que a conduta expôs a perigo a integridade física e o patrimônio de terceiros, ainda que o bem inicialmente incendiado fosse de sua propriedade.",
+     "gabarito": "C",
+     "comentario": "O fogo começou no galpão de Rogério, mas se espalhou e pôs em perigo vidas e bens de vizinhos. O incêndio pune o perigo para outras pessoas; queimar o que é seu não afasta o crime quando há esse perigo.",
+     "dispositivo": "CP, art. 250",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-PA · Oficial de Justiça Avaliador · 2025"
+     }
+    },
+    {
+     "id": "a112-q03",
+     "tipo": "ce",
+     "enunciado": "Julgue o item a seguir, com relação aos crimes previstos no Código Penal. Para a configuração do crime de incêndio, é necessário que o agente tenha a finalidade específica de obter vantagem pecuniária em proveito próprio ou de causar dano a outrem.",
+     "gabarito": "E",
+     "comentario": "Basta causar o incêndio com dolo de perigo. A intenção de obter vantagem pecuniária não é elementar: é causa de aumento (§ 1º, I).",
+     "dispositivo": "CP, art. 250, caput e § 1º, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STM · Analista Judiciário · Área Judiciária · 2025"
+     }
+    },
+    {
+     "id": "a112-q04",
+     "tipo": "ce",
+     "enunciado": "Acerca dos crimes contra a incolumidade pública, julgue o item que se segue. Em se tratando dos crimes de incêndio e desabamento, admite-se a modalidade culposa.",
+     "gabarito": "C",
+     "comentario": "Os dois têm forma culposa: incêndio no art. 250, § 2º, e desabamento no art. 256, parágrafo único.",
+     "dispositivo": "CP, arts. 250, § 2º, e 256, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN · Agente de Inteligência · 2018"
+     }
+    },
+    {
+     "id": "a112-q05",
+     "tipo": "ce",
+     "enunciado": "O incêndio é crime de perigo concreto: é preciso que o fogo exponha a perigo a vida, a integridade física ou o patrimônio de outrem.",
+     "gabarito": "C",
+     "comentario": "O próprio tipo exige “expondo a perigo”. Sem perigo real para outras pessoas ou bens, não há incêndio.",
+     "dispositivo": "CP, art. 250",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q06",
+     "tipo": "ce",
+     "enunciado": "Quem põe fogo em lavoura alheia, expondo a perigo o patrimônio de outrem, tem a pena aumentada de um terço.",
+     "gabarito": "C",
+     "comentario": "Lavoura, pastagem, mata ou floresta estão no § 1º, II, “h”.",
+     "dispositivo": "CP, art. 250, § 1º, II, “h”",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q07",
+     "tipo": "ce",
+     "enunciado": "Nos crimes contra a incolumidade pública, o sujeito passivo é sempre uma pessoa determinada.",
+     "gabarito": "E",
+     "comentario": "O bem protegido é a segurança de todos. O sujeito passivo é a coletividade, e o perigo atinge número indeterminado de pessoas.",
+     "dispositivo": "CP, Título VIII",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a112-b2",
+   "titulo": "Explosão, gás tóxico e explosivos sem licença (arts. 251 a 253)",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 251 a 253",
+    "texto": "Art. 251 - Expor a perigo a vida, a integridade física ou o patrimônio de outrem, mediante explosão, arremesso ou simples colocação de engenho de dinamite ou de substância de efeitos análogos:\nPena - reclusão, de três a seis anos, e multa.\n§ 1º - Se a substância utilizada não é dinamite ou explosivo de efeitos análogos:\nPena - reclusão, de um a quatro anos, e multa.\n§ 2º - As penas aumentam-se de um terço, se ocorre qualquer das hipóteses previstas no § 1º, I, do artigo anterior, ou é visada ou atingida qualquer das coisas enumeradas no nº II do mesmo parágrafo.\n§ 3º - No caso de culpa, se a explosão é de dinamite ou substância de efeitos análogos, a pena é de detenção, de seis meses a dois anos; nos demais casos, é de detenção, de três meses a um ano.\nArt. 252 - Expor a perigo a vida, a integridade física ou o patrimônio de outrem, usando de gás tóxico ou asfixiante:\nPena - reclusão, de um a quatro anos, e multa.\nParágrafo único - Se o crime é culposo:\nPena - detenção, de três meses a um ano.\nArt. 253 - Fabricar, fornecer, adquirir, possuir ou transportar, sem licença da autoridade, substância ou engenho explosivo, gás tóxico ou asfixiante, ou material destinado à sua fabricação:\nPena - detenção, de seis meses a dois anos, e multa."
+   },
+   "explicacao": "**Explosão** é expor a perigo a vida, a integridade física ou o patrimônio de outrem mediante **explosão**, **arremesso** ou **simples colocação** de **dinamite** ou substância de efeitos análogos: **3 a 6 anos e multa**. Se a substância **não é dinamite** nem de efeito análogo, a pena é **menor**: **1 a 4 anos** (§ 1º). Os aumentos do incêndio valem aqui (§ 2º), e há forma **culposa** (§ 3º). Como no incêndio, é crime de **perigo**, e não de dano: protege a segurança coletiva. O **uso de gás tóxico ou asfixiante** que expõe outros a perigo é o art. 252 (1 a 4 anos), também com forma culposa. O art. 253 vai antes do perigo: **fabricar, fornecer, adquirir, possuir ou transportar**, **sem licença**, substância ou engenho explosivo, gás tóxico ou asfixiante ou material para fabricá-los. É crime de **perigo abstrato**: não precisa montar o artefato nem chegar perto de explodir. Atenção: **artefato** explosivo ou incendiário sem autorização cai no **Estatuto do Desarmamento** (Lei nº 10.826/2003, art. 16), que é lei especial.",
+   "resumo": [
+    "Explosão com dinamite: 3 a 6 anos e multa.",
+    "Outra substância: 1 a 4 anos (§ 1º).",
+    "Gás tóxico ou asfixiante: art. 252.",
+    "Ter explosivo sem licença: art. 253, perigo abstrato.",
+    "Todos protegem a segurança coletiva (perigo, não dano)."
+   ],
+   "macete": "Dinamite pesa mais; sem licença já é crime.",
+   "pegadinhas": [
+    "Chamar a explosão de crime de dano.",
+    "Achar que adquirir explosivo sem licença é ato preparatório impune.",
+    "Esquecer que a explosão tem forma culposa."
+   ],
+   "questoes": [
+    {
+     "id": "a112-q08",
+     "tipo": "me",
+     "enunciado": "Em consultório odontológico, por imprudência na manutenção do fogão e das mangueiras, ocorre vazamento de gás seguido de explosão, causando danos materiais relevantes, sem nenhum dano à incolumidade física. Independentemente de quem seja o responsável, é correto afirmar que:",
+     "gabarito": "D",
+     "comentario": "A explosão veio de falta de manutenção (imprudência), e houve perigo para outros. É explosão culposa, prevista no art. 251, § 3º.",
+     "dispositivo": "CP, art. 251, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · CRO-SP, Advogado Júnior · 2015"
+     },
+     "opcoes": [
+      "não houve ilícito algum.",
+      "apenas poderá haver responsabilização civil, por ser o fato penalmente atípico.",
+      "houve crime de explosão dolosa.",
+      "houve crime de explosão culposa.",
+      "houve crime de uso de gás tóxico ou asfixiante."
+     ]
+    },
+    {
+     "id": "a112-q09",
+     "tipo": "me",
+     "enunciado": "Assinale a opção correta acerca dos crimes de perigo comum.",
+     "gabarito": "A",
+     "comentario": "É o § 1º do art. 251: se a substância não é dinamite nem de efeito análogo, a pena cai para 1 a 4 anos. O incêndio culposo é punido; o incêndio se consuma com o perigo, sem lesão; e a inundação exige perigo.",
+     "dispositivo": "CP, arts. 250, 251, § 1º, e 254",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SE · Promotor de Justiça · 2010"
+     },
+     "opcoes": [
+      "Tratando-se de crime de explosão, se a substância utilizada não for dinamite ou explosivo de efeitos análogos, o agente será menos severamente punido.",
+      "No que concerne a crime de incêndio, a intenção de obter vantagem pecuniária com a conduta constitui fato não punível, pois pertence à fase de cogitação do crime e não pode, assim, ser punida.",
+      "Não se pune o incêndio culposo, a menos que o sujeito ativo possua o dever legal de evitar o perigo.",
+      "Para que o crime de incêndio se consume, é necessário que haja ao menos lesão corporal leve em uma das vítimas.",
+      "O crime de inundação é punido mesmo que a vida, a integridade física ou o patrimônio de outrem não sejam expostos a perigo."
+     ]
+    },
+    {
+     "id": "a112-q10",
+     "tipo": "ce",
+     "enunciado": "Acerca dos crimes contra a incolumidade pública, julgue o item que se segue. O crime de explosão é considerado um crime de dano, pois o objeto jurídico tutelado são os bens materiais.",
+     "gabarito": "E",
+     "comentario": "A explosão é crime de perigo comum: protege a incolumidade pública, e não só bens materiais. Não é crime de dano.",
+     "dispositivo": "CP, art. 251",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN · Agente de Inteligência · 2018"
+     }
+    },
+    {
+     "id": "a112-q11",
+     "tipo": "ce",
+     "enunciado": "Em cada um dos itens a seguir, é apresentada uma situação hipotética, seguida de uma assertiva a ser julgada com base na parte especial do direito penal. Letícia, mediante arremesso de dinamite, expôs a perigo a vida e a integridade física de passageiros de uma aeronave. Nessa situação, Letícia deve responder por crime de explosão, que admite a modalidade culposa.",
+     "gabarito": "C",
+     "comentario": "Arremessar dinamite expondo a perigo a vida de pessoas é explosão (art. 251), e esse crime tem forma culposa (§ 3º).",
+     "dispositivo": "CP, art. 251, caput e § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN · Agente de Inteligência · 2008"
+     }
+    },
+    {
+     "id": "a112-q12",
+     "tipo": "ce",
+     "enunciado": "No que se refere aos tipos penais, julgue o próximo item. Situação hipotética: No intuito de provocar explosão de grandes proporções, João adquiriu substância explosiva sem licença da autoridade competente. O material acabou sendo apreendido antes que fosse montado o dispositivo explosivo. Assertiva: Nessa situação, a conduta de João é atípica.",
+     "gabarito": "E",
+     "comentario": "Adquirir substância explosiva sem licença já é o crime do art. 253, de perigo abstrato. Não é preciso montar o artefato.",
+     "dispositivo": "CP, art. 253",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN · Oficial de Inteligência · Área 1 · 2018"
+     }
+    },
+    {
+     "id": "a112-q13",
+     "tipo": "ce",
+     "enunciado": "Expor a perigo a integridade física de outras pessoas usando gás asfixiante é crime previsto no Código Penal, inclusive na forma culposa.",
+     "gabarito": "C",
+     "comentario": "É o art. 252, que tem modalidade culposa no parágrafo único.",
+     "dispositivo": "CP, art. 252",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q14",
+     "tipo": "ce",
+     "enunciado": "Na explosão, a simples colocação do engenho de dinamite, expondo a perigo a vida de outrem, já pode configurar o crime.",
+     "gabarito": "C",
+     "comentario": "O art. 251 fala em explosão, arremesso ou simples colocação do engenho.",
+     "dispositivo": "CP, art. 251",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a112-b3",
+   "titulo": "Inundação, desabamento e outros perigos comuns (arts. 254 a 257 e 259)",
+   "incidencia": "baixa",
+   "lei": {
+    "artigo": "CP, arts. 254 a 257 e 259",
+    "texto": "Art. 254 - Causar inundação, expondo a perigo a vida, a integridade física ou o patrimônio de outrem:\nPena - reclusão, de três a seis anos, e multa, no caso de dolo, ou detenção, de seis meses a dois anos, no caso de culpa.\nArt. 255 - Remover, destruir ou inutilizar, em prédio próprio ou alheio, expondo a perigo a vida, a integridade física ou o patrimônio de outrem, obstáculo natural ou obra destinada a impedir inundação:\nPena - reclusão, de um a três anos, e multa.\nArt. 256 - Causar desabamento ou desmoronamento, expondo a perigo a vida, a integridade física ou o patrimônio de outrem:\nPena - reclusão, de um a quatro anos, e multa.\nParágrafo único - Se o crime é culposo:\nPena - detenção, de seis meses a um ano.\nArt. 257 - Subtrair, ocultar ou inutilizar, por ocasião de incêndio, inundação, naufrágio, ou outro desastre ou calamidade, aparelho, material ou qualquer meio destinado a serviço de combate ao perigo, de socorro ou salvamento; ou impedir ou dificultar serviço de tal natureza:\nPena - reclusão, de dois a cinco anos, e multa.\nArt. 259 - Difundir doença ou praga que possa causar dano a floresta, plantação ou animais de utilidade econômica:\nPena - reclusão, de dois a cinco anos, e multa.\nParágrafo único - No caso de culpa, a pena é de detenção, de um a seis meses, ou multa."
+   },
+   "explicacao": "**Inundação** é causar alagamento expondo a perigo vida, integridade ou patrimônio de outrem: **3 a 6 anos** se dolosa, **6 meses a 2 anos** se culposa, no **próprio caput**. **Perigo de inundação** (art. 255) é remover, destruir ou inutilizar **obstáculo ou obra que impede inundação** (um dique, uma barragem), criando o perigo, mesmo **sem** haver inundação. **Desabamento ou desmoronamento** (art. 256) é fazer cair construção ou terra expondo outros a perigo, com forma culposa. O art. 257 pune quem, **durante incêndio, inundação, naufrágio ou outra calamidade**, **subtrai, esconde ou inutiliza** material de socorro ou salvamento, ou **impede ou dificulta** esse serviço: **2 a 5 anos e multa**. A **difusão de doença ou praga** (art. 259) protege floresta, plantação e **animais de utilidade econômica**; não é epidemia, que atinge pessoas. Boa parte da doutrina entende que o art. 259 foi alcançado pelo **art. 61 da Lei nº 9.605/1998** (crimes ambientais).",
+   "resumo": [
+    "Inundação dolosa 3 a 6; culposa 6 meses a 2 anos.",
+    "Perigo de inundação: mexer na obra que impede a inundação.",
+    "Desabamento: tem forma culposa.",
+    "Art. 257: atrapalhar o socorro na calamidade.",
+    "Doença ou praga em plantas e animais: art. 259, não epidemia."
+   ],
+   "macete": "Dique destruído sem alagar: perigo de inundação; alagou: inundação.",
+   "pegadinhas": [
+    "Achar que o perigo de inundação exige a inundação.",
+    "Tratar praga em plantação como epidemia.",
+    "Dizer que o desabamento só existe na forma dolosa."
+   ],
+   "questoes": [
+    {
+     "id": "a112-q15",
+     "tipo": "ce",
+     "enunciado": "Quem destrói dique que protege uma cidade contra cheias, expondo moradores a perigo, comete crime ainda que a água não chegue a invadir a cidade.",
+     "gabarito": "C",
+     "comentario": "É o perigo de inundação do art. 255: basta destruir a obra e criar o perigo.",
+     "dispositivo": "CP, art. 255",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q16",
+     "tipo": "ce",
+     "enunciado": "A inundação culposa não é punida pelo Código Penal.",
+     "gabarito": "E",
+     "comentario": "O próprio art. 254 traz a pena da forma culposa: detenção de 6 meses a 2 anos.",
+     "dispositivo": "CP, art. 254",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q17",
+     "tipo": "ce",
+     "enunciado": "Durante um incêndio, esconder o extintor e a mangueira do prédio para atrapalhar o combate ao fogo é crime previsto no Código Penal.",
+     "gabarito": "C",
+     "comentario": "É o art. 257: ocultar material de combate ao perigo por ocasião de incêndio.",
+     "dispositivo": "CP, art. 257",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q18",
+     "tipo": "ce",
+     "enunciado": "Difundir praga que pode destruir uma plantação configura o crime de epidemia.",
+     "gabarito": "E",
+     "comentario": "Epidemia é propagar germes que atingem pessoas. Praga em plantação é o art. 259 (ou a lei ambiental).",
+     "dispositivo": "CP, arts. 259 e 267",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q19",
+     "tipo": "ce",
+     "enunciado": "O desabamento de construção causado por culpa, expondo a perigo a vida de pessoas, é crime.",
+     "gabarito": "C",
+     "comentario": "O art. 256 tem forma culposa no parágrafo único: detenção de 6 meses a 1 ano.",
+     "dispositivo": "CP, art. 256, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a112-b4",
+   "titulo": "Lesão ou morte nos crimes de perigo comum (arts. 258, 263 e 285)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 258, 263 e 285",
+    "texto": "Art. 258 - Se do crime doloso de perigo comum resulta lesão corporal de natureza grave, a pena privativa de liberdade é aumentada de metade; se resulta morte, é aplicada em dobro. No caso de culpa, se do fato resulta lesão corporal, a pena aumenta-se de metade; se resulta morte, aplica-se a pena cominada ao homicídio culposo, aumentada de um terço."
+   },
+   "explicacao": "Quando um crime de perigo comum **resulta em lesão ou morte**, o agente **não** responde por homicídio ou lesão em concurso: aplica-se o **art. 258**, que trata o resultado como **qualificadora** do próprio crime de perigo. Na forma **dolosa**: **lesão grave** aumenta a pena **de metade**; **morte**, a pena é aplicada **em dobro**. Na forma **culposa**: **lesão corporal** (qualquer uma) aumenta **de metade**; **morte**, aplica-se a pena do **homicídio culposo aumentada de um terço**. O resultado é **preterdoloso**: o agente quis o perigo, não a morte. Se quis matar, usa o fogo ou a explosão como meio e responde por **homicídio qualificado** (art. 121, § 2º, III). O art. 258 vale para os crimes de perigo comum (arts. 250 a 259), para os crimes contra a segurança dos transportes **quando há desastre ou sinistro** (art. 263) e para os crimes contra a **saúde pública**, **menos a epidemia**, que tem regra própria (art. 285).",
+   "resumo": [
+    "Doloso com lesão grave: + metade.",
+    "Doloso com morte: pena em dobro.",
+    "Culposo com lesão: + metade; com morte: homicídio culposo + 1/3.",
+    "Vale para transportes (art. 263) e saúde pública (art. 285).",
+    "Epidemia tem regra própria (art. 267, §§ 1º e 2º)."
+   ],
+   "macete": "Grave = metade; morte = dobro (no doloso).",
+   "pegadinhas": [
+    "Somar homicídio ao crime de perigo quando a morte não foi querida.",
+    "Aplicar o art. 258 à epidemia.",
+    "Exigir lesão grave para aumentar a pena na forma culposa."
+   ],
+   "questoes": [
+    {
+     "id": "a112-q20",
+     "tipo": "me",
+     "enunciado": "Sobre os crimes de perigo comum previstos no Código Penal, é correto afirmar:",
+     "gabarito": "A",
+     "comentario": "É o art. 258: os crimes de perigo comum têm formas qualificadas pelo resultado (lesão grave ou morte). O incêndio é de perigo concreto; esses crimes admitem tentativa e, em boa parte, forma culposa; e basta o dolo de perigo.",
+     "dispositivo": "CP, art. 258",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FCC · TJ-SC, Juiz · 2015"
+     },
+     "opcoes": [
+      "Todos os crimes de perigo comum admitem forma qualificada pelo resultado.",
+      "O crime de incêndio pode se consumar com o mero perigo de incêndio, independentemente de expor diretamente a risco à vida, integridade física ou patrimônio de outrem.",
+      "Os crimes de perigo comum não admitem forma tentada.",
+      "Os crimes de perigo comum não admitem forma culposa.",
+      "Os crimes de perigo comum exigem elemento subjetivo específico."
+     ]
+    },
+    {
+     "id": "a112-q21",
+     "tipo": "me",
+     "enunciado": "Caio, construtor, não conseguindo comprar um terreno, destrói parte da barragem de uma represa para desvalorizar a área, provocando alagamento que atinge a cidade e municípios vizinhos, causando mortes e danos patrimoniais incontáveis. Caio responderá:",
+     "gabarito": "D",
+     "comentario": "Caio causou inundação dolosa (art. 254). As mortes que resultaram dela, sem que ele as quisesse, aplicam o art. 258: a pena é aplicada em dobro. Não se soma homicídio.",
+     "dispositivo": "CP, arts. 254 e 258",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · Pref. Piracicaba, Procurador Jurídico · 2023"
+     },
+     "opcoes": [
+      "apenas pelo crime de inundação (art. 254), já expor a perigo muitas pessoas já é causa prevista no tipo.",
+      "pelo crime de inundação em concurso material com homicídio e dano.",
+      "pelos crimes de homicídio, que absorvem o delito de inundação.",
+      "pelo crime de inundação, com o aumento de pena do art. 258 do CP.",
+      "por homicídio qualificado em concurso formal com inundação."
+     ]
+    },
+    {
+     "id": "a112-q22",
+     "tipo": "ce",
+     "enunciado": "Se do incêndio doloso resulta a morte de uma pessoa que o agente não quis matar, a pena do incêndio é aplicada em dobro.",
+     "gabarito": "C",
+     "comentario": "É a regra do art. 258 para o crime doloso de perigo comum com resultado morte.",
+     "dispositivo": "CP, arts. 250 e 258",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q23",
+     "tipo": "ce",
+     "enunciado": "Se do incêndio culposo resulta morte, aplica-se a pena do homicídio culposo aumentada de um terço.",
+     "gabarito": "C",
+     "comentario": "É a segunda parte do art. 258, para a forma culposa.",
+     "dispositivo": "CP, art. 258",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q24",
+     "tipo": "ce",
+     "enunciado": "O art. 258 do Código Penal se aplica a todos os crimes contra a saúde pública, inclusive à epidemia.",
+     "gabarito": "E",
+     "comentario": "O art. 285 manda aplicar o art. 258 aos crimes contra a saúde pública, salvo a epidemia (art. 267), que tem aumentos próprios.",
+     "dispositivo": "CP, arts. 267 e 285",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q25",
+     "tipo": "ce",
+     "enunciado": "Quem põe fogo na casa da vítima com a intenção de matá-la responde por homicídio qualificado pelo emprego de fogo, e não pelo art. 258.",
+     "gabarito": "C",
+     "comentario": "Quando a morte é querida, o fogo é meio do homicídio (art. 121, § 2º, III). O art. 258 é para o resultado não querido.",
+     "dispositivo": "CP, arts. 121, § 2º, III, e 258",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a112-b5",
+   "titulo": "Segurança dos meios de transporte (arts. 260 a 263)",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 260 a 263",
+    "texto": "Art. 260 - Impedir ou perturbar serviço de estrada de ferro:\nI - destruindo, danificando ou desarranjando, total ou parcialmente, linha férrea, material rodante ou de tração, obra-de-arte ou instalação;\nII - colocando obstáculo na linha;\nIII - transmitindo falso aviso acerca do movimento dos veículos ou interrompendo ou embaraçando o funcionamento de telégrafo, telefone ou radiotelegrafia;\nIV - praticando outro ato de que possa resultar desastre:\nPena - reclusão, de dois a cinco anos, e multa.\n§ 1º - Se do fato resulta desastre:\nPena - reclusão, de quatro a doze anos e multa.\n§ 2º - No caso de culpa, ocorrendo desastre:\nPena - detenção, de seis meses a dois anos.\n§ 3º - Para os efeitos deste artigo, entende-se por estrada de ferro qualquer via de comunicação em que circulem veículos de tração mecânica, em trilhos ou por meio de cabo aéreo.\nArt. 261 - Expor a perigo embarcação ou aeronave, própria ou alheia, ou praticar qualquer ato tendente a impedir ou dificultar navegação marítima, fluvial ou aérea:\nPena - reclusão, de dois a cinco anos.\n§ 1º - Se do fato resulta naufrágio, submersão ou encalhe de embarcação ou a queda ou destruição de aeronave:\nPena - reclusão, de quatro a doze anos.\n§ 2º - Aplica-se, também, a pena de multa, se o agente pratica o crime com intuito de obter vantagem econômica, para si ou para outrem.\n§ 3º - No caso de culpa, se ocorre o sinistro:\nPena - detenção, de seis meses a dois anos.\nArt. 262 - Expor a perigo outro meio de transporte público, impedir-lhe ou dificultar-lhe o funcionamento:\nPena - detenção, de um a dois anos.\n§ 1º - Se do fato resulta desastre, a pena é de reclusão, de dois a cinco anos.\n§ 2º - No caso de culpa, se ocorre desastre:\nPena - detenção, de três meses a um ano.\nArt. 263 - Se de qualquer dos crimes previstos nos arts. 260 a 262, no caso de desastre ou sinistro, resulta lesão corporal ou morte, aplica-se o disposto no art. 258."
+   },
+   "explicacao": "O **perigo de desastre ferroviário** (art. 260) é impedir ou perturbar serviço de **estrada de ferro** destruindo ou danificando a linha ou o material, pondo **obstáculo na linha**, dando **falso aviso** sobre o movimento dos trens ou praticando outro ato de que possa resultar desastre: **2 a 5 anos e multa**. Se **resulta desastre**, **4 a 12 anos** (§ 1º); com culpa e desastre, **6 meses a 2 anos**. Para a lei, **estrada de ferro** é qualquer via em que circulem veículos de **tração mecânica em trilhos ou por cabo aéreo** (metrô, bonde, teleférico). O art. 261 protege **embarcação e aeronave** (própria ou alheia) e a navegação marítima, fluvial ou aérea; se há **naufrágio, submersão, encalhe** ou **queda ou destruição da aeronave**, 4 a 12 anos; com **fim de lucro**, também multa. O art. 262 protege **outro meio de transporte público** (o ônibus, por exemplo), com formas **dolosa** e **culposa**. Se do desastre resulta lesão ou morte, aplica-se o **art. 258** (art. 263).",
+   "resumo": [
+    "Ferrovia: art. 260; com desastre, 4 a 12 anos.",
+    "Estrada de ferro inclui trilhos e cabo aéreo.",
+    "Embarcação ou aeronave: art. 261.",
+    "Outro transporte público: art. 262, doloso ou culposo.",
+    "Lesão ou morte no desastre: art. 258 (art. 263)."
+   ],
+   "macete": "Trilho ou cabo: 260; água ou ar: 261; o resto público: 262.",
+   "pegadinhas": [
+    "Enquadrar destruição de linha férrea no art. 262.",
+    "Achar que o art. 262 protege transporte particular.",
+    "Excluir o teleférico da “estrada de ferro”."
+   ],
+   "questoes": [
+    {
+     "id": "a112-q26",
+     "tipo": "me",
+     "enunciado": "O crime de atentado contra a segurança de outro meio de transporte, do qual resulta desastre:",
+     "gabarito": "C",
+     "comentario": "O art. 262 tem forma dolosa (caput e § 1º) e forma culposa quando ocorre desastre (§ 2º). Ele não cuida de transporte marítimo ou aéreo (é o art. 261) e exige transporte público.",
+     "dispositivo": "CP, arts. 261 e 262",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · SPTrans, Advogado Pleno · 2024"
+     },
+     "opcoes": [
+      "apenas é punido a título de dolo.",
+      "apenas é punido a título de culpa.",
+      "é punido tanto a título de dolo como a título de culpa.",
+      "se aplica apenas ao transporte marítimo, fluvial ou aéreo.",
+      "se caracteriza tanto se o transporte é público quanto se é privado."
+     ]
+    },
+    {
+     "id": "a112-q27",
+     "tipo": "ce",
+     "enunciado": "Acerca dos crimes contra a inviolabilidade dos segredos, contra a segurança dos meios de comunicação e transporte e outros serviços públicos e sobre a inserção de dados falsos em sistema de informação, julgue os seguintes itens. O indivíduo que destruir parcialmente uma linha férrea e, com tal conduta, provocar desastre, cometerá crime de atentado contra a segurança de transporte.",
+     "gabarito": "E",
+     "comentario": "Destruir linha férrea e provocar desastre é o crime do art. 260, na forma do § 1º (desastre ferroviário), e não o atentado contra a segurança de outro meio de transporte.",
+     "dispositivo": "CP, art. 260, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN · Oficial de Inteligência · 2008"
+     }
+    },
+    {
+     "id": "a112-q28",
+     "tipo": "ce",
+     "enunciado": "Para o Código Penal, estrada de ferro abrange a via em que circulam veículos de tração mecânica por meio de cabo aéreo.",
+     "gabarito": "C",
+     "comentario": "É a definição do § 3º do art. 260.",
+     "dispositivo": "CP, art. 260, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q29",
+     "tipo": "ce",
+     "enunciado": "Expor a perigo aeronave própria não é crime, pois ninguém pode ser punido por arriscar o que é seu.",
+     "gabarito": "E",
+     "comentario": "O art. 261 protege embarcação ou aeronave “própria ou alheia”: o perigo é para a coletividade.",
+     "dispositivo": "CP, art. 261",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q30",
+     "tipo": "ce",
+     "enunciado": "Transmitir falso aviso sobre o movimento de trens, perturbando o serviço da ferrovia, é um dos modos de cometer o perigo de desastre ferroviário.",
+     "gabarito": "C",
+     "comentario": "Está no art. 260, III.",
+     "dispositivo": "CP, art. 260, III",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a112-b6",
+   "titulo": "Arremesso de projétil e serviços de utilidade pública (arts. 264 a 266)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 264 a 266",
+    "texto": "Art. 264 - Arremessar projétil contra veículo, em movimento, destinado ao transporte público por terra, por água ou pelo ar:\nPena - detenção, de um a seis meses.\nParágrafo único - Se do fato resulta lesão corporal, a pena é de detenção, de seis meses a dois anos; se resulta morte, a pena é a do art. 121, § 3º, aumentada de um terço.\nArt. 265 - Atentar contra a segurança ou o funcionamento de serviço de água, luz, força ou calor, ou qualquer outro de utilidade pública:\nPena - reclusão, de um a cinco anos, e multa.\nParágrafo único - Aumentar-se-á a pena de 1/3 (um terço) até a metade, se o dano ocorrer em virtude de subtração de material essencial ao funcionamento dos serviços.\nArt. 266 - Interromper ou perturbar serviço telegráfico, radiotelegráfico ou telefônico, impedir ou dificultar-lhe o restabelecimento:\nPena – reclusão, de 2 (dois) a 4 (quatro) anos, e multa.\n§ 1o Incorre na mesma pena quem interrompe serviço telemático ou de informação de utilidade pública, ou impede ou dificulta-lhe o restabelecimento.\n§ 2º Aplicam-se as penas em dobro se o crime é cometido:\nI – por ocasião de calamidade pública;\nII – mediante subtração, dano ou destruição de equipamento instalado em estrutura utilizada para a prestação de serviços de telecomunicações."
+   },
+   "explicacao": "**Arremesso de projétil** (art. 264) é atirar pedra ou qualquer objeto contra **veículo em movimento** destinado ao **transporte público** por terra, água ou ar. Consuma-se com o **arremesso**, mesmo que não acerte ninguém (perigo abstrato). Se resulta **lesão**, 6 meses a 2 anos; se resulta **morte**, pena do **homicídio culposo aumentada de um terço**. Veículo **parado** ou **particular** fica fora desse tipo. O art. 265 pune quem **atenta contra a segurança ou o funcionamento** de serviço de **água, luz, força, calor** ou outro de **utilidade pública**: 1 a 5 anos e multa, com aumento de 1/3 até metade se o dano vem da **subtração de material essencial** (o furto de cabos, por exemplo). O art. 266 protege o serviço **telefônico e telegráfico** e, no § 1º, o serviço **telemático ou de informação de utilidade pública**. A **Lei nº 15.397/2026** endureceu esse crime: agora é **reclusão de 2 a 4 anos e multa**, e as penas dobram se o fato ocorre em **calamidade pública** ou mediante **subtração, dano ou destruição de equipamento de telecomunicações** (como torres e cabos).",
+   "resumo": [
+    "Projétil em veículo público em movimento: crime com o arremesso.",
+    "Com morte: homicídio culposo + 1/3.",
+    "Água, luz, força, calor: art. 265.",
+    "Telefone e internet: art. 266, reclusão de 2 a 4 anos (Lei 15.397/2026).",
+    "Dobra em calamidade ou com dano a equipamento de telecom."
+   ],
+   "macete": "Ônibus andando + pedra = crime, mesmo sem acertar ninguém.",
+   "pegadinhas": [
+    "Exigir lesão para o arremesso de projétil ser crime.",
+    "Aplicar o art. 264 a carro particular ou parado.",
+    "Citar a pena antiga (detenção) no art. 266."
+   ],
+   "questoes": [
+    {
+     "id": "a112-q31",
+     "tipo": "ce",
+     "enunciado": "Flávia arremessou projétil em ônibus destinado ao transporte público, enquanto o ônibus estava em movimento e com passageiros em seu interior. Nessa situação, a conduta de Flávia somente será considerada crime se tiver resultado em lesão corporal ou morte; caso contrário, será considerada apenas ilícito civil.",
+     "gabarito": "E",
+     "comentario": "O art. 264 se consuma com o arremesso contra o veículo público em movimento. Lesão ou morte só agravam a pena (parágrafo único); não são condição para haver crime.",
+     "dispositivo": "CP, art. 264",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN, Agente de Inteligência · 2008"
+     }
+    },
+    {
+     "id": "a112-q32",
+     "tipo": "ce",
+     "enunciado": "Quem atira uma pedra contra ônibus de linha estacionado na garagem, sem passageiros, comete o crime do art. 264 do Código Penal.",
+     "gabarito": "E",
+     "comentario": "O art. 264 exige veículo em movimento. O fato pode ser dano, mas não esse crime.",
+     "dispositivo": "CP, art. 264",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q33",
+     "tipo": "ce",
+     "enunciado": "Se do arremesso de projétil contra trem em movimento resulta a morte de um passageiro, aplica-se a pena do homicídio culposo aumentada de um terço.",
+     "gabarito": "C",
+     "comentario": "É o parágrafo único do art. 264.",
+     "dispositivo": "CP, art. 264, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q34",
+     "tipo": "ce",
+     "enunciado": "Depois da Lei nº 15.397/2026, interromper serviço telefônico é punido com reclusão de 2 a 4 anos e multa.",
+     "gabarito": "C",
+     "comentario": "É a nova pena do art. 266.",
+     "dispositivo": "CP, art. 266",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q35",
+     "tipo": "ce",
+     "enunciado": "A pena do art. 266 é aplicada em dobro se o serviço é interrompido mediante destruição de equipamento instalado em estrutura de telecomunicações.",
+     "gabarito": "C",
+     "comentario": "É o § 2º, II, incluído pela Lei nº 15.397/2026.",
+     "dispositivo": "CP, art. 266, § 2º, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q36",
+     "tipo": "ce",
+     "enunciado": "Furtar cabos essenciais ao fornecimento de energia, causando dano ao serviço, pode aumentar a pena do atentado contra serviço de utilidade pública.",
+     "gabarito": "C",
+     "comentario": "O parágrafo único do art. 265 aumenta a pena de 1/3 até metade se o dano vem da subtração de material essencial.",
+     "dispositivo": "CP, art. 265, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a112-b7",
+   "titulo": "Epidemia, medida sanitária e notificação de doença (arts. 267 a 269)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 267 a 269",
+    "texto": "Art. 267 - Causar epidemia, mediante a propagação de germes patogênicos:\nPena - reclusão, de dez a quinze anos.\n§ 1º - Se do fato resulta morte, a pena é aplicada em dobro.\n§ 2º - No caso de culpa, a pena é de detenção, de um a dois anos, ou, se resulta morte, de dois a quatro anos.\nArt. 268 - Infringir determinação do poder público, destinada a impedir introdução ou propagação de doença contagiosa:\nPena - detenção, de um mês a um ano, e multa.\nParágrafo único - A pena é aumentada de um terço, se o agente é funcionário da saúde pública ou exerce a profissão de médico, farmacêutico, dentista ou enfermeiro.\nArt. 269 - Deixar o médico de denunciar à autoridade pública doença cuja notificação é compulsória:\nPena - detenção, de seis meses a dois anos, e multa."
+   },
+   "explicacao": "**Epidemia** (art. 267) é causar epidemia **propagando germes patogênicos** que atingem **pessoas**: **10 a 15 anos**; se resulta **morte**, a pena é aplicada **em dobro**, e essa forma é **crime hediondo** (Lei nº 8.072/1990). Há forma culposa (§ 2º). Germes que atingem só **plantas ou animais** não são epidemia. **Infração de medida sanitária preventiva** (art. 268) é **desobedecer determinação do poder público** feita para **impedir a introdução ou a propagação de doença contagiosa** (como uma quarentena): é **norma penal em branco**, porque o conteúdo vem do ato do poder público. A pena aumenta **um terço** se o agente é **funcionário da saúde pública** ou exerce a profissão de **médico, farmacêutico, dentista ou enfermeiro**. **Omissão de notificação de doença** (art. 269) é crime **próprio do médico** que deixa de avisar a autoridade sobre doença de **notificação compulsória**. É **omissivo próprio**: consuma-se com a omissão e **não admite tentativa**. Também é **norma penal em branco** (a lista de doenças vem de ato do Ministério da Saúde).",
+   "resumo": [
+    "Epidemia: 10 a 15 anos; com morte, dobro e hediondo.",
+    "Só germes que atingem pessoas.",
+    "Art. 268: desobedecer medida sanitária; norma em branco.",
+    "+ 1/3 para servidor da saúde, médico, farmacêutico, dentista, enfermeiro.",
+    "Art. 269: só o médico; omissivo próprio, sem tentativa."
+   ],
+   "macete": "Epidemia com morte: dobro e hediondo.",
+   "pegadinhas": [
+    "Tratar a omissão de notificação como crime de qualquer profissional.",
+    "Admitir tentativa no art. 269.",
+    "Incluir “intenção de lucro” como aumento no art. 268."
+   ],
+   "questoes": [
+    {
+     "id": "a112-q37",
+     "tipo": "ce",
+     "enunciado": "A conduta de disseminar germes patológicos com o objetivo de infectar plantas e animais não configura o crime de epidemia.",
+     "gabarito": "C",
+     "comentario": "A epidemia do art. 267 é a propagação de germes que atingem pessoas. Doença em plantas ou animais fica no art. 259 do Código Penal ou na lei ambiental.",
+     "dispositivo": "CP, arts. 259 e 267",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN, Agente de Inteligência · 2018"
+     }
+    },
+    {
+     "id": "a112-q38",
+     "tipo": "me",
+     "enunciado": "O crime de infração de medida sanitária preventiva tem pena aumentada de um terço se o agente: I. é funcionário da saúde pública; II. praticou o ato com intenção de lucro; III. exerce profissão de médico, farmacêutico, dentista ou enfermeiro. Completa adequadamente a proposição o que se afirma apenas em:",
+     "gabarito": "D",
+     "comentario": "O parágrafo único do art. 268 aumenta a pena de um terço só para o funcionário da saúde pública e para quem exerce medicina, farmácia, odontologia ou enfermagem. Não há aumento por intenção de lucro.",
+     "dispositivo": "CP, art. 268, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · TJ-RJ, Juiz · 2012"
+     },
+     "opcoes": [
+      "I.",
+      "II.",
+      "III.",
+      "I e III."
+     ]
+    },
+    {
+     "id": "a112-q39",
+     "tipo": "ce",
+     "enunciado": "Com relação aos crimes contra a incolumidade pública, é correto afirmar que: o delito de omissão de notificação de doença constitui-se em lei penal em branco, e admite tentativa.",
+     "gabarito": "E",
+     "comentario": "É norma penal em branco (depende da lista de doenças de notificação compulsória), mas não admite tentativa: é crime omissivo próprio, que se consuma no momento em que o médico deixa de notificar.",
+     "dispositivo": "CP, art. 269",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · Pref. Piracicaba · Procurador Jurídico · 2023 · adaptada"
+     }
+    },
+    {
+     "id": "a112-q40",
+     "tipo": "ce",
+     "enunciado": "A epidemia com resultado morte é crime hediondo.",
+     "gabarito": "C",
+     "comentario": "Está na lista do art. 1º da Lei nº 8.072/1990.",
+     "dispositivo": "CP, art. 267, § 1º; Lei nº 8.072/1990, art. 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q41",
+     "tipo": "ce",
+     "enunciado": "O enfermeiro que deixa de comunicar à autoridade doença de notificação compulsória comete o crime de omissão de notificação de doença.",
+     "gabarito": "E",
+     "comentario": "O art. 269 só fala no médico: é crime próprio. Outro profissional não comete esse crime.",
+     "dispositivo": "CP, art. 269",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q42",
+     "tipo": "ce",
+     "enunciado": "Descumprir ordem do poder público que determina isolamento para impedir a propagação de doença contagiosa é crime previsto no Código Penal.",
+     "gabarito": "C",
+     "comentario": "É a infração de medida sanitária preventiva do art. 268.",
+     "dispositivo": "CP, art. 268",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a112-b8",
+   "titulo": "Água, alimentos e substâncias nocivas (arts. 270 a 272 e 274 a 278)",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, arts. 270 a 272 e 274 a 278",
+    "texto": "Art. 270 - Envenenar água potável, de uso comum ou particular, ou substância alimentícia ou medicinal destinada a consumo:\nPena - reclusão, de dez a quinze anos.\n§ 1º - Está sujeito à mesma pena quem entrega a consumo ou tem em depósito, para o fim de ser distribuída, a água ou a substância envenenada.\n§ 2º - Se o crime é culposo:\nPena - detenção, de seis meses a dois anos.\nArt. 271 - Corromper ou poluir água potável, de uso comum ou particular, tornando-a imprópria para consumo ou nociva à saúde:\nPena - reclusão, de dois a cinco anos.\nParágrafo único - Se o crime é culposo:\nPena - detenção, de dois meses a um ano.\nArt. 272 - Corromper, adulterar, falsificar ou alterar substância ou produto alimentício destinado a consumo, tornando-o nociva à saúde ou reduzindo-lhe o valor nutritivo:\nPena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa.\n§ 1º-A - Incorre nas penas deste artigo quem fabrica, vende, expõe à venda, importa, tem em depósito para vender ou, de qualquer forma, distribui ou entrega a consumo a substância alimentícia ou o produto falsificado, corrompido ou adulterado.\n§ 1º - Está sujeito às mesmas penas quem pratica as ações previstas neste artigo em relação a bebidas, com ou sem teor alcoólico.\n§ 2º - Se o crime é culposo:\nPena - detenção, de 1 (um) a 2 (dois) anos, e multa.\nArt. 274 - Empregar, no fabrico de produto destinado a consumo, revestimento, gaseificação artificial, matéria corante, substância aromática, anti-séptica, conservadora ou qualquer outra não expressamente permitida pela legislação sanitária:\nPena - reclusão, de 1 (um) a 5 (cinco) anos, e multa.\nArt. 275 - Inculcar, em invólucro ou recipiente de produtos alimentícios, terapêuticos ou medicinais, a existência de substância que não se encontra em seu conteúdo ou que nele existe em quantidade menor que a mencionada:\nPena - reclusão, de 1 (um) a 5 (cinco) anos, e multa.\nArt. 276 - Vender, expor à venda, ter em depósito para vender ou, de qualquer forma, entregar a consumo produto nas condições dos arts. 274 e 275.\nPena - reclusão, de 1 (um) a 5 (cinco) anos, e multa.\nArt. 277 - Vender, expor à venda, ter em depósito ou ceder substância destinada à falsificação de produtos alimentícios, terapêuticos ou medicinais:\nPena - reclusão, de 1 (um) a 5 (cinco) anos, e multa.\nArt. 278 - Fabricar, vender, expor à venda, ter em depósito para vender ou, de qualquer forma, entregar a consumo coisa ou substância nociva à saúde, ainda que não destinada à alimentação ou a fim medicinal:\nPena - detenção, de um a três anos, e multa.\nParágrafo único - Se o crime é culposo:\nPena - detenção, de dois meses a um ano."
+   },
+   "explicacao": "**Envenenar** água potável, de uso **comum ou particular**, ou substância alimentícia ou medicinal destinada a consumo é o art. 270: **10 a 15 anos**, com forma culposa. Também responde quem **entrega a consumo** ou **tem em depósito** para distribuir a água ou a substância envenenada. **Corromper ou poluir** água potável, tornando-a imprópria ou nociva, é o art. 271 (2 a 5 anos). Não se exige intenção de atingir pessoa certa: a vítima é a coletividade. O art. 272 pune **falsificar, corromper, adulterar ou alterar alimento** destinado a consumo, tornando-o **nocivo à saúde** ou **reduzindo-lhe o valor nutritivo**: **4 a 8 anos e multa**. Vale também para **bebidas**, com ou sem álcool, e para quem **vende, expõe à venda ou tem em depósito** o produto. Há **forma culposa** (§ 2º). Os arts. 274 a 277 tratam de **processo ou substância proibida** no fabrico, **embalagem com falsa indicação** e **substância destinada à falsificação**. O art. 278 alcança **outras coisas nocivas à saúde**, mesmo que **não** sejam alimento ou remédio.",
+   "resumo": [
+    "Envenenar água ou alimento: 10 a 15 anos.",
+    "Poluir água potável: 2 a 5 anos.",
+    "Adulterar alimento ou bebida: 4 a 8 anos e multa.",
+    "Art. 272 tem forma culposa.",
+    "Não precisa querer atingir pessoa certa."
+   ],
+   "macete": "Alimento estragado de propósito ou por descuido: art. 272 (doloso ou culposo).",
+   "pegadinhas": [
+    "Exigir vítima determinada no envenenamento de água.",
+    "Achar que o art. 272 não alcança bebidas.",
+    "Dizer que a adulteração de alimento não tem forma culposa."
+   ],
+   "questoes": [
+    {
+     "id": "a112-q43",
+     "tipo": "ce",
+     "enunciado": "Com relação aos crimes contra a incolumidade pública, é correto afirmar que: para a configuração dos crimes de envenenamento de água potável e corrupção ou poluição de água potável, é necessário que o sujeito tenha a intenção de atingir alguém em específico com sua ação.",
+     "gabarito": "E",
+     "comentario": "Não se exige intenção de atingir alguém em especial: são crimes de perigo contra a coletividade (crimes vagos).",
+     "dispositivo": "CP, arts. 270 e 271",
+     "fonte": {
+      "origem": "prova",
+      "texto": "VUNESP · Pref. Piracicaba · Procurador Jurídico · 2023 · adaptada"
+     }
+    },
+    {
+     "id": "a112-q44",
+     "tipo": "ce",
+     "enunciado": "A respeito dos crimes relacionados à saúde pública e à remoção de órgãos, tecidos e partes do corpo humano, julgue o item subsecutivo. Caso, por negligência, o responsável pelo fornecimento de um produto alimentício destinado a consumo humano provoque alterações nas substâncias originais desse produto, reduzindo-lhe o valor nutritivo, tal conduta configurará crime contra a saúde pública, mesmo que seja praticada na forma culposa.",
+     "gabarito": "C",
+     "comentario": "Reduzir o valor nutritivo do alimento está no art. 272, que tem forma culposa no § 2º.",
+     "dispositivo": "CP, art. 272, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Câmara dos Deputados · Consultor Legislativo · Área XXII · 2014"
+     }
+    },
+    {
+     "id": "a112-q45",
+     "tipo": "me",
+     "enunciado": "No que concerne aos crimes contra a incolumidade pública, assinale a opção correta.",
+     "gabarito": "D",
+     "comentario": "O art. 272 tem forma culposa (§ 2º). O medicamento em desacordo com receita também é punido por culpa (art. 280); curandeirismo e charlatanismo seguem sendo crimes; não há exclusão de ilicitude por parentesco no art. 269; e o lucro, no art. 282, só acrescenta multa.",
+     "dispositivo": "CP, arts. 269, 272, 280, 282, 283 e 284",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLITEC-RO · Perito Criminal · Área 2 · 2022"
+     },
+     "opcoes": [
+      "No intuito de coibir a imperícia, o crime de medicamento em desacordo com receita médica somente é punido na forma dolosa.",
+      "Pelo princípio da adequação social, atualmente são atípicas as condutas que correspondem aos crimes de curandeirismo e charlatanismo.",
+      "Há previsão legal de exclusão de ilicitude no crime de omissão de notificação de doença quando o paciente for parente do médico ou enfermeiro.",
+      "Admite a forma culposa o crime de falsificação, corrupção, adulteração ou alteração de substância ou produtos alimentícios.",
+      "É elemento constitutivo do tipo penal do delito de exercício ilegal da medicina, arte dentária ou farmacêutica a finalidade de lucro."
+     ]
+    },
+    {
+     "id": "a112-q46",
+     "tipo": "ce",
+     "enunciado": "Adulterar refrigerante destinado a consumo, tornando-o nocivo à saúde, é crime do art. 272 do Código Penal.",
+     "gabarito": "C",
+     "comentario": "O § 1º estende o art. 272 a bebidas, com ou sem teor alcoólico.",
+     "dispositivo": "CP, art. 272, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q47",
+     "tipo": "ce",
+     "enunciado": "Quem tem em depósito, para distribuir, água que sabe estar envenenada responde com a mesma pena de quem a envenenou.",
+     "gabarito": "C",
+     "comentario": "É o § 1º do art. 270.",
+     "dispositivo": "CP, art. 270, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q48",
+     "tipo": "ce",
+     "enunciado": "Vender produto nocivo à saúde só é crime se ele for alimento ou remédio.",
+     "gabarito": "E",
+     "comentario": "O art. 278 pune a coisa ou substância nociva à saúde ainda que não destinada à alimentação ou a fim medicinal.",
+     "dispositivo": "CP, art. 278",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a112-b9",
+   "titulo": "Medicamentos falsificados ou sem registro (arts. 273 e 280)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 273 e 280",
+    "texto": "Art. 273 - Falsificar, corromper, adulterar ou alterar produto destinado a fins terapêuticos ou medicinais:\nPena - reclusão, de 10 (dez) a 15 (quinze) anos, e multa.\n§ 1º - Nas mesmas penas incorre quem importa, vende, expõe à venda, tem em depósito para vender ou, de qualquer forma, distribui ou entrega a consumo o produto falsificado, corrompido, adulterado ou alterado.\n§ 1º-A - Incluem-se entre os produtos a que se refere este artigo os medicamentos, as matérias-primas, os insumos farmacêuticos, os cosméticos, os saneantes e os de uso em diagnóstico.\n§ 1º-B - Está sujeito às penas deste artigo quem pratica as ações previstas no § 1º em relação a produtos em qualquer das seguintes condições:\nI - sem registro, quando exigível, no órgão de vigilância sanitária competente;\nII - em desacordo com a fórmula constante do registro previsto no inciso anterior;\nIII - sem as características de identidade e qualidade admitidas para a sua comercialização;\nIV - com redução de seu valor terapêutico ou de sua atividade;\nV - de procedência ignorada;\nVI - adquiridos de estabelecimento sem licença da autoridade sanitária competente.\n§ 2º - Se o crime é culposo:\nPena - detenção, de 1 (um) a 3 (três) anos, e multa.\nArt. 280 - Fornecer substância medicinal em desacordo com receita médica:\nPena - detenção, de um a três anos, ou multa.\nParágrafo único - Se o crime é culposo:\nPena - detenção, de dois meses a um ano."
+   },
+   "explicacao": "O art. 273 pune **falsificar, corromper, adulterar ou alterar** produto destinado a **fins terapêuticos ou medicinais**: **10 a 15 anos e multa**. O § 1º alcança quem **importa, vende, expõe à venda, tem em depósito ou distribui** esse produto. O § 1º-A amplia o objeto: **medicamentos, matérias-primas, insumos, cosméticos, saneantes** e produtos de **diagnóstico**. O § 1º-B equipara produtos **sem registro** na vigilância sanitária, **fora da fórmula** registrada, **sem qualidade**, com **valor terapêutico reduzido**, de **procedência ignorada** ou comprados de estabelecimento **sem licença**. Por isso vender no Brasil remédio **sem registro na Anvisa** é crime, **mesmo que registrado lá fora**. O crime é **hediondo** (Lei nº 8.072/1990). Atenção à pena: no **Tema 1003** (RE 979.962), o **STF** declarou **inconstitucional** a pena de 10 a 15 anos para o **§ 1º-B, I** (importar ou vender produto **sem registro**) e mandou usar a pena **original** do art. 273: **1 a 3 anos e multa**. O STF limitou essa tese ao inciso I. Há forma **culposa** (§ 2º). Já **fornecer remédio em desacordo com a receita** médica é o art. 280, com forma culposa.",
+   "resumo": [
+    "Falsificar remédio: 10 a 15 anos e multa; hediondo.",
+    "Inclui cosméticos e saneantes (§ 1º-A).",
+    "Sem registro na Anvisa é crime, mesmo registrado no exterior.",
+    "STF, Tema 1003: § 1º-B, I volta a 1 a 3 anos e multa.",
+    "Remédio fora da receita: art. 280, doloso ou culposo."
+   ],
+   "macete": "Sem registro = crime; a pena do inciso I é que o STF reduziu.",
+   "pegadinhas": [
+    "Achar que registro estrangeiro afasta o crime.",
+    "Dizer que o STF descriminalizou a venda de remédio sem registro.",
+    "Esquecer que cosmético e saneante entram no art. 273."
+   ],
+   "questoes": [
+    {
+     "id": "a112-q49",
+     "tipo": "ce",
+     "enunciado": "A respeito de tóxicos e entorpecentes, julgue o item que se segue. É crime o comércio, em território brasileiro, de medicamento sem registro no órgão de vigilância sanitária competente, ainda que o medicamento seja registrado em congêneres internacionais e tenha reconhecimento científico.",
+     "gabarito": "C",
+     "comentario": "O § 1º-B, I do art. 273 exige registro no órgão de vigilância sanitária competente no Brasil. O registro em outro país não afasta o crime.",
+     "dispositivo": "CP, art. 273, § 1º-B, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-SE · Delegado de Polícia · Curso de Instrução · 2020"
+     }
+    },
+    {
+     "id": "a112-q50",
+     "tipo": "ce",
+     "enunciado": "No Tema 1003, o STF descriminalizou a importação de medicamento sem registro sanitário.",
+     "gabarito": "E",
+     "comentario": "O STF não tirou o crime: considerou desproporcional a pena de 10 a 15 anos para o § 1º-B, I e mandou aplicar a pena original, de 1 a 3 anos e multa.",
+     "dispositivo": "CP, art. 273, § 1º-B, I; STF, Tema 1003",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q51",
+     "tipo": "ce",
+     "enunciado": "Cosméticos e saneantes estão entre os produtos protegidos pelo art. 273 do Código Penal.",
+     "gabarito": "C",
+     "comentario": "O § 1º-A inclui medicamentos, matérias-primas, insumos farmacêuticos, cosméticos, saneantes e produtos de diagnóstico.",
+     "dispositivo": "CP, art. 273, § 1º-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q52",
+     "tipo": "ce",
+     "enunciado": "A falsificação de produto destinado a fins terapêuticos ou medicinais é crime hediondo.",
+     "gabarito": "C",
+     "comentario": "O art. 273, com seus parágrafos, está na lista do art. 1º da Lei nº 8.072/1990.",
+     "dispositivo": "CP, art. 273; Lei nº 8.072/1990, art. 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q53",
+     "tipo": "ce",
+     "enunciado": "O farmacêutico que, por descuido, entrega ao cliente medicamento diferente do prescrito na receita não comete crime, pois o art. 280 só é punido a título de dolo.",
+     "gabarito": "E",
+     "comentario": "O art. 280 tem forma culposa no parágrafo único: detenção de 2 meses a 1 ano.",
+     "dispositivo": "CP, art. 280, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q54",
+     "tipo": "ce",
+     "enunciado": "Ter em depósito, para vender, medicamento de procedência ignorada é conduta prevista no art. 273 do Código Penal.",
+     "gabarito": "C",
+     "comentario": "É o § 1º-B, V, combinado com o § 1º.",
+     "dispositivo": "CP, art. 273, §§ 1º e 1º-B, V",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a112-b10",
+   "titulo": "Exercício ilegal da medicina, charlatanismo e curandeirismo (arts. 282 a 284)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 282 a 285",
+    "texto": "Art. 282. Exercer, ainda que a título gratuito, a profissão de médico, médico veterinário, dentista ou farmacêutico, sem autorização legal ou excedendo-lhe os limites:\nPena – detenção, de 6 (seis) meses a 2 (dois) anos.\n§ 1º Se o crime é praticado com o fim de lucro, aplica-se também multa.\n§ 2º Se do crime resulta lesão corporal de natureza grave ou gravíssima, responde também o agente pelos crimes descritos nos §§ 1º e 2º do art. 129 deste Código.\n§ 3º Se do crime resulta morte, responde também o agente pelo crime de homicídio, nos termos do art. 121 deste Código.\n§ 4º Se do crime resulta lesão ou morte de animal, responde também o agente pelo crime previsto no art. 32 da Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais).\n§ 5º Incorre na conduta prevista no caput deste artigo o agente que exerce a profissão durante o período de suspensão ou após o cancelamento da habilitação ou do registro profissional.\nArt. 283 - Inculcar ou anunciar cura por meio secreto ou infalível:\nPena - detenção, de três meses a um ano, e multa.\nArt. 284 - Exercer o curandeirismo:\nI - prescrevendo, ministrando ou aplicando, habitualmente, qualquer substância;\nII - usando gestos, palavras ou qualquer outro meio;\nIII - fazendo diagnósticos:\nPena - detenção, de seis meses a dois anos.\nParágrafo único - Se o crime é praticado mediante remuneração, o agente fica também sujeito à multa.\nArt. 285 - Aplica-se o disposto no art. 258 aos crimes previstos neste Capítulo, salvo quanto ao definido no art. 267."
+   },
+   "explicacao": "O art. 282 pune quem **exerce**, **mesmo de graça**, a profissão de **médico, médico veterinário, dentista ou farmacêutico** **sem autorização legal** ou **excedendo os limites** dela: **6 meses a 2 anos**. A **Lei nº 15.425/2026** incluiu o **médico veterinário**, mandou o agente responder **também** pela **lesão grave ou gravíssima** (art. 129, §§ 1º e 2º), pelo **homicídio** (art. 121) ou pelo crime de **maus-tratos a animais** (art. 32 da Lei nº 9.605/1998) quando esses resultados ocorrem, e estendeu o crime a quem exerce a profissão **durante a suspensão** ou **depois do cancelamento** do registro. Com **fim de lucro**, aplica-se **também multa** (§ 1º): o lucro **não** é elementar. Exige **habitualidade**: um ato isolado não basta. **Não existe** crime genérico de “exercício ilegal da profissão” no Código Penal (outras profissões caem na contravenção do art. 47 da LCP). **Charlatanismo** (art. 283) é **anunciar cura por meio secreto ou infalível**: o charlatão **sabe** que engana. **Curandeirismo** (art. 284) é quem, **sem ser médico**, **prescreve ou aplica habitualmente** substâncias, usa **gestos ou palavras** ou faz **diagnósticos**: o curandeiro costuma **acreditar** no que faz. Se cobra, também multa.",
+   "resumo": [
+    "Médico, veterinário, dentista ou farmacêutico: 6 meses a 2 anos.",
+    "Lei 15.425/2026: veterinário, resultados lesão e morte, suspensão.",
+    "De graça também é crime; lucro só soma multa.",
+    "Charlatão anuncia cura infalível sabendo que mente.",
+    "Curandeiro prescreve, benze ou diagnostica sem ser médico."
+   ],
+   "macete": "Charlatão engana; curandeiro acredita.",
+   "pegadinhas": [
+    "Exigir lucro no exercício ilegal da medicina.",
+    "Falar em crime de “exercício ilegal da profissão” no CP.",
+    "Confundir charlatanismo com curandeirismo."
+   ],
+   "questoes": [
+    {
+     "id": "a112-q55",
+     "tipo": "ce",
+     "enunciado": "Após anos de trabalho como auxiliar de enfermagem, Marcos abriu um consultório médico e passou a realizar consultas, a ministrar medicamentos aos seus pacientes e a realizar pequenas intervenções cirúrgicas. Nessa situação, Marcos pratica o crime de exercício ilegal da profissão.",
+     "gabarito": "E",
+     "comentario": "Não existe no Código Penal o tipo genérico “exercício ilegal da profissão”. Marcos, que fazia consultas, receitava e operava sem ser médico, pratica o exercício ilegal da medicina (art. 282).",
+     "dispositivo": "CP, art. 282",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN, Agente de Inteligência · 2018"
+     }
+    },
+    {
+     "id": "a112-q56",
+     "tipo": "me",
+     "enunciado": "Paulo, que é enfermeiro, sob a alegação de ter descoberto a cura do câncer, distribuiu aos pacientes do hospital oncológico onde trabalhava ampolas com substância desconhecida, afirmando que seu conteúdo era infalível e a cura, certa. Em conversa gravada, Paulo foi flagrado dizendo que não havia propriedade curativa na substância. Na situação hipotética apresentada, a imputação mais adequada à conduta de Paulo seria a de",
+     "gabarito": "D",
+     "comentario": "Paulo anunciou cura infalível sabendo que a substância não curava: é charlatanismo (art. 283). No curandeirismo o agente costuma acreditar no que faz; não há falsificação de remédio nem relato de vantagem econômica.",
+     "dispositivo": "CP, arts. 283 e 284",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RO · Delegado de Polícia · 2022"
+     },
+     "opcoes": [
+      "estelionato.",
+      "falsificação de produto destinado a fins medicinais.",
+      "curandeirismo.",
+      "charlatanismo.",
+      "exercício ilegal da medicina."
+     ]
+    },
+    {
+     "id": "a112-q57",
+     "tipo": "ce",
+     "enunciado": "Depois da Lei nº 15.425/2026, exercer a profissão de médico veterinário sem autorização legal passou a ser crime previsto no art. 282 do Código Penal.",
+     "gabarito": "C",
+     "comentario": "A lei incluiu o médico veterinário no art. 282.",
+     "dispositivo": "CP, art. 282",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q58",
+     "tipo": "ce",
+     "enunciado": "O exercício ilegal da medicina só é crime se o agente cobrar pelos atendimentos.",
+     "gabarito": "E",
+     "comentario": "O art. 282 vale “ainda que a título gratuito”. O fim de lucro só acrescenta multa (§ 1º).",
+     "dispositivo": "CP, art. 282, caput e § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q59",
+     "tipo": "ce",
+     "enunciado": "O dentista que continua atendendo durante a suspensão do seu registro profissional incorre no art. 282 do Código Penal.",
+     "gabarito": "C",
+     "comentario": "É o § 5º, incluído pela Lei nº 15.425/2026.",
+     "dispositivo": "CP, art. 282, § 5º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q60",
+     "tipo": "ce",
+     "enunciado": "Se do exercício ilegal da medicina resulta a morte do paciente, o agente responde também pelo crime de homicídio.",
+     "gabarito": "C",
+     "comentario": "É o § 3º do art. 282, incluído pela Lei nº 15.425/2026.",
+     "dispositivo": "CP, art. 282, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a112-q61",
+     "tipo": "ce",
+     "enunciado": "Quem, sem ser médico, prescreve habitualmente chás e faz diagnósticos de doenças comete curandeirismo.",
+     "gabarito": "C",
+     "comentario": "É o art. 284, I e III.",
+     "dispositivo": "CP, art. 284",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}
