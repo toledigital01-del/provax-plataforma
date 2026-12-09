@@ -11,7 +11,7 @@ plano = [
     ('Módulo 2 · Teoria do crime', 'O que é preciso para existir crime e para alguém responder por ele.', [(3, 'Fato típico e tipicidade', 4), (4, 'Dolo, culpa e erro de tipo', 5), (5, 'Consumação, tentativa e crime impossível', 5), (6, 'Punibilidade e sua extinção', 3), (7, 'Ilicitude e suas excludentes', 4), (8, 'Culpabilidade, imputabilidade e erro de proibição', 4)]),
     ('Módulo 3 · Crimes em espécie', 'Os grupos de crimes que o edital lista.', [(9, 'Crimes contra a pessoa', 4), (10, 'Crimes contra o patrimônio', 5), (11, 'Crimes contra a dignidade sexual', 2), (12, 'Crimes contra a incolumidade pública', 2), (13, 'Crimes contra a fé pública', 3), (14, 'Crimes contra a Administração Pública', 5)]),
 ]
-prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}
+prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direito-penal', 'nome': 'Direito Penal',
@@ -108,8 +108,12 @@ import aula11
 for x in aula11.CARTOES: c(*x)
 import aula12
 for x in aula12.CARTOES: c(*x)
+import aula13
+for x in aula13.CARTOES: c(*x)
+import aula14
+for x in aula14.CARTOES: c(*x)
 aulas = {n: ler(n) for n in prontas}
-temas = [('principios', 'Princípios'), ('insignificancia', 'Insignificância'), ('constituicao', 'Regras penais da Constituição'), ('tempo', 'Lei penal no tempo'), ('espaco', 'Lei penal no espaço'), ('prazos', 'Sentença estrangeira e prazos'), ('interpretacao', 'Interpretação, conflito e imunidades')] + TEMAS + aula04.TEMAS + aula05.TEMAS + aula06.TEMAS + aula07.TEMAS + aula08.TEMAS + aula09.TEMAS + aula10.TEMAS + aula11.TEMAS + aula12.TEMAS
+temas = [('principios', 'Princípios'), ('insignificancia', 'Insignificância'), ('constituicao', 'Regras penais da Constituição'), ('tempo', 'Lei penal no tempo'), ('espaco', 'Lei penal no espaço'), ('prazos', 'Sentença estrangeira e prazos'), ('interpretacao', 'Interpretação, conflito e imunidades')] + TEMAS + aula04.TEMAS + aula05.TEMAS + aula06.TEMAS + aula07.TEMAS + aula08.TEMAS + aula09.TEMAS + aula10.TEMAS + aula11.TEMAS + aula12.TEMAS + aula13.TEMAS + aula14.TEMAS
 cartoes = [{'id': f'c9{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})

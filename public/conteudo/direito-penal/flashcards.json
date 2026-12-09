@@ -260,6 +260,86 @@
   {
    "id": "icmedicina",
    "nome": "Exercício ilegal da medicina"
+  },
+  {
+   "id": "fpmoeda",
+   "nome": "Moeda falsa"
+  },
+  {
+   "id": "fppapeis",
+   "nome": "Papéis, selos e sinais públicos"
+  },
+  {
+   "id": "fpdocpub",
+   "nome": "Documento público"
+  },
+  {
+   "id": "fpdocpart",
+   "nome": "Documento particular e cartão"
+  },
+  {
+   "id": "fpideol",
+   "nome": "Falsidade ideológica"
+  },
+  {
+   "id": "fpcertid",
+   "nome": "Firma, certidões e atestados"
+  },
+  {
+   "id": "fpuso",
+   "nome": "Uso de documento falso"
+  },
+  {
+   "id": "fpident",
+   "nome": "Falsa identidade"
+  },
+  {
+   "id": "fpveiculo",
+   "nome": "Adulteração de sinal de veículo"
+  },
+  {
+   "id": "fpcertame",
+   "nome": "Fraude em concursos"
+  },
+  {
+   "id": "apfunc",
+   "nome": "Funcionário público"
+  },
+  {
+   "id": "appecul",
+   "nome": "Peculato"
+  },
+  {
+   "id": "apconcus",
+   "nome": "Concussão e corrupção passiva"
+  },
+  {
+   "id": "apprevar",
+   "nome": "Prevaricação e crimes funcionais"
+  },
+  {
+   "id": "apresist",
+   "nome": "Resistência, desobediência e desacato"
+  },
+  {
+   "id": "apcorrup",
+   "nome": "Corrupção ativa e tráfico de influência"
+  },
+  {
+   "id": "apdescam",
+   "nome": "Descaminho e contrabando"
+  },
+  {
+   "id": "aplicit",
+   "nome": "Licitações"
+  },
+  {
+   "id": "apjust1",
+   "nome": "Denunciação caluniosa e falso testemunho"
+  },
+  {
+   "id": "apjust2",
+   "nome": "Favorecimento e finanças públicas"
   }
  ],
  "cartoes": [
@@ -2764,6 +2844,564 @@
    "aula": "aula-12",
    "bloco": 10,
    "fonte": "Aula 12 · Exercício ilegal da medicina, charlatanismo e curandeirismo (arts. 282 a 284)"
+  },
+  {
+   "id": "c9279",
+   "tema": "fpmoeda",
+   "p": "Moeda falsa: pena e consumação?",
+   "r": "Reclusão de 3 a 12 anos e multa; consuma com a falsificação, sem circular.",
+   "aula": "aula-13",
+   "bloco": 1,
+   "fonte": "Aula 13 · Moeda falsa e crimes assimilados (arts. 289 a 292)"
+  },
+  {
+   "id": "c9280",
+   "tema": "fpmoeda",
+   "p": "Nota grosseiramente falsificada usada numa compra?",
+   "r": "Estelionato, da Justiça Estadual (Súmula 73 do STJ).",
+   "aula": "aula-13",
+   "bloco": 1,
+   "fonte": "Aula 13 · Moeda falsa e crimes assimilados (arts. 289 a 292)"
+  },
+  {
+   "id": "c9281",
+   "tema": "fpmoeda",
+   "p": "Recebeu nota falsa de boa-fé e repassou depois de saber?",
+   "r": "Forma privilegiada: 6 meses a 2 anos e multa (art. 289, § 2º).",
+   "aula": "aula-13",
+   "bloco": 1,
+   "fonte": "Aula 13 · Moeda falsa e crimes assimilados (arts. 289 a 292)"
+  },
+  {
+   "id": "c9282",
+   "tema": "fpmoeda",
+   "p": "Cabe insignificância na moeda falsa?",
+   "r": "Não. O bem protegido é a fé pública.",
+   "aula": "aula-13",
+   "bloco": 1,
+   "fonte": "Aula 13 · Moeda falsa e crimes assimilados (arts. 289 a 292)"
+  },
+  {
+   "id": "c9283",
+   "tema": "fppapeis",
+   "p": "Selo de controle tributário falsificado?",
+   "r": "Falsificação de papéis públicos (art. 293, I).",
+   "aula": "aula-13",
+   "bloco": 2,
+   "fonte": "Aula 13 · Papéis públicos, selos e sinais públicos (arts. 293 a 296, 303 e 306)"
+  },
+  {
+   "id": "c9284",
+   "tema": "fppapeis",
+   "p": "Sinal público de tabelião falsificado?",
+   "r": "Art. 296, II.",
+   "aula": "aula-13",
+   "bloco": 2,
+   "fonte": "Aula 13 · Papéis públicos, selos e sinais públicos (arts. 293 a 296, 303 e 306)"
+  },
+  {
+   "id": "c9285",
+   "tema": "fppapeis",
+   "p": "Aumento para funcionário nos arts. 293 a 297?",
+   "r": "Um sexto, se se vale do cargo.",
+   "aula": "aula-13",
+   "bloco": 2,
+   "fonte": "Aula 13 · Papéis públicos, selos e sinais públicos (arts. 293 a 296, 303 e 306)"
+  },
+  {
+   "id": "c9286",
+   "tema": "fpdocpub",
+   "p": "O que se equipara a documento público (art. 297, § 2º)?",
+   "r": "Paraestatal, título ao portador ou endossável (cheque), ações, livros mercantis e testamento particular.",
+   "aula": "aula-13",
+   "bloco": 3,
+   "fonte": "Aula 13 · Falsificação de documento público (art. 297)"
+  },
+  {
+   "id": "c9287",
+   "tema": "fpdocpub",
+   "p": "Falsificação de documento público exige uso ou prejuízo?",
+   "r": "Não. É crime formal; consuma com a falsificação.",
+   "aula": "aula-13",
+   "bloco": 3,
+   "fonte": "Aula 13 · Falsificação de documento público (art. 297)"
+  },
+  {
+   "id": "c9288",
+   "tema": "fpdocpub",
+   "p": "Pena do art. 297?",
+   "r": "Reclusão de 2 a 6 anos e multa.",
+   "aula": "aula-13",
+   "bloco": 3,
+   "fonte": "Aula 13 · Falsificação de documento público (art. 297)"
+  },
+  {
+   "id": "c9289",
+   "tema": "fpdocpart",
+   "p": "Cartão de crédito ou débito é que documento?",
+   "r": "Particular, por equiparação (art. 298, parágrafo único).",
+   "aula": "aula-13",
+   "bloco": 4,
+   "fonte": "Aula 13 · Documento particular e cartão de crédito ou débito (art. 298)"
+  },
+  {
+   "id": "c9290",
+   "tema": "fpdocpart",
+   "p": "Clonar cartão é falsidade ideológica?",
+   "r": "Não. É falsidade material de documento particular.",
+   "aula": "aula-13",
+   "bloco": 4,
+   "fonte": "Aula 13 · Documento particular e cartão de crédito ou débito (art. 298)"
+  },
+  {
+   "id": "c9291",
+   "tema": "fpideol",
+   "p": "Material x ideológica?",
+   "r": "Material mexe na forma; ideológica tem forma verdadeira e conteúdo falso.",
+   "aula": "aula-13",
+   "bloco": 5,
+   "fonte": "Aula 13 · Falsidade ideológica (art. 299)"
+  },
+  {
+   "id": "c9292",
+   "tema": "fpideol",
+   "p": "Penas da falsidade ideológica?",
+   "r": "Documento público: 1 a 5 anos; particular: 1 a 3 anos (e multa).",
+   "aula": "aula-13",
+   "bloco": 5,
+   "fonte": "Aula 13 · Falsidade ideológica (art. 299)"
+  },
+  {
+   "id": "c9293",
+   "tema": "fpideol",
+   "p": "Qual o fim exigido no art. 299?",
+   "r": "Prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante.",
+   "aula": "aula-13",
+   "bloco": 5,
+   "fonte": "Aula 13 · Falsidade ideológica (art. 299)"
+  },
+  {
+   "id": "c9294",
+   "tema": "fpideol",
+   "p": "BO falso de perda de CNH?",
+   "r": "Falsidade ideológica (perder a CNH não é crime).",
+   "aula": "aula-13",
+   "bloco": 5,
+   "fonte": "Aula 13 · Falsidade ideológica (art. 299)"
+  },
+  {
+   "id": "c9295",
+   "tema": "fpcertid",
+   "p": "Quem comete falso reconhecimento de firma?",
+   "r": "Só quem tem a função pública de reconhecer firmas (crime próprio).",
+   "aula": "aula-13",
+   "bloco": 6,
+   "fonte": "Aula 13 · Firma, certidões e atestado médico falsos (arts. 300 a 302)"
+  },
+  {
+   "id": "c9296",
+   "tema": "fpcertid",
+   "p": "Quem comete falsidade de atestado médico?",
+   "r": "Só o médico, no exercício da profissão (art. 302).",
+   "aula": "aula-13",
+   "bloco": 6,
+   "fonte": "Aula 13 · Firma, certidões e atestado médico falsos (arts. 300 a 302)"
+  },
+  {
+   "id": "c9297",
+   "tema": "fpuso",
+   "p": "Pena do uso de documento falso?",
+   "r": "A mesma do falso usado (art. 304).",
+   "aula": "aula-13",
+   "bloco": 7,
+   "fonte": "Aula 13 · Uso de documento falso e supressão de documento (arts. 304 e 305)"
+  },
+  {
+   "id": "c9298",
+   "tema": "fpuso",
+   "p": "Mostrar CNH falsa porque o policial pediu?",
+   "r": "É uso de documento falso; consuma com a apresentação.",
+   "aula": "aula-13",
+   "bloco": 7,
+   "fonte": "Aula 13 · Uso de documento falso e supressão de documento (arts. 304 e 305)"
+  },
+  {
+   "id": "c9299",
+   "tema": "fpuso",
+   "p": "Quem falsifica e usa responde por quantos crimes?",
+   "r": "Um só: o uso é exaurimento da falsificação.",
+   "aula": "aula-13",
+   "bloco": 7,
+   "fonte": "Aula 13 · Uso de documento falso e supressão de documento (arts. 304 e 305)"
+  },
+  {
+   "id": "c9300",
+   "tema": "fpuso",
+   "p": "Competência no uso de documento falso?",
+   "r": "Do órgão a quem foi apresentado (Súmula 546 do STJ).",
+   "aula": "aula-13",
+   "bloco": 7,
+   "fonte": "Aula 13 · Uso de documento falso e supressão de documento (arts. 304 e 305)"
+  },
+  {
+   "id": "c9301",
+   "tema": "fpident",
+   "p": "Nome falso à polícia para fugir da prisão?",
+   "r": "Falsa identidade: é crime, sem autodefesa (Súmula 522 do STJ).",
+   "aula": "aula-13",
+   "bloco": 8,
+   "fonte": "Aula 13 · Falsa identidade e documento de identidade alheio (arts. 307 a 310)"
+  },
+  {
+   "id": "c9302",
+   "tema": "fpident",
+   "p": "RG verdadeiro do irmão usado como próprio?",
+   "r": "Art. 308.",
+   "aula": "aula-13",
+   "bloco": 8,
+   "fonte": "Aula 13 · Falsa identidade e documento de identidade alheio (arts. 307 a 310)"
+  },
+  {
+   "id": "c9303",
+   "tema": "fpident",
+   "p": "Falsa identidade é subsidiária?",
+   "r": "Sim: só se não for elemento de crime mais grave.",
+   "aula": "aula-13",
+   "bloco": 8,
+   "fonte": "Aula 13 · Falsa identidade e documento de identidade alheio (arts. 307 a 310)"
+  },
+  {
+   "id": "c9304",
+   "tema": "fpveiculo",
+   "p": "Pena da adulteração de sinal identificador?",
+   "r": "Reclusão de 3 a 6 anos e multa; no comércio, 4 a 8 anos.",
+   "aula": "aula-13",
+   "bloco": 9,
+   "fonte": "Aula 13 · Adulteração de sinal identificador de veículo (art. 311)"
+  },
+  {
+   "id": "c9305",
+   "tema": "fpveiculo",
+   "p": "Placa alterada com fita isolante?",
+   "r": "Art. 311: crime formal, mesmo temporário.",
+   "aula": "aula-13",
+   "bloco": 9,
+   "fonte": "Aula 13 · Adulteração de sinal identificador de veículo (art. 311)"
+  },
+  {
+   "id": "c9306",
+   "tema": "fpveiculo",
+   "p": "O que a Lei 14.562/2023 trouxe ao art. 311?",
+   "r": "Elétricos, híbridos e reboques; quem conduz ou usa veículo que devia saber adulterado; comércio clandestino.",
+   "aula": "aula-13",
+   "bloco": 9,
+   "fonte": "Aula 13 · Adulteração de sinal identificador de veículo (art. 311)"
+  },
+  {
+   "id": "c9307",
+   "tema": "fpveiculo",
+   "p": "Remarcar chassi e falsificar o CRV?",
+   "r": "Dois crimes: arts. 311 e 297.",
+   "aula": "aula-13",
+   "bloco": 9,
+   "fonte": "Aula 13 · Adulteração de sinal identificador de veículo (art. 311)"
+  },
+  {
+   "id": "c9308",
+   "tema": "fpcertame",
+   "p": "Vazar o gabarito de vestibular particular?",
+   "r": "Art. 311-A, III: 1 a 4 anos e multa; crime formal.",
+   "aula": "aula-13",
+   "bloco": 10,
+   "fonte": "Aula 13 · Fraudes em certames de interesse público (art. 311-A)"
+  },
+  {
+   "id": "c9309",
+   "tema": "apfunc",
+   "p": "Quem é funcionário público para o CP?",
+   "r": "Quem exerce cargo, emprego ou função pública, mesmo transitoriamente ou sem remuneração.",
+   "aula": "aula-14",
+   "bloco": 1,
+   "fonte": "Aula 14 · Funcionário público para fins penais (art. 327)"
+  },
+  {
+   "id": "c9310",
+   "tema": "apfunc",
+   "p": "Tutor e inventariante são funcionários públicos?",
+   "r": "Não: exercem múnus público.",
+   "aula": "aula-14",
+   "bloco": 1,
+   "fonte": "Aula 14 · Funcionário público para fins penais (art. 327)"
+  },
+  {
+   "id": "c9311",
+   "tema": "apfunc",
+   "p": "Insignificância nos crimes contra a Administração?",
+   "r": "Não se aplica (Súmula 599 do STJ), salvo descaminho.",
+   "aula": "aula-14",
+   "bloco": 1,
+   "fonte": "Aula 14 · Funcionário público para fins penais (art. 327)"
+  },
+  {
+   "id": "c9312",
+   "tema": "appecul",
+   "p": "Peculato-furto?",
+   "r": "Funcionário sem a posse subtrai, valendo-se da facilidade do cargo (art. 312, § 1º).",
+   "aula": "aula-14",
+   "bloco": 2,
+   "fonte": "Aula 14 · Peculato e suas formas (arts. 312, 313, 313-A e 313-B)"
+  },
+  {
+   "id": "c9313",
+   "tema": "appecul",
+   "p": "Reparação no peculato culposo?",
+   "r": "Antes da sentença irrecorrível extingue a punibilidade; depois, reduz a pena pela metade.",
+   "aula": "aula-14",
+   "bloco": 2,
+   "fonte": "Aula 14 · Peculato e suas formas (arts. 312, 313, 313-A e 313-B)"
+  },
+  {
+   "id": "c9314",
+   "tema": "appecul",
+   "p": "Devolver o bem no peculato doloso?",
+   "r": "Só arrependimento posterior (1/3 a 2/3), se antes da denúncia.",
+   "aula": "aula-14",
+   "bloco": 2,
+   "fonte": "Aula 14 · Peculato e suas formas (arts. 312, 313, 313-A e 313-B)"
+  },
+  {
+   "id": "c9315",
+   "tema": "appecul",
+   "p": "O que é o art. 313-A?",
+   "r": "Peculato eletrônico: inserir dado falso ou alterar dado correto no sistema (2 a 12 anos).",
+   "aula": "aula-14",
+   "bloco": 2,
+   "fonte": "Aula 14 · Peculato e suas formas (arts. 312, 313, 313-A e 313-B)"
+  },
+  {
+   "id": "c9316",
+   "tema": "apconcus",
+   "p": "Concussão x corrupção passiva?",
+   "r": "Concussão: exigir. Corrupção passiva: solicitar, receber ou aceitar promessa.",
+   "aula": "aula-14",
+   "bloco": 3,
+   "fonte": "Aula 14 · Concussão, excesso de exação e corrupção passiva (arts. 316 e 317)"
+  },
+  {
+   "id": "c9317",
+   "tema": "apconcus",
+   "p": "Pena da concussão hoje?",
+   "r": "2 a 12 anos (Lei 13.964/2019), sem retroagir.",
+   "aula": "aula-14",
+   "bloco": 3,
+   "fonte": "Aula 14 · Concussão, excesso de exação e corrupção passiva (arts. 316 e 317)"
+  },
+  {
+   "id": "c9318",
+   "tema": "apconcus",
+   "p": "Excesso de exação vale para multa?",
+   "r": "Não: só tributo ou contribuição social.",
+   "aula": "aula-14",
+   "bloco": 3,
+   "fonte": "Aula 14 · Concussão, excesso de exação e corrupção passiva (arts. 316 e 317)"
+  },
+  {
+   "id": "c9319",
+   "tema": "apconcus",
+   "p": "Corrupção passiva privilegiada?",
+   "r": "Cede a pedido ou influência de outrem, sem vantagem (3 meses a 1 ano).",
+   "aula": "aula-14",
+   "bloco": 3,
+   "fonte": "Aula 14 · Concussão, excesso de exação e corrupção passiva (arts. 316 e 317)"
+  },
+  {
+   "id": "c9320",
+   "tema": "apprevar",
+   "p": "O que move a prevaricação?",
+   "r": "Interesse ou sentimento pessoal do funcionário.",
+   "aula": "aula-14",
+   "bloco": 4,
+   "fonte": "Aula 14 · Prevaricação e outros crimes funcionais (arts. 315 e 318 a 326)"
+  },
+  {
+   "id": "c9321",
+   "tema": "apprevar",
+   "p": "Condescendência criminosa?",
+   "r": "Chefe que, por indulgência, não pune nem comunica a falta do subordinado.",
+   "aula": "aula-14",
+   "bloco": 4,
+   "fonte": "Aula 14 · Prevaricação e outros crimes funcionais (arts. 315 e 318 a 326)"
+  },
+  {
+   "id": "c9322",
+   "tema": "apprevar",
+   "p": "Fiscal que facilita descaminho?",
+   "r": "Art. 318 (3 a 8 anos), crime próprio.",
+   "aula": "aula-14",
+   "bloco": 4,
+   "fonte": "Aula 14 · Prevaricação e outros crimes funcionais (arts. 315 e 318 a 326)"
+  },
+  {
+   "id": "c9323",
+   "tema": "apresist",
+   "p": "Resistência exige o quê?",
+   "r": "Ato legal e violência ou ameaça ao funcionário.",
+   "aula": "aula-14",
+   "bloco": 5,
+   "fonte": "Aula 14 · Usurpação, resistência, desobediência e desacato (arts. 328 a 331)"
+  },
+  {
+   "id": "c9324",
+   "tema": "apresist",
+   "p": "Oposição passiva ao ato legal?",
+   "r": "Desobediência (art. 330).",
+   "aula": "aula-14",
+   "bloco": 5,
+   "fonte": "Aula 14 · Usurpação, resistência, desobediência e desacato (arts. 328 a 331)"
+  },
+  {
+   "id": "c9325",
+   "tema": "apresist",
+   "p": "Desobedecer à ordem de parada da PRF?",
+   "r": "É desobediência (STJ, Tema 1060).",
+   "aula": "aula-14",
+   "bloco": 5,
+   "fonte": "Aula 14 · Usurpação, resistência, desobediência e desacato (arts. 328 a 331)"
+  },
+  {
+   "id": "c9326",
+   "tema": "apresist",
+   "p": "Desacato ainda é crime?",
+   "r": "Sim (STF, ADPF 496).",
+   "aula": "aula-14",
+   "bloco": 5,
+   "fonte": "Aula 14 · Usurpação, resistência, desobediência e desacato (arts. 328 a 331)"
+  },
+  {
+   "id": "c9327",
+   "tema": "apcorrup",
+   "p": "Policial recusou o dinheiro: corrupção ativa tentada?",
+   "r": "Não: consumada com a oferta (crime formal).",
+   "aula": "aula-14",
+   "bloco": 6,
+   "fonte": "Aula 14 · Tráfico de influência, corrupção ativa e exploração de prestígio (arts. 332, 333 e 357)"
+  },
+  {
+   "id": "c9328",
+   "tema": "apcorrup",
+   "p": "Pagar o que o funcionário pediu é corrupção ativa?",
+   "r": "Não: o art. 333 só tem oferecer e prometer.",
+   "aula": "aula-14",
+   "bloco": 6,
+   "fonte": "Aula 14 · Tráfico de influência, corrupção ativa e exploração de prestígio (arts. 332, 333 e 357)"
+  },
+  {
+   "id": "c9329",
+   "tema": "apcorrup",
+   "p": "Tráfico de influência x exploração de prestígio?",
+   "r": "Qualquer funcionário x juiz, jurado, MP, funcionário de justiça, perito, tradutor, intérprete ou testemunha.",
+   "aula": "aula-14",
+   "bloco": 6,
+   "fonte": "Aula 14 · Tráfico de influência, corrupção ativa e exploração de prestígio (arts. 332, 333 e 357)"
+  },
+  {
+   "id": "c9330",
+   "tema": "apdescam",
+   "p": "Descaminho x contrabando?",
+   "r": "Permitida sem imposto (1 a 4 anos) x proibida (2 a 5 anos).",
+   "aula": "aula-14",
+   "bloco": 7,
+   "fonte": "Aula 14 · Descaminho, contrabando e sonegação previdenciária (arts. 334, 334-A e 337-A)"
+  },
+  {
+   "id": "c9331",
+   "tema": "apdescam",
+   "p": "Transporte aéreo, marítimo ou fluvial?",
+   "r": "Pena em dobro.",
+   "aula": "aula-14",
+   "bloco": 7,
+   "fonte": "Aula 14 · Descaminho, contrabando e sonegação previdenciária (arts. 334, 334-A e 337-A)"
+  },
+  {
+   "id": "c9332",
+   "tema": "apdescam",
+   "p": "Insignificância no contrabando de cigarros?",
+   "r": "Até 1.000 maços, sem reiteração (STJ, Tema 1143).",
+   "aula": "aula-14",
+   "bloco": 7,
+   "fonte": "Aula 14 · Descaminho, contrabando e sonegação previdenciária (arts. 334, 334-A e 337-A)"
+  },
+  {
+   "id": "c9333",
+   "tema": "apdescam",
+   "p": "Confissão na sonegação previdenciária?",
+   "r": "Antes da ação fiscal extingue a punibilidade, salvo devedor contumaz (LC 225/2026).",
+   "aula": "aula-14",
+   "bloco": 7,
+   "fonte": "Aula 14 · Descaminho, contrabando e sonegação previdenciária (arts. 334, 334-A e 337-A)"
+  },
+  {
+   "id": "c9334",
+   "tema": "aplicit",
+   "p": "Multa mínima nos crimes de licitação?",
+   "r": "2% do valor do contrato (art. 337-P).",
+   "aula": "aula-14",
+   "bloco": 8,
+   "fonte": "Aula 14 · Administração pública estrangeira e licitações (arts. 337-B a 337-P)"
+  },
+  {
+   "id": "c9335",
+   "tema": "aplicit",
+   "p": "Tentar afastar licitante?",
+   "r": "Crime consumado: o art. 337-K é de atentado.",
+   "aula": "aula-14",
+   "bloco": 8,
+   "fonte": "Aula 14 · Administração pública estrangeira e licitações (arts. 337-B a 337-P)"
+  },
+  {
+   "id": "c9336",
+   "tema": "apjust1",
+   "p": "Descumprir medida protetiva de urgência?",
+   "r": "Art. 338-A (Lei 15.280/2025): 2 a 5 anos; fiança só pelo juiz.",
+   "aula": "aula-14",
+   "bloco": 9,
+   "fonte": "Aula 14 · Administração da Justiça I: reingresso, medidas protetivas, denunciação caluniosa e falso testemunho (arts. 338 a 344)"
+  },
+  {
+   "id": "c9337",
+   "tema": "apjust1",
+   "p": "Denunciação caluniosa x comunicação falsa?",
+   "r": "Aponta inocente x só comunica crime que não ocorreu.",
+   "aula": "aula-14",
+   "bloco": 9,
+   "fonte": "Aula 14 · Administração da Justiça I: reingresso, medidas protetivas, denunciação caluniosa e falso testemunho (arts. 338 a 344)"
+  },
+  {
+   "id": "c9338",
+   "tema": "apjust1",
+   "p": "Retratação no falso testemunho?",
+   "r": "Antes da sentença do processo, extingue a punibilidade.",
+   "aula": "aula-14",
+   "bloco": 9,
+   "fonte": "Aula 14 · Administração da Justiça I: reingresso, medidas protetivas, denunciação caluniosa e falso testemunho (arts. 338 a 344)"
+  },
+  {
+   "id": "c9339",
+   "tema": "apjust2",
+   "p": "Favorecimento pessoal x real?",
+   "r": "Ajuda a fugir (parente isento) x ajuda a garantir o proveito (sem isenção).",
+   "aula": "aula-14",
+   "bloco": 10,
+   "fonte": "Aula 14 · Administração da Justiça II e finanças públicas (arts. 345 a 359-H)"
+  },
+  {
+   "id": "c9340",
+   "tema": "apjust2",
+   "p": "Fraude processual para processo penal?",
+   "r": "Pena em dobro, mesmo antes do processo.",
+   "aula": "aula-14",
+   "bloco": 10,
+   "fonte": "Aula 14 · Administração da Justiça II e finanças públicas (arts. 345 a 359-H)"
   }
  ]
 }

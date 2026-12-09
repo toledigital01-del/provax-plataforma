@@ -1,0 +1,1137 @@
+{
+ "id": "aula-13",
+ "numero": 13,
+ "titulo": "Crimes contra a fé pública",
+ "resumoAula": "Moeda falsa, papéis e selos públicos, falsidade material e ideológica, certidões e atestados, uso de documento falso, falsa identidade, adulteração de sinal de veículo e fraude em concursos.",
+ "edital": "Edital PRF 2021, Direito Penal, item 6 (crimes contra a fé pública)",
+ "tempoEstimadoMin": 200,
+ "radar": {
+  "baseadoEm": "Questões da apostila e provas reais da Cebraspe (gabarito oficial nas que vieram das listas do QConcursos), com o art. 311 já na redação da Lei nº 14.562/2023 e as Súmulas 73, 522 e 546 do STJ.",
+  "peso": "Médio a alto: cai quase sempre falsidade material x ideológica, documentos equiparados, uso de documento falso, falsa identidade e adulteração de sinal de veículo, tema da rotina da PRF.",
+  "pegadinhasClassicas": [
+   "Nota grosseira não é moeda falsa: é estelionato, na Justiça Estadual.",
+   "Cheque e testamento particular são documento público; cartão é particular.",
+   "Falsidade ideológica: forma verdadeira, conteúdo falso; exige fim específico.",
+   "Mostrar CNH falsa a pedido do policial já é uso de documento falso.",
+   "Nome falso à polícia é crime (Súmula 522); fita isolante na placa é art. 311."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a113-b1",
+   "titulo": "Moeda falsa e crimes assimilados (arts. 289 a 292)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 289 a 292",
+    "texto": "Art. 289 - Falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro:\nPena - reclusão, de três a doze anos, e multa.\n§ 1º - Nas mesmas penas incorre quem, por conta própria ou alheia, importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação moeda falsa.\n§ 2º - Quem, tendo recebido de boa-fé, como verdadeira, moeda falsa ou alterada, a restitui à circulação, depois de conhecer a falsidade, é punido com detenção, de seis meses a dois anos, e multa.\n§ 3º - É punido com reclusão, de três a quinze anos, e multa, o funcionário público ou diretor, gerente, ou fiscal de banco de emissão que fabrica, emite ou autoriza a fabricação ou emissão:\nI - de moeda com título ou peso inferior ao determinado em lei;\nII - de papel-moeda em quantidade superior à autorizada.\n§ 4º - Nas mesmas penas incorre quem desvia e faz circular moeda, cuja circulação não estava ainda autorizada.\nArt. 290 - Formar cédula, nota ou bilhete representativo de moeda com fragmentos de cédulas, notas ou bilhetes verdadeiros; suprimir, em nota, cédula ou bilhete recolhidos, para o fim de restituí-los à circulação, sinal indicativo de sua inutilização; restituir à circulação cédula, nota ou bilhete em tais condições, ou já recolhidos para o fim de inutilização:\nPena - reclusão, de dois a oito anos, e multa.\nParágrafo único - O máximo da reclusão é elevado a doze anos e multa, se o crime é cometido por funcionário que trabalha na repartição onde o dinheiro se achava recolhido, ou nela tem fácil ingresso, em razão do cargo.\nArt. 291 - Fabricar, adquirir, fornecer, a título oneroso ou gratuito, possuir ou guardar maquinismo, aparelho, instrumento ou qualquer objeto especialmente destinado à falsificação de moeda:\nPena - reclusão, de dois a seis anos, e multa.\nArt. 292 - Emitir, sem permissão legal, nota, bilhete, ficha, vale ou título que contenha promessa de pagamento em dinheiro ao portador ou a que falte indicação do nome da pessoa a quem deva ser pago:\nPena - detenção, de um a seis meses, ou multa.\nParágrafo único - Quem recebe ou utiliza como dinheiro qualquer dos documentos referidos neste artigo incorre na pena de detenção, de quinze dias a três meses, ou multa."
+   },
+   "explicacao": "Os crimes contra a **fé pública** (arts. 289 a 311-A) protegem a **confiança** que todos depositam em moedas, documentos, sinais e identidades. A vítima principal é a **coletividade** (crime **vago**), e o falso precisa ser capaz de enganar (**imitatio veri**). **Moeda falsa** (art. 289) é **fabricar ou alterar** moeda metálica ou papel-moeda **de curso legal** no Brasil **ou no estrangeiro**: **3 a 12 anos e multa**. É crime **formal**: consuma-se com a falsificação, mesmo que a nota nunca circule. Quem **guarda, compra, vende ou põe em circulação** a moeda falsa tem a mesma pena (§ 1º). Quem a **recebeu de boa-fé** e, **depois de saber** que é falsa, a **repassa**, tem pena bem menor: **6 meses a 2 anos** (§ 2º). Não há forma culposa, e o STF e o STJ **não aplicam a insignificância**, qualquer que seja o valor. **Falsificação grosseira**, que não engana ninguém, **não é moeda falsa**: se usada para obter vantagem, é **estelionato**, da **Justiça Estadual** (Súmula 73 do STJ). A moeda falsa de verdade é julgada pela **Justiça Federal**. Os **petrechos** para falsificar moeda (art. 291) são crime **autônomo**, a título **oneroso ou gratuito**.",
+   "resumo": [
+    "Fé pública: vítima é a coletividade.",
+    "Moeda falsa: 3 a 12 anos; crime formal.",
+    "Recebeu de boa-fé e repassou: 6 meses a 2 anos.",
+    "Grosseira: estelionato, Justiça Estadual (Súmula 73).",
+    "Sem insignificância e sem forma culposa."
+   ],
+   "macete": "Engana? Moeda falsa (Federal). Não engana? Estelionato (Estadual).",
+   "pegadinhas": [
+    "Aplicar insignificância à nota falsa de pequeno valor.",
+    "Exigir que a moeda circule para consumar.",
+    "Tratar os petrechos como tentativa de moeda falsa."
+   ],
+   "questoes": [
+    {
+     "id": "a113-q01",
+     "tipo": "ce",
+     "enunciado": "Pratica o crime de moeda falsa aquele que, grosseiramente, falsifica papel-moeda em curso legal no país e com ele efetua compras no comércio, obtendo vantagem indevida em prejuízo de terceiros.",
+     "gabarito": "E",
+     "comentario": "A falsificação grosseira não tem aptidão para enganar, então não é moeda falsa. Como o agente obteve vantagem com ela, comete estelionato (Súmula 73 do STJ).",
+     "dispositivo": "CP, arts. 171 e 289; Súmula 73 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLC-AL, Perito Criminal · 2023"
+     }
+    },
+    {
+     "id": "a113-q02",
+     "tipo": "me",
+     "enunciado": "Com relação ao crime de moeda falsa, assinale a opção correta:",
+     "gabarito": "C",
+     "comentario": "Não existe moeda falsa culposa, mas a tentativa é possível, porque a falsificação pode ser fracionada. A moeda estrangeira precisa ter curso legal; não cabe arrependimento posterior; o crime se consuma com a falsificação; e os petrechos são crime autônomo (art. 291).",
+     "dispositivo": "CP, arts. 289 e 291",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · AL-CE, Analista · 2021"
+     },
+     "opcoes": [
+      "A conduta do agente pode recair sobre moeda estrangeira, ainda que não tenha curso legal no país de origem.",
+      "O crime é compatível com o instituto do arrependimento posterior, desde que o agente repare monetariamente o dano causado.",
+      "O tipo penal não admite a modalidade culposa, mas é punível a modalidade tentada.",
+      "O crime, em qualquer de suas hipóteses, consuma-se no momento em que a moeda é colocada em circulação, desde que a falsificação seja convincente.",
+      "Caracteriza o crime, em sua forma tentada, a guarda ou a aquisição de maquinário destinado à falsificação de moeda."
+     ]
+    },
+    {
+     "id": "a113-q03",
+     "tipo": "ce",
+     "enunciado": "Utilização de papel-moeda grosseiramente falsificado configura crime de moeda falsa; admite-se, no entanto, a aplicação do princípio da insignificância caso sejam grosseiramente falsificadas cédulas de pequeno valor.",
+     "gabarito": "E",
+     "comentario": "Há dois erros: a falsificação grosseira não é moeda falsa (pode ser estelionato), e a insignificância não se aplica à moeda falsa, porque o bem protegido é a fé pública.",
+     "dispositivo": "CP, art. 289; Súmula 73 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-RO, Procurador · 2019 · adaptada"
+     }
+    },
+    {
+     "id": "a113-q04",
+     "tipo": "ce",
+     "enunciado": "Considere que Carlos tenha sido preso ao tentar comprar produtos eletrônicos, utilizando cédulas grosseiramente falsificadas, em uma loja de departamentos localizada dentro de um shopping. Nesse caso, Carlos cometeu o crime de moeda falsa e deverá ser julgado pela justiça federal.",
+     "gabarito": "E",
+     "comentario": "Cédula grosseiramente falsificada não é moeda falsa: é estelionato (tentado, no caso), e a competência é da Justiça Estadual (Súmula 73 do STJ).",
+     "dispositivo": "CP, arts. 171 e 289; Súmula 73 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRF 6ª Região · Analista Judiciário · Área Judiciária · 2025"
+     }
+    },
+    {
+     "id": "a113-q05",
+     "tipo": "ce",
+     "enunciado": "Para a configuração dos crimes contra a fé pública, como o delito de moeda falsa, é prescindível a existência de um sujeito passivo específico e determinado.",
+     "gabarito": "C",
+     "comentario": "Os crimes contra a fé pública protegem a coletividade. Não precisa haver vítima certa e determinada.",
+     "dispositivo": "CP, Título X",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STJ · Analista Judiciário · Inspetor da Polícia Judicial · 2024"
+     }
+    },
+    {
+     "id": "a113-q06",
+     "tipo": "ce",
+     "enunciado": "Quem recebe de boa-fé uma nota falsa e, depois de descobrir a falsidade, a usa para pagar uma compra comete crime com pena menor que a da moeda falsa.",
+     "gabarito": "C",
+     "comentario": "É a forma privilegiada do art. 289, § 2º: detenção de 6 meses a 2 anos e multa.",
+     "dispositivo": "CP, art. 289, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q07",
+     "tipo": "ce",
+     "enunciado": "Guardar, de graça, máquina especialmente destinada a falsificar moeda é crime, ainda que nenhuma nota tenha sido fabricada.",
+     "gabarito": "C",
+     "comentario": "É o art. 291, crime autônomo, a título oneroso ou gratuito.",
+     "dispositivo": "CP, art. 291",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a113-b2",
+   "titulo": "Papéis públicos, selos e sinais públicos (arts. 293 a 296, 303 e 306)",
+   "incidencia": "baixa",
+   "lei": {
+    "artigo": "CP, arts. 293 a 296, 303 e 306",
+    "texto": "Art. 293 - Falsificar, fabricando-os ou alterando-os:\nI – selo destinado a controle tributário, papel selado ou qualquer papel de emissão legal destinado à arrecadação de tributo;\nII - papel de crédito público que não seja moeda de curso legal;\nIII - vale postal;\nIV - cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público;\nV - talão, recibo, guia, alvará ou qualquer outro documento relativo a arrecadação de rendas públicas ou a depósito ou caução por que o poder público seja responsável;\nVI - bilhete, passe ou conhecimento de empresa de transporte administrada pela União, por Estado ou por Município:\nPena - reclusão, de dois a oito anos, e multa.\n§ 1o Incorre na mesma pena quem:\nI – usa, guarda, possui ou detém qualquer dos papéis falsificados a que se refere este artigo;\nII – importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação selo falsificado destinado a controle tributário;\nIII – importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, produto ou mercadoria: a) em que tenha sido aplicado selo que se destine a controle tributário, falsificado; b) sem selo oficial, nos casos em que a legislação tributária determina a obrigatoriedade de sua aplicação.\n§ 2º - Suprimir, em qualquer desses papéis, quando legítimos, com o fim de torná-los novamente utilizáveis, carimbo ou sinal indicativo de sua inutilização:\nPena - reclusão, de um a quatro anos, e multa.\n§ 3º - Incorre na mesma pena quem usa, depois de alterado, qualquer dos papéis a que se refere o parágrafo anterior.\n§ 4º - Quem usa ou restitui à circulação, embora recebido de boa-fé, qualquer dos papéis falsificados ou alterados, a que se referem este artigo e o seu § 2º, depois de conhecer a falsidade ou alteração, incorre na pena de detenção, de seis meses a dois anos, ou multa.\n§ 5o Equipara-se a atividade comercial, para os fins do inciso III do § 1o, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em vias, praças ou outros logradouros públicos e em residências.\nArt. 294 - Fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de qualquer dos papéis referidos no artigo anterior:\nPena - reclusão, de um a três anos, e multa.\nArt. 295 - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.\nArt. 296 - Falsificar, fabricando-os ou alterando-os:\nI - selo público destinado a autenticar atos oficiais da União, de Estado ou de Município;\nII - selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião:\nPena - reclusão, de dois a seis anos, e multa.\n§ 1º - Incorre nas mesmas penas:\nI - quem faz uso do selo ou sinal falsificado;\nII - quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio.\nIII - quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos utilizados ou identificadores de órgãos ou entidades da Administração Pública.\n§ 2º - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.\nArt. 303 - Reproduzir ou alterar selo ou peça filatélica que tenha valor para coleção, salvo quando a reprodução ou a alteração está visivelmente anotada na face ou no verso do selo ou peça:\nPena - detenção, de um a três anos, e multa.\nParágrafo único - Na mesma pena incorre quem, para fins de comércio, faz uso do selo ou peça filatélica.\nArt. 306 - Falsificar, fabricando-o ou alterando-o, marca ou sinal empregado pelo poder público no contraste de metal precioso ou na fiscalização alfandegária, ou usar marca ou sinal dessa natureza, falsificado por outrem:\nPena - reclusão, de dois a seis anos, e multa.\nParágrafo único - Se a marca ou sinal falsificado é o que usa a autoridade pública para o fim de fiscalização sanitária, ou para autenticar ou encerrar determinados objetos, ou comprovar o cumprimento de formalidade legal:\nPena - reclusão ou detenção, de um a três anos, e multa."
+   },
+   "explicacao": "O art. 293 protege os **papéis públicos**: **selo de controle tributário**, papel de crédito público, vale postal, guia de arrecadação, bilhete de transporte público e outros. Falsificá-los dá **2 a 8 anos e multa**, e **usar, guardar ou possuir** o papel falso tem a mesma pena (§ 1º, I). Também responde quem, **no comércio**, mesmo **irregular ou de rua**, vende produto com **selo tributário falso** ou **sem o selo obrigatório** (§ 1º, III, e § 5º). O art. 296 é outra coisa: **selo ou sinal público** usado para **autenticar atos oficiais** da União, dos Estados ou dos Municípios e o **sinal público de tabelião**. Também é crime **alterar ou usar indevidamente** **marcas, logotipos e siglas** de órgãos públicos (§ 1º, III). Se o agente é **funcionário público** e se vale do cargo, a pena sobe **um sexto** (arts. 295 e 296, § 2º). Ficam no mesmo grupo a reprodução de **selo filatélico** de coleção (art. 303) e a falsificação de **marca de contraste de metal precioso** ou de **fiscalização alfandegária** (art. 306).",
+   "resumo": [
+    "Selo de controle tributário: art. 293 (papel público).",
+    "Selo para autenticar ato oficial e sinal de tabelião: art. 296.",
+    "Usar logotipo de órgão público indevidamente: art. 296, § 1º, III.",
+    "Funcionário que se vale do cargo: + 1/6.",
+    "Comércio de produto sem selo obrigatório também é crime."
+   ],
+   "macete": "Tributo = 293; autenticação = 296.",
+   "pegadinhas": [
+    "Chamar de art. 296 o selo de controle tributário.",
+    "Achar que só o falsificador responde, e não quem vende o produto.",
+    "Usar o aumento de 1/3 para o funcionário (é 1/6)."
+   ],
+   "questoes": [
+    {
+     "id": "a113-q08",
+     "tipo": "me",
+     "enunciado": "Agindo com consciência e vontade de criar documento como se verdadeiro fosse, Silvio falsificou sinal público de tabelião, fabricando-o, a fim de subscrever, como se tabelião substituto fosse, ato notarial de reconhecimento das firmas de Natalia e de Ana apostas em instrumento particular de cessão de direitos. Qual o tipo penal praticado por Silvio?",
+     "gabarito": "B",
+     "comentario": "Silvio fabricou o sinal público de tabelião: é o art. 296, II. Não há falso reconhecimento de firma (art. 300), que só o próprio tabelião ou funcionário no exercício da função comete.",
+     "dispositivo": "CP, arts. 296, II, e 300",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC, Juiz · 2023"
+     },
+     "opcoes": [
+      "falsificação de documento público.",
+      "falsificação de sinal público de tabelião.",
+      "falso reconhecimento de firma ou letra.",
+      "falsificação de papéis públicos.",
+      "uso de sinal público de tabelião falsificado."
+     ]
+    },
+    {
+     "id": "a113-q09",
+     "tipo": "me",
+     "enunciado": "De acordo com o Código Penal, o agente que altera selo destinado a controle tributário comete crime:",
+     "gabarito": "D",
+     "comentario": "O selo destinado a controle tributário está no art. 293, I: falsificação de papéis públicos. O art. 296 trata do selo que autentica atos oficiais.",
+     "dispositivo": "CP, arts. 293, I, e 296",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · SEFAZ-RS, Auditor · 2019"
+     },
+     "opcoes": [
+      "de reprodução ou adulteração de selo ou peça filatélica.",
+      "de falsificação de selo ou sinal público.",
+      "de falsidade ideológica.",
+      "de falsificação de papéis públicos.",
+      "contra a ordem tributária."
+     ]
+    },
+    {
+     "id": "a113-q10",
+     "tipo": "ce",
+     "enunciado": "Considere que, durante o cumprimento de medida judicialmente deferida de busca e apreensão, policiais federais encontrem, em uma fábrica clandestina, diversos selos de imposto sobre importação de produtos industrializados (IPI) falsificados que seriam posteriormente afixados em maços de cigarro fabricados naquele mesmo local, os quais, simulando procedência estrangeira, dariam aparência de autenticidade aos maços. Nessa hipótese, em relação aos selos, segundo o STJ, não há crime tributário contra a União, mas existe crime contra a fé pública.",
+     "gabarito": "C",
+     "comentario": "Para o STJ, os selos de IPI falsificados para dar aparência de autenticidade aos maços ofendem a fé pública (art. 293, I, do CP), sem configurar, por si sós, crime tributário contra a União.",
+     "dispositivo": "CP, art. 293, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Polícia Federal · Delegado de Polícia Federal · 2025"
+     }
+    },
+    {
+     "id": "a113-q11",
+     "tipo": "ce",
+     "enunciado": "Usar indevidamente o logotipo de um órgão público em mensagens para enganar pessoas pode configurar crime contra a fé pública previsto no Código Penal.",
+     "gabarito": "C",
+     "comentario": "É o art. 296, § 1º, III: alterar, falsificar ou fazer uso indevido de marcas, logotipos, siglas ou símbolos de órgãos ou entidades da Administração Pública.",
+     "dispositivo": "CP, art. 296, § 1º, III",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q12",
+     "tipo": "ce",
+     "enunciado": "O camelô que vende na rua cigarros sem o selo oficial exigido pela legislação tributária pode responder pelo art. 293 do Código Penal.",
+     "gabarito": "C",
+     "comentario": "É o § 1º, III, “b”, e o § 5º equipara a atividade comercial qualquer comércio irregular, inclusive em vias públicas.",
+     "dispositivo": "CP, art. 293, § 1º, III, “b”, e § 5º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q13",
+     "tipo": "ce",
+     "enunciado": "Se o funcionário público falsifica papel público prevalecendo-se do cargo, a pena é aumentada de um terço.",
+     "gabarito": "E",
+     "comentario": "O aumento é de um sexto (art. 295).",
+     "dispositivo": "CP, art. 295",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a113-b3",
+   "titulo": "Falsificação de documento público (art. 297)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 297",
+    "texto": "Art. 297 - Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro:\nPena - reclusão, de dois a seis anos, e multa.\n§ 1º - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.\n§ 2º - Para os efeitos penais, equiparam-se a documento público o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular.\n§ 3o Nas mesmas penas incorre quem insere ou faz inserir:\nI – na folha de pagamento ou em documento de informações que seja destinado a fazer prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório;\nII – na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa ou diversa da que deveria ter sido escrita;\nIII – em documento contábil ou em qualquer outro documento relacionado com as obrigações da empresa perante a previdência social, declaração falsa ou diversa da que deveria ter constado.\n§ 4o Nas mesmas penas incorre quem omite, nos documentos mencionados no § 3o, nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços."
+   },
+   "explicacao": "Aqui começa a **falsidade documental**. O art. 297 pune a **falsidade material**: **fabricar** um documento público falso (no todo ou em parte) ou **alterar** um documento público **verdadeiro**: **2 a 6 anos e multa**. O que se mexe é a **forma** do papel (rasura, montagem, troca de dados). Documento público é o feito por **funcionário público** no exercício da função. Para efeitos penais, também são **públicos** (§ 2º): o documento de **entidade paraestatal**, o **título ao portador ou transmissível por endosso** (como o **cheque**), as **ações de sociedade comercial**, os **livros mercantis** e o **testamento particular**. Inserir na **folha de pagamento** ou em documento para a **previdência** pessoa que não é segurado obrigatório, ou declaração falsa na **carteira de trabalho**, também é o art. 297 (§§ 3º e 4º). É crime **formal**: consuma-se com a falsificação, **sem** precisar usar o documento ou causar prejuízo. A falsificação precisa **parecer verdadeira** (imitatio veri); a **grosseira** não ofende a fé pública. **Funcionário** que se vale do cargo: **+ 1/6** (§ 1º).",
+   "resumo": [
+    "Falsidade material: mexe na forma do documento.",
+    "Pena: 2 a 6 anos e multa; funcionário + 1/6.",
+    "Equiparados: paraestatal, título ao portador (cheque), ações, livros mercantis, testamento particular.",
+    "Crime formal: não precisa usar nem causar prejuízo.",
+    "Falsificação grosseira não é crime de falso."
+   ],
+   "macete": "Cheque, ações, livros, testamento e paraestatal: “públicos” para o Penal.",
+   "pegadinhas": [
+    "Dizer que cheque falso é documento particular.",
+    "Exigir uso ou prejuízo para consumar.",
+    "Esquecer o testamento particular entre os equiparados."
+   ],
+   "questoes": [
+    {
+     "id": "a113-q14",
+     "tipo": "me",
+     "enunciado": "Durante a conferência de documentos vinculados a processo de cobrança, um assistente de arrecadação constatou que um particular havia alterado materialmente termo de parcelamento tributário verdadeiro, emitido pela prefeitura, tendo substituído o valor total da dívida e o número de parcelas. O documento foi apreendido antes de ser apresentado ou utilizado perante terceiros. Nessa situação hipotética, no que se refere aos crimes contra a fé pública, a conduta do particular configura",
+     "gabarito": "B",
+     "comentario": "O particular alterou materialmente (trocou valor e parcelas) um documento público verdadeiro: art. 297, consumado com a alteração, mesmo sem uso. Não é falsidade ideológica, porque a forma do documento foi mexida.",
+     "dispositivo": "CP, art. 297",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Prefeitura de Porto Velho · Assistente de Arrecadação · 2026"
+     },
+     "opcoes": [
+      "falsa identidade, pois o particular atribuiu ao documento situação tributária diversa da efetivamente existente.",
+      "falsificação de documento público, pois houve alteração material de documento público verdadeiro.",
+      "uso de documento falso, pois a adulteração do conteúdo equivale à utilização do documento perante a administração pública.",
+      "supressão de documento, pois a substituição de dados corresponde à ocultação parcial de documento verdadeiro.",
+      "falsidade ideológica, pois o documento permaneceu materialmente autêntico, embora contivesse informações contrárias à realidade."
+     ]
+    },
+    {
+     "id": "a113-q15",
+     "tipo": "ce",
+     "enunciado": "Configura crime de falsificação de documento público a alteração material de testamento particular, de livros mercantis e dos títulos ao portador ou transmissíveis por endosso.",
+     "gabarito": "C",
+     "comentario": "Testamento particular, livros mercantis e títulos ao portador ou transmissíveis por endosso são equiparados a documento público (art. 297, § 2º).",
+     "dispositivo": "CP, art. 297, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-DF · Delegado de Polícia · 2026"
+     }
+    },
+    {
+     "id": "a113-q16",
+     "tipo": "me",
+     "enunciado": "Assinale a opção correta em relação ao crime de falsificação de documento público.",
+     "gabarito": "D",
+     "comentario": "O § 3º, III, manda punir como falsificação de documento público quem insere declaração falsa em documento contábil ligado à previdência. A omissão de dados do segurado também é crime (§ 4º); entidades paraestatais e outros papéis privados são equiparados; o testamento particular é documento público; e o aumento é de um sexto.",
+     "dispositivo": "CP, art. 297, §§ 1º a 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-MS · Conselheiro Substituto · 2025"
+     },
+     "opcoes": [
+      "A omissão de dados do segurado em documentos destinados à previdência social constitui infração administrativa, mas não crime de falsificação de documento público.",
+      "A configuração de tal crime requer que o documento falsificado seja de natureza administrativa e tenha sido expedido por órgão estatal, não abrangendo documentos privados de relevância social.",
+      "O testamento particular não se equipara a documento público para fins penais, por isso eventual falsificação dele deve ser enquadrada como falsidade ideológica.",
+      "A inserção, em documento contábil de empresa, de informação falsa que produza efeitos perante a previdência social configura falsificação de documento público em forma especial.",
+      "A pena aplicável ao funcionário público que haja falsificado documento público em razão do cargo será aumentada em um terço."
+     ]
+    },
+    {
+     "id": "a113-q17",
+     "tipo": "ce",
+     "enunciado": "No crime de falsificação de documento público, na situação em que o documento seja fabricado pelo sujeito ativo, exige-se como requisito para a configuração do delito a imitatio veri, sem a qual a conduta não terá aptidão para lesionar a fé pública.",
+     "gabarito": "C",
+     "comentario": "A falsificação precisa ter aptidão para enganar (imitatio veri). Sem ela, a conduta não lesa a fé pública.",
+     "dispositivo": "CP, art. 297",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Polícia Federal · Delegado de Polícia Federal · 2025"
+     }
+    },
+    {
+     "id": "a113-q18",
+     "tipo": "ce",
+     "enunciado": "De regra, por ser um título ao portador, o cheque não é elencado como documento público para efeitos penais, sendo sua falsificação tipificada sob o título de falsificação de documento particular.",
+     "gabarito": "E",
+     "comentario": "O cheque é título transmissível por endosso e, por isso, equiparado a documento público (art. 297, § 2º). Sua falsificação é o art. 297.",
+     "dispositivo": "CP, art. 297, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STM · Técnico Judiciário · Agente de Polícia Judicial · 2025"
+     }
+    },
+    {
+     "id": "a113-q19",
+     "tipo": "ce",
+     "enunciado": "Comete o crime de falsificação de documento público o servidor responsável pela folha que insere pessoa que não esteja na condição de segurado obrigatório em documento destinado a fazer prova perante a previdência social.",
+     "gabarito": "C",
+     "comentario": "É a previsão literal do art. 297, § 3º, I: o legislador tratou como falsificação de documento público inserir, em documento para a previdência, quem não é segurado obrigatório.",
+     "dispositivo": "CP, art. 297, § 3º, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPC-SC, Procurador · 2022"
+     }
+    },
+    {
+     "id": "a113-q20",
+     "tipo": "ce",
+     "enunciado": "Ao funcionário público que, prevalecendo-se do cargo, falsificar documento público aplicar-se-á a mesma penalidade cominada aos demais agentes.",
+     "gabarito": "E",
+     "comentario": "O funcionário que se vale do cargo tem a pena aumentada de um sexto (art. 297, § 1º). A pena não é igual.",
+     "dispositivo": "CP, art. 297, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-PB, Auditor · 2022"
+     }
+    },
+    {
+     "id": "a113-q21",
+     "tipo": "ce",
+     "enunciado": "Crime de falsidade material de documento público se consuma com a efetiva utilização do documento público falsificado e a ocorrência de prejuízo.",
+     "gabarito": "E",
+     "comentario": "O art. 297 se consuma com a falsificação ou alteração. Usar o documento e causar prejuízo não são necessários.",
+     "dispositivo": "CP, art. 297",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-RO, Procurador · 2019 · adaptada"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a113-b4",
+   "titulo": "Documento particular e cartão de crédito ou débito (art. 298)",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, art. 298",
+    "texto": "Art. 298 - Falsificar, no todo ou em parte, documento particular ou alterar documento particular verdadeiro:\nPena - reclusão, de um a cinco anos, e multa.\nParágrafo único. Para fins do disposto no caput, equipara-se a documento particular o cartão de crédito ou débito."
+   },
+   "explicacao": "O art. 298 é a **falsidade material** do **documento particular**: fabricá-lo falso ou alterar um verdadeiro. Pena: **1 a 5 anos e multa**. Documento particular é o feito por **particulares** e que **não** está na lista do art. 297, § 2º: um **contrato** entre pessoas, um **recibo**, uma **declaração** assinada. Desde a Lei nº 12.737/2012, o **cartão de crédito ou de débito** é **equiparado a documento particular** (parágrafo único). Por isso, **clonar ou falsificar cartão** é **falsidade material** de documento particular, e **não** falsidade ideológica. Cuidado com a lista: **cartão** é particular, mas **cheque** e **testamento particular** são equiparados a **público**. Ao contrário do art. 297, **não há** aumento para funcionário público no art. 298.",
+   "resumo": [
+    "Documento particular: 1 a 5 anos e multa.",
+    "Cartão de crédito ou débito = documento particular.",
+    "Clonar cartão: falsidade material, não ideológica.",
+    "Cheque e testamento particular: equiparados a público.",
+    "Sem aumento para funcionário no art. 298."
+   ],
+   "macete": "Cartão é particular; cheque é público.",
+   "pegadinhas": [
+    "Dizer que clonagem de cartão é falsidade ideológica.",
+    "Colocar o testamento particular no art. 298.",
+    "Achar que o cartão é documento público."
+   ],
+   "questoes": [
+    {
+     "id": "a113-q22",
+     "tipo": "me",
+     "enunciado": "Com base na lei penal, configura crime de falsificação de documento particular o ato de falsificar:",
+     "gabarito": "C",
+     "comentario": "Só o cartão de crédito ou débito é equiparado a documento particular (art. 298, parágrafo único). Os demais itens estão no art. 297, § 2º, e são equiparados a documento público.",
+     "dispositivo": "CP, arts. 297, § 2º, e 298, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRT8, Oficial de Justiça · 2022"
+     },
+     "opcoes": [
+      "testamento particular.",
+      "livros mercantis.",
+      "cartão de crédito ou débito.",
+      "ações de sociedade comercial.",
+      "título ao portador ou título transmissível por endosso."
+     ]
+    },
+    {
+     "id": "a113-q23",
+     "tipo": "ce",
+     "enunciado": "A falsificação de um cartão de débito emitido por banco privado é considerada falsidade ideológica.",
+     "gabarito": "E",
+     "comentario": "Falsificar o cartão é mexer na sua forma: falsidade material de documento particular (art. 298, parágrafo único), e não ideológica.",
+     "dispositivo": "CP, art. 298, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-SC, Auditor · 2022"
+     }
+    },
+    {
+     "id": "a113-q24",
+     "tipo": "ce",
+     "enunciado": "Caso um indivíduo falsifique um cartão de crédito ou um testamento particular, ele será submetido, no caso de condenação, às penas previstas no delito de falsificação de documento particular.",
+     "gabarito": "E",
+     "comentario": "O cartão é documento particular, mas o testamento particular é equiparado a documento público (art. 297, § 2º). Quem o falsifica responde pelo art. 297.",
+     "dispositivo": "CP, arts. 297, § 2º, e 298",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-PB, Auditor · 2022"
+     }
+    },
+    {
+     "id": "a113-q25",
+     "tipo": "ce",
+     "enunciado": "A prática da clonagem de cartão de crédito constitui o crime de falsidade ideológica.",
+     "gabarito": "E",
+     "comentario": "Clonar cartão é falsificar sua estrutura: falsidade material de documento particular, por equiparação (art. 298, parágrafo único).",
+     "dispositivo": "CP, art. 298, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TC-DF · Procurador · 2024"
+     }
+    },
+    {
+     "id": "a113-q26",
+     "tipo": "ce",
+     "enunciado": "Alterar o valor escrito em um contrato verdadeiro de aluguel firmado entre dois particulares configura falsificação de documento particular.",
+     "gabarito": "C",
+     "comentario": "É alterar documento particular verdadeiro: art. 298.",
+     "dispositivo": "CP, art. 298",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q27",
+     "tipo": "ce",
+     "enunciado": "O funcionário público que falsifica documento particular prevalecendo-se do cargo tem a pena aumentada de um sexto, por previsão expressa do art. 298.",
+     "gabarito": "E",
+     "comentario": "O art. 298 não tem esse aumento. Ele existe nos arts. 297, § 1º, e 299, parágrafo único.",
+     "dispositivo": "CP, arts. 297, § 1º, 298 e 299",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a113-b5",
+   "titulo": "Falsidade ideológica (art. 299)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 299",
+    "texto": "Art. 299 - Omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante:\nPena - reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão de um a três anos, e multa, de quinhentos mil réis a cinco contos de réis, se o documento é particular.\nParágrafo único - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, ou se a falsificação ou alteração é de assentamento de registro civil, aumenta-se a pena de sexta parte."
+   },
+   "explicacao": "Na **falsidade ideológica** o documento é **materialmente verdadeiro**: papel, carimbo e assinatura são autênticos, mas o **conteúdo é mentiroso**. As condutas são **omitir** declaração que devia constar, **inserir** declaração falsa ou **fazer inserir** (levar outra pessoa, como o escrivão, a escrever a mentira). Vale para documento **público** (**1 a 5 anos**) e **particular** (**1 a 3 anos**): as penas são **diferentes**. Exige **dolo específico**: o fim de **prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante**; sem ele, não há crime. É crime **formal**: não precisa haver dano. Aumenta **um sexto** se o agente é **funcionário** que se vale do cargo ou se o falso é em **registro civil**, seja o documento público ou particular. Exemplos de prova: registrar **boletim de ocorrência** falso de **perda de CNH** para se precaver numa fiscalização (falsidade ideológica, porque perder a CNH não é crime) e a servidora que declara endereço falso para dar vaga em creche. Já mentir na declaração do **imposto de renda** para pagar menos é **crime tributário** (Lei nº 8.137/1990), não o art. 299. Para o STJ, informação falsa no **currículo Lattes** é **atípica**.",
+   "resumo": [
+    "Documento verdadeiro na forma, mentiroso no conteúdo.",
+    "Omitir, inserir ou fazer inserir.",
+    "Público: 1 a 5; particular: 1 a 3 anos.",
+    "Exige fim de prejudicar direito, criar obrigação ou alterar a verdade.",
+    "Funcionário ou registro civil: + 1/6."
+   ],
+   "macete": "Material mexe no papel; ideológica mexe na ideia.",
+   "pegadinhas": [
+    "Dizer que a falsidade ideológica exige alterar a forma do documento.",
+    "Achar que só vale para documento público.",
+    "Exigir dano efetivo para consumar."
+   ],
+   "questoes": [
+    {
+     "id": "a113-q28",
+     "tipo": "ce",
+     "enunciado": "Para que o crime de falsidade ideológica se configure, é necessário que o objeto da conduta seja a inserção de declarações falsas em documentos públicos, não se configurando esse tipo penal no caso de documentos particulares.",
+     "gabarito": "E",
+     "comentario": "A falsidade ideológica vale para documento público e particular; só a pena muda (1 a 5 anos ou 1 a 3 anos).",
+     "dispositivo": "CP, art. 299",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2020 · 3ª turma, 1ª prova"
+     }
+    },
+    {
+     "id": "a113-q29",
+     "tipo": "ce",
+     "enunciado": "Para a configuração do crime de falsidade ideológica, é imprescindível a ocorrência de dano efetivo mediante a apresentação do documento cuja verdade foi juridicamente alterada.",
+     "gabarito": "E",
+     "comentario": "É crime formal: consuma-se com a omissão ou a inserção, feita com o fim exigido, sem precisar de dano efetivo.",
+     "dispositivo": "CP, art. 299",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLC-AL, Perito · 2023"
+     }
+    },
+    {
+     "id": "a113-q30",
+     "tipo": "me",
+     "enunciado": "Lauro, condutor não habilitado, para se precaver em eventual fiscalização, foi a uma delegacia e registrou boletim de ocorrência de perda de CNH inexistente. A conduta de Lauro configurou:",
+     "gabarito": "A",
+     "comentario": "Perder a CNH não é crime, então não há comunicação falsa de crime (art. 340). Lauro fez inserir no boletim de ocorrência, documento público, uma informação falsa sobre fato juridicamente relevante: falsidade ideológica.",
+     "dispositivo": "CP, arts. 299 e 340",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLITEC-RO, Perito · 2022"
+     },
+     "opcoes": [
+      "falsidade ideológica.",
+      "falsidade de documento público.",
+      "comunicação falsa de crime ou contravenção.",
+      "falsidade de documento particular.",
+      "denunciação caluniosa."
+     ]
+    },
+    {
+     "id": "a113-q31",
+     "tipo": "me",
+     "enunciado": "Segundo entendimento do STJ, inserir informação falsa em currículo Lattes configura:",
+     "gabarito": "B",
+     "comentario": "O STJ entendeu que o currículo Lattes não é documento para fins penais: é um cadastro preenchido pelo próprio interessado, cujas informações precisam ser conferidas por quem as usa. A conduta é atípica.",
+     "dispositivo": "CP, art. 299 (jurisprudência do STJ)",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN, Agente de Inteligência · 2018"
+     },
+     "opcoes": [
+      "crime de falsificação de documento particular.",
+      "conduta atípica.",
+      "crime de falsidade ideológica.",
+      "crime de estelionato.",
+      "crime de falsificação de documento público."
+     ]
+    },
+    {
+     "id": "a113-q32",
+     "tipo": "me",
+     "enunciado": "Joana, servidora pública municipal, inseriu em documento oficial declaração falsa sobre a residência de um morador local, com o objetivo de permitir a ele acesso a uma vaga em creche pública da localidade. Nessa situação hipotética, de acordo com as disposições do Código Penal, a conduta de Joana configura crime de",
+     "gabarito": "A",
+     "comentario": "Joana inseriu declaração falsa em documento oficial, que é público, para alterar a verdade sobre fato relevante: falsidade ideológica de documento público, com aumento de um sexto por ser funcionária que se valeu do cargo.",
+     "dispositivo": "CP, art. 299 e parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-RR · Titular de Serviços de Notas e de Registros · 2025"
+     },
+     "opcoes": [
+      "falsidade ideológica em documento público, com causa de aumento de pena em razão de a agente ter praticado a ação no exercício da função pública.",
+      "falsidade ideológica de documento particular, com causa de aumento de pena pelo fato de a agente da ação ser funcionária pública.",
+      "falso reconhecimento de firma ou letra, dada a inserção de informação falsa em documento público no exercício da função pública.",
+      "emissão de certidão ideologicamente falsa, com pena de detenção, pois houve atestado de fato inverídico para a obtenção de vantagem de interesse público.",
+      "falsidade material de certidão, pois houve alteração de documento oficial para a obtenção de serviço público."
+     ]
+    },
+    {
+     "id": "a113-q33",
+     "tipo": "ce",
+     "enunciado": "O Código Penal comina penas diferentes nas hipóteses de falsidade ideológica, a depender da natureza pública ou particular do documento.",
+     "gabarito": "C",
+     "comentario": "Documento público: 1 a 5 anos e multa; particular: 1 a 3 anos e multa.",
+     "dispositivo": "CP, art. 299",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TSE · Técnico Judiciário · Agente da Polícia Judicial · 2024"
+     }
+    },
+    {
+     "id": "a113-q34",
+     "tipo": "me",
+     "enunciado": "Em relação ao crime de falsidade ideológica, assinale a opção correta.",
+     "gabarito": "C",
+     "comentario": "O aumento de um sexto do parágrafo único vale para o funcionário que se vale do cargo, seja o documento público ou particular. A falsidade ideológica não mexe na forma; exige fim específico, mas não só o de prejudicar terceiros; a omissão também é crime; e as penas variam conforme o documento.",
+     "dispositivo": "CP, art. 299",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-MS · Procurador de Contas · 2023"
+     },
+     "opcoes": [
+      "O delito de falsidade ideológica envolve a utilização de documentos materialmente modificados.",
+      "A configuração do delito de falsidade ideológica exige a comprovação da intenção de prejudicar terceiros.",
+      "A pena é aumentada caso o agente da falsificação seja funcionário público, desde que este pratique a conduta prevalecendo-se do cargo, independentemente da natureza pública ou particular do documento.",
+      "A omissão de declaração que deveria constar de documento público ou particular não caracteriza o crime de falsidade ideológica.",
+      "Independentemente da natureza pública ou particular do documento, a conduta recebe idêntica punição."
+     ]
+    },
+    {
+     "id": "a113-q35",
+     "tipo": "me",
+     "enunciado": "Em relação aos crimes contra a fé pública e a administração pública, assinale a opção correta.",
+     "gabarito": "D",
+     "comentario": "Sem o fim específico (prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante), não há falsidade ideológica. Cartão é documento particular, não moeda; corrupção não exige pagamento; e livros mercantis são equiparados a documento público.",
+     "dispositivo": "CP, arts. 297, § 2º, 298 e 299",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · SEFAZ-SE · Auditor Técnico de Tributos · 2022"
+     },
+     "opcoes": [
+      "A conduta de falsificar cartão de crédito ou de débito configura, por equiparação, a infração penal de falsificação de moeda.",
+      "O pagamento de vantagem indevida que tenha sido oferecida ou solicitada é requisito necessário para a consumação dos crimes de corrupção ativa e passiva.",
+      "O crime de supressão de documento e o crime de extravio, sonegação ou inutilização de livro serão punidos na forma tentada se não ocorrer prejuízo nem a destruição total do objeto.",
+      "A inexistência do dolo específico, como a finalidade de alterar a verdade sobre fato juridicamente relevante, por exemplo, acarreta a atipicidade do crime de falsidade ideológica.",
+      "A conduta do empresário que, dolosamente, altera informações dos livros mercantis relativas ao seu estabelecimento comercial configura falsificação de documento particular."
+     ]
+    },
+    {
+     "id": "a113-q36",
+     "tipo": "ce",
+     "enunciado": "Configura o crime de falsidade ideológica fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, para eximir-se, total ou parcialmente, do pagamento do imposto sobre a renda das pessoas físicas (IRPF).",
+     "gabarito": "E",
+     "comentario": "Declarar falsamente ou omitir rendas para não pagar imposto de renda é crime contra a ordem tributária (Lei nº 8.137/1990), lei especial que prevalece sobre o art. 299.",
+     "dispositivo": "Lei nº 8.137/1990, arts. 1º e 2º; CP, art. 299",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Polícia Federal · Perito Criminal Federal · Área 1 · 2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a113-b6",
+   "titulo": "Firma, certidões e atestado médico falsos (arts. 300 a 302)",
+   "incidencia": "baixa",
+   "lei": {
+    "artigo": "CP, arts. 300 a 302",
+    "texto": "Art. 300 - Reconhecer, como verdadeira, no exercício de função pública, firma ou letra que o não seja:\nPena - reclusão, de um a cinco anos, e multa, se o documento é público; e de um a três anos, e multa, se o documento é particular.\nArt. 301 - Atestar ou certificar falsamente, em razão de função pública, fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem:\nPena - detenção, de dois meses a um ano.\n§ 1º - Falsificar, no todo ou em parte, atestado ou certidão, ou alterar o teor de certidão ou de atestado verdadeiro, para prova de fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem:\nPena - detenção, de três meses a dois anos.\n§ 2º - Se o crime é praticado com o fim de lucro, aplica-se, além da pena privativa de liberdade, a de multa.\nArt. 302 - Dar o médico, no exercício da sua profissão, atestado falso:\nPena - detenção, de um mês a um ano.\nParágrafo único - Se o crime é cometido com o fim de lucro, aplica-se também multa."
+   },
+   "explicacao": "O **falso reconhecimento de firma ou letra** (art. 300) é crime **próprio**: só o comete quem tem **função pública** de reconhecer firmas, como o **tabelião**, ao reconhecer como verdadeira uma assinatura que **sabe** ser falsa. A vítima é o **Estado** e, também, quem for prejudicado. Não há forma culposa. A **certidão ou atestado ideologicamente falso** (art. 301) é o **funcionário** que atesta, **em razão da função**, fato falso para alguém obter **cargo público, isenção ou outra vantagem**: pena **baixa**, de **2 meses a 1 ano**. Se alguém **falsifica materialmente** um atestado ou certidão com esse fim, é o § 1º (**3 meses a 2 anos**); com **fim de lucro**, soma-se **multa** (§ 2º). Para o STJ, usar **certidão negativa de débito falsa** para averbar obra no cartório se enquadra nesse tipo. A **falsidade de atestado médico** (art. 302) é crime **próprio do médico** que, no exercício da profissão, dá **atestado falso**: **1 mês a 1 ano**, mais multa se houver lucro. Quem **não é médico** e preenche atestado em nome de um não comete o art. 302, e sim outro falso.",
+   "resumo": [
+    "Falso reconhecimento de firma: só quem tem a função (tabelião).",
+    "Certidão ideologicamente falsa: funcionário, 2 meses a 1 ano.",
+    "Atestado ou certidão materialmente falsos: § 1º.",
+    "Atestado médico falso: só o médico (art. 302).",
+    "Fim de lucro: soma multa."
+   ],
+   "macete": "Art. 302 é do médico; quem não é médico cai em outro falso.",
+   "pegadinhas": [
+    "Dizer que qualquer pessoa comete o art. 300.",
+    "Enquadrar no art. 302 o enfermeiro que falsifica atestado.",
+    "Confundir a certidão do art. 301 com a falsificação de documento público."
+   ],
+   "questoes": [
+    {
+     "id": "a113-q37",
+     "tipo": "me",
+     "enunciado": "Paulo, tabelião, no exercício da sua função pública, reconheceu como verdadeira uma falsa assinatura, por extenso, aposta em um documento, embora tivesse conhecimento de sua falsidade. Assinale a opção correta:",
+     "gabarito": "D",
+     "comentario": "O sujeito passivo é o Estado e, também, quem foi prejudicado. O crime é próprio (exige a função pública), não tem forma culposa, admite omissão imprópria e, para a doutrina majoritária, admite tentativa.",
+     "dispositivo": "CP, art. 300",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC, Remoção · 2023"
+     },
+     "opcoes": [
+      "O delito pressupõe comportamento comissivo, não cabendo na forma de omissão imprópria.",
+      "Paulo cometeu crime comum quanto ao sujeito ativo.",
+      "Há previsão legal da modalidade culposa do delito.",
+      "O sujeito passivo é o Estado, além das pessoas eventualmente prejudicadas pela conduta.",
+      "Inadmite-se a tentativa, pois o crime se consuma quando o agente, mesmo sabendo da falsidade, reconhece a assinatura como verdadeira."
+     ]
+    },
+    {
+     "id": "a113-q38",
+     "tipo": "ce",
+     "enunciado": "De acordo com o Código Penal, é tipificado como crime de falsificação de documento público: a certificação falsa, na função pública, de fato que habilite alguém a obter cargo público.",
+     "gabarito": "E",
+     "comentario": "Certificar falsamente, em razão de função pública, fato que habilita alguém a obter cargo é o tipo específico do art. 301, caput, e não o art. 297.",
+     "dispositivo": "CP, art. 301",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-RO, Analista · 2019"
+     }
+    },
+    {
+     "id": "a113-q39",
+     "tipo": "me",
+     "enunciado": "Paulo, com o intuito de obter vantagem, utilizou-se de certidão negativa de débito falsa para fins de averbação de obra de construção civil junto ao cartório de registro de imóveis. Nessa situação, de acordo com o entendimento do STJ, a conduta praticada por Paulo caracteriza o crime de",
+     "gabarito": "C",
+     "comentario": "Para o STJ, usar certidão negativa de débito falsa para averbar obra no registro de imóveis se enquadra na falsidade material de atestado ou certidão (art. 301, § 1º), tipo específico.",
+     "dispositivo": "CP, art. 301, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-PE · Titular de Serviços de Notas e de Registros · 2024"
+     },
+     "opcoes": [
+      "falsificação de papéis públicos.",
+      "falsidade ideológica.",
+      "falsidade material de atestado ou certidão.",
+      "falsificação de documento público.",
+      "falsificação de documento particular."
+     ]
+    },
+    {
+     "id": "a113-q40",
+     "tipo": "ce",
+     "enunciado": "Considere que um enfermeiro tenha se apropriado de formulários de atestados médicos devidamente carimbados em nome de determinado médico e tenha passado a utilizá-los para emitir atestados médicos falsos para terceiros, com o fito de lucro. Nessa situação, conforme as disposições do Código Penal, a conduta do enfermeiro caracteriza o crime de falsidade de atestado médico.",
+     "gabarito": "E",
+     "comentario": "A falsidade de atestado médico (art. 302) é crime próprio do médico. O enfermeiro que usa formulários carimbados de um médico para emitir atestados falsos responde por outro crime de falso, e não pelo art. 302.",
+     "dispositivo": "CP, art. 302",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STJ · Analista Judiciário · Inspetor da Polícia Judicial · 2024"
+     }
+    },
+    {
+     "id": "a113-q41",
+     "tipo": "ce",
+     "enunciado": "O médico que, no exercício da profissão, fornece atestado falso a um paciente para justificar falta ao trabalho, cobrando por isso, responde pelo art. 302 com pena de detenção e multa.",
+     "gabarito": "C",
+     "comentario": "O art. 302 pune o médico com detenção de 1 mês a 1 ano; com fim de lucro, aplica-se também multa.",
+     "dispositivo": "CP, art. 302 e parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a113-b7",
+   "titulo": "Uso de documento falso e supressão de documento (arts. 304 e 305)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 304 e 305",
+    "texto": "Art. 304 - Fazer uso de qualquer dos papéis falsificados ou alterados, a que se referem os arts. 297 a 302:\nPena - a cominada à falsificação ou à alteração.\nArt. 305 - Destruir, suprimir ou ocultar, em benefício próprio ou de outrem, ou em prejuízo alheio, documento público ou particular verdadeiro, de que não podia dispor:\nPena - reclusão, de dois a seis anos, e multa, se o documento é público, e reclusão, de um a cinco anos, e multa, se o documento é particular."
+   },
+   "explicacao": "**Usar** qualquer dos papéis falsos dos arts. 297 a 302 é crime (art. 304), com a **mesma pena** da falsificação correspondente: CNH falsa usa a pena do documento público; atestado médico falso, a do art. 302. É crime **instantâneo** e de **mera conduta**: consuma-se com a apresentação, **sem** precisar obter vantagem. Vale **mesmo quando o documento é exigido** pelo policial numa abordagem: mostrar CNH falsa quando o PRF pede os documentos é uso de documento falso. Também não há **autodefesa** que torne atípico usar documento falso para esconder a situação irregular. Quem **falsifica e depois usa** responde só por **um** crime (o uso é exaurimento do falso). Para o STJ, a competência no uso é definida pelo **órgão a quem o documento foi apresentado** (Súmula 546). Se o falso serve só para um estelionato e se esgota nele, é absorvido (Súmula 17, vista na aula 10). A **supressão de documento** (art. 305) é **destruir, suprimir ou ocultar** documento **verdadeiro** de que **não podia dispor**, em benefício próprio ou de outro ou em prejuízo alheio.",
+   "resumo": [
+    "Uso de documento falso: mesma pena do falso usado.",
+    "Consuma com a apresentação, mesmo exigida pelo policial.",
+    "Sem autodefesa para usar documento falso.",
+    "Falsificou e usou: um crime só.",
+    "Supressão: destruir ou ocultar documento verdadeiro."
+   ],
+   "macete": "Pediu e ele mostrou o falso: já é crime.",
+   "pegadinhas": [
+    "Achar que o uso exige vantagem obtida.",
+    "Achar atípico mostrar CNH falsa porque o policial pediu.",
+    "Somar falsificação e uso para o mesmo agente."
+   ],
+   "questoes": [
+    {
+     "id": "a113-q42",
+     "tipo": "ce",
+     "enunciado": "Documento falso e documento falsificado são conceitos distintos: no primeiro, o suporte no qual estão inseridas as informações não é autêntico; no segundo, o suporte é autêntico, mas materialmente adulterado.",
+     "gabarito": "C",
+     "comentario": "O documento falso é fabricado do zero (suporte não autêntico); o falsificado é um documento verdadeiro alterado. Os dois são falsidade material (arts. 297 e 298).",
+     "dispositivo": "CP, arts. 297 e 298",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2020 · 3ª turma, 2ª prova"
+     }
+    },
+    {
+     "id": "a113-q43",
+     "tipo": "me",
+     "enunciado": "Em um cartório de notas, Tatiana apresentou uma carteira de identidade com a sua foto, mas com o nome de outra pessoa — que havia produzido a completa falsificação do documento com impressora eletrônica colorida. Tatiana se passou pela subscritora de documentos de quitação de dívidas, visando ao cancelamento de protestos. A escrevente desconfiou, chamou a supervisora, e o tabelião, após questionar Tatiana, obteve a confissão da falsidade e acionou a polícia. Sobre a conduta de Tatiana:",
+     "gabarito": "E",
+     "comentario": "Tatiana não falsificou: usou documento falsificado por outra pessoa (art. 304). O crime é instantâneo e de mera conduta, consuma-se com a apresentação e não exige proveito. Não é falsidade grosseira, pois enganou de início os funcionários do cartório.",
+     "dispositivo": "CP, art. 304",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC, Juiz · 2023"
+     },
+     "opcoes": [
+      "cometeu o delito de falsificação de documento público.",
+      "a conduta é atípica, pela falsidade grosseira do documento.",
+      "cometeu delito cuja consumação depende da obtenção de proveito ou do prejuízo pretendido.",
+      "o delito praticado admite tanto a forma omissiva quanto a comissiva.",
+      "praticou delito de mera atividade e instantâneo."
+     ]
+    },
+    {
+     "id": "a113-q44",
+     "tipo": "ce",
+     "enunciado": "Celso, maior e capaz, foi abordado por policiais que lhe pediram os documentos do veículo e a carteira de habilitação, e apresentou uma habilitação falsa. Nessa situação, a conduta de Celso é atípica, pois a apresentação do documento falso decorreu de circunstância alheia à sua vontade.",
+     "gabarito": "E",
+     "comentario": "Há uso de documento falso (art. 304) mesmo quando o documento é exigido pela autoridade.",
+     "dispositivo": "CP, art. 304",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-BA · Investigador de Polícia · 2013"
+     }
+    },
+    {
+     "id": "a113-q45",
+     "tipo": "ce",
+     "enunciado": "O uso de documento falso para ocultar situação irregular no país é considerado conduta atípica em razão do exercício da autodefesa do agente.",
+     "gabarito": "E",
+     "comentario": "Usar documento falso para esconder a situação irregular não é autodefesa: a conduta é típica (art. 304).",
+     "dispositivo": "CP, art. 304",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TC-DF · Procurador · 2024"
+     }
+    },
+    {
+     "id": "a113-q46",
+     "tipo": "ce",
+     "enunciado": "Para o STJ, a competência para julgar o uso de documento falso é definida pela entidade ou órgão ao qual o documento foi apresentado, e não pelo órgão que o expediu.",
+     "gabarito": "C",
+     "comentario": "É a Súmula 546 do STJ.",
+     "dispositivo": "CP, art. 304; Súmula 546 do STJ",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q47",
+     "tipo": "ce",
+     "enunciado": "Quem rasga, para prejudicar o vendedor, o único recibo verdadeiro de um negócio do qual não podia dispor comete supressão de documento.",
+     "gabarito": "C",
+     "comentario": "É o art. 305: destruir documento verdadeiro de que não podia dispor, em prejuízo alheio.",
+     "dispositivo": "CP, art. 305",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a113-b8",
+   "titulo": "Falsa identidade e documento de identidade alheio (arts. 307 a 310)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, arts. 307 a 310",
+    "texto": "Art. 307 - Atribuir-se ou atribuir a terceiro falsa identidade para obter vantagem, em proveito próprio ou alheio, ou para causar dano a outrem:\nPena - detenção, de três meses a um ano, ou multa, se o fato não constitui elemento de crime mais grave.\nArt. 308 - Usar, como próprio, passaporte, título de eleitor, caderneta de reservista ou qualquer documento de identidade alheia ou ceder a outrem, para que dele se utilize, documento dessa natureza, próprio ou de terceiro:\nPena - detenção, de quatro meses a dois anos, e multa, se o fato não constitui elemento de crime mais grave.\nArt. 309 - Usar o estrangeiro, para entrar ou permanecer no território nacional, nome que não é o seu:\nPena - detenção, de um a três anos, e multa.\nParágrafo único - Atribuir a estrangeiro falsa qualidade para promover-lhe a entrada em território nacional:\nPena - reclusão, de um a quatro anos, e multa.\nArt. 310 - Prestar-se a figurar como proprietário ou possuidor de ação, título ou valor pertencente a estrangeiro, nos casos em que a este é vedada por lei a propriedade ou a posse de tais bens:\nPena - detenção, de seis meses a três anos, e multa."
+   },
+   "explicacao": "**Falsa identidade** (art. 307) é **atribuir-se** ou **atribuir a outra pessoa** identidade falsa (nome, idade, filiação, profissão) **para obter vantagem** ou **causar dano**: **3 meses a 1 ano, ou multa**. É **subsidiário**: só se aplica se o fato **não** for crime mais grave. Aqui não há documento: é a **mentira verbal** sobre quem se é. A **Súmula 522 do STJ** fecha a questão: dar nome falso à **polícia**, mesmo para **fugir da prisão** ou esconder antecedentes, é **crime**, e **não** autodefesa. O art. 308 é diferente: **usar como próprio** documento de identidade **verdadeiro de outra pessoa** (passaporte, título de eleitor, reservista, RG) ou **ceder** o seu para alguém usar: **4 meses a 2 anos e multa**, também subsidiário. Se o documento for **falso**, é o art. 304. O estrangeiro que usa **nome que não é o seu** para **entrar ou ficar** no Brasil comete o art. 309, e o “**laranja**” que figura como dono de bens que a lei proíbe ao estrangeiro, o art. 310.",
+   "resumo": [
+    "Falsa identidade: mentir quem é, sem documento.",
+    "Súmula 522 do STJ: nome falso à polícia é crime.",
+    "Documento verdadeiro de outro como próprio: art. 308.",
+    "Documento falso: art. 304.",
+    "Arts. 307 e 308 são subsidiários."
+   ],
+   "macete": "Mentiu o nome: 307; usou o RG do irmão: 308; RG falso: 304.",
+   "pegadinhas": [
+    "Achar que mentir o nome à polícia é autodefesa.",
+    "Chamar de falsa identidade o uso de RG verdadeiro de outro.",
+    "Esquecer que o art. 307 é subsidiário."
+   ],
+   "questoes": [
+    {
+     "id": "a113-q48",
+     "tipo": "ce",
+     "enunciado": "A conduta de atribuir-se falsa identidade perante autoridade policial é atípica quando ocorre em evidente exercício de autodefesa.",
+     "gabarito": "E",
+     "comentario": "Súmula 522 do STJ: atribuir-se falsa identidade perante a autoridade policial é típico, ainda que em alegada autodefesa.",
+     "dispositivo": "CP, art. 307; Súmula 522 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Del. Pol. PC-AL · 2023"
+     }
+    },
+    {
+     "id": "a113-q49",
+     "tipo": "ce",
+     "enunciado": "Juan González, estrangeiro, foi abordado por policiais portando caixas de remédios desviadas de um posto de saúde. Para que seu verdadeiro nome não fosse descoberto, identificou-se como \"Pedro Rodríguez\", buscando evitar o cumprimento de mandado de prisão por condenação anterior por moeda falsa. Julgue: Juan deverá responder pelo crime de falsa identidade, uma vez que a tentativa de evitar a prisão em razão do mandado expedido não é considerada exercício de autodefesa que exclua o crime.",
+     "gabarito": "C",
+     "comentario": "Mentir sobre a própria identidade à polícia para evitar a prisão não é autodefesa: Juan responde pela falsa identidade (Súmula 522 do STJ).",
+     "dispositivo": "CP, art. 307; Súmula 522 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Pref. Boa Vista-RR, Procurador · 2019"
+     }
+    },
+    {
+     "id": "a113-q50",
+     "tipo": "ce",
+     "enunciado": "A conduta do agente que, para não se incriminar, atribui a si a identidade de outrem, perante o delegado, é típica e configura o crime de falsa identidade.",
+     "gabarito": "C",
+     "comentario": "É a Súmula 522 do STJ: a conduta é típica, mesmo para não se incriminar.",
+     "dispositivo": "CP, art. 307; Súmula 522 do STJ",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-ES · Oficial de Justiça Avaliador · 2023"
+     }
+    },
+    {
+     "id": "a113-q51",
+     "tipo": "ce",
+     "enunciado": "Apresentar à polícia, como se fosse sua, a carteira de identidade verdadeira do irmão configura o crime do art. 308 do Código Penal.",
+     "gabarito": "C",
+     "comentario": "Usar como próprio documento de identidade alheio é o art. 308. Se o documento fosse falso, seria o art. 304.",
+     "dispositivo": "CP, art. 308",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q52",
+     "tipo": "ce",
+     "enunciado": "A falsa identidade é crime subsidiário: só se aplica se o fato não constituir elemento de crime mais grave.",
+     "gabarito": "C",
+     "comentario": "Está na própria pena do art. 307.",
+     "dispositivo": "CP, art. 307",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q53",
+     "tipo": "ce",
+     "enunciado": "O estrangeiro que usa nome que não é o seu para permanecer no Brasil comete crime previsto no Código Penal.",
+     "gabarito": "C",
+     "comentario": "É o art. 309: detenção de 1 a 3 anos e multa.",
+     "dispositivo": "CP, art. 309",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a113-b9",
+   "titulo": "Adulteração de sinal identificador de veículo (art. 311)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CP, art. 311",
+    "texto": "Art. 311. Adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa de identificação, ou qualquer sinal identificador de veículo automotor, elétrico, híbrido, de reboque, de semirreboque ou de suas combinações, bem como de seus componentes ou equipamentos, sem autorização do órgão competente:\nPena - reclusão, de três a seis anos, e multa.\n§ 1º - Se o agente comete o crime no exercício da função pública ou em razão dela, a pena é aumentada de um terço.\n§ 2º Incorrem nas mesmas penas do caput deste artigo:\nI – o funcionário público que contribui para o licenciamento ou registro do veículo remarcado ou adulterado, fornecendo indevidamente material ou informação oficial;\nII – aquele que adquire, recebe, transporta, oculta, mantém em depósito, fabrica, fornece, a título oneroso ou gratuito, possui ou guarda maquinismo, aparelho, instrumento ou objeto especialmente destinado à falsificação e/ou adulteração de que trata o caput deste artigo; ou\nIII – aquele que adquire, recebe, transporta, conduz, oculta, mantém em depósito, desmonta, monta, remonta, vende, expõe à venda, ou de qualquer forma utiliza, em proveito próprio ou alheio, veículo automotor, elétrico, híbrido, de reboque, semirreboque ou suas combinações ou partes, com número de chassi ou monobloco, placa de identificação ou qualquer sinal identificador veicular que devesse saber estar adulterado ou remarcado.\n§ 3º Praticar as condutas de que tratam os incisos II ou III do § 2º deste artigo no exercício de atividade comercial ou industrial:\nPena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa.\n§ 4º Equipara-se a atividade comercial, para efeito do disposto no § 3º deste artigo, qualquer forma de comércio irregular ou clandestino, inclusive aquele exercido em residência."
+   },
+   "explicacao": "É o crime da fé pública que mais aparece na **rotina da PRF**. O art. 311 pune quem **adultera, remarca ou suprime** número de **chassi, monobloco, motor, placa** ou **qualquer sinal identificador** de veículo, **sem autorização** do órgão competente: **3 a 6 anos e multa**. A **Lei nº 14.562/2023** estendeu o crime a veículo **elétrico, híbrido, reboque, semirreboque** e suas **partes e componentes**, e criou figuras novas no § 2º: o **funcionário** que ajuda a licenciar o veículo adulterado (I); quem lida com **aparelhos** para adulterar (II); e quem **adquire, transporta, conduz, oculta, vende** ou **usa** veículo com sinal adulterado **que devesse saber** estar adulterado (III). Feito no **comércio**, mesmo **clandestino ou em casa**, a pena sobe para **4 a 8 anos** (§§ 3º e 4º). O crime é **formal**: a placa alterada com **fita isolante**, ainda que de modo **temporário**, configura o art. 311 (STJ, inclusive em 2026). A adulteração **grosseira** não torna o crime impossível. **Remarcar o chassi** e **falsificar o documento** do veículo são **crimes diferentes** (arts. 311 e 297). No exercício da **função pública**, **+ 1/3** (§ 1º).",
+   "resumo": [
+    "Chassi, motor, placa ou qualquer sinal: 3 a 6 anos e multa.",
+    "Fita isolante na placa já é crime (formal).",
+    "Lei 14.562/2023: conduzir veículo adulterado que devia saber.",
+    "No comércio, mesmo clandestino: 4 a 8 anos.",
+    "Remarcar chassi + falsificar CRV: dois crimes."
+   ],
+   "macete": "Mexeu no sinal do veículo: 311; conduziu sabendo (ou devendo saber): também.",
+   "pegadinhas": [
+    "Achar que a fita isolante é só infração de trânsito.",
+    "Chamar de crime impossível a adulteração grosseira.",
+    "Juntar remarcação de chassi e documento falso num crime só."
+   ],
+   "questoes": [
+    {
+     "id": "a113-q54",
+     "tipo": "ce",
+     "enunciado": "Considere que um PRF, em serviço de fiscalização de rotina, tenha abordado um veículo e verificado que os caracteres alfanuméricos das placas haviam sido alterados mediante a utilização de fita isolante, retirada no momento em que foi descoberta a fraude. Nessa situação, além da infração administrativa, é cabível a responsabilização penal do autor, dada a prática do delito de adulteração de sinal identificador de veículo automotor.",
+     "gabarito": "C",
+     "comentario": "Trocar os caracteres da placa com fita isolante é adulterar sinal identificador de veículo (art. 311), além da infração de trânsito. O STJ entende que o crime é formal e se configura mesmo com adulteração temporária.",
+     "dispositivo": "CP, art. 311",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2014 · 1ª prova"
+     }
+    },
+    {
+     "id": "a113-q55",
+     "tipo": "ce",
+     "enunciado": "Em uma abordagem durante blitz de rotina em rodovia federal, o policial constatou alteração no chassi do veículo que estava sendo fiscalizado. Questionado pelo policial, o condutor ofereceu-lhe grande quantia em dinheiro para que fosse liberado de imediato. Considerando a situação hipotética apresentada, julgue o item a seguir. A adulteração grosseira do chassi do veículo não caracteriza crime impossível.",
+     "gabarito": "C",
+     "comentario": "O art. 311 é crime formal: basta adulterar o sinal identificador. A alegação de adulteração grosseira não torna o crime impossível.",
+     "dispositivo": "CP, arts. 17 e 311",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2021"
+     }
+    },
+    {
+     "id": "a113-q56",
+     "tipo": "ce",
+     "enunciado": "Em uma abordagem durante blitz de rotina em rodovia federal, o policial constatou alteração no chassi do veículo que estava sendo fiscalizado. Questionado pelo policial, o condutor ofereceu-lhe grande quantia em dinheiro para que fosse liberado de imediato. Considerando a situação hipotética apresentada, julgue o item a seguir. A remarcação de novo número no chassi e a falsificação do certificado de registro do veículo caracterizam crime único de falsificação de documento público.",
+     "gabarito": "E",
+     "comentario": "Remarcar o chassi é o art. 311; falsificar o certificado de registro do veículo é falsificação de documento público (art. 297). São crimes distintos, em concurso, e não crime único.",
+     "dispositivo": "CP, arts. 297 e 311",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2021"
+     }
+    },
+    {
+     "id": "a113-q57",
+     "tipo": "ce",
+     "enunciado": "Depois da Lei nº 14.562/2023, quem conduz veículo com placa que devia saber estar adulterada responde pelas mesmas penas do art. 311 do Código Penal.",
+     "gabarito": "C",
+     "comentario": "É o § 2º, III, que inclui o verbo “conduz” e o elemento “devesse saber”.",
+     "dispositivo": "CP, art. 311, § 2º, III",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q58",
+     "tipo": "ce",
+     "enunciado": "Quem, numa oficina clandestina montada em casa, vende peças de veículos com o número do motor remarcado tem a pena aumentada para 4 a 8 anos de reclusão.",
+     "gabarito": "C",
+     "comentario": "É o § 3º, e o § 4º equipara a atividade comercial o comércio irregular ou clandestino, inclusive em residência.",
+     "dispositivo": "CP, art. 311, §§ 2º, III, 3º e 4º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q59",
+     "tipo": "ce",
+     "enunciado": "O art. 311 do Código Penal protege apenas os sinais identificadores de veículos automotores a combustão, não alcançando reboques.",
+     "gabarito": "E",
+     "comentario": "Desde a Lei nº 14.562/2023 o tipo alcança veículo automotor, elétrico, híbrido, reboque, semirreboque, suas combinações e componentes.",
+     "dispositivo": "CP, art. 311",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q60",
+     "tipo": "ce",
+     "enunciado": "O funcionário do órgão de trânsito que fornece indevidamente informação oficial para licenciar veículo com chassi remarcado incorre nas penas do art. 311.",
+     "gabarito": "C",
+     "comentario": "É o § 2º, I.",
+     "dispositivo": "CP, art. 311, § 2º, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a113-b10",
+   "titulo": "Fraudes em certames de interesse público (art. 311-A)",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CP, art. 311-A",
+    "texto": "Art. 311-A. Utilizar ou divulgar, indevidamente, com o fim de beneficiar a si ou a outrem, ou de comprometer a credibilidade do certame, conteúdo sigiloso de:\nI - concurso público;\nII - avaliação ou exame públicos;\nIII - processo seletivo para ingresso no ensino superior; ou\nIV - exame ou processo seletivo previstos em lei:\nPena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.\n§ 1o Nas mesmas penas incorre quem permite ou facilita, por qualquer meio, o acesso de pessoas não autorizadas às informações mencionadas no caput.\n§ 2o Se da ação ou omissão resulta dano à administração pública:\nPena - reclusão, de 2 (dois) a 6 (seis) anos, e multa.\n§ 3o Aumenta-se a pena de 1/3 (um terço) se o fato é cometido por funcionário público."
+   },
+   "explicacao": "O art. 311-A, criado pela Lei nº 12.550/2011, pune quem **utiliza ou divulga, indevidamente**, **conteúdo sigiloso** de **concurso público**, **avaliação ou exame públicos**, **vestibular** (processo seletivo para o ensino superior, inclusive de universidade **particular**) ou **exame previsto em lei** (como o da OAB e o Enem), com o fim de **beneficiar** a si ou a outro ou de **comprometer a credibilidade** do certame: **1 a 4 anos e multa**. É crime **formal**: não precisa que alguém seja aprovado ou que haja prejuízo. Também responde quem **permite ou facilita** o acesso de pessoas não autorizadas ao conteúdo sigiloso (§ 1º). Se resulta **dano à administração pública** (como anular a prova e refazê-la), a pena é de **2 a 6 anos** (§ 2º). Se o agente é **funcionário público**, **+ 1/3** (§ 3º). Está no título dos crimes contra a **fé pública**, e não contra a Administração.",
+   "resumo": [
+    "Divulgar ou usar conteúdo sigiloso de concurso, vestibular ou exame legal.",
+    "Pena: 1 a 4 anos e multa; crime formal.",
+    "Facilitar o acesso: mesma pena (§ 1º).",
+    "Dano à Administração: 2 a 6 anos.",
+    "Funcionário: + 1/3."
+   ],
+   "macete": "Vazou a prova: 311-A, mesmo sem ninguém ser aprovado.",
+   "pegadinhas": [
+    "Achar que só vale para concurso de órgão público, e não vestibular particular.",
+    "Exigir vantagem obtida.",
+    "Colocar o art. 311-A entre os crimes contra a Administração."
+   ],
+   "questoes": [
+    {
+     "id": "a113-q61",
+     "tipo": "ce",
+     "enunciado": "Considera-se crime contra a fé pública fraudar concurso público para órgão da administração direta do governo federal ou vestibular para universidade particular.",
+     "gabarito": "C",
+     "comentario": "O art. 311-A está no título dos crimes contra a fé pública e alcança concurso público (inciso I) e processo seletivo para o ensino superior, inclusive vestibular de universidade particular (inciso III).",
+     "dispositivo": "CP, art. 311-A, I e III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · SEGESP-AL, Papiloscopista · 2013"
+     }
+    },
+    {
+     "id": "a113-q62",
+     "tipo": "ce",
+     "enunciado": "O crime de fraude em certame de interesse público só se consuma se o candidato beneficiado for aprovado.",
+     "gabarito": "E",
+     "comentario": "É crime formal: basta usar ou divulgar indevidamente o conteúdo sigiloso com o fim previsto.",
+     "dispositivo": "CP, art. 311-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q63",
+     "tipo": "ce",
+     "enunciado": "O servidor da banca que permite que pessoas não autorizadas acessem o gabarito antes da prova responde pelo art. 311-A, com a pena aumentada de um terço.",
+     "gabarito": "C",
+     "comentario": "Facilitar o acesso está no § 1º, e o § 3º aumenta a pena de 1/3 para o funcionário público.",
+     "dispositivo": "CP, art. 311-A, §§ 1º e 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a113-q64",
+     "tipo": "ce",
+     "enunciado": "Se o vazamento da prova obriga a Administração a anular e refazer o concurso, a pena passa a ser de reclusão de 2 a 6 anos e multa.",
+     "gabarito": "C",
+     "comentario": "É o § 2º: resultado de dano à administração pública.",
+     "dispositivo": "CP, art. 311-A, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

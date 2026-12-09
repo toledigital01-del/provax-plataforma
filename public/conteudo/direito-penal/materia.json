@@ -123,14 +123,14 @@
      "numero": 13,
      "titulo": "Crimes contra a fé pública",
      "peso": 3,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-14",
      "numero": 14,
      "titulo": "Crimes contra a Administração Pública",
      "peso": 5,
-     "status": "breve"
+     "status": "pronta"
     }
    ]
   }
@@ -207,6 +207,18 @@
    "arquivo": "aula-12.json",
    "numero": 12,
    "titulo": "Crimes contra a incolumidade pública"
+  },
+  {
+   "id": "aula-13",
+   "arquivo": "aula-13.json",
+   "numero": 13,
+   "titulo": "Crimes contra a fé pública"
+  },
+  {
+   "id": "aula-14",
+   "arquivo": "aula-14.json",
+   "numero": 14,
+   "titulo": "Crimes contra a Administração Pública"
   }
  ]
 }

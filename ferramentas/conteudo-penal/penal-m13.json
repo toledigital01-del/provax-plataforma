@@ -1,0 +1,260 @@
+[
+ {
+  "aula": "08a",
+  "src": "CESPE — POLC-AL, Perito Criminal — 2023",
+  "stem": "1. Pratica o crime de moeda falsa aquele que, grosseiramente, falsifica papel-moeda em curso legal no país e com ele efetua compras no comércio, obtendo vantagem indevida em prejuízo de terceiros.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A falsificação grosseira não configura moeda falsa — falta a aptidão para enganar (imitatio veri). Como houve vantagem indevida em prejuízo de terceiro usando a nota falsificada grosseiramente, há estelionato (Súmula 73, STJ), não moeda falsa."
+ },
+ {
+  "aula": "08a",
+  "src": "CESPE — AL-CE, Analista — 2021",
+  "stem": "2. Com relação ao crime de moeda falsa, assinale a opção correta:",
+  "alts": [
+   "A) A conduta do agente pode recair sobre moeda estrangeira, ainda que não tenha curso legal no país de origem.",
+   "B) O crime é compatível com o instituto do arrependimento posterior, desde que o agente repare monetariamente o dano causado.",
+   "C) O tipo penal não admite a modalidade culposa, mas é punível a modalidade tentada.",
+   "D) O crime, em qualquer de suas hipóteses, consuma-se no momento em que a moeda é colocada em circulação, desde que a falsificação seja convincente.",
+   "E) Caracteriza o crime, em sua forma tentada, a guarda ou a aquisição de maquinário destinado à falsificação de moeda."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Não há forma culposa, mas a tentativa é plenamente possível (crime plurissubsistente). A: errada — a moeda estrangeira precisa ter curso legal no país de origem. B: errada — a fé pública não admite reparação mensurável. D: errada — consuma-se na fabricação/alteração, não na circulação. E: errada — isso é crime autônomo (art. 291), não tentativa de moeda falsa."
+ },
+ {
+  "aula": "08a",
+  "src": "CESPE — TCE-RO, Procurador — 2019 (adaptada)",
+  "stem": "3. Utilização de papel-moeda grosseiramente falsificado configura crime de moeda falsa; admite-se, no entanto, a aplicação do princípio da insignificância caso sejam grosseiramente falsificadas cédulas de pequeno valor.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Duplo erro: (i) a falsificação grosseira não configura moeda falsa, mas eventual estelionato; (ii) o princípio da insignificância não se aplica ao crime de moeda falsa, independentemente do valor da cédula."
+ },
+ {
+  "aula": "08b",
+  "src": "CESPE — TJ-SC, Juiz — 2023",
+  "stem": "1. Agindo com consciência e vontade de criar documento como se verdadeiro fosse, Silvio falsificou sinal público de tabelião, fabricando-o, a fim de subscrever, como se tabelião substituto fosse, ato notarial de reconhecimento das firmas de Natalia e de Ana apostas em instrumento particular de cessão de direitos. Qual o tipo penal praticado por Silvio?",
+  "alts": [
+   "A) falsificação de documento público.",
+   "B) falsificação de sinal público de tabelião.",
+   "C) falso reconhecimento de firma ou letra.",
+   "D) falsificação de papéis públicos.",
+   "E) uso de sinal público de tabelião falsificado."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Silvio fabricou (criou do zero) o sinal público de tabelião — art. 296, II. Não é falso reconhecimento de firma (art. 300), pois esse exige que o agente seja realmente tabelião no exercício da função; aqui ele se fez passar por um que não existia."
+ },
+ {
+  "aula": "08b",
+  "src": "CESPE — SEFAZ-RS, Auditor — 2019",
+  "stem": "2. De acordo com o Código Penal, o agente que altera selo destinado a controle tributário comete crime:",
+  "alts": [
+   "A) de reprodução ou adulteração de selo ou peça filatélica.",
+   "B) de falsificação de selo ou sinal público.",
+   "C) de falsidade ideológica.",
+   "D) de falsificação de papéis públicos.",
+   "E) contra a ordem tributária."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. O selo de controle tributário está expressamente listado no art. 293, I — \"falsificação de papéis públicos\", tipo distinto do selo/sinal do art. 296 (que trata de selos de autenticação de atos oficiais, não de arrecadação tributária)."
+ },
+ {
+  "aula": "08c",
+  "src": "CESPE — TRT8, Oficial de Justiça — 2022",
+  "stem": "1. Com base na lei penal, configura crime de falsificação de documento particular o ato de falsificar:",
+  "alts": [
+   "A) testamento particular.",
+   "B) livros mercantis.",
+   "C) cartão de crédito ou débito.",
+   "D) ações de sociedade comercial.",
+   "E) título ao portador ou título transmissível por endosso."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Todas as demais alternativas são documentos equiparados a documento público (art. 297, §2º). Só o cartão de crédito/débito é equiparado a documento particular (art. 298, § único)."
+ },
+ {
+  "aula": "08c",
+  "src": "CESPE — TCE-SC, Auditor — 2022",
+  "stem": "2. A falsificação de um cartão de débito emitido por banco privado é considerada falsidade ideológica.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É falsidade material (não ideológica) de documento particular — o cartão de débito é equiparado a documento particular pelo art. 298, § único, e sua falsificação (alterar a estrutura do cartão) configura falsidade material."
+ },
+ {
+  "aula": "08c",
+  "src": "CESPE — TCE-PB, Auditor — 2022",
+  "stem": "3. Caso um indivíduo falsifique um cartão de crédito ou um testamento particular, ele será submetido, no caso de condenação, às penas previstas no delito de falsificação de documento particular.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O cartão de crédito é documento particular, mas o testamento particular é equiparado a documento público (art. 297, §2º) — a falsificação deste responde pelas penas do art. 297, não do art. 298."
+ },
+ {
+  "aula": "08c",
+  "src": "CESPE — MPC-SC, Procurador — 2022",
+  "stem": "4. Comete o crime de falsificação de documento público o servidor responsável pela folha que insere pessoa que não esteja na condição de segurado obrigatório em documento destinado a fazer prova perante a previdência social.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. É a previsão literal do art. 297, §3º, I. Embora a conduta se pareça mais com falsidade ideológica (documento estruturalmente verdadeiro, mas com conteúdo falso), o legislador equiparou expressamente essa hipótese à falsificação de documento público."
+ },
+ {
+  "aula": "08c",
+  "src": "CESPE — TCE-PB, Auditor — 2022",
+  "stem": "5. Ao funcionário público que, prevalecendo-se do cargo, falsificar documento público aplicar-se-á a mesma penalidade cominada aos demais agentes.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Há majorante de 1/6 para o funcionário público que se vale do cargo (art. 297, §1º) — a pena não é igual à dos demais agentes."
+ },
+ {
+  "aula": "08d",
+  "src": "CESPE — TJ-SC, Juiz — 2023",
+  "stem": "1. Em um cartório de notas, Tatiana apresentou uma carteira de identidade com a sua foto, mas com o nome de outra pessoa — que havia produzido a completa falsificação do documento com impressora eletrônica colorida. Tatiana se passou pela subscritora de documentos de quitação de dívidas, visando ao cancelamento de protestos. A escrevente desconfiou, chamou a supervisora, e o tabelião, após questionar Tatiana, obteve a confissão da falsidade e acionou a polícia. Sobre a conduta de Tatiana:",
+  "alts": [
+   "A) cometeu o delito de falsificação de documento público.",
+   "B) a conduta é atípica, pela falsidade grosseira do documento.",
+   "C) cometeu delito cuja consumação depende da obtenção de proveito ou do prejuízo pretendido.",
+   "D) o delito praticado admite tanto a forma omissiva quanto a comissiva.",
+   "E) praticou delito de mera atividade e instantâneo."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. Tatiana não falsificou — apenas usou documento falsificado por outra pessoa: é uso de documento falso (art. 304), crime instantâneo que não exige vantagem obtida ou prejuízo causado. Não é falsidade grosseira — os próprios agentes do cartório tiveram dúvida sobre a autenticidade."
+ },
+ {
+  "aula": "08d",
+  "src": "CESPE — TCE-RO, Procurador — 2019 (adaptada)",
+  "stem": "2. Crime de falsidade material de documento público se consuma com a efetiva utilização do documento público falsificado e a ocorrência de prejuízo.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O art. 297 se consuma no momento da falsificação (fabricação ou alteração) — a utilização posterior e o prejuízo são irrelevantes para a consumação."
+ },
+ {
+  "aula": "08d",
+  "src": "CESPE — TCE-SC, Auditor — 2022",
+  "stem": "3. A falsificação de um cartão de débito emitido por banco privado é considerada falsidade ideológica.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É falsidade material de documento particular (art. 298, § único) — o cartão é equiparado a documento particular, e alterar sua estrutura (clonagem, por exemplo) é falsidade material, não ideológica."
+ },
+ {
+  "aula": "08e",
+  "src": "CESPE — POLC-AL, Perito — 2023",
+  "stem": "1. Para a configuração do crime de falsidade ideológica, é imprescindível a ocorrência de dano efetivo mediante a apresentação do documento cuja verdade foi juridicamente alterada.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É crime formal: consuma-se com a inserção/omissão da informação, com a finalidade exigida, ainda que o resultado pretendido (prejudicar direito, criar obrigação, alterar a verdade) não se concretize."
+ },
+ {
+  "aula": "08e",
+  "src": "CESPE — ABIN, Agente de Inteligência — 2018",
+  "stem": "2. Segundo entendimento do STJ, inserir informação falsa em currículo Lattes configura:",
+  "alts": [
+   "A) crime de falsificação de documento particular.",
+   "B) conduta atípica.",
+   "C) crime de falsidade ideológica.",
+   "D) crime de estelionato.",
+   "E) crime de falsificação de documento público."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. O STJ entende que o currículo Lattes não tem assinatura digital (é só preenchimento com login/senha), não ostentando qualidade de \"documento digital\" para fins penais — além de precisar ser checado por quem se interessa nele, o que já denota a ausência de potencialidade lesiva necessária ao crime."
+ },
+ {
+  "aula": "08e",
+  "src": "CESPE — POLITEC-RO, Perito — 2022",
+  "stem": "3. Lauro, condutor não habilitado, para se precaver em eventual fiscalização, foi a uma delegacia e registrou boletim de ocorrência de perda de CNH inexistente. A conduta de Lauro configurou:",
+  "alts": [
+   "A) falsidade ideológica.",
+   "B) falsidade de documento público.",
+   "C) comunicação falsa de crime ou contravenção.",
+   "D) falsidade de documento particular.",
+   "E) denunciação caluniosa."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. Não é comunicação falsa de crime (art. 340) porque \"perder a CNH\" não é fato criminoso. Mas Lauro fez inserir, no boletim (documento público, estruturalmente verdadeiro), uma informação falsa, com o fim de alterar a verdade sobre fato juridicamente relevante — falsidade ideológica."
+ },
+ {
+  "aula": "08e",
+  "src": "CESPE — MPE-SE, Promotor — 2022",
+  "stem": "4. O agente que faz declaração falsa na inscrição definitiva da OAB, afirmando que não exercia qualquer atividade profissional, pratica:",
+  "alts": [
+   "A) falsidade material de documento público.",
+   "B) falsidade material de documento particular.",
+   "C) conduta atípica.",
+   "D) falsidade ideológica de documento público.",
+   "E) falsidade ideológica de documento particular."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. A OAB não integra a Administração Pública — seus documentos são particulares para fins penais. O agente insere informação falsa (estrutura do documento intacta) com fim de alterar a verdade: falsidade ideológica de documento particular."
+ },
+ {
+  "aula": "08e",
+  "src": "CESPE — ISS Aracaju — 2021",
+  "stem": "5. A omissão de declaração que deveria constar em documento, com a intenção de prejudicar direito de outrem, caracteriza:",
+  "alts": [
+   "A) falsificação de documento público ou particular, a depender da natureza do objeto material.",
+   "B) estelionato.",
+   "C) conduta atípica, porque não há previsão de crime omissivo contra a fé pública.",
+   "D) supressão de documento.",
+   "E) falsidade ideológica."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. O próprio caput do art. 299 prevê a modalidade omissiva (\"omitir declaração que dele devia constar\") ao lado da comissiva — falsidade ideológica cabe tanto por ação quanto por omissão."
+ },
+ {
+  "aula": "08f",
+  "src": "CESPE — TJ-SC, Remoção — 2023",
+  "stem": "1. Paulo, tabelião, no exercício da sua função pública, reconheceu como verdadeira uma falsa assinatura, por extenso, aposta em um documento, embora tivesse conhecimento de sua falsidade. Assinale a opção correta:",
+  "alts": [
+   "A) O delito pressupõe comportamento comissivo, não cabendo na forma de omissão imprópria.",
+   "B) Paulo cometeu crime comum quanto ao sujeito ativo.",
+   "C) Há previsão legal da modalidade culposa do delito.",
+   "D) O sujeito passivo é o Estado, além das pessoas eventualmente prejudicadas pela conduta.",
+   "E) Inadmite-se a tentativa, pois o crime se consuma quando o agente, mesmo sabendo da falsidade, reconhece a assinatura como verdadeira."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. O sujeito passivo é sempre o Estado, e também o eventual lesado pela conduta. A: errada — cabe omissão imprópria (ex.: notário-chefe que nada faz ao ver subordinado praticando o crime). B: errada — é crime próprio, só de quem exerce função pública. C: errada — só dolosa. E: errada — admite tentativa, é crime plurissubsistente."
+ },
+ {
+  "aula": "08f",
+  "src": "CESPE — TCE-RO, Analista — 2019",
+  "stem": "2. De acordo com o Código Penal, é tipificado como crime de falsificação de documento público: a certificação falsa, na função pública, de fato que habilite alguém a obter cargo público.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Essa conduta não é o art. 297 (falsificação de documento público) — é tipo específico e autônomo: certidão ou atestado ideologicamente falso, art. 301, caput."
+ },
+ {
+  "aula": "08g",
+  "src": "CESPE — Del. Pol. PC-AL — 2023",
+  "stem": "1. A conduta de atribuir-se falsa identidade perante autoridade policial é atípica quando ocorre em evidente exercício de autodefesa.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Súmula 522, STJ: a conduta é típica mesmo em situação de alegada autodefesa. Configura o crime de falsa identidade (art. 307) independentemente da motivação de autoproteção do agente."
+ },
+ {
+  "aula": "08g",
+  "src": "CESPE — Pref. Boa Vista-RR, Procurador — 2019",
+  "stem": "2. Juan González, estrangeiro, foi abordado por policiais portando caixas de remédios desviadas de um posto de saúde. Para que seu verdadeiro nome não fosse descoberto, identificou-se como \"Pedro Rodríguez\", buscando evitar o cumprimento de mandado de prisão por condenação anterior por moeda falsa. Julgue: Juan deverá responder pelo crime de falsa identidade, uma vez que a tentativa de evitar a prisão em razão do mandado expedido não é considerada exercício de autodefesa que exclua o crime.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Aplicação direta da Súmula 522, STJ: mentir sobre a própria identidade perante a polícia é crime, mesmo quando a motivação é evitar a prisão — não há excludente de autodefesa para esse tipo específico de mentira."
+ },
+ {
+  "aula": "08h",
+  "src": "CESPE — DPU-MA, Defensor Público — 2011",
+  "stem": "1. Acerca dos crimes contra a fé pública e contra a administração pública, assinale a opção correta:",
+  "alts": [
+   "A) A incidência da agravante relativa ao abuso de poder ou violação de dever inerente a cargo, ofício, ministério ou profissão não se mostra incompatível com o delito de peculato.",
+   "B) Caracteriza o delito de moeda falsa a fabricação de instrumento ou de qualquer objeto especialmente destinado à falsificação de moeda.",
+   "C) Reconhecer como verdadeira, no exercício de função pública, firma ou letra que não o seja caracteriza o delito de falsificação de documento particular.",
+   "D) Destruir, em benefício próprio ou de outrem, documento público ou particular verdadeiro de que não se pode dispor configura o delito de falsidade ideológica.",
+   "E) A consumação do crime de peculato-apropriação ocorre no momento em que o funcionário público começa a dispor do bem móvel de que se apropriou, como se proprietário fosse."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. B: errada — é crime autônomo de petrechos de falsificação de moeda (art. 291), não \"moeda falsa\" propriamente. C: errada — é falso reconhecimento de firma (art. 300), não falsificação de documento particular. D: errada — destruir documento verdadeiro é supressão de documento (art. 305), não falsidade ideológica (que exige documento com conteúdo falso, não destruição de documento verdadeiro)."
+ },
+ {
+  "aula": "08h",
+  "src": "CESPE — SEGESP-AL, Papiloscopista — 2013",
+  "stem": "2. Considera-se crime contra a fé pública fraudar concurso público para órgão da administração direta do governo federal ou vestibular para universidade particular.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O art. 311-A está expressamente no Título X (Crimes Contra a Fé Pública) e abrange tanto concurso público (inciso I) quanto processo seletivo para ingresso no ensino superior, incluindo vestibular de universidade particular (inciso III)."
+ }
+]

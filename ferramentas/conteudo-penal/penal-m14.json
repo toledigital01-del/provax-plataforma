@@ -1,0 +1,1220 @@
+[
+ {
+  "aula": "09a",
+  "src": "CESPE — TJ-ES, Comissário da Infância — 2023",
+  "stem": "1. Para fins penais, não se considera funcionário público o empregado que trabalha para empresa particular prestadora de serviço contratada ou conveniada para a execução de atividade típica da administração pública.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É considerado funcionário público por equiparação, exatamente nos termos do art. 327, §1º."
+ },
+ {
+  "aula": "09a",
+  "src": "CESPE — PC-AL, Delegado — 2021",
+  "stem": "2. Os advogados dativos, nomeados por juízes para exercerem a defesa técnica em local onde não há Defensoria Pública, podem ser autores de corrupção passiva se solicitarem vantagem indevida para o exercício dessa função.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O STJ considera o defensor dativo (atividade derivada de convênio OAB-Defensoria) como funcionário público para fins penais."
+ },
+ {
+  "aula": "09a",
+  "src": "CESPE — ABIN, Agente de Inteligência — 2018",
+  "stem": "3. O crime de peculato pode ser praticado por quem exerce emprego público, ainda que sua atividade seja transitória ou sem remuneração.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. É o próprio texto do art. 327, caput — basta exercer cargo, emprego ou função pública, mesmo transitoriamente e sem remuneração."
+ },
+ {
+  "aula": "09a",
+  "src": "CESPE — TCE-PB, Auditor — 2018",
+  "stem": "4. Para fins penais, considera-se funcionário(a) público(a):",
+  "alts": [
+   "A) o tutor.",
+   "B) o inventariante.",
+   "C) o dirigente sindical.",
+   "D) a esposa pensionista de servidor público falecido.",
+   "E) o estagiário de defensoria pública."
+  ],
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. O estagiário exerce função pública, ainda que transitoriamente. Tutor e inventariante exercem múnus público, não função pública — não entram no conceito. Pensionista e dirigente sindical também ficam de fora."
+ },
+ {
+  "aula": "09b",
+  "src": "CESPE — GCM Boa Vista — 2023",
+  "stem": "1. A apropriação pelo funcionário público, em proveito próprio, de bem móvel de repartição pública do qual tinha a posse em razão do cargo caracteriza crime de:",
+  "alts": [
+   "A) apropriação indébita.",
+   "B) concussão.",
+   "C) prevaricação.",
+   "D) peculato."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. É exatamente a redação do art. 312, caput — não é apropriação indébita comum, pois o agente é funcionário público e a posse decorre do cargo."
+ },
+ {
+  "aula": "09b",
+  "src": "CESPE — TJ-SC, Provimento — 2023",
+  "stem": "2. José, tabelião interino, desviou, em proveito próprio, valores recebidos em protestos de títulos, deixando de repassá-los aos credores, por pelo menos sete vezes, em continuidade delitiva. José cometeu o delito de:",
+  "alts": [
+   "A) peculato-desvio.",
+   "B) peculato-furto.",
+   "C) estelionato.",
+   "D) apropriação indébita.",
+   "E) corrupção passiva."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. José desviou valores particulares dos quais tinha a posse em razão do cargo — a parte final do art. 312 (peculato-desvio), já que tabelião interino é funcionário público para fins penais."
+ },
+ {
+  "aula": "09b",
+  "src": "CESPE — MPCE, Técnico — 2020",
+  "stem": "3. Ana, servidora do MP/CE, aproveitou-se do acesso que sua função pública lhe permitia para se apropriar de valores do órgão. Ana deve ser responsabilizada pelo crime de apropriação indébita, com aumento de pena correspondente ao dano ao patrimônio público.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Ana deve ser responsabilizada por peculato (art. 312), não por apropriação indébita — ela se apropriou de valores dos quais tinha posse em razão do cargo público, elemento que afasta o tipo comum."
+ },
+ {
+  "aula": "09b",
+  "src": "CESPE — STJ, Oficial de Justiça — 2018",
+  "stem": "4. Um médico de hospital particular conveniado ao SUS praticou conduta delituosa em razão da sua função, configurando-se, a princípio, o tipo penal do peculato-furto. Como não detém a qualidade de servidor público, o agente responderá pelo crime de furto em sua forma qualificada.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O médico é equiparado a funcionário público para fins penais (art. 327, §1º — presta serviço conveniado para atividade típica da Administração: o SUS). Responde por peculato, não por furto qualificado comum."
+ },
+ {
+  "aula": "09c",
+  "src": "CESPE — POLC-AL, Perito Criminal — 2023",
+  "stem": "1. Se um servidor público, valendo-se de seu cargo, apropriou-se, temporariamente, de equipamentos de informática da repartição e os manteve em residência para uso particular, durante alguns dias, não se configura o crime de peculato.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Falta o animus rem sibi habendi — o agente apenas usou o bem (infungível e não consumível), sem a intenção de incorporá-lo definitivamente. É \"peculato de uso\", conduta atípica para a Doutrina e Jurisprudência majoritárias."
+ },
+ {
+  "aula": "09c",
+  "src": "CESPE — TCE-RJ, Procurador — 2023",
+  "stem": "2. É atípica a conduta de servidor público se apropriar dos salários que lhe foram pagos sem que tenha prestado os serviços correspondentes.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O STJ entende que não é peculato o servidor que recebe seu próprio salário sem prestar o serviço — o valor já lhe pertencia em razão do cargo. Isso é diferente da \"rachadinha\" (nomeação de terceiro \"fantasma\" para desviar o salário dele), que configura peculato."
+ },
+ {
+  "aula": "09c",
+  "src": "CESPE — PCDF — 2021",
+  "stem": "3. A ausência da qualidade de funcionário público afasta a imputação do delito de peculato ao partícipe ou coautor desse crime, por se tratar de crime próprio.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Mesmo sendo crime próprio, a condição de funcionário público é elementar e se comunica ao comparsa particular (art. 30, CP), desde que ele saiba dessa condição — o particular também responde por peculato."
+ },
+ {
+  "aula": "09d",
+  "src": "CESPE — SEE-PE, Analista — 2022",
+  "stem": "1. Pedro, diretor de escola estadual, desviou, em proveito próprio e ao longo de meses, parte dos alimentos da merenda escolar. Por temer fiscalização, restituiu, paulatinamente, todos os alimentos desviados. O MP denunciou Pedro por peculato. A reparação do dano precedente à sentença irrecorrível extingue a punibilidade de Pedro, mas, se posterior, a pena será reduzida à metade.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Pedro praticou peculato doloso — a regra de extinção/redução pela metade do art. 312, §3º só vale para a forma culposa. No doloso, a reparação antes da denúncia pode gerar, no máximo, redução de 1/3 a 2/3 por arrependimento posterior (art. 16)."
+ },
+ {
+  "aula": "09d",
+  "src": "CESPE — PGE-PE, Analista — 2019",
+  "stem": "2. João, servidor, apropriou-se de bens apreendidos sob sua posse em razão do cargo, presenteando parentes com alguns deles. Após apuração, João devolveu os bens e foi denunciado por peculato-apropriação. A devolução dos bens antes do recebimento da denúncia é hipótese de eficiente reparação do dano, devendo ser considerada causa de extinção da punibilidade do crime.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A reparação não extingue a punibilidade no peculato doloso — pode, no máximo, gerar redução de pena por arrependimento posterior (art. 16, CP)."
+ },
+ {
+  "aula": "09d",
+  "src": "CESPE — CGE-CE, Auditor — 2019",
+  "stem": "3. Mário, servidor público, subtraiu bem sob sua posse e o tratou como propriedade por um mês, em sua residência. Convencido pela esposa, restituiu o bem intacto. Até a restituição, não houve indiciamento nem denúncia. Considerando que a conduta consista em peculato-apropriação, é correto afirmar que Mário:",
+  "alts": [
+   "A) não deverá responder pelo crime, por desistência voluntária.",
+   "B) deverá responder pelo crime, pois a desistência não foi voluntária.",
+   "C) não deverá responder pelo crime, por arrependimento eficaz.",
+   "D) deverá responder pelo crime, com redução de pena por arrependimento posterior.",
+   "E) deverá responder pelo crime na forma tentada."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. O crime já estava consumado (a apropriação se deu ao tratar o bem como próprio). A restituição posterior e voluntária, antes da denúncia, só gera redução de 1/3 a 2/3 por arrependimento posterior — não desistência voluntária (que só existe durante a execução, antes da consumação) nem arrependimento eficaz (que evita o resultado, não desfaz um crime já consumado)."
+ },
+ {
+  "aula": "09e",
+  "src": "CESPE — GM São Cristóvão — 2023",
+  "stem": "1. Admite-se a modalidade culposa no crime de:",
+  "alts": [
+   "A) inutilização de edital ou de sinal.",
+   "B) peculato.",
+   "C) desobediência.",
+   "D) corrupção passiva."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. O peculato é o único, entre as alternativas, que admite forma culposa — art. 312, §2º. Os demais não possuem modalidade culposa."
+ },
+ {
+  "aula": "09e",
+  "src": "CESPE — STJ, Oficial de Justiça — 2018",
+  "stem": "2. É causa de extinção da punibilidade a reparação de dano decorrente de peculato culposo por funcionário público, antes do trânsito em julgado de sentença condenatória.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. É a previsão literal do art. 312, §3º — a reparação precedente à sentença irrecorrível extingue a punibilidade do peculato culposo."
+ },
+ {
+  "aula": "09e",
+  "src": "CESPE — PGE-CE — 2021",
+  "stem": "3. No peculato culposo, a reparação integral do prejuízo causado à administração pública autoriza a redução da pena, ainda que tal reparação seja posterior ao trânsito em julgado da sentença condenatória.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Mesmo após o trânsito em julgado, a reparação integral no peculato culposo reduz a pena pela metade (art. 312, §3º, segunda parte) — o benefício não desaparece, só muda de extinção para redução."
+ },
+ {
+  "aula": "09f",
+  "src": "CESPE — POLC-AL, Perito Criminal — 2023",
+  "stem": "1. Será sujeito ativo do crime de emprego irregular de verbas públicas somente o servidor que tenha o poder de administração das verbas.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O art. 315 só pode ser praticado por quem tem o poder de decidir a aplicação daquela verba ou renda pública — não qualquer funcionário da repartição."
+ },
+ {
+  "aula": "09f",
+  "src": "CESPE — EMAP, Analista Portuário — 2018",
+  "stem": "2. Constitui crime de peculato na modalidade de desvio a aplicação de recurso para o alcance de finalidade diversa da prevista em lei, ainda que tal aplicação atenda ao interesse público.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Se a aplicação diversa ainda atende ao interesse público (sem desvio em proveito próprio ou alheio), não é peculato-desvio — é o crime específico e mais brando do art. 315 (emprego irregular de verbas)."
+ },
+ {
+  "aula": "09g",
+  "src": "CESPE — PM-SC, Soldado — 2023",
+  "stem": "1. A conduta de funcionário público, fora do exercício de sua função, mas em razão dela, exigir o pagamento de uma vantagem indevida configura o crime de:",
+  "alts": [
+   "A) extorsão.",
+   "B) prevaricação.",
+   "C) concussão.",
+   "D) corrupção passiva.",
+   "E) advocacia administrativa."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. É exatamente o que o art. 316 prevê: \"ainda que fora da função... mas em razão dela\"."
+ },
+ {
+  "aula": "09g",
+  "src": "CESPE — TCE-PB, Auditor — 2022",
+  "stem": "2. O funcionário público que se utilizar de violência ou grave ameaça para obter vantagem indevida cometerá o crime de extorsão e não o de concussão.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. A concussão não envolve violência ou grave ameaça — apenas a intimidação decorrente dos poderes do próprio cargo. Com violência/grave ameaça, o crime é extorsão."
+ },
+ {
+  "aula": "09g",
+  "src": "CESPE — PCDF — 2021",
+  "stem": "3. Após ter sido roubada, Fabrícia procurou uma delegacia, onde foi atendida por agente de polícia que exigiu da vítima certa quantia em dinheiro para proceder às diligências de praxe. Nessa situação, o agente praticou crime de concussão.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O agente exigiu vantagem valendo-se dos poderes do próprio cargo (condicionar as diligências ao pagamento) — concussão clássica."
+ },
+ {
+  "aula": "09g",
+  "src": "CESPE — TJAL, Juiz — 2019",
+  "stem": "4. Joaquim, fiscal de vigilância sanitária municipal, estava licenciado do seu cargo quando exigiu de Paulo vantagem econômica indevida para si, em função do seu cargo, a fim de evitar a ação da fiscalização no estabelecimento de Paulo. Joaquim praticou o delito de:",
+  "alts": [
+   "A) constrangimento ilegal.",
+   "B) extorsão.",
+   "C) corrupção passiva.",
+   "D) concussão.",
+   "E) excesso de exação."
+  ],
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Mesmo licenciado (fora do exercício), Joaquim exigiu vantagem em razão do cargo — a lei expressamente abrange essa hipótese (\"ainda que fora da função... ou antes de assumi-la, mas em razão dela\")."
+ },
+ {
+  "aula": "09g",
+  "src": "CESPE — PC-MA, Investigador — 2018",
+  "stem": "5. Uma investigadora de polícia exigiu de um traficante o pagamento de determinada quantia para evitar seu indiciamento. O traficante pediu prazo e, dois dias depois, entregou o dinheiro; a investigadora então ocultou as provas contra ele. Assinale a opção correta:",
+  "alts": [
+   "A) A conduta configura concussão, consumada quando ela exigiu o pagamento.",
+   "B) A investigadora e o traficante, pela teoria monista, respondem pelo mesmo tipo penal.",
+   "C) A investigadora cometeu corrupção passiva, consumada no pagamento.",
+   "D) O cumprimento do acordado qualifica o crime.",
+   "E) O traficante responde por corrupção ativa, consumada com a ocultação das provas."
+  ],
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. A conduta é concussão (exigência, não solicitação) — crime formal, consumado no momento da exigência, independentemente do recebimento posterior. O traficante não comete corrupção ativa, pois não partiu dele a iniciativa de corromper."
+ },
+ {
+  "aula": "09h",
+  "src": "CESPE — TCE-RJ, Procurador — 2023",
+  "stem": "1. O funcionário público que, ao cobrar multa do contribuinte, emprega meio vexatório ou gravoso pratica crime de excesso de exação.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O objeto material do excesso de exação é o tributo ou a contribuição social — multa não tem essa natureza, de forma que a conduta descrita não se enquadra no art. 316, §1º."
+ },
+ {
+  "aula": "09h",
+  "src": "CESPE — SEFAZ-RS, Auditor — 2019",
+  "stem": "2. Determinado auditor fiscal exigiu do contribuinte o pagamento de tributo que sabia ser indevido, afirmando que iria recolher o valor aos cofres públicos. O auditor deverá responder pelo crime de:",
+  "alts": [
+   "A) peculato.",
+   "B) excesso de exação.",
+   "C) corrupção passiva.",
+   "D) peculato mediante erro de outrem.",
+   "E) crime funcional contra a ordem tributária."
+  ],
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Exigir tributo que sabe ser indevido é exatamente o primeiro núcleo do art. 316, §1º — excesso de exação. Como ele pretendia recolher o valor aos cofres públicos (não desviar para si), não se configura a forma qualificada do §2º."
+ },
+ {
+  "aula": "09i",
+  "src": "CESPE — TCE-PB, Auditor — 2022",
+  "stem": "1. O crime de corrupção passiva praticado por meio das condutas de \"aceitar promessa\" ou \"solicitar\" é formal e se consuma com a mera solicitação ou aceitação da vantagem indevida.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Nessas duas modalidades, o crime é formal — não é necessário que o agente chegue a receber a vantagem solicitada ou prometida."
+ },
+ {
+  "aula": "09i",
+  "src": "CESPE — MPCE, Promotor — 2020",
+  "stem": "2. O recebimento de vantagem indevida não configura condição necessária para a consumação do delito de corrupção passiva, sendo considerado mero exaurimento do crime.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Nas modalidades \"solicitar\" e \"aceitar promessa\", o crime já está consumado antes mesmo do recebimento — este, quando ocorre, é apenas exaurimento, não elemento de consumação."
+ },
+ {
+  "aula": "09j",
+  "src": "CESPE — MPE-PA, Promotor — 2023",
+  "stem": "1. O funcionário público que deixa de praticar ato de ofício, com infração de dever funcional, cedendo a pedido de indivíduo de fora da administração pratica:",
+  "alts": [
+   "A) peculato.",
+   "B) concussão.",
+   "C) corrupção passiva privilegiada.",
+   "D) facilitação de descaminho.",
+   "E) tráfico de influência."
+  ],
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. É exatamente o art. 317, §2º — ceder a pedido ou influência de outrem, sem receber nada em troca."
+ },
+ {
+  "aula": "09j",
+  "src": "CESPE — TJ-ES — 2023",
+  "stem": "2. Ava foi denunciada por oferecer vantagem a uma testemunha para mentir em depoimento. Um servidor da vara criminal solicitou grande quantia, alegando ser exigência do juiz para absolvê-la. O valor foi pago, mas houve condenação; o juiz não sabia do suborno. O juiz responderá pelo crime de prevaricação se, ao tomar conhecimento do fato, for indulgente e deixar de responsabilizar o servidor.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Se o juiz deixa de punir o servidor por indulgência (piedade), o crime é condescendência criminosa (art. 320), não prevaricação — a prevaricação exige interesse ou sentimento pessoal do próprio agente, não tolerância com a falta alheia."
+ },
+ {
+  "aula": "09j",
+  "src": "CESPE — TCE-RJ, Procurador — 2023",
+  "stem": "3. O crime de condescendência criminosa é classificado como omissivo próprio, unissubsistente, portanto não se admite modalidade culposa nem tentativa para esse crime.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Sendo crime omissivo puro (unissubsistente), não há como fracionar a conduta — ou o agente se omite (consumado) ou não (sem crime). Só pune a forma dolosa."
+ },
+ {
+  "aula": "09j",
+  "src": "CESPE — PCDF — 2021",
+  "stem": "4. Determinado funcionário público que não tem atribuição para responsabilizar, após receber vantagem indevida, deixou de levar ao conhecimento da autoridade competente a infração cometida por subordinado. O funcionário incorreu em crime de condescendência criminosa.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Ele não agiu por indulgência — agiu porque recebeu vantagem indevida. Isso é corrupção passiva (art. 317), não condescendência criminosa. O recebimento de vantagem sempre desloca o caso para a corrupção passiva."
+ },
+ {
+  "aula": "09j",
+  "src": "CESPE — CGE-CE, Auditor — 2019 (adaptada)",
+  "stem": "5. O sujeito ativo do crime de prevaricação pode ser um particular, desde que aja em concurso com servidor público, mesmo que aquele desconheça a condição funcional do coautor.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O particular só responde em concurso se conhecer a condição funcional do comparsa — a elementar \"funcionário público\" só se comunica a quem sabe dessa circunstância (art. 30, CP)."
+ },
+ {
+  "aula": "09j",
+  "src": "CESPE — ABIN, Agente de Inteligência — 2018",
+  "stem": "6. Para a configuração do crime de prevaricação faz-se necessário um ajuste de vontade entre o agente do Estado e o beneficiário do seu ato.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Basta a conduta do próprio funcionário, movida por interesse ou sentimento pessoal — não se exige qualquer ajuste ou combinação com terceiro, diferente do que ocorre na corrupção."
+ },
+ {
+  "aula": "09k",
+  "src": "CESPE — PRF, Policial Rodoviário Federal — 2019",
+  "stem": "1. Em uma rodovia federal, próxima à fronteira do Brasil com o Paraguai, um caminhão foi parado e vistoriado por policiais rodoviários federais. Além do motorista e de um passageiro, o veículo transportava, ilegalmente, grande quantidade de mercadoria lícita de procedência estrangeira, mas sem o pagamento dos devidos impostos de importação. O motorista, proprietário do caminhão, admitiu a propriedade dos produtos. O passageiro se identificou como servidor público alfandegário lotado no posto de fiscalização fronteiriço pelo qual o veículo havia passado para adentrar no território nacional, alegando desconhecer a existência dos produtos. Caso fique comprovada a participação do servidor público na conduta delituosa, ele responderá pelo delito de descaminho em sua forma qualificada, por ter o dever funcional de prevenir e reprimir o crime.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Não existe \"descaminho qualificado\" para o servidor nessas circunstâncias — ele responderia por um crime próprio e autônomo, a facilitação de contrabando ou descaminho (art. 318, CP), não por uma forma agravada do crime do particular."
+ },
+ {
+  "aula": "09l",
+  "src": "CESPE — EMAP, Analista Portuário — 2018",
+  "stem": "1. Funcionário público que utilizar o cargo para exercer defesa de interesse privado lícito e alheio perante a administração pública, ainda que se valendo de pessoa interposta, cometerá o crime de advocacia administrativa.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. É exatamente a redação do art. 321 — patrocinar interesse privado perante a Administração, mesmo indiretamente, valendo-se da função. A licitude do interesse não afasta o crime, só a sua forma qualificada."
+ },
+ {
+  "aula": "09l",
+  "src": "CESPE — ABIN, Oficial de Inteligência — 2018",
+  "stem": "2. O crime de violação de sigilo funcional é subsidiário, apenas se caracterizando se a revelação de fato sigiloso conhecido em razão do cargo não constituir crime mais grave.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O próprio art. 325 traz a subsidiariedade expressa na sua redação."
+ },
+ {
+  "aula": "09l",
+  "src": "CESPE — ABIN, Oficial Técnico de Inteligência — 2018",
+  "stem": "3. Valdemar, empresário de frigorífico, disfarça com produtos químicos o estado de putrefação de carnes vendidas fora do prazo. Ele paga mesada a Odair, empregado de agência reguladora encarregado dos registros de fiscalização, em troca de ser avisado de ações não programadas do órgão, usando essa informação para evitar que os fiscais encontrem a carne estragada. Odair cometeu os crimes de corrupção passiva e de violação de sigilo funcional qualificado pelo dano a outrem.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Odair pratica dois crimes em concurso: corrupção passiva (art. 317, por receber a \"mesada\" em razão do cargo) e violação de sigilo funcional (art. 325, por divulgar informações sigilosas que obteve em razão do cargo) — bens jurídicos distintos, sem absorção."
+ },
+ {
+  "aula": "09m",
+  "src": "CESPE — PC-PE, Escrivão — 2016 (adaptada)",
+  "stem": "1. O crime de peculato-furto ocorre quando o funcionário público, embora não tendo a posse do dinheiro, do valor ou do bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se da facilidade que lhe proporciona a qualidade de funcionário.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. É a redação literal do art. 312, §1º."
+ },
+ {
+  "aula": "09m",
+  "src": "CESPE — ABIN, Oficial Técnico de Inteligência — 2010",
+  "stem": "2. O funcionário que inserir ou facilitar, alterar ou excluir indevidamente dados corretos nos sistemas informatizados da administração pública, com o fim de obter vantagem indevida ou causar dano, está sujeito a pena de reclusão de 2 a 12 anos, e multa, devendo as penas ser aumentadas de 1/3 até a metade se a modificação resultar em dano à administração.",
+  "alts": null,
+  "gab": "",
+  "com": "Gabarito oficial: Certo (mas tecnicamente impreciso). A banca considerou correto, porém o enunciado mistura dois erros: (1) só se exige dado \"correto\" nas condutas de alterar/excluir — na inserção, o dado tem que ser falso, não correto; (2) a majorante de 1/3 até a metade por dano à Administração pertence ao art. 313-B, não ao 313-A (cuja pena é fixa). Vale como alerta: a banca nem sempre redige com precisão técnica — mas o gabarito que vale é o publicado."
+ },
+ {
+  "aula": "10a",
+  "src": "CESPE — TCU, Procurador — 2015 (adaptada)",
+  "stem": "1. A falsa apresentação de particular na qualidade de funcionário público configura o crime de usurpação de função pública, na sua modalidade simples.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A mera apresentação falsa como funcionário público, sem a prática de qualquer ato inerente à função, não caracteriza o art. 328 — configura, no máximo, a contravenção penal do art. 45 da LCP."
+ },
+ {
+  "aula": "10b",
+  "src": "CESPE — CNMP, Técnico/Segurança Institucional — 2023",
+  "stem": "1. A conduta de um indivíduo que, mediante violência, se opõe à execução de mandado de prisão e provoca lesões corporais em policial militar que tenta executar a medida deverá ser tipificada ou como crime de resistência, ou como crime de lesão corporal, dado que ninguém pode ser responsabilizado por dois crimes em razão de um único fato, em observância ao princípio da vedação ao bis in idem.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O agente responde pelos dois crimes — resistência e lesão corporal —, sem prejuízo um do outro, nos exatos termos do art. 329, § 2º: \"as penas deste artigo são aplicáveis sem prejuízo das correspondentes à violência.\""
+ },
+ {
+  "aula": "10b",
+  "src": "CESPE — GM São Cristóvão — 2023",
+  "stem": "2. Diego, com o objetivo de impedir a execução de uma ordem judicial, ameaçou e agrediu um oficial de justiça que se encontrava em sua residência para realizar uma intimação. Nessa situação hipotética, Diego praticou o crime de: a) violência arbitrária; b) desobediência; c) exercício arbitrário das próprias razões; d) resistência.",
+  "alts": null,
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Diego se opôs à execução de ato legal mediante violência e ameaça ao oficial de justiça — exatamente o núcleo do art. 329."
+ },
+ {
+  "aula": "10b",
+  "src": "CESPE — DEPEN — 2021",
+  "stem": "3. A oposição passiva à execução de ato legal praticado por funcionário público não caracteriza o crime de resistência.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. A resistência exige violência ou grave ameaça. A oposição meramente passiva (ex.: não abrir a porta, deitar no chão) pode configurar, no máximo, desobediência (art. 330), de pena bem mais branda."
+ },
+ {
+  "aula": "10b",
+  "src": "CESPE — TJ-SE, Titular Notarial — 2014 (adaptada)",
+  "stem": "4. O agente que deixa de atender ordem legal de funcionário público pratica o crime de resistência.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O mero descumprimento de ordem legal, sem violência ou ameaça, caracteriza apenas desobediência (art. 330) — não resistência."
+ },
+ {
+  "aula": "10c",
+  "src": "CESPE — PCDF — 2021",
+  "stem": "1. Configura crime de desobediência a oposição à execução de ato legal, emanado por funcionário público, mediante atitude negativa, sendo a pena privativa de liberdade prevista para tal crime mais branda que a prevista para o crime de resistência.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. A oposição meramente passiva (atitude negativa, sem violência/ameaça) configura desobediência, cuja pena (detenção, 15 dias a 6 meses) é mais branda que a da resistência (detenção, 2 meses a 2 anos)."
+ },
+ {
+  "aula": "10c",
+  "src": "CESPE — SEFAZ-RS, Auditor Fiscal — 2019",
+  "stem": "2. O proprietário de estabelecimento comercial que impeça o acesso de auditor fiscal da SEFAZ, regularmente identificado e com atribuição para dar início à ação fiscal, pratica: a) desacato; b) resistência; c) desobediência; d) crime contra a ordem tributária; e) conduta penalmente atípica.",
+  "alts": null,
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. O agente se opôs à execução do ato, mas sem violência ou ameaça — apenas impediu o acesso, o que caracteriza desobediência (art. 330), não resistência."
+ },
+ {
+  "aula": "10c",
+  "src": "CESPE — Câmara dos Deputados, Policial Legislativo — 2014",
+  "stem": "3. Durante uma passeata, um manifestante, após alertado por agente da polícia legislativa de que deveria se afastar do local, arremessou pedras contra o Congresso Nacional, quebrando vidraças. O fato de o manifestante não ter cumprido a ordem legal dada pelo agente de polícia legislativa não configura crime de desobediência, uma vez que a ordem não foi emitida por autoridade judiciária, o que constitui requisito específico do tipo penal.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A desobediência não exige que a ordem venha de autoridade judiciária — qualquer funcionário público competente pode emiti-la. No caso, porém, o agente responde apenas pelo crime de dano (vidraças), pois o descumprimento da ordem foi apenas o meio para esse fim, sendo por ele absorvido."
+ },
+ {
+  "aula": "10c",
+  "src": "CESPE — MPE-RR, Promotor de Justiça — 2008",
+  "stem": "4. Maria, vítima do crime de roubo, foi intimada para depor em juízo, mas não compareceu. Acusação e defesa insistiram na sua oitiva e, mais uma vez intimada, ela deixou de comparecer. Nessa situação, Maria cometeu crime de desobediência.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Maria não cometeu crime algum — o descumprimento de intimação para depor, pela própria vítima, não caracteriza desobediência (a consequência processual é outra, como a condução coercitiva, não a tipificação penal)."
+ },
+ {
+  "aula": "10d",
+  "src": "CESPE — AGEPEN-AL — 2021",
+  "stem": "1. Suponha que Mário, parente de preso, em visita no estabelecimento prisional, tenha desacatado um agente penitenciário. Nessa situação hipotética, segundo entendimento do Supremo Tribunal Federal, a conduta de Mário não é considerada crime, em razão do direito constitucional de liberdade de expressão.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Embora o STJ tenha chegado a decidir pela descriminalização em um primeiro momento, a Terceira Seção reverteu esse entendimento: o desacato continua sendo crime no ordenamento jurídico brasileiro."
+ },
+ {
+  "aula": "10d",
+  "src": "CESPE — DPE-DF, Defensor Público — 2019",
+  "stem": "2. Segundo o STJ, a previsão legal do crime de desacato a funcionário público no exercício da função não viola o direito à liberdade de expressão e de pensamento previstos no Pacto de São José da Costa Rica.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Apesar de ter havido decisão em sentido contrário em um primeiro momento, o STJ firmou entendimento posterior no sentido de que a criminalização do desacato não viola a liberdade de expressão prevista no Pacto de São José da Costa Rica."
+ },
+ {
+  "aula": "10d",
+  "src": "CESPE — ABIN, Oficial Técnico de Inteligência — 2018",
+  "stem": "3. O Superior Tribunal de Justiça entende que manter a tipificação do crime de desacato no sistema jurídico brasileiro não ofende a Convenção Americana sobre Direitos Humanos.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Em controle de convencionalidade, o STJ (Terceira Seção, HC 379.269/MS) entendeu que a criminalização do desacato não atenta contra a Convenção Americana de Direitos Humanos — esse é o entendimento que prevalece."
+ },
+ {
+  "aula": "10d",
+  "src": "CESPE — STM, Analista Judiciário/Execução de Mandados — 2011",
+  "stem": "4. Jonas, réu em ação penal, ficou irritado com a inclusão de seu nome no rol de denunciados e, ao ser citado pelo oficial de justiça, rasgou o mandado e os documentos que o acompanhavam, lançando-os, com desprezo, no rosto do oficial. Nessa situação, Jonas praticou dois delitos: inutilização de documento público e desacato.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Jonas praticou ambos os crimes em concurso material (art. 69, CP): a inutilização do documento não era imprescindível para a realização do desacato, de modo que os dois tipos penais subsistem autonomamente."
+ },
+ {
+  "aula": "10d",
+  "src": "CESPE — PC-ES, Escrivão de Polícia — 2011",
+  "stem": "5. No crime de desacato, o sujeito passivo é o funcionário público ofendido, e o bem jurídico tutelado é a honra do funcionário público.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O sujeito passivo primário é a Administração Pública; o funcionário ofendido é apenas sujeito passivo secundário. O bem jurídico primordialmente tutelado é o regular funcionamento da Administração, não a honra pessoal do servidor."
+ },
+ {
+  "aula": "10e",
+  "src": "CESPE — TCE-SC, Auditor — 2022",
+  "stem": "1. Considere que João, empresário que precisava de um alvará, tenha conhecido Pedro, que não tinha nenhum vínculo com a administração pública, mas informou a João ter contatos que poderiam resolver sua necessidade de alvará. Pedro solicitou um valor a João, informando inclusive a parte que seria transferida ao funcionário público que resolveria o problema. Nessa situação hipotética, Pedro praticou a conduta de corrupção ativa.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Pedro praticou tráfico de influência (art. 332), não corrupção ativa — ele solicitou dinheiro a pretexto de influir no ato do funcionário, com a pena majorada de metade por ter insinuado que parte do valor seria repassada ao servidor."
+ },
+ {
+  "aula": "10e",
+  "src": "CESPE — PCPB, Delegado — 2022",
+  "stem": "2. O particular que solicita vantagem econômica de suspeito sob falso pretexto de exercer influência sobre o delegado responsável pelo inquérito policial, para que não o indicie, pratica: a) exploração de prestígio; b) tráfico de influência; c) advocacia administrativa; d) corrupção ativa; e) corrupção passiva.",
+  "alts": null,
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Tráfico de influência (art. 332). Não é exploração de prestígio porque esta exige pretexto de influir especificamente sobre juiz, jurado, membro do MP, funcionário de justiça, perito, tradutor, intérprete ou testemunha — não sobre um delegado de polícia."
+ },
+ {
+  "aula": "10e",
+  "src": "CESPE — PC-MA, Escrivão — 2018",
+  "stem": "3. Adão, alegando ter poder de persuasão sobre seu primo, delegado de polícia que presidia inquérito em que Cláudio estava sendo investigado, solicitou deste determinada quantia, a pretexto de repassá-la ao delegado, para impedir o indiciamento de Cláudio. Nessa situação hipotética, a conduta de Adão configurou o crime de: a) corrupção passiva privilegiada; b) advocacia administrativa; c) tráfico de influência; d) exploração de prestígio; e) corrupção passiva.",
+  "alts": null,
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Tráfico de influência (art. 332), majorado pela insinuação de repasse ao delegado — mesma lógica do caso anterior."
+ },
+ {
+  "aula": "10e",
+  "src": "CESPE — SEFAZ-ES, Auditor Fiscal — 2013",
+  "stem": "4. Considere que o advogado Caio tenha solicitado a Maria determinada quantia a pretexto de usar sua influência junto a um auditor fiscal da fazenda estadual para que ele a beneficiasse em um processo administrativo fiscal e liberasse rapidamente mercadorias apreendidas. Nessa situação hipotética, Caio praticou o crime de: a) corrupção ativa; b) corrupção passiva; c) exploração de prestígio; d) tráfico de influência; e) advocacia administrativa.",
+  "alts": null,
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Tráfico de influência: Caio solicitou vantagem a pretexto de influir no exercício das funções de um auditor fiscal (funcionário público em geral, não uma das figuras específicas do art. 357)."
+ },
+ {
+  "aula": "10f",
+  "src": "CESPE — PRF, Policial Rodoviário Federal — 2021",
+  "stem": "1. Em uma abordagem durante blitz de rotina em rodovia federal, o policial constatou alteração no chassi do veículo que estava sendo fiscalizado. Questionado pelo policial, o condutor ofereceu-lhe grande quantia em dinheiro para que fosse liberado de imediato. Ao oferecer dinheiro para ser irregularmente liberado da blitz, o condutor praticou o crime de corrupção ativa.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. É a exata previsão do art. 333: oferecer vantagem indevida a funcionário público para determiná-lo a omitir ato de ofício (a autuação/apreensão que deveria ocorrer)."
+ },
+ {
+  "aula": "10f",
+  "src": "CESPE — PRF, Policial Rodoviário Federal — 2021",
+  "stem": "2. Na mesma situação (condutor com chassi alterado que oferece dinheiro ao policial na blitz), se o policial não aceitar o dinheiro oferecido, a conduta da pessoa deve ser punida na modalidade tentada.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A corrupção ativa é crime formal: consuma-se no momento do oferecimento/promessa, independentemente da aceitação. A recusa do policial não torna o crime tentado — ele já está consumado desde o oferecimento."
+ },
+ {
+  "aula": "10f",
+  "src": "CESPE — PCAL — 2021",
+  "stem": "3. Agenor conduzia sua motocicleta sem capacete quando foi parado em blitz pelo agente de trânsito Roberto. Para não ser multado, Agenor prometeu a Roberto vantagem indevida, comprometendo-se a entregar 400 reais na semana seguinte. Agenor incorrerá no crime de corrupção ativa mesmo que Roberto não aceite a promessa, pois a configuração desse delito não depende da aceitação pelo funcionário público.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Mesma lógica: crime formal, consumado com a simples promessa, independentemente de aceitação, entrega ou infração do dever pelo funcionário."
+ },
+ {
+  "aula": "10f",
+  "src": "CESPE — EBSERH, Advogado — 2018",
+  "stem": "4. No mesmo contexto fático, são incompatíveis o crime de corrupção ativa praticado por particular e o crime de concussão praticado por funcionário público.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Na concussão, o servidor EXIGE e o particular apenas paga — não há corrupção ativa, pois o particular não ofereceu/prometeu por iniciativa própria. Se o particular oferece/promete por iniciativa própria, não há exigência do servidor, logo não há concussão. Os dois crimes pressupõem iniciativas opostas e, por isso, são incompatíveis no mesmo fato."
+ },
+ {
+  "aula": "10f",
+  "src": "CESPE — PC-MA, Delegado — 2018 (adaptada)",
+  "stem": "5. A corrupção ativa não pode existir na ausência de corrupção passiva, pois tais condutas são tipicamente bilaterais.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É perfeitamente possível a corrupção ativa sem a passiva: o particular oferece/promete (configurando o art. 333) e o funcionário recusa a vantagem (não configurando o art. 317). São tipos autônomos, não bilaterais na sua configuração."
+ },
+ {
+  "aula": "10f",
+  "src": "CESPE — TC/DF, Auditor de Controle Externo — 2012",
+  "stem": "6. Não pratica crime de corrupção ativa aquele que, sem ter oferecido ou prometido anteriormente vantagem indevida a um funcionário público, dá-lhe essa vantagem, cedendo a seu pedido.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O tipo penal do art. 333 prevê apenas \"oferecer\" e \"prometer\" — a mera entrega da vantagem mediante pedido do próprio funcionário não caracteriza corrupção ativa (pode configurar outro delito, como a corrupção passiva do servidor que a solicitou)."
+ },
+ {
+  "aula": "10g",
+  "src": "CESPE — PRF, Policial Rodoviário Federal — 2019",
+  "stem": "1. Em uma rodovia federal, próxima à fronteira do Brasil com o Paraguai, um caminhão foi parado e vistoriado por policiais rodoviários federais, transportando ilegalmente grande quantidade de mercadoria lícita de procedência estrangeira sem o pagamento dos devidos impostos de importação. O motorista, proprietário do caminhão, admitiu a propriedade dos produtos. A conduta do motorista configura crime de descaminho em sua forma consumada, ainda que não tenha havido constituição definitiva do crédito tributário e a ocorrência de efetivo prejuízo ao erário.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O descaminho é crime formal, consumando-se quando o agente consegue efetivamente entrar no país sem pagar os tributos devidos, sendo liberado pela alfândega — o que já havia ocorrido, já que o motorista só foi parado quando já estava em rodovia dentro do Brasil. Não é necessária constituição definitiva do crédito tributário nem efetivo prejuízo ao erário."
+ },
+ {
+  "aula": "10g",
+  "src": "CESPE — AFM Pref. Fortaleza, Direito — 2023",
+  "stem": "2. Quando o falso se exaure no descaminho, sem mais potencialidade lesiva, é por este absorvido, como crime-fim, condição que não se altera por ser menor a pena cominada ao descaminho.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Tema Repetitivo 933 do STJ: quando a falsificação é apenas meio para a exclusiva prática do descaminho, aplica-se o princípio da consunção — o falso é absorvido pelo descaminho, ainda que este tenha pena menor."
+ },
+ {
+  "aula": "10g",
+  "src": "CESPE — EMAP, Analista Portuário/Área Jurídica — 2018",
+  "stem": "3. Em razão do princípio da proteção da coisa pública, o tipo penal que prevê o crime de descaminho não permite a aplicação do princípio da insignificância.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A jurisprudência é pacífica em admitir a insignificância ao descaminho quando o valor total dos tributos sonegados, inclusive acessórios, não ultrapassar o teto fixado pela Fazenda Nacional para o não ajuizamento de execuções fiscais (hoje, R$ 20.000,00)."
+ },
+ {
+  "aula": "10g",
+  "src": "CESPE — TCE-RN, Auditor — 2015",
+  "stem": "4. Segundo o entendimento do STJ, é desnecessária a constituição definitiva do crédito tributário por processo administrativo-fiscal para a configuração do crime de descaminho.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O descaminho é crime formal: consuma-se independentemente da efetiva constituição definitiva do crédito tributário, não se aplicando a Súmula Vinculante 24 do STF (reservada aos crimes materiais contra a ordem tributária)."
+ },
+ {
+  "aula": "10h",
+  "src": "CESPE — AFM Pref. Fortaleza, Direito — 2023",
+  "stem": "1. A importação não autorizada de cigarros ou gasolina constitui crime de contrabando, suscetível de aplicação do princípio da insignificância.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Em regra, o contrabando não admite insignificância. O STJ passou a admitir uma exceção apenas para cigarros, quando a quantidade não ultrapassar 1.000 maços — não para gasolina, de modo que afirmar a aplicabilidade genérica a \"cigarros OU gasolina\" está incorreto."
+ },
+ {
+  "aula": "10h",
+  "src": "CESPE — Polícia Federal, Escrivão — 2018",
+  "stem": "2. João integra organização criminosa que contrabandeia e vende cigarros estrangeiros. Considere que João e sua organização utilizem transporte marítimo clandestino para fazer ingressar no território brasileiro os cigarros contrabandeados. Nessa situação, a pena pelo crime de contrabando será aumentada pela metade.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A pena se aplica em DOBRO no transporte aéreo, marítimo ou fluvial (art. 334-A, § 3º), não aumentada de metade."
+ },
+ {
+  "aula": "10h",
+  "src": "CESPE — Polícia Federal, Escrivão — 2018",
+  "stem": "3. O crime de contrabando, como o praticado por João e sua organização criminosa, foi tipificado no Código Penal brasileiro em decorrência do princípio da continuidade normativo-típica.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. A conduta de contrabando foi retirada do antigo art. 334 e transposta para o novo art. 334-A, sem descriminalização — fenômeno da continuidade típico-normativa."
+ },
+ {
+  "aula": "10i",
+  "src": "CESPE — Câmara dos Deputados, Consultor Legislativo — 2014",
+  "stem": "1. Em se tratando de crime de sonegação de contribuição previdenciária, comprovada a conduta típica, ilícita e culpável, deverá o juiz aplicar apenas a pena de multa ao agente, se este for primário e de bons antecedentes.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O art. 337-A, § 2º faculta ao juiz deixar de aplicar a pena ou aplicar só a multa — não obriga. É uma possibilidade discricionária, não um dever automático."
+ },
+ {
+  "aula": "10i",
+  "src": "CESPE — Polícia Federal, Agente — 2014",
+  "stem": "2. Carlos praticou o crime de sonegação previdenciária, mas, antes do início da ação fiscal, confessou o crime e declarou espontaneamente os corretos valores devidos, bem como prestou as devidas informações à previdência social. Nessa situação, a atitude de Carlos ensejará a extinção da punibilidade, independentemente do pagamento dos débitos previdenciários.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Hipótese do art. 337-A, § 1º: a declaração e confissão espontâneas antes do início da ação fiscal extinguem a punibilidade, independentemente de pagamento."
+ },
+ {
+  "aula": "10i",
+  "src": "CESPE — TRF2, Juiz Federal — 2013 (adaptada)",
+  "stem": "3. No crime de sonegação de contribuição previdenciária, será extinta a punibilidade se o agente, espontaneamente, declarar e confessar as contribuições, importâncias ou valores e prestar informações devidas à previdência social, na forma definida em lei ou regulamento, após o início da ação fiscal e antes do oferecimento da denúncia.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O benefício do § 1º exige que a confissão espontânea ocorra ANTES do início da ação fiscal — não depois dela e antes da denúncia, como afirma o item."
+ },
+ {
+  "aula": "10i",
+  "src": "CESPE — TC-DF, Procurador — 2013",
+  "stem": "4. O disciplinamento previsto no CP acerca da conduta de suprimir ou reduzir contribuição social previdenciária prevê a extinção da punibilidade do agente, mesmo sem o pagamento do tributo devido, desde que esse agente faça, espontaneamente, declaração acompanhada de confissão das contribuições, importâncias ou valores devidos, e preste todas as informações devidas à previdência social, antes do início da ação fiscal.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Reprodução fiel do art. 337-A, § 1º do CP."
+ },
+ {
+  "aula": "11b",
+  "src": "CESPE — TRF1, Analista Judiciário — 2017",
+  "stem": "1. O canadense Michael, após cumprir pena no Brasil por tráfico internacional de drogas, teve decretada sua expulsão do país. Quando foi determinada a execução da medida de retirada, Michael não foi localizado, permanecendo no Brasil. No ano seguinte, foi detido em região de fronteira, em território brasileiro, com mercadoria nacional destinada à exportação. Michael praticou o crime de reingresso de estrangeiro expulso: a sua permanência em território nacional, de acordo com o Código Penal, é equiparada a reingresso.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O crime do art. 338 só se verifica quando o expulso sai do Brasil e depois retorna. Permanecer no país, descumprindo o decreto de expulsão, não configura reingresso."
+ },
+ {
+  "aula": "11b",
+  "src": "CESPE — TCE-PA, Auditor de Controle Externo — 2016",
+  "stem": "2. O delito de reingresso de estrangeiro expulso não é classificado como delito de mão-própria, uma vez que admite participação.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Apesar de ser crime de mão própria, admite participação (ex.: quem fornece transporte ao expulso), desde que o partícipe conheça a condição de expulso (art. 30, CP)."
+ },
+ {
+  "aula": "11b",
+  "src": "CESPE — PF, Agente — 2012",
+  "stem": "3. Juan, cidadão espanhol expulso do Brasil após cumprir pena por tráfico internacional de drogas, retornou ao país, sem autorização, para visitar sua companheira e seu filho. Nessa situação, para que o simples reingresso de Juan ao Brasil configurasse crime, seria necessário que ele praticasse nova infração, de natureza dolosa, em território nacional.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O reingresso, por si só, já caracteriza o art. 338; consuma-se com a mera entrada no território nacional depois da expulsão."
+ },
+ {
+  "aula": "11c",
+  "src": "CESPE — PCRO, Agente — 2022",
+  "stem": "1. Fernando praticou conduta criminosa contra a administração da justiça utilizando-se de nome suposto, o que configura causa de aumento de pena nesse tipo penal. Da leitura dessa situação conclui-se que Fernando praticou o crime de: A) denunciação caluniosa; B) comunicação falsa de crime ou de contravenção penal; C) reingresso de estrangeiro expulso; D) patrocínio simultâneo ou tergiversação; E) coação no curso do processo.",
+  "alts": null,
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. O aumento de 1/6 por anonimato ou nome suposto está no § 1º do art. 339."
+ },
+ {
+  "aula": "11c",
+  "src": "CESPE — PCPB, Delegado — 2022",
+  "stem": "2. O filho de um tesoureiro furtou certa quantia em dinheiro da associação em que o pai trabalha. O tesoureiro, sabendo do fato, atribuiu a autoria do delito ao faxineiro da associação após, por insistência da diretoria, ter registrado a ocorrência policial e solicitado instauração do inquérito policial. O tesoureiro responderá por: A) calúnia; B) favorecimento real; C) falso testemunho; D) comunicação falsa de crime; E) denunciação caluniosa.",
+  "alts": null,
+  "gab": "Gabarito: Letra E.",
+  "com": "Gabarito: Letra E. Atribuiu a autoria a pessoa sabidamente inocente, dando causa a inquérito: art. 339."
+ },
+ {
+  "aula": "11c",
+  "src": "CESPE — ABIN, Agente de Inteligência — 2018",
+  "stem": "3. Com o intuito de prejudicar a candidatura de Flávio, seu concorrente eleitoral, Alberto procurou uma delegacia e imputou falsamente a Flávio os crimes de corrupção passiva e lavagem de dinheiro. A autoridade policial instaurou inquérito. Nessa situação, Alberto responderá pelo crime de fraude processual.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Alberto praticou denunciação caluniosa (art. 339). Vale a ressalva: hoje, com finalidade eleitoral, a conduta é o crime do art. 326-A do Código Eleitoral (Lei 13.834/19)."
+ },
+ {
+  "aula": "11c",
+  "src": "CESPE — PC-PE, Escrivão de Polícia — 2016 (adaptada)",
+  "stem": "4. O crime de denunciação caluniosa consiste em dar causa à instauração de inquérito civil ou de ação de improbidade administrativa contra alguém, imputando-se a esse alguém infração administrativa de que o sabe inocente.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A mera imputação falsa de infração administrativa não configura o art. 339, salvo se for crime ou contravenção, infração ético-disciplinar ou ato de improbidade."
+ },
+ {
+  "aula": "11d",
+  "src": "CESPE — TCE-RO, Procurador — 2019",
+  "stem": "1. Carlos, servidor público municipal, negou-se a devolver um notebook do município que lhe fora cedido em razão do cargo. Na delegacia, informou falsamente à autoridade policial que o aparelho havia sido furtado por alguém desconhecido. Verificou-se que o notebook era usado pela filha do servidor para fins particulares. Carlos responderá por: A) peculato-furto e denunciação caluniosa; B) peculato-desvio e falsa comunicação de crime; C) peculato mediante erro de outrem e denunciação caluniosa; D) fraude processual e falsa comunicação de crime; E) favorecimento real e fraude processual.",
+  "alts": null,
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Peculato-desvio (art. 312) e comunicação falsa de crime (art. 340): ele comunicou um furto que não ocorreu, sem imputá-lo a alguém sabidamente inocente (o que seria denunciação caluniosa)."
+ },
+ {
+  "aula": "11d",
+  "src": "CESPE — ABIN, Agente de Inteligência — 2018",
+  "stem": "2. Gustavo, sabedor de um crime praticado por seu filho Cácio, procurou a autoridade policial e assumiu a autoria do delito, com o objetivo de impedir que ele fosse processado e condenado. Nessa situação, a conduta de Gustavo configura o tipo penal de autoacusação falsa.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. É a autoacusação falsa do art. 341: a nobreza do motivo não afasta o crime."
+ },
+ {
+  "aula": "11d",
+  "src": "CESPE — TRE-BA, Analista — 2017",
+  "stem": "3. Marcos estava sendo acusado de roubo. Carlos, pai de Marcos, comunicou à autoridade ser o autor do roubo e assumiu, em juízo, a prática do crime. Caso seja descoberta a mentira, Carlos responderá pelo crime de: a) falso testemunho; b) fraude processual; c) autoacusação falsa; d) denunciação caluniosa; e) comunicação falsa de crime.",
+  "alts": null,
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. Assumir crime praticado por outrem perante a autoridade é autoacusação falsa (art. 341)."
+ },
+ {
+  "aula": "11d",
+  "src": "CESPE — TRT 8, Oficial de Justiça — 2016 (adaptada)",
+  "stem": "4. O agente que acusa a si mesmo, perante a autoridade, de ter cometido infração penal que não ocorreu pratica o crime de comunicação falsa de crime.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Pratica autoacusação falsa (art. 341), desde que a infração seja crime; não serve se for contravenção."
+ },
+ {
+  "aula": "11d",
+  "src": "CESPE — TRT/1, Juiz do Trabalho — 2010 (adaptada)",
+  "stem": "5. Aquele que provoca a ação de autoridade, comunicando-lhe a ocorrência de simples contravenção penal que sabe não se ter verificado, não comete crime contra a administração da justiça.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Comete a comunicação falsa de crime ou contravenção (art. 340), crime contra a administração da Justiça."
+ },
+ {
+  "aula": "11e",
+  "src": "CESPE — PF, Delegado — 2021",
+  "stem": "1. O advogado de réu pode vir a responder pelo crime de falso testemunho, na hipótese de induzir testemunha a prestar determinado depoimento.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Apesar de o falso testemunho ser de mão própria, é possível a participação de quem induz, instiga ou auxilia a testemunha a mentir (art. 342 c/c art. 29, CP)."
+ },
+ {
+  "aula": "11e",
+  "src": "CESPE — TRE-BA, Analista Judiciário — 2010",
+  "stem": "2. Francisco, advogado, induziu a testemunha José a fazer afirmação falsa em processo judicial, instruindo-o a prestar depoimento inverídico, com o fim de obter prova destinada a produzir efeito em ação penal em curso. Segundo os tribunais superiores, não se admite a participação de Francisco no crime de falso testemunho, por se tratar de crime de mão própria, isto é, somente José pode ser seu sujeito ativo.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Os tribunais superiores admitem a participação do advogado que induz a testemunha, por participação moral no delito."
+ },
+ {
+  "aula": "11e",
+  "src": "CESPE — MPE-AC, Promotor — 2014 (adaptada)",
+  "stem": "3. De acordo com o entendimento firmado pelo STJ, mostra-se imprescindível, para a configuração do delito de falso testemunho, o compromisso de dizer a verdade.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Para o STJ, o compromisso não é requisito: a testemunha não compromissada também pode praticar o crime."
+ },
+ {
+  "aula": "11e",
+  "src": "CESPE — MPE-AC, Promotor — 2014 (adaptada)",
+  "stem": "4. Para a consumação do delito de falso testemunho, é essencial que o depoimento falso seja determinante para o resultado do processo.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O crime se consuma com a simples declaração falsa ou omissão dolosa da verdade; a influência no resultado é mero exaurimento."
+ },
+ {
+  "aula": "11e",
+  "src": "CESPE — TJ-BA, Titular Notarial — 2013 (adaptada)",
+  "stem": "5. Não cometerá crime a testemunha que fizer afirmação falsa no âmbito de processo administrativo.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O art. 342 abrange expressamente o processo administrativo, além do judicial, do inquérito policial e do juízo arbitral."
+ },
+ {
+  "aula": "11e",
+  "src": "CESPE — TRT 8, Oficial de Justiça — 2016 (adaptada)",
+  "stem": "6. Em se tratando do crime de falso testemunho, o agente que se retrata ainda durante o processo no qual testemunhou faz jus a causa de diminuição de pena.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A retratação antes da sentença extingue a punibilidade (art. 342, § 2º); não é mera causa de diminuição."
+ },
+ {
+  "aula": "11e",
+  "src": "CESPE — DPE-ES, Defensor Público — 2013",
+  "stem": "7. Em se tratando de crime de falso testemunho, o fato deixa de ser punível caso, antes do trânsito em julgado da sentença, a testemunha se retrate ou declare a verdade para o juiz da causa.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O marco é a sentença no processo em que ocorreu o ilícito, não o trânsito em julgado."
+ },
+ {
+  "aula": "11e",
+  "src": "CESPE — PC-ES, Perito Papiloscópico — 2011",
+  "stem": "8. Há crime de falso testemunho, ainda que não faça o agente qualquer declaração falsa, se acaso omitir-se em dizer a verdade sobre fato que conhece, juridicamente relevante para o caso, e sobre o qual seja perguntado.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Calar a verdade é uma das condutas do art. 342, ao lado de afirmar falsamente e negar a verdade."
+ },
+ {
+  "aula": "11f",
+  "src": "CESPE — TJ-ES, Analista Judiciário — 2023",
+  "stem": "1. Ava foi denunciada por ter oferecido vantagem econômica para que uma testemunha mentisse em depoimento colhido em ação civil. Um servidor da vara criminal solicitou grande quantia em dinheiro, alegando ser essa uma exigência do juiz para absolvê-la. O valor foi pago, entretanto houve condenação. O juiz não tinha conhecimento do suborno. Ava não seria punida em relação ao depoimento falso ocorrido na ação civil se, antes da sentença penal, houvesse declarado a verdade dos fatos.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A retratação só extingue a punibilidade do falso testemunho (art. 342, § 2º), se feita antes da sentença do processo em que se mentiu. Ava praticou corrupção ativa de testemunha (art. 343), que não tem essa previsão."
+ },
+ {
+  "aula": "11f",
+  "src": "CESPE — TCE-RJ, Procurador — 2023",
+  "stem": "2. O gestor que promete vantagem a contador para que este apresente conclusões falsas em perícia a ser juntada em processo em que for parte a administração pública comete o crime de falso testemunho ou falsa perícia, em coautoria.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O gestor pratica a corrupção ativa específica do art. 343, não o crime do art. 342."
+ },
+ {
+  "aula": "11f",
+  "src": "CESPE — PC-ES, Perito Papiloscópico — 2011",
+  "stem": "3. Se Jair, em vez de apenas pedir e induzir, tivesse oferecido a Lino quantia em dinheiro para que este prestasse seus depoimentos falsos, e este tivesse aceito, responderiam ambos também por crimes de corrupção ativa e passiva. Contudo, nada se alteraria em relação às imputações por falso testemunho narradas, uma vez que o dano à administração da justiça e à administração pública é o mesmo, independentemente da razão que tenha levado ao depoimento mentiroso.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Jair responderia pelo suborno do art. 343 e Lino pelo falso testemunho com pena aumentada (art. 342, § 1º), não por corrupção ativa e passiva do Título XI."
+ },
+ {
+  "aula": "11f",
+  "src": "CESPE — TRF1, Analista Judiciário — 2017",
+  "stem": "4. Jonas usou de grave ameaça contra perito com o objetivo de favorecer os interesses da empresa onde trabalha, que está envolvida em contenda submetida ao juízo arbitral. Nessa situação, o crime cometido por Jonas é tipificado como coação no curso do processo.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. É a exata previsão do art. 344, que alcança também o juízo arbitral e o perito."
+ },
+ {
+  "aula": "11f",
+  "src": "CESPE — TRF1, Analista Judiciário — 2017",
+  "stem": "5. As condutas subornar testemunha, coagir no curso do processo e fraudar o processo, caso tenham por escopo obter prova destinada a produzir efeito em processo penal, configuram causas de aumento de pena.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A circunstância é causa de aumento nos arts. 343 e 347, mas não na coação no curso do processo (art. 344)."
+ },
+ {
+  "aula": "11f",
+  "src": "CESPE — TRF1, Analista Judiciário — 2017",
+  "stem": "6. O crime de suborno de testemunha só será consumado com a efetiva realização de depoimento em juízo, no qual sejam feitas afirmações falsas ou seja negada ou silenciada a verdade.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É crime formal: consuma-se quando o agente dá, oferece ou promete a vantagem à testemunha."
+ },
+ {
+  "aula": "11g",
+  "src": "CESPE — PCRO, Agente — 2022",
+  "stem": "1. O indiciado por latrocínio que altera suas feições por cirurgia plástica para evitar ser responsabilizado criminalmente não comete crime.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A conduta pode configurar fraude processual (art. 347): inovação artificiosa do estado de pessoa para induzir a erro."
+ },
+ {
+  "aula": "11g",
+  "src": "CESPE — PGDF, Procurador — 2022",
+  "stem": "2. Raquel encontrou Beatriz na rua, que lhe devia R$ 1.000, e passou a exigir que esta lhe entregasse o aparelho celular como pagamento da dívida. Raquel puxou o braço de Beatriz e abriu a bolsa de sua devedora, que, todavia, conseguiu fugir mantendo seu telefone celular. Nessa situação, Raquel praticou o crime de exercício arbitrário das próprias razões na modalidade consumada.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Crime formal: os atos visando à satisfação da pretensão já consumam o art. 345, ainda que o agente não alcance o intento (REsp 1.860.791/DF)."
+ },
+ {
+  "aula": "11g",
+  "src": "CESPE — PCPB, Escrivão — 2022",
+  "stem": "3. O carro de Pedro foi apreendido por mandado judicial cível, para servir de garantia a uma dívida executada. O veículo foi levado para o pátio do DETRAN, onde ficaria até decisão que nomeasse o diretor como depositário. Inconformado, Pedro foi ao local e, com uma chave mestra, retirou-o de lá sem que os funcionários percebessem. Pedro praticou: A) furto de coisa comum (art. 156); B) uma forma especial do crime de exercício arbitrário das próprias razões, art. 346; C) desobediência a decisão judicial, art. 359; D) crime do art. 358, por impedir arrematação judicial; E) furto qualificado por chave falsa e destreza.",
+  "alts": null,
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Subtraiu coisa própria que estava em poder de terceiro por determinação judicial: art. 346."
+ },
+ {
+  "aula": "11g",
+  "src": "CESPE — TRT 8, Oficial de Justiça — 2016 (adaptada)",
+  "stem": "4. É atípica a conduta do agente que faz justiça pelas próprias mãos sem o emprego de violência ou com o objetivo de satisfazer pretensão legítima.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Nos dois casos a conduta é típica (art. 345): sem violência muda só a ação penal (privada), e a legitimidade da pretensão é justamente o que o tipo pressupõe."
+ },
+ {
+  "aula": "11g",
+  "src": "CESPE — TRF1, Analista Judiciário — 2017",
+  "stem": "5. O crime de fraude processual, que consiste na inovação artificiosa do estado de lugar, de coisa ou de pessoa, com o objetivo de induzir o julgador a erro, tem incidência em demandas que tramitam junto a juízo arbitral.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O art. 347 fala em processo civil, administrativo ou penal; não abrange o juízo arbitral."
+ },
+ {
+  "aula": "11g",
+  "src": "CESPE — TRT/1, Juiz do Trabalho — 2010 (adaptada)",
+  "stem": "6. A fraude processual é crime comum e material, exigindo-se, para a sua consumação, que o juiz ou o perito tenham sido efetivamente induzidos a erro, não podendo ser cometido por pessoa que não tenha interesse no processo.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É crime comum e formal: consuma-se com a inovação capaz de enganar, ainda que juiz ou perito não sejam enganados, e qualquer pessoa pode praticá-lo."
+ },
+ {
+  "aula": "11h",
+  "src": "CESPE — PCRO, Agente — 2022",
+  "stem": "1. É isenta de pena a conduta da mãe do criminoso que, não sendo coautora ou receptadora, lhe presta auxílio para tornar seguro o proveito do crime.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É favorecimento real (art. 349), que não prevê a isenção de pena por parentesco; essa escusa é exclusiva do favorecimento pessoal (art. 348, § 2º)."
+ },
+ {
+  "aula": "11h",
+  "src": "CESPE — SERES-PE, Policial Penal — 2022",
+  "stem": "2. Aníbal praticou um furto e, no dia seguinte, pediu a Beto que guardasse o objeto subtraído, porque Aníbal estava sendo procurado pela polícia. Um mês depois, Aníbal reencontrou Beto, recuperou o objeto e o levou consigo. Nesse caso, Beto: A) foi partícipe de furto; B) foi coautor de furto; C) praticou favorecimento pessoal; D) praticou favorecimento real; E) praticou conduta atípica.",
+  "alts": null,
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Auxiliou a tornar seguro o proveito do crime, depois de consumado, sem ajuste prévio: favorecimento real."
+ },
+ {
+  "aula": "11h",
+  "src": "CESPE — MPE-CE, Analista — 2020",
+  "stem": "3. No crime de favorecimento pessoal, a prestação de auxílio por irmão do criminoso configura hipótese de redução de pena.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É caso de isenção de pena (art. 348, § 2º), não de mera redução."
+ },
+ {
+  "aula": "11h",
+  "src": "CESPE — PC-MA, Escrivão — 2018",
+  "stem": "4. Rui e Lino, irmãos, combinaram a prática de furto a uma loja. Depois de subtraídos os bens, Pedro, pai de Rui e de Lino, foi procurado e permitiu, em benefício dos filhos, a ocultação dos objetos furtados em sua residência por algum tempo, porque eles estavam sendo investigados. A conduta de Pedro configura: a) receptação; b) favorecimento real; c) favorecimento pessoal; d) hipótese de isenção de pena; e) furto.",
+  "alts": null,
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. Tornou seguro o proveito do crime: favorecimento real (art. 349), sem escusa por parentesco."
+ },
+ {
+  "aula": "11h",
+  "src": "CESPE — TRT 8, Oficial de Justiça — 2016 (adaptada)",
+  "stem": "5. É isento de pena, ainda que pratique o crime de favorecimento pessoal, o ascendente, o descendente, o cônjuge ou o irmão de criminoso que o auxilia a fugir da ação da autoridade policial.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Escusa absolutória do art. 348, § 2º."
+ },
+ {
+  "aula": "11h",
+  "src": "CESPE — MPE-RO, Promotor — 2013 (adaptada)",
+  "stem": "6. Para a configuração do crime de favorecimento real, a pessoa a quem o agente auxiliar já deverá ter consumado o crime anterior, sendo-lhe assegurada a fuga.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O favorecimento real não visa assegurar a fuga, e sim o proveito da infração; assegurar a fuga é o favorecimento pessoal."
+ },
+ {
+  "aula": "11h",
+  "src": "CESPE — TRT5, Juiz do Trabalho — 2013 (adaptada)",
+  "stem": "7. O indivíduo que emprestar motocicleta de sua propriedade para que o irmão cometa o crime de furto em uma agência bancária, de modo a auxiliá-lo na fuga, será beneficiado, na ação penal movida por favorecimento pessoal, com a isenção de pena.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O auxílio foi anterior ao crime: não há favorecimento pessoal, e sim participação no furto."
+ },
+ {
+  "aula": "11h",
+  "src": "CESPE — STM, Analista Judiciário — 2011",
+  "stem": "8. Nos crimes de favorecimento pessoal e real, caso o sujeito ativo seja ascendente ou descendente do criminoso, fica isento de pena.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A isenção existe só no favorecimento pessoal (art. 348, § 2º); no real não há previsão legal."
+ },
+ {
+  "aula": "11h",
+  "src": "CESPE — TRT/1, Juiz do Trabalho — 2010 (adaptada)",
+  "stem": "9. Aquele que facilita a entrada de aparelho telefônico de comunicação móvel, de rádio ou similar, sem autorização legal, em estabelecimento prisional comete crime contra a administração da justiça.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Conduta do art. 349-A, crime contra a administração da Justiça."
+ },
+ {
+  "aula": "11i",
+  "src": "CESPE — TRF1, Oficial de Justiça — 2017",
+  "stem": "1. Enquanto aguardava a audiência de custódia, um indivíduo preso em flagrante pelo delito de tráfico internacional de drogas pediu para ir ao banheiro. Por descuido dos agentes, quebrou uma janela e, mediante grave ameaça, conseguiu fugir. Nessa situação, a evasão do preso é considerada atípica, pois ocorreu violência apenas contra a coisa.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Gabarito oficial: Certo. O art. 352 exige violência contra a pessoa; quebrar a janela é violência contra a coisa. Atenção: o enunciado menciona também \"grave ameaça\", o que o torna ambíguo, mas o gabarito oficial reproduzido pela apostila é Certo."
+ },
+ {
+  "aula": "11j",
+  "src": "CESPE — TRF1, Oficial de Justiça — 2017",
+  "stem": "1. O crime de tergiversação é caracterizado pela conduta do advogado que, após ter sido dispensado por uma das partes, tiver assumido a defesa da parte contrária na mesma causa. A sua consumação exige a prática de ato processual, não bastando a simples outorga de procuração.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Entendimento doutrinário adotado pela banca: é necessário que o advogado pratique algum ato em defesa da parte contrária."
+ },
+ {
+  "aula": "11j",
+  "src": "CESPE — TJ-DF, Oficial de Justiça Avaliador — 2013",
+  "stem": "2. Maurício, advogado, deixou de restituir autos de processo recebidos em carga na qualidade de advogado da parte ré. Depois da regular intimação pessoal para a restituição e do decurso do prazo, quedou-se inerte e, somente após comunicação do juízo ao Ministério Público, antes do oferecimento da denúncia, entregou os autos. Nessa situação, consumou-se o crime de sonegação de papel ou objeto de valor probatório.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Na modalidade \"deixar de restituir\", o crime se consuma quando o advogado, mesmo intimado, não devolve os autos no prazo; a devolução posterior não desfaz a consumação."
+ },
+ {
+  "aula": "11k",
+  "src": "CESPE — TJ-ES, Analista Judiciário — 2023",
+  "stem": "1. Ava foi denunciada por ter oferecido vantagem econômica para que uma testemunha mentisse em depoimento colhido em ação civil. Um servidor da vara criminal solicitou grande quantia em dinheiro, alegando ser essa uma exigência do juiz para absolvê-la. O valor foi pago, entretanto houve condenação. O juiz não tinha conhecimento do suborno. Quanto ao valor que foi pago ao servidor da vara criminal, a conduta de Ava é atípica.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O servidor praticou exploração de prestígio (art. 357). Ava, enganada, é a \"corruptora putativa\": moralmente reprovável, mas sem crime quanto a esse pagamento."
+ },
+ {
+  "aula": "11k",
+  "src": "CESPE — TJ-ES, Analista Judiciário — 2023",
+  "stem": "2. No mesmo caso de Ava, a conduta do servidor configura o crime de exploração de prestígio, de ação penal pública incondicionada, com causa de aumento de pena.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Majorada de 1/3 (art. 357, § único) porque o servidor alegou que o dinheiro também se destinava ao juiz."
+ },
+ {
+  "aula": "11k",
+  "src": "CESPE — PCPB, Escrivão — 2022",
+  "stem": "3. De acordo com o Código Penal, a conduta de solicitar dinheiro a pretexto de influir em ato praticado por perito judicial caracteriza o crime de: A) exploração de prestígio; B) corrupção passiva; C) corrupção ativa; D) tráfico de influência; E) advocacia administrativa.",
+  "alts": null,
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. O perito está entre as figuras do art. 357."
+ },
+ {
+  "aula": "11k",
+  "src": "CESPE — TRF1, Oficial de Justiça — 2017",
+  "stem": "4. A distinção fundamental entre os tipos penais tráfico de influência e exploração de prestígio diz respeito à pessoa sobre a qual recairá a suposta prática delitiva.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. No tráfico de influência o destinatário pode ser qualquer funcionário público; na exploração de prestígio, apenas as figuras listadas no art. 357."
+ },
+ {
+  "aula": "11k",
+  "src": "CESPE — TRT 8, Oficial de Justiça — 2016 (adaptada)",
+  "stem": "5. A configuração do crime de exploração de prestígio depende de a conduta do agente incluir a alegação ou a insinuação de que o dinheiro ou a utilidade também se destina ao juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A alegação ou insinuação não é indispensável; se houver, funciona como causa de aumento de pena (art. 357, § único)."
+ },
+ {
+  "aula": "11l",
+  "src": "CESPE — Pref. Fortaleza, Analista (Direito) — 2023",
+  "stem": "1. Com base na legislação pertinente aos crimes de responsabilidade fiscal: constitui crime de responsabilidade fiscal ordenar, autorizar ou realizar operação de crédito, interno ou externo, sem prévia autorização legislativa.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. É o tipo do art. 359-A, caput."
+ },
+ {
+  "aula": "11l",
+  "src": "CESPE — SEFAZ-RS, Auditor — 2019",
+  "stem": "2. De acordo com o Código Penal no que diz respeito às finanças públicas, caracteriza crime: A) autorizar a assunção de obrigação no último ano do mandato ou da legislatura; B) prestar garantia em operação de crédito, ainda que tenha sido constituída contragarantia em valor igual ao prestado; C) executar ato que acarrete aumento de despesa total com pessoal nos dois últimos quadrimestres anteriores ao final do mandato; D) realizar operação de crédito com inobservância de limite estabelecido em lei ou em resolução do Senado Federal; E) ordenar a inscrição de despesa previamente empenhada em restos a pagar para o próximo exercício financeiro.",
+  "alts": null,
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Só a D é crime: art. 359-A, § único, I. As demais exigem elementos que a alternativa não traz (nos dois últimos quadrimestres, sem contragarantia, nos 180 dias finais, despesa não empenhada ou acima do limite)."
+ },
+ {
+  "aula": "11l",
+  "src": "CESPE — TCDF, ACE — 2014",
+  "stem": "3. O agente que autorizar a inscrição, em restos a pagar, de despesa que não tenha sido previamente empenhada ou que exceda o limite estabelecido em lei pratica crime contra as finanças públicas, e não mera infração administrativa.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Conduta típica do art. 359-B, introduzido pela Lei 10.028/00."
+ },
+ {
+  "aula": "11l",
+  "src": "CESPE — TCE-RO, Auditor de Controle Externo — 2013",
+  "stem": "4. O ordenador de despesas que determinar a inscrição em restos a pagar de despesa que não tenha sido previamente empenhada pratica conduta descrita apenas como ilícito administrativo, estando sujeito a processo administrativo a ser julgado perante o tribunal de contas.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A conduta é crime, previsto no art. 359-B do CP."
+ },
+ {
+  "aula": "11l",
+  "src": "CESPE — TCU, Auditor — 2007",
+  "stem": "5. Márcio, chefe do departamento de orçamento e finanças de determinado órgão público, ordenador de despesas por delegação, agindo de forma livre e consciente, ordenou a liquidação de despesa de serviços prestados sem o prévio empenho. Nessa situação, Márcio praticou crime contra as finanças públicas.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O art. 359-B pune ordenar ou autorizar a inscrição em restos a pagar de despesa não empenhada, e não a ordem de liquidação de despesa sem empenho. A conduta não se enquadra em nenhum crime contra as finanças públicas."
+ },
+ {
+  "aula": "11m",
+  "src": "CESPE — TCE-RJ, Procurador — 2023",
+  "stem": "1. No crime de assunção de obrigação no último ano de mandato ou legislatura, a consumação ocorre com a concretização da despesa.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Consuma-se com a ordem ou autorização da assunção da obrigação, ainda que a despesa não se concretize: crime formal (art. 359-C)."
+ },
+ {
+  "aula": "11m",
+  "src": "CESPE — Câmara dos Deputados, Analista Legislativo — 2014",
+  "stem": "2. A conduta de prefeito que ordene ou autorize a assunção, no último quadrimestre do último ano de seu mandato, de obrigação cuja despesa não possa ser paga no mesmo exercício financeiro tipifica crime contra as finanças públicas.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. Configura o art. 359-C."
+ },
+ {
+  "aula": "11m",
+  "src": "CESPE — TCU, Procurador — 2015 (adaptada)",
+  "stem": "3. O crime existente na prestação de garantia graciosa por agente público independe, para a sua consumação, da ocorrência de qualquer prejuízo para a administração, bem como não há necessidade de chamamento do Estado para suprir a prestação do devedor original.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. O art. 359-E é crime formal para a maioria da doutrina: dispensa prejuízo ao erário e o chamamento do ente para honrar a dívida."
+ },
+ {
+  "aula": "11m",
+  "src": "CESPE — TCU, Procurador — 2015 (adaptada)",
+  "stem": "4. O tipo penal consistente em ordenar despesa não autorizada por lei configura crime material, o qual vem a consumar-se com o efetivo pagamento da despesa ordenada.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. É crime formal (maioria da doutrina): consuma-se com a ordem, sendo desnecessário o pagamento."
+ },
+ {
+  "aula": "11m",
+  "src": "CESPE — TCE-PA, Auditor de Controle Externo — 2016",
+  "stem": "5. O crime de ordenação de despesa não autorizada é de natureza material, consumando-se no momento em que a despesa é efetuada.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. Consuma-se com a ordenação da despesa, ainda que ela não seja realizada nem cause prejuízo: crime formal."
+ },
+ {
+  "aula": "11m",
+  "src": "CESPE — TCE-PA, Auditor de Controle Externo — 2016",
+  "stem": "6. O agente público que ordena despesa sem o conhecimento de que tal despesa não era autorizada por lei incide em erro de proibição.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O conhecimento de que a despesa não é autorizada é elemento normativo do tipo; o erro sobre ele é erro de tipo."
+ },
+ {
+  "aula": "12a",
+  "src": "FGV — Cons Sub (TCE-ES) — 2023",
+  "stem": "1. João propôs Ação Declaratória de Inexistência de Débito Tributário contra o Município Alfa. Embora o município tivesse corpo próprio de procuradores, Mévio, servidor público estatutário, deu causa à contratação direta do escritório de advocacia de um amigo próximo, para emitir parecer favorável ao ente. Verificou-se em juízo, em dezembro de 2020, que o advogado não detinha notória especialização, inexistindo hipótese de inexigibilidade. Em dezembro de 2021 os autos foram ao Ministério Público. É correto afirmar que: a) a conduta de Mévio é atípica; b) a conduta, à época dos fatos, era tipificada na Lei 8.666/1993; com a Lei 14.133/2021 houve mudança topográfica para o Código Penal, incidindo a continuidade normativo-típica, a justificar o prosseguimento da persecução penal; c) com a Lei 14.133/2021 houve abolitio criminis; d) em caso de condenação, prejuízo de pequeno valor gera causa de diminuição de pena na terceira fase; e) a conduta não era tipificada na Lei 8.666/1993, e por isso o agente não pode responder a qualquer ação penal.",
+  "alts": null,
+  "gab": "Gabarito: Letra B.",
+  "com": "Gabarito: Letra B. O art. 89 da Lei 8.666/93 foi revogado, mas a conduta continua crime no art. 337-E (continuidade típico-normativa), sem abolitio criminis. Não há causa de diminuição para prejuízo de pequeno valor."
+ },
+ {
+  "aula": "12a",
+  "src": "MPE-RS, Promotor de Justiça — 2021",
+  "stem": "2. Acerca dos crimes licitatórios, considerando a Lei 14.133/2021, assinale a correta: A) Até que decorram dois anos da publicação, continuam em vigor as disposições penais da Lei 8.666/1993 (arts. 89 a 108); B) segundo o entendimento dominante do STF e do STJ, a prévia aprovação do ato por decisão do Tribunal de Contas descaracteriza o crime, impedindo a ação penal; C) a progressão de regime deve observar o art. 33, § 4º, do Código Penal; D) a multa deve seguir o Código Penal, não podendo ser superior a dois por cento do valor do contrato; E) estão excluídos da lei os crimes envolvendo contratos de empresas públicas e sociedades de economia mista, por serem entes privados.",
+  "alts": null,
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. A) os arts. 89 a 108 da Lei 8.666/93 foram revogados na data da publicação (art. 193, I); B) a aprovação pelo Tribunal de Contas não descaracteriza o crime; D) a multa não pode ser inferior a 2%; E) estatais estão incluídas (art. 185)."
+ },
+ {
+  "aula": "12a",
+  "src": "CESPE — Proc (MP TCE-RJ) — 2023",
+  "stem": "3. A pena de multa cominada aos crimes praticados em uma licitação não pode ser inferior a 2% do valor do contrato licitado.",
+  "alts": null,
+  "gab": "Gabarito: Certo.",
+  "com": "Gabarito: Certo. É o piso do art. 337-P do CP."
+ },
+ {
+  "aula": "12b",
+  "src": "FGV — ATR (AGENERSA) — 2023",
+  "stem": "1. Acerca dos crimes em licitações e contratos administrativos, inseridos no Código Penal pela Lei 14.133/2021, assinale a correta: a) o crime de frustração do caráter competitivo consiste em patrocinar interesse privado perante a Administração, dando causa a licitação ou contrato cuja invalidação vier a ser decretada pelo Judiciário; b) o crime de perturbação de processo licitatório consiste em afastar ou tentar afastar licitante por violência, grave ameaça, fraude ou vantagem; c) o crime de afastamento de licitante consiste em impedir, perturbar ou fraudar ato de processo licitatório; d) o crime de contratação direta ilegal consiste em admitir, possibilitar ou dar causa à contratação direta fora das hipóteses previstas em lei; e) o crime de fraude em licitação ou contrato consiste em admitir empresa ou profissional declarado inidôneo à licitação.",
+  "alts": null,
+  "gab": "Gabarito: Letra D.",
+  "com": "Gabarito: Letra D. Só a D está certa (art. 337-E). A) descreve o patrocínio de contratação indevida (337-G); B) e C) trocaram as definições de perturbação (337-I) e afastamento de licitante (337-K); E) descreve a contratação inidônea (337-M)."
+ },
+ {
+  "aula": "12b",
+  "src": "CESPE — TCE-SC, Auditor — 2022",
+  "stem": "2. O crime de violação de sigilo em licitação exige elemento subjetivo do tipo específico, que consiste no dolo de propiciar benefício a algum candidato participante da competição.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. O art. 337-J exige apenas dolo genérico: a vontade livre e consciente de devassar o sigilo da proposta ou proporcionar a terceiro o ensejo de devassá-la."
+ },
+ {
+  "aula": "12c",
+  "src": "VUNESP — CFO/QC (EsFCEx), Direito — 2023",
+  "stem": "1. Aquele que tenta afastar licitante por meio de oferecimento de vantagem de qualquer tipo: a) consuma o crime de afastamento de licitante, pois trata-se de crime de atentado; b) comete apenas tentativa de corrupção ativa no momento que oferece a vantagem; c) consuma o crime de corrupção ativa no momento que oferece a vantagem; d) não comete qualquer crime; e) consuma o crime de corrupção passiva no momento que aceita a vantagem oferecida.",
+  "alts": null,
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. O art. 337-K pune afastar ou tentar afastar licitante; sendo crime de atentado, o mero ato de tentar já consuma."
+ },
+ {
+  "aula": "12d",
+  "src": "FGV — Cons Sub (TCE-ES) — 2023",
+  "stem": "1. João e a sociedade XYZ foram declarados inidôneos. Um mês depois, o Município Alfa abriu licitação e Caio, servidor, visando benefício próprio, admitiu à licitação a XYZ e João, entre outros. A entidade ABC ofereceu a melhor proposta e celebrou o contrato. É correto afirmar que: a) em caso de condenação, além da pena privativa de liberdade, o condenado estará sujeito à multa, pela metodologia do Código Penal, não podendo ser inferior a 2% do valor do contrato licitado; b) Caio praticou contratação inidônea; João e a sociedade XYZ estarão sujeitos, em abstrato, às mesmas sanções penais que Caio; c) como XYZ e João não venceram, a conduta de Caio é atípica; d) Caio praticou contratação inidônea; João e XYZ não praticaram crime; e) Caio praticou contratação inidônea qualificada.",
+  "alts": null,
+  "gab": "Gabarito: Letra A.",
+  "com": "Gabarito: Letra A. Caio praticou o caput do art. 337-M (não a forma qualificada, pois o contrato não foi celebrado com o inidôneo). João responde pelo § 2º, mas pessoa jurídica não comete crime licitatório, o que afasta B. A multa mínima de 2% está no art. 337-P."
+ },
+ {
+  "aula": "12d",
+  "src": "CESPE — Proc (AGU) — 2023",
+  "stem": "2. Quanto aos crimes em licitações e contratos administrativos, assinale a correta: a) no crime de afastamento de licitante, é atípica a conduta de abster-se ou desistir de licitar em razão de vantagem oferecida; b) será isento de pena o agente que, declarado inidôneo, venha a participar da licitação, mas não celebre o contrato; c) o crime de violação de sigilo em licitação é punido com detenção, sem possibilidade de suspensão condicional do processo; d) em condutas dolosas, a pena de multa não poderá ser inferior a 5% do valor do contrato; e) fornecer mercadoria falsificada, deteriorada ou vencida, como se fosse perfeita, configura o crime de contratação inidônea.",
+  "alts": null,
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. A) é a forma equiparada do art. 337-K, § único; B) responde pelo caput do 337-M (§ 2º); D) o piso é 2%, não 5%; E) é a fraude em licitação ou contrato (337-L, II). A C está certa: art. 337-J é punido com detenção de 2 a 3 anos, e a pena mínima superior a 1 ano afasta o sursis processual."
+ },
+ {
+  "aula": "12d",
+  "src": "CESPE — PJ (MPE-BA) — 2023",
+  "stem": "3. Um profissional recebeu penalidade administrativa de inidoneidade para licitar e contratar. Logo após, participou de processo licitatório, mas foi desclassificado. Segundo a Lei 14.133/2021, o referido profissional: a) praticou ato lesivo contra o poder público, com suspensão por prazo máximo de 3 anos; b) praticou mera irregularidade administrativa, sujeita à advertência; c) praticou crime com pena de reclusão de 1 ano a 3 anos, e multa; d) não praticou crime, pois sem efetiva contratação o delito não se consumou; e) praticou crime com pena de reclusão de 3 a 6 anos, e multa.",
+  "alts": null,
+  "gab": "Gabarito: Letra C.",
+  "com": "Gabarito: Letra C. O inidôneo que participa de licitação incide na pena do caput do art. 337-M (reclusão, 1 a 3 anos, e multa), ainda que não celebre contrato."
+ },
+ {
+  "aula": "12d",
+  "src": "CESPE — Proc (MP TCE-RJ) — 2023",
+  "stem": "4. É atípica a conduta do profissional que, declarado inidôneo, venha a participar de licitação.",
+  "alts": null,
+  "gab": "Gabarito: Errado.",
+  "com": "Gabarito: Errado. A conduta é típica: art. 337-M, § 2º, com a pena do caput."
+ }
+]
