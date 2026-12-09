@@ -41,7 +41,11 @@ const t = (nome, fn) => {
     console.log('FALHOU:', nome, e.message)
   }
 }
-const diasAteVencer = (id) => Math.round((progresso().respostas[id].vence - Date.now()) / DIA) + 0
+// conta dias de calendário (meia-noite a meia-noite), e não horas corridas: o app marca a volta
+// para a meia-noite do dia certo, então medir em horas erraria por um dia à tarde e à noite
+const meiaNoite = (ms) => new Date(ms).setHours(0, 0, 0, 0)
+const diasDeCalendario = (vence) => Math.round((meiaNoite(vence) - meiaNoite(Date.now())) / DIA) + 0
+const diasAteVencer = (id) => diasDeCalendario(progresso().respostas[id].vence)
 const chegarNoDia = (id) => {
   deslocamento += progresso().respostas[id].vence - Date.now() + 3600000
 }
@@ -55,7 +59,7 @@ function percorrer(id = 'q1') {
     chegarNoDia(id)
     const novo = registrarResposta(id, true)
     if (novo.dominada) break
-    passos.push(Math.round((novo.vence - Date.now()) / DIA))
+    passos.push(diasDeCalendario(novo.vence))
   }
   return { passos, final: progresso().respostas[id] }
 }
