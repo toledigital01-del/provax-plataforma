@@ -1,5 +1,5 @@
 Modelos de e-mail do Prova X · PRF para colar no Supabase
-(Authentication > Emails > Templates, no projeto prova-x-transito)
+(Authentication > Emails > Templates, no projeto provax-plataforma)
 
 1) Reset Password (esqueci minha senha)
    Assunto: Prova X · PRF: crie uma nova senha
