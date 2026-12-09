@@ -3,7 +3,10 @@
 Criada em 03/12/2026 a partir de `origin/main` (17622cb) do Prova X. Escopo: `Desktop\apps-concurso\plataforma-nova\PRIMEIRA-VERSAO.md`.
 
 ## Isolamento (não desfazer sem OK do dono)
-- Banco desligado: endereços trocados por `nuvem-desligada.invalid`, sem chave. Login e sincronização não funcionam.
+- Banco próprio desde 09/12/2026: Supabase `provax-plataforma` (ref qbhxnkcuvivcvzcvqpqh, plano grátis, São Paulo), nunca o `prova-x-app` do app no ar. Migrações 0001–0004 e 0006–0009 aplicadas (a 0002 entrou junto com a 0001; a 0005 precisa do pg_cron e não foi aplicada). Endereço e chave pública no app, em `api/`, na landing de trânsito e no `connect-src` de `public/_headers`.
+- Conta grátis do Supabase aceita 2 bancos ligados: o MassaFit foi PAUSADO em 09/12/2026 para abrir espaço (religar no painel, pausando outro). O dono não quer pagar nada por enquanto.
+- Teste feito no computador (09/12/2026): aluno de teste criado direto no banco (e-mail `aluno.teste@plataforma.test`, senha fora do projeto), login e sincronia funcionaram; com `VITE_COBRANCA=1` a Aula 2 de Penal ficou fechada e abriu depois de uma assinatura inserida à mão (`plano = 'teste-manual'`). Apagar esse aluno e a assinatura antes de abrir para o público.
+- Falta para vender de verdade: e-mail de confirmação (o e-mail grátis do Supabase só manda para quem é da equipe; ver SMTP grátis), endereço do site no Auth (Site URL e Redirect URLs), funções `hotmart-webhook` e `excluir-conta` no banco novo, produto/webhook na Hotmart (precisa de OK do dono) e publicar.
 - Pixel vazio, links de pagamento em `#`, Worker renomeado para `provax-plataforma-copia`, `.github` removido, sem repositório remoto.
 - Antes de publicar: banco próprio, revisar `public/_headers`, as páginas públicas e os textos com provaxai.com.br.
 - O README e `docs/` vieram do app no ar e não valem para esta cópia.
@@ -54,9 +57,8 @@ Precisa de OK do dono antes: cria custo.
 Limites: 10 perguntas por dia (assinante), 3 (teste grátis), teto padrão de US$ 15 no mês. Os botões prontos não gastam IA. Para desligar: tirar `ATHENA_ATIVA`.
 
 ## Pendências
-- Banco, login e compra de teste; ligar a Athena.
+- Banco e login prontos no computador (ver Isolamento); falta e-mail de confirmação, Hotmart e publicar. Ligar a Athena.
 - A tabela `permissoes` da 0009 ainda não é usada pelo app (o acesso segue a regra do Prova X).
-- `scripts/teste-revisao.mjs` tem 4 falhas que já existem no original; como o `npm run teste` para nelas, rodar os demais um a um.
 - Envio de material pelo aluno: fora desta fase.
 
 ## Layout no computador (ajuste do dono, 03/12/2026)

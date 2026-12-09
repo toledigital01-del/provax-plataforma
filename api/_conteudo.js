@@ -6,8 +6,8 @@
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
 
-const SUPABASE_URL = process.env.SUPABASE_URL || 'http://nuvem-desligada.invalid'
-const CHAVE_PUBLICA = process.env.SUPABASE_PUBLISHABLE_KEY || 'copia-sem-chave'
+const SUPABASE_URL = process.env.SUPABASE_URL || 'https://qbhxnkcuvivcvzcvqpqh.supabase.co'
+const CHAVE_PUBLICA = process.env.SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_XPOw7lh1SMXpfbBIkjCc5Q_L9NTrajB'
 const GRATIS = ['aula-01'] // mesmo valor de src/nucleo/config.js: essas aulas são públicas e não passam por aqui
 const TIPOS = {
   conteudo: { arquivo: /^(aula-\d{2,3}|busca|flashcards)\.json$/, pasta: ['public', 'conteudo'], aula: (a) => a.replace(/\.json$/, ''), binario: false },

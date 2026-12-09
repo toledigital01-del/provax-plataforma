@@ -2,8 +2,8 @@
 // A chave abaixo é a chave PÚBLICA do projeto (publishable): ela pode ficar no código. O que protege os dados de cada
 // aluno são as regras de acesso do banco (RLS: cada pessoa só lê e grava a própria linha).
 
-const URL_BASE = 'http://nuvem-desligada.invalid'
-const CHAVE_PUBLICA = 'copia-sem-chave'
+const URL_BASE = 'https://qbhxnkcuvivcvzcvqpqh.supabase.co'
+const CHAVE_PUBLICA = 'sb_publishable_XPOw7lh1SMXpfbBIkjCc5Q_L9NTrajB'
 const CH_SESSAO = 'pxlt:sessao:v1'
 
 export class ErroNuvem extends Error {

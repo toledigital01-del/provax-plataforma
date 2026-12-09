@@ -7,8 +7,8 @@
 // Como funciona: o app manda a sessão do aluno (Authorization: Bearer ...); perguntamos ao Supabase, COM essa sessão, se há assinatura
 // ativa (função acesso_ativo, que só olha a conta de quem pergunta). Se sim, entrega o arquivo; se não, recusa.
 // Nenhum segredo é usado: só a chave pública do Supabase e a sessão do próprio aluno.
-const SUPABASE_URL = 'http://nuvem-desligada.invalid'
-const CHAVE_PUBLICA = 'copia-sem-chave'
+const SUPABASE_URL = 'https://qbhxnkcuvivcvzcvqpqh.supabase.co'
+const CHAVE_PUBLICA = 'sb_publishable_XPOw7lh1SMXpfbBIkjCc5Q_L9NTrajB'
 const GRATIS = ['aula-01'] // mesmo valor de src/nucleo/config.js: essas aulas são públicas e não passam por aqui
 const TIPOS = {
   '/api/conteudo': { arquivo: /^(aula-\d{2,3}|busca|flashcards)\.json$/, pasta: '/conteudo-pago', aula: (a) => a.replace(/\.json$/, ''), mime: 'json', tipoResposta: 'application/json; charset=utf-8' },

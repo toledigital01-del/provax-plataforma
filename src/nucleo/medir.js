@@ -6,8 +6,8 @@
 import { temSessao } from './nuvem.js'
 import { temAcesso, dadosTeste } from './acesso.js'
 
-const ENDERECO = 'http://nuvem-desligada.invalid/rest/v1/eventos_app'
-const CHAVE_PUBLICA = 'copia-sem-chave'
+const ENDERECO = 'https://qbhxnkcuvivcvzcvqpqh.supabase.co/rest/v1/eventos_app'
+const CHAVE_PUBLICA = 'sb_publishable_XPOw7lh1SMXpfbBIkjCc5Q_L9NTrajB'
 const vistos = new Set()
 
 // o dono do app abre uma vez  https://app.provaxai.com.br/?nao-medir=1  em cada aparelho dele (e ?nao-medir=0 para voltar a contar)

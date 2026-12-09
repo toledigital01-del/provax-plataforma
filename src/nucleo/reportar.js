@@ -4,8 +4,8 @@
 import { temSessao } from './nuvem.js'
 import { temAcesso, dadosTeste } from './acesso.js'
 
-const ENDERECO = 'http://nuvem-desligada.invalid/rest/v1/erros_reportados'
-const CHAVE_PUBLICA = 'copia-sem-chave'
+const ENDERECO = 'https://qbhxnkcuvivcvzcvqpqh.supabase.co/rest/v1/erros_reportados'
+const CHAVE_PUBLICA = 'sb_publishable_XPOw7lh1SMXpfbBIkjCc5Q_L9NTrajB'
 
 export const MAX_MENSAGEM = 600
 export const MAX_CONTATO = 120
