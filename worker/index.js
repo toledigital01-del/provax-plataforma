@@ -5,13 +5,19 @@
 //  /conteudo-pago/*  -> a pasta onde ficam as aulas e os episódios pagos: ninguém abre direto, sempre 404
 //  /                 -> no endereço www mostra a página principal da plataforma (public/vitrine); o app (app.) abre normal
 //  /vendas, /vendas/* -> endereço antigo da página de vendas de trânsito: vai para /legislacao-transito/
-//  /prf/              -> página do curso PRF completo (arquivo comum, não passa por aqui)
+//  /prf/              -> página do curso PRF completo; passa por aqui só para desviar os links antigos (anúncios, Instagram, app antigo) para /legislacao-transito/
 //  /ig               -> link da bio do Instagram: vai para /legislacao-transito/ com utm_source=instagram (a página repassa a origem ao checkout da Hotmart)
 import { criarHandlerWeb } from '../api/_conteudo-web.js'
 import { criarAthena } from '../api/_athena.js'
 
 const handler = criarHandlerWeb()
 const athena = criarAthena() // sem modelo: responde 503 até a ligação (ver api/_athena-modelo.js)
+const ORIGENS_ANTIGAS = ['meta', 'facebook', 'fb', 'instagram', 'ig', 'app-resultado']
+function vemDeLinkAntigo(q) {
+  const origem = (q.get('utm_source') || '').toLowerCase()
+  const campanha = (q.get('utm_campaign') || '').toLowerCase()
+  return ORIGENS_ANTIGAS.includes(origem) && !campanha.startsWith('prf')
+}
 const naoEncontrado = () =>
   new Response(JSON.stringify({ erro: 'não encontrado' }), { status: 404, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } })
 
@@ -24,6 +30,10 @@ export default {
     if (url.pathname === '/vendas' || url.pathname.startsWith('/vendas/')) return Response.redirect(`${url.origin}/legislacao-transito/${url.search}`, 302)
     // Link da bio do Instagram: leva à página de vendas já marcada como "veio do Instagram" (utm_source), para a medição de visitas e vendas.
     if (url.pathname === '/ig' || url.pathname === '/ig/') return Response.redirect(`${url.origin}/legislacao-transito/?utm_source=instagram&utm_medium=bio&utm_campaign=link-na-bio`, 302)
+    // Até 10/12/2026, /prf/ era a página de Legislação de Trânsito. Os anúncios da Meta, os posts do Instagram e o botão
+    // "compartilhar resultado" do app antigo ainda levam para lá: quem chega por eles vai para a página de Legislação.
+    // Anúncio novo do PRF completo: use utm_campaign começando com "prf" (ex.: prf-lancamento) para ficar em /prf/.
+    if ((url.pathname === '/prf' || url.pathname === '/prf/') && vemDeLinkAntigo(url.searchParams)) return Response.redirect(`${url.origin}/legislacao-transito/${url.search}`, 302)
     if (url.pathname === '/' && url.hostname.startsWith('www.')) return env.ASSETS.fetch(new Request(new URL('/vitrine/', url), request))
     return env.ASSETS.fetch(request)
   },

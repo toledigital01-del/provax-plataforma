@@ -1,8 +1,9 @@
-// Nas páginas públicas (www), os botões que abrem o app precisam ir para o endereço do app (app.), que é outro.
+// Nas páginas públicas (www), os botões que abrem o app precisam ir para o endereço da plataforma (plataforma.), que é outro.
+// (app.provaxai.com.br é o app antigo, só de Legislação de Trânsito: não é este.)
 // Em teste no computador (sem www) os links ficam como estão.
 ;(function () {
   if (location.hostname.indexOf('www.') !== 0) return
-  var app = location.protocol + '//app.' + location.hostname.slice(4)
+  var app = location.protocol + '//plataforma.' + location.hostname.slice(4)
   function ajustar(a) {
     var h = a.getAttribute('href') || ''
     if (h.indexOf('/#/') === 0) a.setAttribute('href', app + h)

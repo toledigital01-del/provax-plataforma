@@ -1,12 +1,12 @@
 {
   "name": "provax-plataforma",
-  "routes": [{ "pattern": "plataforma.provaxai.com.br", "custom_domain": true }],
+  "routes": [{ "pattern": "plataforma.provaxai.com.br", "custom_domain": true }, { "pattern": "www.provaxai.com.br", "custom_domain": true }],
   "main": "worker/index.js",
   "compatibility_date": "2025-04-01",
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/", "/api/*", "/conteudo-pago/*", "/vendas", "/vendas/*", "/ig", "/ig/"]
+    "run_worker_first": ["/", "/prf", "/prf/", "/api/*", "/conteudo-pago/*", "/vendas", "/vendas/*", "/ig", "/ig/"]
   }
 }

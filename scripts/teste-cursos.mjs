@@ -41,12 +41,21 @@ assert.ok(vitrine.includes(`${episodios} episódios`), 'número de episódios da
 assert.ok(vitrine.includes(`${cartoes.toLocaleString('pt-BR')} cartões`), 'número de flashcards da vitrine confere')
 assert.ok(vitrine.includes(`Outras ${materiasDoCurso(prf).filter((m) => !m.id).length} disciplinas`), 'disciplinas em preparação conferem')
 
-for (const c of CURSOS) assert.ok(vitrine.includes(`href="/#/curso/${c.id}"`), `a vitrine leva ao curso ${c.id}`)
+assert.ok(vitrine.includes('href="/#/curso/prf"'), 'a vitrine leva ao curso PRF completo')
+// Legislação de Trânsito é vendida e estudada no app antigo: a vitrine leva para lá.
+assert.ok(vitrine.includes('href="https://app.provaxai.com.br/"') && vitrine.includes('href="/legislacao-transito/"'), 'a vitrine leva ao curso de Legislação no app antigo')
+// A página de Legislação de Trânsito é a do curso vendido no app antigo (app.provaxai.com.br, pagamento único): não leva à plataforma.
 const vendas = readFileSync(new URL('../public/legislacao-transito/index.html', import.meta.url), 'utf8')
-assert.ok(!/(?:href|APP *=) *=? *["']https:\/\/app\.provaxai|legtransito/.test(vendas), 'a página de vendas da cópia não aponta para o site no ar nem para um endereço que não existe')
+assert.ok(vendas.includes('https://app.provaxai.com.br') && !vendas.includes('plataforma.provaxai'), 'a página de trânsito leva ao app antigo')
+assert.ok(!/legtransito/.test(vendas), 'a página de trânsito não aponta para um endereço que não existe')
 
-assert.ok(paginaPrf.includes(`${materia.aulas.length} aulas`) && paginaPrf.includes(`${episodios} episódios`) && paginaPrf.includes(`${cartoes.toLocaleString('pt-BR')} flashcards`), 'números da página da PRF conferem')
-assert.ok(paginaPrf.includes('href="/#/curso/prf"'), 'a página da PRF abre o curso')
-for (const [nome, html] of [['principal', vitrine], ['PRF', paginaPrf], ['trânsito', vendas]]) assert.ok(html.includes('/links-app.js'), `a página ${nome} ajusta os links do app no www`)
+// A página de vendas do PRF completo leva à plataforma e aos planos da assinatura.
+const textoPrf = paginaPrf.replace(/<[^>]+>/g, '')
+assert.ok(textoPrf.includes(`${materia.aulas.length} aulas`) && textoPrf.includes(`${episodios} episódios`) && textoPrf.includes(`${cartoes.toLocaleString('pt-BR')} flashcards`), 'números da página da PRF conferem')
+assert.ok(paginaPrf.includes('https://plataforma.provaxai.com.br/#/teste'), 'a página da PRF leva ao teste grátis da plataforma')
+assert.ok(!paginaPrf.includes('app.provaxai.com.br/#'), 'a página da PRF não leva ao app antigo')
+const { PLANOS } = await import('../src/nucleo/config.js')
+for (const p of PLANOS) assert.ok(paginaPrf.includes(p.link) && paginaPrf.includes(p.preco.replace('R$ ', '')), `a página da PRF tem o plano ${p.nome} com o mesmo link e preço do app`)
+for (const [nome, html] of [['principal', vitrine], ['PRF', paginaPrf]]) assert.ok(html.includes('/links-app.js'), `a página ${nome} ajusta os links do app no www`)
 
 console.log('cursos: tudo certo')

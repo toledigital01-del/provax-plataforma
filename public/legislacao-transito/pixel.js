@@ -4,7 +4,7 @@
 // - A escolha fica neste aparelho (localStorage). O app (app.provaxai.com.br) tem a própria escolha: são endereços diferentes.
 // Para ligar: preencha o ID abaixo E em src/nucleo/config.js (META_PIXEL_ID).
 (function () {
-  var META_PIXEL_ID = '';
+  var META_PIXEL_ID = '1803753087555620';
   if (!META_PIXEL_ID) return;
   var CHAVE = 'pxlt:cookies:v1';
   var carregado = false;
@@ -50,7 +50,7 @@
     el.id = 'aviso-cookies';
     el.setAttribute('role', 'dialog');
     el.setAttribute('aria-label', 'Aviso de cookies');
-    el.innerHTML = '<p>Usamos o <strong>Pixel da Meta</strong> (Facebook e Instagram) para medir se os nossos anúncios funcionam. Ele só liga se você aceitar. A página funciona igual se você recusar. <a href="/#/privacidade">Saiba mais</a></p>' +
+    el.innerHTML = '<p>Usamos o <strong>Pixel da Meta</strong> (Facebook e Instagram) para medir se os nossos anúncios funcionam. Ele só liga se você aceitar. A página funciona igual se você recusar. <a href="https://app.provaxai.com.br/#/privacidade">Saiba mais</a></p>' +
       '<div class="acoes"><button type="button" class="sim" data-c="sim">Aceitar</button><button type="button" class="nao" data-c="nao">Recusar</button></div>';
     el.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('[data-c]') : null;
