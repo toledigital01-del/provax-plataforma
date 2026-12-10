@@ -1,5 +1,6 @@
 {
-  "name": "provax-plataforma-copia",
+  "name": "provax-plataforma",
+  "routes": [{ "pattern": "plataforma.provaxai.com.br", "custom_domain": true }],
   "main": "worker/index.js",
   "compatibility_date": "2025-04-01",
   "assets": {
