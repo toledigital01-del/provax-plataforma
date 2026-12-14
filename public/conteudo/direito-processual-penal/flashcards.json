@@ -1,0 +1,956 @@
+{
+ "versao": 1,
+ "temas": [
+  {
+   "id": "acao",
+   "nome": "Ação penal e condições"
+  },
+  {
+   "id": "especies",
+   "nome": "Espécies e titularidade"
+  },
+  {
+   "id": "principios",
+   "nome": "Princípios da ação pública"
+  },
+  {
+   "id": "arquivamento",
+   "nome": "Arquivamento e ação subsidiária"
+  },
+  {
+   "id": "condicionada",
+   "nome": "Representação e requisição"
+  },
+  {
+   "id": "privada",
+   "nome": "Ação privada e queixa"
+  },
+  {
+   "id": "jecrim",
+   "nome": "TCO e Juizado Especial"
+  },
+  {
+   "id": "anpp",
+   "nome": "Acordo de não persecução penal"
+  },
+  {
+   "id": "prova",
+   "nome": "Teoria da prova"
+  },
+  {
+   "id": "ilicitas",
+   "nome": "Provas ilícitas"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "c7001",
+   "tema": "acao",
+   "p": "Qual peça inicia a ação pública e qual inicia a privada?",
+   "r": "Denúncia (Ministério Público) e queixa (ofendido).",
+   "aula": "aula-01",
+   "bloco": 1,
+   "fonte": "Aula 1 · Ação penal: o que é e quais são suas características"
+  },
+  {
+   "id": "c7002",
+   "tema": "acao",
+   "p": "O que a denúncia ou a queixa precisa conter (art. 41)?",
+   "r": "Fato com circunstâncias, qualificação do acusado, classificação do crime e, quando necessário, rol de testemunhas.",
+   "aula": "aula-01",
+   "bloco": 1,
+   "fonte": "Aula 1 · Ação penal: o que é e quais são suas características"
+  },
+  {
+   "id": "c7003",
+   "tema": "acao",
+   "p": "Por que se diz que a ação penal é abstrata?",
+   "r": "Porque existe mesmo que o pedido de condenação seja julgado improcedente.",
+   "aula": "aula-01",
+   "bloco": 1,
+   "fonte": "Aula 1 · Ação penal: o que é e quais são suas características"
+  },
+  {
+   "id": "c7004",
+   "tema": "acao",
+   "p": "Três casos de rejeição da denúncia (art. 395)?",
+   "r": "Inépcia; falta de pressuposto processual ou condição da ação; falta de justa causa.",
+   "aula": "aula-01",
+   "bloco": 2,
+   "fonte": "Aula 1 · Condições da ação e rejeição da denúncia"
+  },
+  {
+   "id": "c7005",
+   "tema": "acao",
+   "p": "Condições genéricas da ação penal?",
+   "r": "Possibilidade jurídica do pedido, interesse de agir e legitimidade.",
+   "aula": "aula-01",
+   "bloco": 2,
+   "fonte": "Aula 1 · Condições da ação e rejeição da denúncia"
+  },
+  {
+   "id": "c7006",
+   "tema": "acao",
+   "p": "Recurso contra a decisão que não recebe a denúncia?",
+   "r": "Recurso em sentido estrito (CPP, art. 581, I).",
+   "aula": "aula-01",
+   "bloco": 2,
+   "fonte": "Aula 1 · Condições da ação e rejeição da denúncia"
+  },
+  {
+   "id": "c7007",
+   "tema": "acao",
+   "p": "O que é justa causa?",
+   "r": "Lastro mínimo: prova da materialidade e indícios suficientes de autoria.",
+   "aula": "aula-01",
+   "bloco": 3,
+   "fonte": "Aula 1 · Justa causa: o lastro mínimo da acusação"
+  },
+  {
+   "id": "c7008",
+   "tema": "especies",
+   "p": "Se a lei nada diz, qual é a ação penal?",
+   "r": "Pública incondicionada (CP, art. 100).",
+   "aula": "aula-01",
+   "bloco": 4,
+   "fonte": "Aula 1 · Espécies de ação penal e a regra geral"
+  },
+  {
+   "id": "c7009",
+   "tema": "especies",
+   "p": "Ação penal nas contravenções?",
+   "r": "Pública incondicionada (LCP, art. 17).",
+   "aula": "aula-01",
+   "bloco": 4,
+   "fonte": "Aula 1 · Espécies de ação penal e a regra geral"
+  },
+  {
+   "id": "c7010",
+   "tema": "especies",
+   "p": "Crime contra patrimônio ou interesse da União, Estado ou Município: qual ação?",
+   "r": "Pública, seja qual for o crime (CPP, art. 24, § 2º).",
+   "aula": "aula-01",
+   "bloco": 4,
+   "fonte": "Aula 1 · Espécies de ação penal e a regra geral"
+  },
+  {
+   "id": "c7011",
+   "tema": "especies",
+   "p": "Quem promove a ação penal pública?",
+   "r": "Privativamente, o Ministério Público (CF, art. 129, I).",
+   "aula": "aula-01",
+   "bloco": 5,
+   "fonte": "Aula 1 · Titular da ação pública: o Ministério Público"
+  },
+  {
+   "id": "c7012",
+   "tema": "especies",
+   "p": "O inquérito é indispensável para a denúncia?",
+   "r": "Não. O MP o dispensa se já tem elementos (CPP, art. 39, § 5º).",
+   "aula": "aula-01",
+   "bloco": 5,
+   "fonte": "Aula 1 · Titular da ação pública: o Ministério Público"
+  },
+  {
+   "id": "c7013",
+   "tema": "principios",
+   "p": "Prazo para o MP oferecer denúncia?",
+   "r": "5 dias com réu preso; 15 dias com réu solto ou afiançado (art. 46).",
+   "aula": "aula-01",
+   "bloco": 6,
+   "fonte": "Aula 1 · Obrigatoriedade e indisponibilidade"
+  },
+  {
+   "id": "c7014",
+   "tema": "principios",
+   "p": "O MP pode desistir da ação penal?",
+   "r": "Não (art. 42). Pode pedir absolvição, que não vincula o juiz (art. 385).",
+   "aula": "aula-01",
+   "bloco": 6,
+   "fonte": "Aula 1 · Obrigatoriedade e indisponibilidade"
+  },
+  {
+   "id": "c7015",
+   "tema": "principios",
+   "p": "Exceções à obrigatoriedade?",
+   "r": "Transação penal e acordo de não persecução penal.",
+   "aula": "aula-01",
+   "bloco": 6,
+   "fonte": "Aula 1 · Obrigatoriedade e indisponibilidade"
+  },
+  {
+   "id": "c7016",
+   "tema": "principios",
+   "p": "A ação pública é divisível ou indivisível para o STF e o STJ?",
+   "r": "Divisível. A indivisibilidade é da ação privada (art. 48).",
+   "aula": "aula-01",
+   "bloco": 7,
+   "fonte": "Aula 1 · Oficialidade, divisibilidade e intranscendência"
+  },
+  {
+   "id": "c7017",
+   "tema": "principios",
+   "p": "Diferença entre arquivamento implícito e indireto?",
+   "r": "Implícito: omitir réu ou fato sem justificar (não aceito). Indireto: MP não denuncia por achar o juízo incompetente.",
+   "aula": "aula-01",
+   "bloco": 7,
+   "fonte": "Aula 1 · Oficialidade, divisibilidade e intranscendência"
+  },
+  {
+   "id": "c7018",
+   "tema": "arquivamento",
+   "p": "Prazo da vítima para pedir revisão do arquivamento?",
+   "r": "30 dias do recebimento da comunicação (art. 28, § 1º).",
+   "aula": "aula-01",
+   "bloco": 8,
+   "fonte": "Aula 1 · Arquivamento e a inércia do Ministério Público"
+  },
+  {
+   "id": "c7019",
+   "tema": "arquivamento",
+   "p": "Quem mais pode provocar a revisão do arquivamento, segundo o STF?",
+   "r": "O juiz, em caso de patente ilegalidade ou teratologia.",
+   "aula": "aula-01",
+   "bloco": 8,
+   "fonte": "Aula 1 · Arquivamento e a inércia do Ministério Público"
+  },
+  {
+   "id": "c7020",
+   "tema": "arquivamento",
+   "p": "Arquivado o inquérito, quando pode haver ação penal?",
+   "r": "Só com novas provas (STF, Súmula 524).",
+   "aula": "aula-01",
+   "bloco": 8,
+   "fonte": "Aula 1 · Arquivamento e a inércia do Ministério Público"
+  },
+  {
+   "id": "c7021",
+   "tema": "arquivamento",
+   "p": "Quando cabe a ação privada subsidiária?",
+   "r": "Só na inércia do MP no prazo legal. Arquivar ou pedir diligências não é inércia.",
+   "aula": "aula-01",
+   "bloco": 8,
+   "fonte": "Aula 1 · Arquivamento e a inércia do Ministério Público"
+  },
+  {
+   "id": "c7022",
+   "tema": "condicionada",
+   "p": "Na ação pública condicionada, quem oferece a denúncia?",
+   "r": "O Ministério Público. A vítima só autoriza, por representação.",
+   "aula": "aula-02",
+   "bloco": 1,
+   "fonte": "Aula 2 · O que é a ação pública condicionada"
+  },
+  {
+   "id": "c7023",
+   "tema": "condicionada",
+   "p": "Quando um crime é de ação pública condicionada?",
+   "r": "Só quando a lei diz: \"somente se procede mediante representação\" (ou requisição).",
+   "aula": "aula-02",
+   "bloco": 1,
+   "fonte": "Aula 2 · O que é a ação pública condicionada"
+  },
+  {
+   "id": "c7024",
+   "tema": "condicionada",
+   "p": "A quem pode ser feita a representação (art. 39)?",
+   "r": "Ao juiz, ao Ministério Público ou à autoridade policial, por escrito ou oralmente.",
+   "aula": "aula-02",
+   "bloco": 2,
+   "fonte": "Aula 2 · A representação: forma, destinatários e inquérito"
+  },
+  {
+   "id": "c7025",
+   "tema": "condicionada",
+   "p": "Sem representação, a polícia pode instaurar inquérito no crime condicionado?",
+   "r": "Não (CPP, art. 5º, § 4º).",
+   "aula": "aula-02",
+   "bloco": 2,
+   "fonte": "Aula 2 · A representação: forma, destinatários e inquérito"
+  },
+  {
+   "id": "c7026",
+   "tema": "condicionada",
+   "p": "Morta a vítima, quem pode representar?",
+   "r": "Cônjuge (e companheiro), ascendente, descendente ou irmão (art. 24, § 1º).",
+   "aula": "aula-02",
+   "bloco": 2,
+   "fonte": "Aula 2 · A representação: forma, destinatários e inquérito"
+  },
+  {
+   "id": "c7027",
+   "tema": "condicionada",
+   "p": "Prazo de decadência da representação e termo inicial?",
+   "r": "6 meses, contados do dia em que a vítima sabe quem é o autor (art. 38).",
+   "aula": "aula-02",
+   "bloco": 3,
+   "fonte": "Aula 2 · Prazo de decadência: 6 meses (e 12 na violência doméstica)"
+  },
+  {
+   "id": "c7028",
+   "tema": "condicionada",
+   "p": "Prazo para representar na violência doméstica contra a mulher?",
+   "r": "12 meses da ciência da autoria (Lei 15.438/2026).",
+   "aula": "aula-02",
+   "bloco": 3,
+   "fonte": "Aula 2 · Prazo de decadência: 6 meses (e 12 na violência doméstica)"
+  },
+  {
+   "id": "c7029",
+   "tema": "condicionada",
+   "p": "Até quando a vítima pode se retratar da representação?",
+   "r": "Até o OFERECIMENTO da denúncia (art. 25), não o recebimento.",
+   "aula": "aula-02",
+   "bloco": 4,
+   "fonte": "Aula 2 · Retratação: até o oferecimento da denúncia"
+  },
+  {
+   "id": "c7030",
+   "tema": "condicionada",
+   "p": "Cabe retratação da retratação?",
+   "r": "Sim: nova representação, se ainda dentro do prazo decadencial.",
+   "aula": "aula-02",
+   "bloco": 4,
+   "fonte": "Aula 2 · Retratação: até o oferecimento da denúncia"
+  },
+  {
+   "id": "c7031",
+   "tema": "condicionada",
+   "p": "Na Lei Maria da Penha, como e até quando a vítima desiste da representação?",
+   "r": "Perante o juiz, em audiência própria, antes do RECEBIMENTO da denúncia, ouvido o MP (art. 16).",
+   "aula": "aula-02",
+   "bloco": 5,
+   "fonte": "Aula 2 · Violência doméstica contra a mulher: o que muda"
+  },
+  {
+   "id": "c7032",
+   "tema": "condicionada",
+   "p": "Ação penal na lesão corporal com violência doméstica contra a mulher?",
+   "r": "Pública incondicionada (Súmula 542 do STJ).",
+   "aula": "aula-02",
+   "bloco": 5,
+   "fonte": "Aula 2 · Violência doméstica contra a mulher: o que muda"
+  },
+  {
+   "id": "c7033",
+   "tema": "condicionada",
+   "p": "Crime contra a honra de servidor em razão das funções: quem pode agir?",
+   "r": "O ofendido, por queixa, ou o MP, mediante representação (Súmula 714 do STF).",
+   "aula": "aula-02",
+   "bloco": 6,
+   "fonte": "Aula 2 · Requisição do Ministro da Justiça e honra do servidor público"
+  },
+  {
+   "id": "c7034",
+   "tema": "condicionada",
+   "p": "A requisição do Ministro da Justiça obriga o MP a denunciar?",
+   "r": "Não. O MP continua avaliando a justa causa.",
+   "aula": "aula-02",
+   "bloco": 6,
+   "fonte": "Aula 2 · Requisição do Ministro da Justiça e honra do servidor público"
+  },
+  {
+   "id": "c7035",
+   "tema": "condicionada",
+   "p": "Lesão leve e lesão culposa: qual ação?",
+   "r": "Pública condicionada à representação (Lei 9.099, art. 88).",
+   "aula": "aula-02",
+   "bloco": 7,
+   "fonte": "Aula 2 · Quais crimes dependem de representação"
+  },
+  {
+   "id": "c7036",
+   "tema": "condicionada",
+   "p": "Estelionato depende de representação?",
+   "r": "Não mais: a Lei 15.397/2026 revogou o § 5º do art. 171; é pública incondicionada.",
+   "aula": "aula-02",
+   "bloco": 7,
+   "fonte": "Aula 2 · Quais crimes dependem de representação"
+  },
+  {
+   "id": "c7037",
+   "tema": "condicionada",
+   "p": "Estupro depende de representação?",
+   "r": "Não: é pública incondicionada desde a Lei 13.718/2018 (CP, art. 225).",
+   "aula": "aula-02",
+   "bloco": 7,
+   "fonte": "Aula 2 · Quais crimes dependem de representação"
+  },
+  {
+   "id": "c7038",
+   "tema": "privada",
+   "p": "Em crime de ação privada, a polícia pode abrir inquérito de ofício?",
+   "r": "Não: só a requerimento de quem pode oferecer a queixa (CPP, art. 5º, § 5º).",
+   "aula": "aula-03",
+   "bloco": 1,
+   "fonte": "Aula 3 · Ação privada: quem acusa e quais são as espécies"
+  },
+  {
+   "id": "c7039",
+   "tema": "privada",
+   "p": "Exemplo de ação privada personalíssima?",
+   "r": "Induzimento a erro essencial no casamento (CP, art. 236): morta a vítima, ninguém a substitui.",
+   "aula": "aula-03",
+   "bloco": 1,
+   "fonte": "Aula 3 · Ação privada: quem acusa e quais são as espécies"
+  },
+  {
+   "id": "c7040",
+   "tema": "privada",
+   "p": "Morta a vítima, quem pode oferecer queixa e em que ordem?",
+   "r": "Cônjuge, ascendente, descendente e irmão, nessa ordem (CPP, arts. 31 e 36).",
+   "aula": "aula-03",
+   "bloco": 2,
+   "fonte": "Aula 3 · Quem pode oferecer queixa: menores, curador e sucessores"
+  },
+  {
+   "id": "c7041",
+   "tema": "privada",
+   "p": "Vítima menor sem representante ou com interesses em conflito: quem age?",
+   "r": "Curador especial nomeado pelo juiz, de ofício ou a pedido do MP (CPP, art. 33).",
+   "aula": "aula-03",
+   "bloco": 2,
+   "fonte": "Aula 3 · Quem pode oferecer queixa: menores, curador e sucessores"
+  },
+  {
+   "id": "c7042",
+   "tema": "privada",
+   "p": "Quais os princípios da ação privada?",
+   "r": "Oportunidade, disponibilidade e indivisibilidade.",
+   "aula": "aula-03",
+   "bloco": 3,
+   "fonte": "Aula 3 · Princípios da ação privada e o papel do MP"
+  },
+  {
+   "id": "c7043",
+   "tema": "privada",
+   "p": "Queixa contra um dos autores obriga a processar quem?",
+   "r": "Todos (CPP, art. 48), e o MP vela pela indivisibilidade.",
+   "aula": "aula-03",
+   "bloco": 3,
+   "fonte": "Aula 3 · Princípios da ação privada e o papel do MP"
+  },
+  {
+   "id": "c7044",
+   "tema": "privada",
+   "p": "Prazo para o MP aditar a queixa?",
+   "r": "3 dias; o silêncio significa que não há o que aditar (CPP, art. 46, § 2º).",
+   "aula": "aula-03",
+   "bloco": 3,
+   "fonte": "Aula 3 · Princípios da ação privada e o papel do MP"
+  },
+  {
+   "id": "c7045",
+   "tema": "privada",
+   "p": "Renúncia: quando ocorre e precisa de aceitação?",
+   "r": "Antes da queixa; é unilateral e se estende a todos os autores (CPP, art. 49).",
+   "aula": "aula-03",
+   "bloco": 4,
+   "fonte": "Aula 3 · Renúncia: antes da queixa"
+  },
+  {
+   "id": "c7046",
+   "tema": "privada",
+   "p": "Receber indenização é renúncia tácita?",
+   "r": "Não, pelo CP (art. 104). Mas no Juizado a composição civil homologada é renúncia (Lei 9.099, art. 74).",
+   "aula": "aula-03",
+   "bloco": 4,
+   "fonte": "Aula 3 · Renúncia: antes da queixa"
+  },
+  {
+   "id": "c7047",
+   "tema": "privada",
+   "p": "Perdão: até quando e precisa de aceitação?",
+   "r": "Depois da queixa e até o trânsito em julgado; é bilateral e só vale para quem aceita.",
+   "aula": "aula-03",
+   "bloco": 5,
+   "fonte": "Aula 3 · Perdão do ofendido: durante o processo"
+  },
+  {
+   "id": "c7048",
+   "tema": "privada",
+   "p": "Silêncio do querelado intimado sobre o perdão significa o quê?",
+   "r": "Aceitação, após 3 dias (CPP, art. 58).",
+   "aula": "aula-03",
+   "bloco": 5,
+   "fonte": "Aula 3 · Perdão do ofendido: durante o processo"
+  },
+  {
+   "id": "c7049",
+   "tema": "privada",
+   "p": "Hipóteses de perempção (CPP, art. 60)?",
+   "r": "30 dias parado; 60 dias sem sucessor; falta injustificada ou sem pedido de condenação; PJ extinta sem sucessor.",
+   "aula": "aula-03",
+   "bloco": 6,
+   "fonte": "Aula 3 · Perempção: a punição ao querelante desleixado"
+  },
+  {
+   "id": "c7050",
+   "tema": "privada",
+   "p": "Há perempção na ação pública ou na subsidiária?",
+   "r": "Não. Só na privada exclusiva e personalíssima.",
+   "aula": "aula-03",
+   "bloco": 6,
+   "fonte": "Aula 3 · Perempção: a punição ao querelante desleixado"
+  },
+  {
+   "id": "c7051",
+   "tema": "privada",
+   "p": "Quando cabe a ação privada subsidiária?",
+   "r": "Só na inércia do MP no prazo legal; arquivamento ou pedido de diligência não é inércia.",
+   "aula": "aula-03",
+   "bloco": 7,
+   "fonte": "Aula 3 · Ação privada subsidiária da pública"
+  },
+  {
+   "id": "c7052",
+   "tema": "privada",
+   "p": "Prazo da subsidiária e o que acontece depois?",
+   "r": "6 meses do fim do prazo do MP; depois o MP ainda pode denunciar (decadência imprópria).",
+   "aula": "aula-03",
+   "bloco": 7,
+   "fonte": "Aula 3 · Ação privada subsidiária da pública"
+  },
+  {
+   "id": "c7053",
+   "tema": "privada",
+   "p": "O que a procuração da queixa deve conter?",
+   "r": "Poderes especiais, nome do querelante e menção do fato criminoso (CPP, art. 44).",
+   "aula": "aula-03",
+   "bloco": 8,
+   "fonte": "Aula 3 · A queixa: procuração e requisitos"
+  },
+  {
+   "id": "c7054",
+   "tema": "jecrim",
+   "p": "O que é infração de menor potencial ofensivo?",
+   "r": "Todas as contravenções e os crimes com pena máxima de até 2 anos, com ou sem multa (Lei 9.099, art. 61).",
+   "aula": "aula-04",
+   "bloco": 1,
+   "fonte": "Aula 4 · Infração de menor potencial ofensivo e o Juizado"
+  },
+  {
+   "id": "c7055",
+   "tema": "jecrim",
+   "p": "A Lei 9.099 se aplica à violência doméstica contra a mulher?",
+   "r": "Não, qualquer que seja a pena (Lei Maria da Penha, art. 41).",
+   "aula": "aula-04",
+   "bloco": 1,
+   "fonte": "Aula 4 · Infração de menor potencial ofensivo e o Juizado"
+  },
+  {
+   "id": "c7056",
+   "tema": "jecrim",
+   "p": "Autor assinou o compromisso de ir ao Juizado. Flagrante? Fiança?",
+   "r": "Nenhum dos dois (Lei 9.099, art. 69, parágrafo único).",
+   "aula": "aula-04",
+   "bloco": 2,
+   "fonte": "Aula 4 · O Termo Circunstanciado de Ocorrência"
+  },
+  {
+   "id": "c7057",
+   "tema": "jecrim",
+   "p": "Só o delegado pode lavrar TCO?",
+   "r": "Não. Para o STF (ADI 5.637), o TCO não é ato de investigação e pode ser lavrado por outras polícias.",
+   "aula": "aula-04",
+   "bloco": 2,
+   "fonte": "Aula 4 · O Termo Circunstanciado de Ocorrência"
+  },
+  {
+   "id": "c7058",
+   "tema": "jecrim",
+   "p": "Quando a lesão culposa no trânsito perde os benefícios da Lei 9.099?",
+   "r": "Álcool ou substância psicoativa, racha, ou mais de 50 km/h acima da máxima (CTB, art. 291, § 1º).",
+   "aula": "aula-04",
+   "bloco": 3,
+   "fonte": "Aula 4 · TCO na rodovia: crimes de trânsito e porte de droga para consumo"
+  },
+  {
+   "id": "c7059",
+   "tema": "jecrim",
+   "p": "Usuário de droga flagrado (art. 28): o que se faz?",
+   "r": "Nunca flagrante: TCO e compromisso de comparecer; sem juiz, a polícia faz no local, sem detê-lo.",
+   "aula": "aula-04",
+   "bloco": 3,
+   "fonte": "Aula 4 · TCO na rodovia: crimes de trânsito e porte de droga para consumo"
+  },
+  {
+   "id": "c7060",
+   "tema": "jecrim",
+   "p": "Efeito da composição civil homologada na ação privada ou condicionada?",
+   "r": "Renúncia ao direito de queixa ou representação (Lei 9.099, art. 74, parágrafo único).",
+   "aula": "aula-04",
+   "bloco": 4,
+   "fonte": "Aula 4 · Audiência preliminar e composição dos danos civis"
+  },
+  {
+   "id": "c7061",
+   "tema": "jecrim",
+   "p": "Transação penal gera reincidência?",
+   "r": "Não. Só impede novo benefício em 5 anos (Lei 9.099, art. 76, § 4º).",
+   "aula": "aula-04",
+   "bloco": 5,
+   "fonte": "Aula 4 · Transação penal"
+  },
+  {
+   "id": "c7062",
+   "tema": "jecrim",
+   "p": "Descumpriu a transação penal. E agora?",
+   "r": "Retoma-se o caso e o MP pode denunciar (Súmula Vinculante 35).",
+   "aula": "aula-04",
+   "bloco": 5,
+   "fonte": "Aula 4 · Transação penal"
+  },
+  {
+   "id": "c7063",
+   "tema": "jecrim",
+   "p": "Acusado não encontrado no Juizado: citação por edital?",
+   "r": "Não. As peças vão ao juízo comum (Lei 9.099, art. 66, parágrafo único).",
+   "aula": "aula-04",
+   "bloco": 6,
+   "fonte": "Aula 4 · Sem acordo: denúncia oral e o rito sumaríssimo"
+  },
+  {
+   "id": "c7064",
+   "tema": "jecrim",
+   "p": "Suspensão condicional do processo: qual pena olhar?",
+   "r": "A mínima, igual ou inferior a 1 ano, dentro ou fora do Juizado (Lei 9.099, art. 89).",
+   "aula": "aula-04",
+   "bloco": 7,
+   "fonte": "Aula 4 · Suspensão condicional do processo"
+  },
+  {
+   "id": "c7065",
+   "tema": "jecrim",
+   "p": "Período de prova da suspensão do processo?",
+   "r": "2 a 4 anos; a prescrição não corre durante ele.",
+   "aula": "aula-04",
+   "bloco": 7,
+   "fonte": "Aula 4 · Suspensão condicional do processo"
+  },
+  {
+   "id": "c7066",
+   "tema": "anpp",
+   "p": "Requisitos do ANPP?",
+   "r": "Confissão formal e circunstanciada, sem violência ou grave ameaça e pena mínima inferior a 4 anos (CPP, art. 28-A).",
+   "aula": "aula-04",
+   "bloco": 8,
+   "fonte": "Aula 4 · Acordo de não persecução penal (ANPP)"
+  },
+  {
+   "id": "c7067",
+   "tema": "anpp",
+   "p": "O juiz pode obrigar o MP a oferecer o ANPP?",
+   "r": "Não. Recusado, o investigado pede remessa ao órgão superior do MP (art. 28-A, § 14).",
+   "aula": "aula-04",
+   "bloco": 8,
+   "fonte": "Aula 4 · Acordo de não persecução penal (ANPP)"
+  },
+  {
+   "id": "c7068",
+   "tema": "anpp",
+   "p": "Serviço à comunidade no ANPP dura quanto?",
+   "r": "A pena mínima diminuída de um a dois terços (art. 28-A, III).",
+   "aula": "aula-04",
+   "bloco": 8,
+   "fonte": "Aula 4 · Acordo de não persecução penal (ANPP)"
+  },
+  {
+   "id": "c7069",
+   "tema": "anpp",
+   "p": "Quando não cabe ANPP?",
+   "r": "Cabível transação; reincidente ou habitual; benefício nos últimos 5 anos; violência doméstica ou contra a mulher por razão de gênero.",
+   "aula": "aula-04",
+   "bloco": 8,
+   "fonte": "Aula 4 · Acordo de não persecução penal (ANPP)"
+  },
+  {
+   "id": "c7070",
+   "tema": "prova",
+   "p": "O juiz pode condenar só com base no inquérito?",
+   "r": "Não (CPP, art. 155), salvo provas cautelares, não repetíveis e antecipadas.",
+   "aula": "aula-05",
+   "bloco": 1,
+   "fonte": "Aula 5 · Prova e elementos informativos: o que pode condenar"
+  },
+  {
+   "id": "c7071",
+   "tema": "prova",
+   "p": "Diferença entre prova e elemento informativo?",
+   "r": "Prova é produzida em juízo, com contraditório; elemento informativo vem da investigação, sem contraditório.",
+   "aula": "aula-05",
+   "bloco": 1,
+   "fonte": "Aula 5 · Prova e elementos informativos: o que pode condenar"
+  },
+  {
+   "id": "c7072",
+   "tema": "prova",
+   "p": "Qual o sistema de apreciação da prova adotado como regra?",
+   "r": "Livre convencimento motivado (persuasão racional). No júri, íntima convicção; em exceções, prova tarifada.",
+   "aula": "aula-05",
+   "bloco": 2,
+   "fonte": "Aula 5 · Sistemas de apreciação da prova"
+  },
+  {
+   "id": "c7073",
+   "tema": "prova",
+   "p": "Exemplos de prova tarifada no CPP?",
+   "r": "Estado das pessoas pela lei civil (art. 155, par. único) e morte do acusado só com certidão de óbito (art. 62).",
+   "aula": "aula-05",
+   "bloco": 2,
+   "fonte": "Aula 5 · Sistemas de apreciação da prova"
+  },
+  {
+   "id": "c7074",
+   "tema": "prova",
+   "p": "A confissão supre o exame de corpo de delito?",
+   "r": "Não (CPP, art. 158). A confissão vale como as demais provas e é divisível e retratável.",
+   "aula": "aula-05",
+   "bloco": 2,
+   "fonte": "Aula 5 · Sistemas de apreciação da prova"
+  },
+  {
+   "id": "c7075",
+   "tema": "prova",
+   "p": "Fato incontroverso precisa de prova no processo penal?",
+   "r": "Sim. Não há confissão tácita nem presunção de veracidade de fato não impugnado.",
+   "aula": "aula-05",
+   "bloco": 3,
+   "fonte": "Aula 5 · Objeto da prova: o que precisa e o que não precisa ser provado"
+  },
+  {
+   "id": "c7076",
+   "tema": "prova",
+   "p": "O que independe de prova?",
+   "r": "Fatos axiomáticos, notórios, presunções legais absolutas e fatos inúteis.",
+   "aula": "aula-05",
+   "bloco": 3,
+   "fonte": "Aula 5 · Objeto da prova: o que precisa e o que não precisa ser provado"
+  },
+  {
+   "id": "c7077",
+   "tema": "prova",
+   "p": "Prova real e prova pessoal?",
+   "r": "Real vem de uma coisa (arma, vestígio); pessoal vem de uma pessoa (depoimento, laudo).",
+   "aula": "aula-05",
+   "bloco": 4,
+   "fonte": "Aula 5 · Classificação das provas"
+  },
+  {
+   "id": "c7078",
+   "tema": "prova",
+   "p": "Prova não plena serve para quê?",
+   "r": "Para medidas cautelares; sozinha, não sustenta condenação.",
+   "aula": "aula-05",
+   "bloco": 4,
+   "fonte": "Aula 5 · Classificação das provas"
+  },
+  {
+   "id": "c7079",
+   "tema": "prova",
+   "p": "Só valem as provas previstas no CPP?",
+   "r": "Não. Admitem-se provas inominadas ou atípicas, desde que lícitas.",
+   "aula": "aula-05",
+   "bloco": 5,
+   "fonte": "Aula 5 · Meios de prova, liberdade probatória e prova emprestada"
+  },
+  {
+   "id": "c7080",
+   "tema": "prova",
+   "p": "Requisito da prova emprestada para o STJ?",
+   "r": "Contraditório sobre ela; não se exige identidade de partes.",
+   "aula": "aula-05",
+   "bloco": 5,
+   "fonte": "Aula 5 · Meios de prova, liberdade probatória e prova emprestada"
+  },
+  {
+   "id": "c7081",
+   "tema": "prova",
+   "p": "A quem cabe o ônus da prova?",
+   "r": "A quem alega (CPP, art. 156). Fundada dúvida sobre excludente leva à absolvição (art. 386, VI).",
+   "aula": "aula-05",
+   "bloco": 6,
+   "fonte": "Aula 5 · Ônus da prova e o in dubio pro reo"
+  },
+  {
+   "id": "c7082",
+   "tema": "prova",
+   "p": "O juiz pode ordenar prova de ofício?",
+   "r": "Sim: produção antecipada de provas urgentes e relevantes (art. 156, I) e diligências para dúvida relevante (II).",
+   "aula": "aula-05",
+   "bloco": 7,
+   "fonte": "Aula 5 · Iniciativa probatória do juiz e sistema acusatório"
+  },
+  {
+   "id": "c7083",
+   "tema": "prova",
+   "p": "O que o STF decidiu sobre o art. 3º-A?",
+   "r": "Juiz não substitui as partes, mas pode, pontualmente, determinar diligências para dúvida relevante (ADI 6.298).",
+   "aula": "aula-05",
+   "bloco": 7,
+   "fonte": "Aula 5 · Iniciativa probatória do juiz e sistema acusatório"
+  },
+  {
+   "id": "c7084",
+   "tema": "prova",
+   "p": "Recusar o bafômetro é crime?",
+   "r": "Não, mas é infração gravíssima (CTB, art. 165-A): multa x10 e suspensão por 12 meses.",
+   "aula": "aula-05",
+   "bloco": 8,
+   "fonte": "Aula 5 · Ninguém é obrigado a produzir prova contra si (e o bafômetro)"
+  },
+  {
+   "id": "c7085",
+   "tema": "prova",
+   "p": "O que o investigado não pode recusar?",
+   "r": "Identificação datiloscópica e reconhecimento de pessoa (postura passiva).",
+   "aula": "aula-05",
+   "bloco": 8,
+   "fonte": "Aula 5 · Ninguém é obrigado a produzir prova contra si (e o bafômetro)"
+  },
+  {
+   "id": "c7086",
+   "tema": "ilicitas",
+   "p": "O que é prova ilícita (CPP, art. 157)?",
+   "r": "A obtida com violação a normas constitucionais ou legais. É inadmissível e deve ser desentranhada.",
+   "aula": "aula-06",
+   "bloco": 1,
+   "fonte": "Aula 6 · Provas ilícitas: o que são e por que não valem"
+  },
+  {
+   "id": "c7087",
+   "tema": "ilicitas",
+   "p": "Prova ilícita colhida no inquérito pode ser usada no processo?",
+   "r": "Não. A inadmissibilidade vale em qualquer fase (CF, art. 5º, LVI).",
+   "aula": "aula-06",
+   "bloco": 1,
+   "fonte": "Aula 6 · Provas ilícitas: o que são e por que não valem"
+  },
+  {
+   "id": "c7088",
+   "tema": "ilicitas",
+   "p": "Diferença entre prova ilícita e ilegítima?",
+   "r": "Ilícita viola direito material (obtenção); ilegítima viola direito processual (produção) e segue as nulidades.",
+   "aula": "aula-06",
+   "bloco": 2,
+   "fonte": "Aula 6 · Prova ilícita e prova ilegítima"
+  },
+  {
+   "id": "c7089",
+   "tema": "ilicitas",
+   "p": "O que é prova ilícita por derivação?",
+   "r": "Prova lícita em si, mas descoberta a partir de uma prova ilícita (frutos da árvore envenenada).",
+   "aula": "aula-06",
+   "bloco": 3,
+   "fonte": "Aula 6 · Provas derivadas: frutos da árvore envenenada"
+  },
+  {
+   "id": "c7090",
+   "tema": "ilicitas",
+   "p": "Onde está prevista a teoria dos frutos da árvore envenenada?",
+   "r": "No CPP, art. 157, § 1º. A CF não menciona as derivadas.",
+   "aula": "aula-06",
+   "bloco": 3,
+   "fonte": "Aula 6 · Provas derivadas: frutos da árvore envenenada"
+  },
+  {
+   "id": "c7091",
+   "tema": "ilicitas",
+   "p": "Quando a prova derivada é admitida?",
+   "r": "Quando não há nexo de causalidade ou quando pode ser obtida por fonte independente (art. 157, § 1º).",
+   "aula": "aula-06",
+   "bloco": 4,
+   "fonte": "Aula 6 · Exceções: sem nexo causal e fonte independente"
+  },
+  {
+   "id": "c7092",
+   "tema": "ilicitas",
+   "p": "O que é fonte independente (art. 157, § 2º)?",
+   "r": "A que, por si só, seguindo os trâmites de praxe da investigação, levaria ao fato objeto da prova.",
+   "aula": "aula-06",
+   "bloco": 4,
+   "fonte": "Aula 6 · Exceções: sem nexo causal e fonte independente"
+  },
+  {
+   "id": "c7093",
+   "tema": "ilicitas",
+   "p": "O que acontece com a prova ilícita no processo?",
+   "r": "É desentranhada e, preclusa a decisão, inutilizada por decisão judicial; as partes podem acompanhar.",
+   "aula": "aula-06",
+   "bloco": 5,
+   "fonte": "Aula 6 · O destino da prova ilícita: desentranhar e inutilizar"
+  },
+  {
+   "id": "c7094",
+   "tema": "ilicitas",
+   "p": "A prova ilícita anula o processo?",
+   "r": "Não. Cai a prova; o processo segue com as provas válidas.",
+   "aula": "aula-06",
+   "bloco": 5,
+   "fonte": "Aula 6 · O destino da prova ilícita: desentranhar e inutilizar"
+  },
+  {
+   "id": "c7095",
+   "tema": "ilicitas",
+   "p": "O juiz que viu a prova ilícita fica impedido de sentenciar?",
+   "r": "Não. O STF declarou inconstitucional o § 5º do art. 157 (ADI 6.298).",
+   "aula": "aula-06",
+   "bloco": 5,
+   "fonte": "Aula 6 · O destino da prova ilícita: desentranhar e inutilizar"
+  },
+  {
+   "id": "c7096",
+   "tema": "ilicitas",
+   "p": "Prova ilícita pode ser usada a favor do réu?",
+   "r": "Sim, pela proporcionalidade, para provar a inocência. Nunca para condenar.",
+   "aula": "aula-06",
+   "bloco": 6,
+   "fonte": "Aula 6 · Prova ilícita a favor do réu"
+  },
+  {
+   "id": "c7097",
+   "tema": "ilicitas",
+   "p": "Quem pode determinar interceptação telefônica?",
+   "r": "Só o juiz competente (Lei 9.296, art. 1º). Não cabe para crime punido no máximo com detenção.",
+   "aula": "aula-06",
+   "bloco": 7,
+   "fonte": "Aula 6 · Comunicações: interceptação, gravação, cartas e sigilo profissional"
+  },
+  {
+   "id": "c7098",
+   "tema": "ilicitas",
+   "p": "Gravação de conversa por um dos interlocutores é lícita?",
+   "r": "Sim, segundo o STF (Tema 237). Não é interceptação.",
+   "aula": "aula-06",
+   "bloco": 7,
+   "fonte": "Aula 6 · Comunicações: interceptação, gravação, cartas e sigilo profissional"
+  },
+  {
+   "id": "c7099",
+   "tema": "ilicitas",
+   "p": "O policial pode ler o WhatsApp do celular apreendido?",
+   "r": "Não sem autorização judicial: para o STJ, é prova ilícita.",
+   "aula": "aula-06",
+   "bloco": 8,
+   "fonte": "Aula 6 · Na abordagem: celular, busca pessoal e entrada em casa"
+  },
+  {
+   "id": "c7100",
+   "tema": "ilicitas",
+   "p": "Quando a busca pessoal dispensa mandado?",
+   "r": "Na prisão, na fundada suspeita objetiva de arma ou corpo de delito, ou no curso de busca domiciliar (art. 244).",
+   "aula": "aula-06",
+   "bloco": 8,
+   "fonte": "Aula 6 · Na abordagem: celular, busca pessoal e entrada em casa"
+  },
+  {
+   "id": "c7101",
+   "tema": "ilicitas",
+   "p": "Quando é lícita a entrada em casa sem mandado?",
+   "r": "Com fundadas razões de flagrante, justificadas depois, a qualquer hora (STF, Tema 280).",
+   "aula": "aula-06",
+   "bloco": 8,
+   "fonte": "Aula 6 · Na abordagem: celular, busca pessoal e entrada em casa"
+  }
+ ]
+}

@@ -1,0 +1,833 @@
+{
+ "id": "aula-03",
+ "numero": 3,
+ "titulo": "Ação privada, subsidiária, denúncia e queixa",
+ "resumoAula": "Espécies da ação privada, quem pode oferecer queixa, os princípios da oportunidade, disponibilidade e indivisibilidade, renúncia, perdão, perempção, ação privada subsidiária e a procuração da queixa.",
+ "edital": "Direito Processual Penal, item 1: Ação penal (conceito, características, espécies e condições) (edital PRF/Cebraspe 2021).",
+ "tempoEstimadoMin": 80,
+ "radar": {
+  "baseadoEm": "Programa do edital, texto do CPP, do Código Penal, da Constituição e da Lei 9.099/1995 lido no Planalto em 10/12/2026 e entendimentos do STJ.",
+  "peso": "Renúncia, perdão, perempção e subsidiária aparecem com frequência em provas do Cebraspe, quase sempre trocando os momentos (antes e depois da queixa) ou estendendo institutos da ação privada à pública. Avaliação do curso, não estatística oficial.",
+  "pegadinhasClassicas": [
+   "Dizer que a ação privada é divisível.",
+   "Dizer que o perdão produz efeito para quem o recusa.",
+   "Aplicar perempção ou perdão à ação pública ou à subsidiária.",
+   "Admitir a subsidiária quando o MP arquiva ou pede diligências.",
+   "Trocar 30 por 60 dias na perempção."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a203-b1",
+   "titulo": "Ação privada: quem acusa e quais são as espécies",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 5º, § 5º, 30 e 32; CP, art. 236",
+    "texto": "CPP, art. 5º, § 5º Nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la.\n\nCPP, art. 30. Ao ofendido ou a quem tenha qualidade para representá-lo caberá intentar a ação privada.\n\nCPP, art. 32. Nos crimes de ação privada, o juiz, a requerimento da parte que comprovar a sua pobreza, nomeará advogado para promover a ação penal.\n\nCP, art. 236, parágrafo único - A ação penal depende de queixa do contraente enganado e não pode ser intentada senão depois de transitar em julgado a sentença que, por motivo de erro ou impedimento, anule o casamento."
+   },
+   "explicacao": "Na ação **privada**, o Estado continua sendo o único que pode punir, mas entrega à **vítima** a decisão de **processar ou não**. Isso acontece em crimes que atingem sobretudo a intimidade do ofendido, como a maioria dos **crimes contra a honra**. A vítima (chamada **querelante**) oferece a **queixa** contra o autor (o **querelado**), sempre por meio de **advogado**. Se for pobre, o juiz nomeia um (art. 32).\n\nAté o **inquérito** depende dela: a polícia só investiga um crime de ação privada **a requerimento** de quem pode oferecer a queixa (art. 5º, § 5º).\n\nSão três espécies:\n- **Exclusiva** (ou propriamente dita): a regra. A queixa é da vítima e, se ela morrer, o direito passa à família (art. 31).\n- **Personalíssima**: só a própria vítima pode agir, e ninguém a substitui. O único exemplo vigente é o **induzimento a erro essencial no casamento** (CP, art. 236). Morta a vítima, o crime fica sem punição.\n- **Subsidiária da pública**: cabe em crime de ação **pública** quando o MP fica **inerte** no prazo (art. 29). Tem tópico próprio nesta aula.",
+   "resumo": [
+    "Ação privada: a vítima (querelante) oferece queixa contra o querelado, por advogado.",
+    "Inquérito em crime de ação privada só a requerimento de quem pode oferecer a queixa.",
+    "Exclusiva: o direito passa à família se a vítima morrer.",
+    "Personalíssima: só a vítima; exemplo é o art. 236 do CP.",
+    "Subsidiária: cabe na inércia do MP em crime de ação pública."
+   ],
+   "macete": "Exclusiva passa para a família; PERSONALÍSSIMA morre com a PESSOA.",
+   "pegadinhas": [
+    "Dizer que a polícia pode abrir inquérito de ofício em crime de ação privada.",
+    "Dizer que a ação privada personalíssima não existe mais no Brasil.",
+    "Achar que, na ação privada, o direito de punir passa a ser da vítima."
+   ],
+   "questoes": [
+    {
+     "id": "a203-q01",
+     "tipo": "ce",
+     "enunciado": "Nos crimes de ação penal privada, a autoridade policial pode instaurar inquérito de ofício, desde que a vítima seja comunicada.",
+     "gabarito": "E",
+     "comentario": "O art. 5º, § 5º, exige requerimento de quem tenha qualidade para oferecer a queixa.",
+     "dispositivo": "CPP, art. 5º, § 5º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q02",
+     "tipo": "ce",
+     "enunciado": "Na ação penal privada personalíssima, morto o ofendido, o direito de queixa passa ao cônjuge, ascendente, descendente ou irmão.",
+     "gabarito": "E",
+     "comentario": "É exatamente o que a distingue da exclusiva: só o próprio ofendido pode agir. No art. 236 do CP, só o contraente enganado pode oferecer queixa.",
+     "dispositivo": "CP, art. 236, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q03",
+     "tipo": "ce",
+     "enunciado": "Na ação penal privada, o Estado transfere ao ofendido o direito de punir, mantendo para si apenas o direito de julgar.",
+     "gabarito": "E",
+     "comentario": "O direito de punir continua sendo do Estado. O ofendido recebe apenas a iniciativa da ação (legitimação extraordinária).",
+     "dispositivo": "CPP, art. 30",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q04",
+     "tipo": "ce",
+     "enunciado": "Nos crimes de ação privada, o juiz nomeará advogado para promover a ação penal a requerimento da parte que comprovar a sua pobreza.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 32 do CPP.",
+     "dispositivo": "CPP, art. 32",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q05",
+     "tipo": "ce",
+     "enunciado": "O crime de induzimento a erro essencial no casamento só pode ser objeto de queixa depois do trânsito em julgado da sentença que anule o casamento.",
+     "gabarito": "C",
+     "comentario": "É a regra do parágrafo único do art. 236 do CP, exemplo clássico de ação privada personalíssima.",
+     "dispositivo": "CP, art. 236, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a203-b2",
+   "titulo": "Quem pode oferecer queixa: menores, curador e sucessores",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CPP, arts. 31, 33, 34 e 36",
+    "texto": "Art. 31. No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de oferecer queixa ou prosseguir na ação passará ao cônjuge, ascendente, descendente ou irmão.\n\nArt. 33. Se o ofendido for menor de 18 anos, ou mentalmente enfermo, ou retardado mental, e não tiver representante legal, ou colidirem os interesses deste com os daquele, o direito de queixa poderá ser exercido por curador especial, nomeado, de ofício ou a requerimento do Ministério Público, pelo juiz competente para o processo penal.\n\nArt. 36. Se comparecer mais de uma pessoa com direito de queixa, terá preferência o cônjuge, e, em seguida, o parente mais próximo na ordem de enumeração constante do art. 31, podendo, entretanto, qualquer delas prosseguir na ação, caso o querelante desista da instância ou a abandone."
+   },
+   "explicacao": "Se a vítima é **menor de 18 anos** (ou não tem capacidade mental), quem oferece a queixa é o **representante legal**. Se ela **não tem representante**, ou os interesses dos dois **colidem** (por exemplo, o pai é o próprio autor do crime), o juiz nomeia um **curador especial**, de ofício ou a pedido do MP (art. 33).\n\nO **art. 34** (vítima entre 18 e 21 anos, com direito duplo) e o **art. 52** **perderam a eficácia** desde que o Código Civil de 2002 fixou a maioridade aos **18 anos**: quem tem 18 anos age sozinho.\n\nSe a vítima **morre** ou é declarada **ausente** por decisão judicial, o direito de oferecer queixa ou de seguir na ação passa ao **cônjuge, ascendente, descendente ou irmão** (art. 31), **nessa ordem de preferência** (art. 36). Os tribunais incluem o **companheiro** ao lado do cônjuge. Se o primeiro da lista desistir, os seguintes podem continuar.",
+   "resumo": [
+    "Vítima menor de 18 ou incapaz: queixa pelo representante legal.",
+    "Sem representante ou com interesses em conflito: curador especial nomeado pelo juiz.",
+    "Art. 34 sem eficácia: aos 18 anos a vítima age sozinha.",
+    "Morte ou ausência: cônjuge, ascendente, descendente, irmão.",
+    "Preferência na ordem do art. 31 (art. 36)."
+   ],
+   "macete": "CADI, nessa ordem: Cônjuge, Ascendente, Descendente, Irmão.",
+   "pegadinhas": [
+    "Aplicar o art. 34 (direito duplo entre 18 e 21 anos), que perdeu a eficácia.",
+    "Dar preferência ao filho ou à avó sobre o cônjuge.",
+    "Dizer que a morte da vítima extingue a ação privada exclusiva."
+   ],
+   "questoes": [
+    {
+     "id": "a203-q06",
+     "tipo": "ce",
+     "enunciado": "O direito de queixa poderá ser exercido por curador especial, nomeado pelo juízo, de ofício ou a requerimento do Ministério Público, quando o ofendido for menor de 18 anos de idade e não tiver representante legal.",
+     "gabarito": "C",
+     "comentario": "Previsão do art. 33 do CPP.",
+     "dispositivo": "CPP, art. 33",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-ES · Comissário da Infância e da Juventude · 2023"
+     }
+    },
+    {
+     "id": "a203-q07",
+     "tipo": "me",
+     "enunciado": "Francisco foi vítima de crime contra a honra, de ação penal privada, quatro meses antes de seu falecimento. O cônjuge, o filho e a avó de Francisco tinham a intenção de propor ação penal, mas tinham interesses conflitantes entre si. Nessa situação,",
+     "gabarito": "D",
+     "comentario": "Com a morte do ofendido, o direito de queixa passa ao cônjuge, ascendente, descendente ou irmão (art. 31), e o cônjuge tem preferência (art. 36).",
+     "dispositivo": "CPP, arts. 31 e 36",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC · Notário e Registrador · 2023"
+     },
+     "opcoes": [
+      "não há como ser proposta a ação penal, haja vista a morte da vítima.",
+      "o filho terá preferência.",
+      "a avó terá preferência.",
+      "o cônjuge terá preferência.",
+      "não há preferência, pois a atuação se dá em nome de terceiro."
+     ]
+    },
+    {
+     "id": "a203-q08",
+     "tipo": "ce",
+     "enunciado": "Se o ofendido for menor de vinte e um anos e maior de dezoito anos de idade, o direito de queixa poderá ser exercido por ele ou por seu representante legal.",
+     "gabarito": "E",
+     "comentario": "O art. 34 perdeu a eficácia com a maioridade civil aos 18 anos: quem tem 18 anos exerce sozinho o direito de queixa.",
+     "dispositivo": "CPP, art. 34; Código Civil, art. 5º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-AC · Técnico Judiciário · 2012"
+     }
+    },
+    {
+     "id": "a203-q09",
+     "tipo": "ce",
+     "enunciado": "Se o pai da vítima menor de idade for o autor do crime de ação privada, o juiz poderá nomear curador especial para exercer o direito de queixa.",
+     "gabarito": "C",
+     "comentario": "É o caso de colisão de interesses entre o ofendido e o representante legal, previsto no art. 33.",
+     "dispositivo": "CPP, art. 33",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q10",
+     "tipo": "ce",
+     "enunciado": "Declarado ausente o ofendido por decisão judicial, o direito de oferecer queixa passa ao cônjuge, ascendente, descendente ou irmão.",
+     "gabarito": "C",
+     "comentario": "O art. 31 trata igualmente a morte e a ausência declarada judicialmente.",
+     "dispositivo": "CPP, art. 31",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a203-b3",
+   "titulo": "Princípios da ação privada e o papel do MP",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 45, 46, § 2º, e 48",
+    "texto": "Art. 45. A queixa, ainda quando a ação penal for privativa do ofendido, poderá ser aditada pelo Ministério Público, a quem caberá intervir em todos os termos subseqüentes do processo.\n\nArt. 46, § 2º O prazo para o aditamento da queixa será de 3 dias, contado da data em que o órgão do Ministério Público receber os autos, e, se este não se pronunciar dentro do tríduo, entender-se-á que não tem o que aditar, prosseguindo-se nos demais termos do processo.\n\nArt. 48. A queixa contra qualquer dos autores do crime obrigará ao processo de todos, e o Ministério Público velará pela sua indivisibilidade."
+   },
+   "explicacao": "A ação privada funciona ao contrário da pública em dois pontos e igual em um:\n- **Oportunidade** (ou conveniência): a vítima **escolhe** se oferece a queixa. Na pública, vale a obrigatoriedade.\n- **Disponibilidade**: depois de começar, a vítima pode **abandonar** a ação, por **perdão** ou **perempção**. Na pública, vale a indisponibilidade (art. 42).\n- **Indivisibilidade**: a vítima escolhe **se** processa, mas não **quem**. Se oferece queixa contra um autor, tem de processar **todos** (art. 48). A banca adora dizer que a privada é \"divisível\": é falso. Quem é divisível, segundo o STF e o STJ, é a **pública**.\n\nO **MP** atua como **fiscal da lei** em toda ação privada (art. 45): intervém em todos os atos e pode **aditar** a queixa em **3 dias** (art. 46, § 2º). Na privada **exclusiva**, segundo o STJ e a doutrina majoritária, esse aditamento serve para **corrigir aspectos formais** e circunstâncias (como as que influem na pena), mas **não** para incluir coautor ou fato novo, porque o MP não é o titular da ação.\n\nE se a vítima, **por esquecimento**, deixa um dos autores de fora? A omissão **involuntária** não é renúncia: o querelante é chamado a incluir o omitido. Só a omissão **voluntária** vale como renúncia, que então beneficia todos.",
+   "resumo": [
+    "Oportunidade: a vítima decide se oferece queixa.",
+    "Disponibilidade: pode abandonar a ação (perdão, perempção).",
+    "Indivisibilidade: queixa contra um obriga ao processo de todos (art. 48).",
+    "MP intervém como fiscal da lei e pode aditar a queixa em 3 dias.",
+    "Omissão involuntária de coautor não é renúncia; a voluntária é."
+   ],
+   "macete": "Na privada a vítima escolhe SE processa, nunca QUEM processa.",
+   "pegadinhas": [
+    "Dizer que a ação privada é divisível.",
+    "Dizer que a indisponibilidade vale para a ação privada.",
+    "Dizer que o MP não intervém na ação privada.",
+    "Tratar o esquecimento de um coautor como renúncia."
+   ],
+   "questoes": [
+    {
+     "id": "a203-q11",
+     "tipo": "ce",
+     "enunciado": "As limitações ao direito de renúncia e ao perdão do ofendido são decorrentes da indivisibilidade da ação penal privada.",
+     "gabarito": "C",
+     "comentario": "Pela indivisibilidade (art. 48), a renúncia a um dos autores a todos se estende (art. 49) e o perdão a um aproveita a todos (art. 51).",
+     "dispositivo": "CPP, arts. 48, 49 e 51",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · CODEVASF · Analista · 2021"
+     }
+    },
+    {
+     "id": "a203-q12",
+     "tipo": "ce",
+     "enunciado": "O princípio da indisponibilidade da ação penal é aplicável nas ações penais de iniciativa pública e privada.",
+     "gabarito": "E",
+     "comentario": "A indisponibilidade vale só para a ação pública (art. 42). Na ação privada vigora a disponibilidade.",
+     "dispositivo": "CPP, art. 42",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN · Oficial Técnico de Inteligência · 2018"
+     }
+    },
+    {
+     "id": "a203-q13",
+     "tipo": "ce",
+     "enunciado": "Na ação penal privada, apesar de a vítima ou seu representante legal não serem obrigados a oferecer queixa-crime, uma vez ajuizada a ação, o querelante não pode deixar de processar quaisquer dos autores da infração penal.",
+     "gabarito": "C",
+     "comentario": "Indivisibilidade: a queixa contra qualquer dos autores obriga ao processo de todos.",
+     "dispositivo": "CPP, art. 48",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRF1 · Analista Judiciário · 2017"
+     }
+    },
+    {
+     "id": "a203-q14",
+     "tipo": "ce",
+     "enunciado": "A divisibilidade consiste em um dos princípios que regem a ação penal privada.",
+     "gabarito": "E",
+     "comentario": "A ação privada é regida pela indivisibilidade (art. 48).",
+     "dispositivo": "CPP, art. 48",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-CE · Técnico Judiciário · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a203-q15",
+     "tipo": "ce",
+     "enunciado": "Não é permitida a intervenção do Ministério Público em processo de ação penal privada.",
+     "gabarito": "E",
+     "comentario": "O MP intervém como fiscal da lei em todos os termos do processo.",
+     "dispositivo": "CPP, arts. 45 e 257, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-CE · Técnico Judiciário · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a203-q16",
+     "tipo": "ce",
+     "enunciado": "Ainda que não tenha legitimidade para, em ação penal de iniciativa privada, aditar a queixa com o intuito de nela incluir outros réus, o Ministério Público poderá acrescentar ao processo elementos que influam na fixação da pena, no exercício da função de custos legis.",
+     "gabarito": "C",
+     "comentario": "Entendimento do STJ: o MP pode aditar a queixa (art. 45), desde que não inclua coautor ou partícipe nem inove quanto aos fatos.",
+     "dispositivo": "CPP, art. 45",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SE · Analista Judiciário · 2014"
+     }
+    },
+    {
+     "id": "a203-q17",
+     "tipo": "ce",
+     "enunciado": "Na queixa-crime, a omissão involuntária, pelo querelante, de algum coautor implicará o reconhecimento da renúncia tácita do direito de queixa pelo juiz e resultará na extinção da punibilidade.",
+     "gabarito": "E",
+     "comentario": "A omissão involuntária (esquecimento) não é renúncia: o querelante é intimado e pode incluir o omitido. Só a omissão voluntária gera renúncia, que beneficia todos.",
+     "dispositivo": "CPP, arts. 48 e 49",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-BA · Juiz de Direito · 2019 (adaptada)"
+     }
+    },
+    {
+     "id": "a203-q18",
+     "tipo": "me",
+     "enunciado": "Naldo e Zeca foram indiciados por crime de ação penal privada contra Bernardo. Assinale a opção correta.",
+     "gabarito": "D",
+     "comentario": "O perdão a um aproveita a todos (art. 51). A queixa é indivisível (A errada), o MP pode aditá-la (B errada), com a morte do querelante os legitimados do art. 31 podem prosseguir em 60 dias (C errada) e a queixa exige procuração com poderes especiais (E errada).",
+     "dispositivo": "CPP, arts. 31, 44, 45, 48 e 51",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RO · Defensor Público · 2022"
+     },
+     "opcoes": [
+      "Bernardo pode propor a queixa contra apenas um deles.",
+      "O Ministério Público não tem acesso à queixa-crime.",
+      "Se Bernardo falecer durante o processo, a ação não poderá ser continuada por outra pessoa e será extinta.",
+      "Se Bernardo perdoar apenas um dos querelados, o perdão se estenderá ao corréu.",
+      "É dispensável a procuração de Bernardo ao advogado."
+     ]
+    },
+    {
+     "id": "a203-q19",
+     "tipo": "ce",
+     "enunciado": "O prazo para o Ministério Público aditar a queixa é de três dias, e o seu silêncio nesse prazo significa que não há o que aditar.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 46, § 2º.",
+     "dispositivo": "CPP, art. 46, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a203-b4",
+   "titulo": "Renúncia: antes da queixa",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 49 e 50; CP, art. 104; Lei 9.099, art. 74",
+    "texto": "CPP, art. 49. A renúncia ao exercício do direito de queixa, em relação a um dos autores do crime, a todos se estenderá.\n\nCPP, art. 50. A renúncia expressa constará de declaração assinada pelo ofendido, por seu representante legal ou procurador com poderes especiais.\n\nCP, art. 104 - O direito de queixa não pode ser exercido quando renunciado expressa ou tacitamente.\nParágrafo único - Importa renúncia tácita ao direito de queixa a prática de ato incompatível com a vontade de exercê-lo; não a implica, todavia, o fato de receber o ofendido a indenização do dano causado pelo crime.\n\nLei 9.099, art. 74, parágrafo único. Tratando-se de ação penal de iniciativa privada ou de ação penal pública condicionada à representação, o acordo homologado acarreta a renúncia ao direito de queixa ou representação."
+   },
+   "explicacao": "**Renúncia** é a vítima abrir mão do direito de oferecer a queixa. Três ideias resolvem quase todas as questões:\n\n1. **Momento:** acontece **antes** da ação começar. Depois da queixa, o que existe é perdão.\n2. **É unilateral:** não depende de o autor aceitar.\n3. **Estende-se a todos:** renunciar em relação a um autor beneficia todos os outros (art. 49), por causa da indivisibilidade.\n\nPode ser **expressa** (declaração assinada, art. 50) ou **tácita**: a prática de ato **incompatível** com a vontade de processar, como convidar o autor para padrinho de casamento depois da ofensa. Ela **extingue a punibilidade** (CP, art. 107, V).\n\nAtenção a dois detalhes. Pelo Código Penal, **receber indenização** pelo dano **não** é renúncia tácita. Mas, no **Juizado Especial**, o **acordo de composição civil homologado** pelo juiz **gera renúncia** ao direito de queixa ou de representação (Lei 9.099, art. 74).",
+   "resumo": [
+    "Renúncia: antes da ação; ato unilateral.",
+    "Renúncia a um autor se estende a todos (art. 49).",
+    "Expressa (declaração assinada) ou tácita (ato incompatível).",
+    "Receber indenização não é renúncia (CP, art. 104).",
+    "No Juizado, a composição civil homologada é renúncia (Lei 9.099, art. 74)."
+   ],
+   "macete": "RENÚNCIA é antes e sozinha (unilateral). PERDÃO é depois e a dois (bilateral).",
+   "pegadinhas": [
+    "Dizer que a renúncia depende de aceitação do autor.",
+    "Dizer que a vítima pode renunciar só em relação a um dos autores.",
+    "Dizer que receber indenização sempre configura renúncia."
+   ],
+   "questoes": [
+    {
+     "id": "a203-q20",
+     "tipo": "ce",
+     "enunciado": "Antônio e Pedro são autores de um mesmo crime contra João. Nessa situação, João poderá renunciar ao exercício de seu direito de queixa em relação a Antônio e mantê-lo em relação a Pedro.",
+     "gabarito": "E",
+     "comentario": "A renúncia a um dos autores a todos se estende, por causa da indivisibilidade.",
+     "dispositivo": "CPP, art. 49",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRF1 · Técnico Judiciário · 2017"
+     }
+    },
+    {
+     "id": "a203-q21",
+     "tipo": "ce",
+     "enunciado": "A renúncia ao exercício do direito de queixa, em relação a um dos autores do crime, será estendida a todos.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 49 do CPP.",
+     "dispositivo": "CPP, art. 49",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-AC · Técnico Judiciário · 2012"
+     }
+    },
+    {
+     "id": "a203-q22",
+     "tipo": "ce",
+     "enunciado": "A renúncia ao direito de queixa só produz efeito se for aceita pelo autor do crime.",
+     "gabarito": "E",
+     "comentario": "A renúncia é ato unilateral. Quem depende de aceitação é o perdão.",
+     "dispositivo": "CP, art. 104",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q23",
+     "tipo": "ce",
+     "enunciado": "O recebimento, pelo ofendido, da indenização do dano causado pelo crime importa renúncia tácita ao direito de queixa, segundo o Código Penal.",
+     "gabarito": "E",
+     "comentario": "O parágrafo único do art. 104 do CP diz o contrário: receber a indenização não implica renúncia. A regra diferente é a da composição civil homologada no Juizado (Lei 9.099, art. 74).",
+     "dispositivo": "CP, art. 104, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q24",
+     "tipo": "ce",
+     "enunciado": "Nos crimes de ação privada de competência do Juizado Especial Criminal, a composição dos danos civis homologada pelo juiz acarreta renúncia ao direito de queixa.",
+     "gabarito": "C",
+     "comentario": "É o parágrafo único do art. 74 da Lei 9.099/1995, que vale também para a representação.",
+     "dispositivo": "Lei 9.099/1995, art. 74, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a203-b5",
+   "titulo": "Perdão do ofendido: durante o processo",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 51 e 58; CP, arts. 105 e 106",
+    "texto": "CPP, art. 51. O perdão concedido a um dos querelados aproveitará a todos, sem que produza, todavia, efeito em relação ao que o recusar.\n\nCPP, art. 58. Concedido o perdão, mediante declaração expressa nos autos, o querelado será intimado a dizer, dentro de três dias, se o aceita, devendo, ao mesmo tempo, ser cientificado de que o seu silêncio importará aceitação.\nParágrafo único. Aceito o perdão, o juiz julgará extinta a punibilidade.\n\nCP, art. 105 - O perdão do ofendido, nos crimes em que somente se procede mediante queixa, obsta ao prosseguimento da ação.\nCP, art. 106, § 2º - Não é admissível o perdão depois que passa em julgado a sentença condenatória."
+   },
+   "explicacao": "**Perdão** é a vítima desistir da ação **já em andamento**. Compare com a renúncia:\n- **Momento:** depois de oferecida a queixa e **até o trânsito em julgado** (CP, art. 106, § 2º). Depois disso, não há mais perdão.\n- **É bilateral:** só produz efeito se o querelado **aceitar**. Intimado, ele tem **3 dias** para responder, e o **silêncio vale como aceitação** (art. 58).\n- **Estende-se a todos, mas cada um decide:** o perdão dado a um querelado aproveita a todos, **menos a quem recusar** (art. 51). Quem recusa continua sendo processado.\n- **Só existe na ação privada** (CP, art. 105). Na ação pública, mesmo na condicionada, a vítima não \"perdoa\" ninguém.\n\nPode ser **expresso** ou **tácito** (ato incompatível com a vontade de prosseguir), dentro ou fora do processo. Aceito, o juiz **extingue a punibilidade** (CP, art. 107, V).",
+   "resumo": [
+    "Perdão: depois da queixa, até o trânsito em julgado.",
+    "Bilateral: precisa ser aceito; silêncio por 3 dias = aceitação.",
+    "Aproveita a todos, menos a quem recusa (art. 51).",
+    "Só na ação privada.",
+    "Aceito, extingue a punibilidade."
+   ],
+   "macete": "PERDÃO é como presente: só vale se o outro ACEITAR. E chega até o TRÂNSITO em julgado, nunca depois.",
+   "pegadinhas": [
+    "Dizer que o perdão produz efeito mesmo para quem o recusou.",
+    "Admitir perdão depois do trânsito em julgado.",
+    "Aplicar o perdão à ação pública condicionada.",
+    "Dizer que o silêncio do querelado significa recusa."
+   ],
+   "questoes": [
+    {
+     "id": "a203-q25",
+     "tipo": "ce",
+     "enunciado": "A ação penal seguirá em relação ao querelado que recusar o perdão concedido pelo querelante, ainda que aceito por eventual coautor.",
+     "gabarito": "C",
+     "comentario": "O perdão a um aproveita a todos, mas cada querelado aceita ou recusa: quem recusa continua sendo processado.",
+     "dispositivo": "CPP, art. 51",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PGDF · Procurador · 2022"
+     }
+    },
+    {
+     "id": "a203-q26",
+     "tipo": "ce",
+     "enunciado": "O perdão concedido a um dos querelados aproveitará a todos, mesmo que haja recusa de um deles, não produzindo efeitos somente em relação a este.",
+     "gabarito": "C",
+     "comentario": "Reprodução do art. 51 do CPP.",
+     "dispositivo": "CPP, art. 51",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-CE · Auxiliar Judiciário · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a203-q27",
+     "tipo": "ce",
+     "enunciado": "Nas ações penais de natureza privada, não se admite o perdão do ofendido depois do trânsito em julgado da sentença condenatória.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 106, § 2º, do CP.",
+     "dispositivo": "CP, art. 106, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DETRAN-ES · Advogado · 2010"
+     }
+    },
+    {
+     "id": "a203-q28",
+     "tipo": "ce",
+     "enunciado": "A desistência da ação penal privada somente poderá ocorrer até a prolação da sentença condenatória.",
+     "gabarito": "E",
+     "comentario": "O querelante pode desistir (pelo perdão, por exemplo) enquanto não houver trânsito em julgado.",
+     "dispositivo": "CP, art. 106, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-CE · Auxiliar Judiciário · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a203-q29",
+     "tipo": "me",
+     "enunciado": "A respeito da ação penal, assinale a opção correta.",
+     "gabarito": "E",
+     "comentario": "O perdão é bilateral (CP, art. 106, III). A representação é irretratável depois do oferecimento; a renúncia tácita impede a queixa; o perdão vale até o trânsito em julgado; e só obsta a ação nos crimes de queixa (CP, art. 105).",
+     "dispositivo": "CP, arts. 104 a 106; CPP, art. 25",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-BA · Promotor de Justiça · 2023"
+     },
+     "opcoes": [
+      "A representação é irretratável somente depois de recebida a denúncia.",
+      "A renúncia meramente tácita não impede o exercício do direito de queixa.",
+      "É inadmissível o perdão após o recebimento da denúncia.",
+      "O perdão do ofendido, nos casos em que somente se procede mediante representação, obsta ao prosseguimento da ação.",
+      "O perdão, se recusado pelo agente do crime, não produz efeito."
+     ]
+    },
+    {
+     "id": "a203-q30",
+     "tipo": "ce",
+     "enunciado": "Concedido o perdão nos autos, o querelado será intimado para dizer, em três dias, se o aceita, e o seu silêncio importará recusa.",
+     "gabarito": "E",
+     "comentario": "O silêncio importa aceitação (art. 58).",
+     "dispositivo": "CPP, art. 58",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q31",
+     "tipo": "ce",
+     "enunciado": "Nos crimes de ação penal pública condicionada à representação, o perdão do ofendido extingue a punibilidade do réu.",
+     "gabarito": "E",
+     "comentario": "O perdão só obsta o prosseguimento da ação nos crimes em que somente se procede mediante queixa.",
+     "dispositivo": "CP, art. 105",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a203-b6",
+   "titulo": "Perempção: a punição ao querelante desleixado",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, art. 60",
+    "texto": "Art. 60. Nos casos em que somente se procede mediante queixa, considerar-se-á perempta a ação penal:\nI - quando, iniciada esta, o querelante deixar de promover o andamento do processo durante 30 dias seguidos;\nII - quando, falecendo o querelante, ou sobrevindo sua incapacidade, não comparecer em juízo, para prosseguir no processo, dentro do prazo de 60 (sessenta) dias, qualquer das pessoas a quem couber fazê-lo, ressalvado o disposto no art. 36;\nIII - quando o querelante deixar de comparecer, sem motivo justificado, a qualquer ato do processo a que deva estar presente, ou deixar de formular o pedido de condenação nas alegações finais;\nIV - quando, sendo o querelante pessoa jurídica, esta se extinguir sem deixar sucessor."
+   },
+   "explicacao": "**Perempção** é a perda do direito de seguir com a ação por **desleixo do querelante**. Ela **extingue a punibilidade** (CP, art. 107, IV) e só existe na **ação privada exclusiva e personalíssima**. **Não existe** na ação pública e **nem na privada subsidiária**: se o querelante da subsidiária é negligente, o MP **retoma** a ação.\n\nAs quatro hipóteses do art. 60:\n1. Deixar o processo **parado por 30 dias seguidos**.\n2. Morto ou incapaz o querelante, **ninguém** da lista do art. 31 aparecer em **60 dias** para continuar.\n3. **Faltar sem justificativa** a ato em que devia estar presente, ou **não pedir a condenação** nas alegações finais.\n4. Querelante **pessoa jurídica** extinta **sem sucessor**.",
+   "resumo": [
+    "Perempção: perda do direito de prosseguir por desleixo; extingue a punibilidade.",
+    "Só na ação privada exclusiva e personalíssima.",
+    "30 dias parado; 60 dias sem sucessor; falta injustificada; sem pedido de condenação; PJ extinta.",
+    "Na subsidiária não há perempção: o MP retoma a ação."
+   ],
+   "macete": "30 PARADO, 60 SEM SUCESSOR, FALTOU ou NÃO PEDIU condenação: PEREMPTA.",
+   "pegadinhas": [
+    "Dizer que a perempção vale para a ação pública.",
+    "Aplicar a perempção à ação privada subsidiária.",
+    "Trocar os prazos de 30 e 60 dias."
+   ],
+   "questoes": [
+    {
+     "id": "a203-q32",
+     "tipo": "ce",
+     "enunciado": "A perempção, admitida tanto na ação penal privada quanto na pública, acarreta o perecimento da ação penal e a extinção da punibilidade do réu.",
+     "gabarito": "E",
+     "comentario": "Embora cause extinção da punibilidade, a perempção só existe na ação privada (art. 60), nunca na pública.",
+     "dispositivo": "CPP, art. 60",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJDFT · Oficial de Justiça · 2013"
+     }
+    },
+    {
+     "id": "a203-q33",
+     "tipo": "ce",
+     "enunciado": "Considera-se perempta a ação penal privada quando o querelante deixa de formular o pedido de condenação nas alegações finais.",
+     "gabarito": "C",
+     "comentario": "É a segunda parte do inciso III do art. 60.",
+     "dispositivo": "CPP, art. 60, III",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q34",
+     "tipo": "ce",
+     "enunciado": "Considera-se perempta a ação penal privada quando, iniciada esta, o querelante deixar de promover o andamento do processo durante 60 dias seguidos.",
+     "gabarito": "E",
+     "comentario": "O prazo do inciso I é de 30 dias seguidos. Os 60 dias são do inciso II (sucessores do querelante morto ou incapaz).",
+     "dispositivo": "CPP, art. 60, I e II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q35",
+     "tipo": "ce",
+     "enunciado": "Falecido o querelante, a ação será considerada perempta se, em sessenta dias, nenhuma das pessoas a quem couber fazê-lo comparecer em juízo para prosseguir no processo.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 60, II.",
+     "dispositivo": "CPP, art. 60, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q36",
+     "tipo": "ce",
+     "enunciado": "Sendo o querelante pessoa jurídica, sua extinção sem deixar sucessor torna perempta a ação penal.",
+     "gabarito": "C",
+     "comentario": "Art. 60, IV.",
+     "dispositivo": "CPP, art. 60, IV",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a203-b7",
+   "titulo": "Ação privada subsidiária da pública",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, LIX; CPP, arts. 29 e 38",
+    "texto": "CF, art. 5º, LIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal;\n\nCPP, art. 29. Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, cabendo ao Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva, intervir em todos os termos do processo, fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de negligência do querelante, retomar a ação como parte principal."
+   },
+   "explicacao": "É uma garantia **constitucional** (CF, art. 5º, LIX) contra a **inércia** do MP. Se o promotor deixa o prazo legal passar (5 dias, réu preso; 15 dias, réu solto) **sem fazer nada**, a vítima pode oferecer **queixa** em crime de ação **pública**.\n\n**O ponto mais cobrado:** só cabe na **inércia**. Se o MP **pediu arquivamento**, **requisitou diligências** ou tomou outra providência, ele **não ficou inerte**, e a subsidiária **não cabe**.\n\n**Prazo:** a vítima tem **6 meses** contados do **fim do prazo do MP** (art. 38). Passado esse prazo, ela perde o direito à subsidiária, mas o crime **continua punível**: o MP ainda pode denunciar enquanto não houver prescrição. Por isso se fala em **decadência imprópria**, sem extinção da punibilidade.\n\n**O MP nunca sai de cena** (art. 29): pode **aditar** a queixa, **repudiá-la** e oferecer **denúncia substitutiva**, intervir em tudo, produzir provas, recorrer e, se o querelante for **negligente**, **retomar a ação** como parte principal. Por isso **não há perempção** nem **perdão** na subsidiária: a ação continua pública.",
+   "resumo": [
+    "Cabe só na inércia do MP no prazo legal.",
+    "Pedir arquivamento ou diligências não é inércia.",
+    "6 meses contados do fim do prazo do MP; depois, o MP ainda pode denunciar (decadência imprópria).",
+    "O MP pode aditar, repudiar e oferecer denúncia substitutiva, recorrer e retomar a ação.",
+    "Sem perempção e sem perdão: a ação continua pública."
+   ],
+   "macete": "SUBSIDIÁRIA só no SILÊNCIO do MP. Se o MP FALOU (arquivou, pediu diligência), não cabe.",
+   "pegadinhas": [
+    "Admitir a subsidiária depois do arquivamento a pedido do MP.",
+    "Admitir a subsidiária quando o MP devolve o inquérito para diligências.",
+    "Aplicar perempção ou perdão à subsidiária.",
+    "Dizer que, passados os 6 meses, a punibilidade se extingue."
+   ],
+   "questoes": [
+    {
+     "id": "a203-q37",
+     "tipo": "ce",
+     "enunciado": "Se a ação penal pública não for proposta no prazo legal, admite-se ação privada, devendo ser interposta pelo ofendido em seis meses decadenciais, contados da data em que se esgotar o prazo para oferecimento da denúncia.",
+     "gabarito": "C",
+     "comentario": "Arts. 29 e 38 do CPP. Findo o semestre, a vítima perde o direito à queixa subsidiária, mas o MP continua podendo denunciar (decadência imprópria).",
+     "dispositivo": "CPP, arts. 29 e 38",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MP TCE-RJ · Procurador · 2023"
+     }
+    },
+    {
+     "id": "a203-q38",
+     "tipo": "ce",
+     "enunciado": "Havendo pedido do Ministério Público de retorno de inquérito policial ao delegado de polícia para novas diligências, é cabível o ajuizamento de ação penal privada subsidiária da pública.",
+     "gabarito": "E",
+     "comentario": "A subsidiária exige inércia do MP. Requerer diligências, arquivar ou adotar outra providência válida não é inércia.",
+     "dispositivo": "CPP, art. 29",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLC-AL · Papiloscopista · 2023"
+     }
+    },
+    {
+     "id": "a203-q39",
+     "tipo": "me",
+     "enunciado": "Em uma ação penal de iniciativa privada subsidiária da pública, o querelante deixou de comparecer, sem motivo justificado, a um ato processual no qual sua presença era indispensável. Nessa situação, a providência cabível é",
+     "gabarito": "D",
+     "comentario": "A perempção não se aplica à subsidiária. Se o querelante é negligente, o MP retoma a ação como parte principal.",
+     "dispositivo": "CPP, art. 29",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · SERES-PE · Agente Penitenciário · 2017"
+     },
+     "opcoes": [
+      "intimar pessoalmente o querelante para que manifeste interesse em prosseguir.",
+      "prosseguir e abrir vista para alegações finais.",
+      "declarar extinta a punibilidade.",
+      "determinar a intimação do Ministério Público para assumir a titularidade da ação.",
+      "suspender o curso da ação."
+     ]
+    },
+    {
+     "id": "a203-q40",
+     "tipo": "ce",
+     "enunciado": "Arquivado o inquérito policial, por decisão judicial, a pedido do Ministério Público, permite-se o ajuizamento da ação penal privada subsidiária da pública quando a vítima se sentir lesada pela violação de seus direitos.",
+     "gabarito": "E",
+     "comentario": "O arquivamento a pedido do MP não é inércia: não cabe a subsidiária.",
+     "dispositivo": "CPP, art. 29",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-CE · Auxiliar Judiciário · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a203-q41",
+     "tipo": "ce",
+     "enunciado": "Na hipótese de o Ministério Público perder o prazo legal para oferecer denúncia pelo crime de roubo, a vítima poderá propor queixa-crime em juízo e mover ação penal privada subsidiária da pública no prazo de seis meses, tornando-se o ofendido titular da ação; o membro do Ministério Público reassumirá a ação somente em caso de negligência.",
+     "gabarito": "C",
+     "comentario": "Art. 29 do CPP. O MP pode ainda aditar, repudiar, intervir e recorrer, e retoma a ação como parte principal se o querelante for negligente.",
+     "dispositivo": "CPP, art. 29",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-BA · Escrivão de Polícia · 2013"
+     }
+    },
+    {
+     "id": "a203-q42",
+     "tipo": "me",
+     "enunciado": "No tocante à ação penal, assinale a opção correta.",
+     "gabarito": "C",
+     "comentario": "A letra C descreve a ação privada subsidiária (art. 29). O MP pode aditar a queixa (art. 45); a queixa é indivisível; a sucessão é dos legitimados do art. 31, não de alguém nomeado pelo juiz; e a desistência do ofendido não extingue a ação pública.",
+     "dispositivo": "CPP, arts. 29, 31, 45 e 48",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-MA · Médico Legista · 2018"
+     },
+     "opcoes": [
+      "A queixa-crime não poderá ser aditada pelo Ministério Público, que atuará apenas como fiscal da lei.",
+      "Se vários forem os autores da ofensa, o ofendido poderá escolher contra quem oferecerá a queixa.",
+      "A própria vítima ou seu representante legal poderá propor a ação nos casos de ação pública incondicionada, se o Ministério Público não apresentar a denúncia no prazo legal.",
+      "Nos crimes de ação privada ou pública condicionada, se o ofendido falecer, o juiz terá de nomear substituto processual.",
+      "Iniciada a ação pública condicionada, o processo será extinto se o ofendido desistir a qualquer tempo."
+     ]
+    },
+    {
+     "id": "a203-q43",
+     "tipo": "ce",
+     "enunciado": "Na ação penal privada subsidiária da pública, o perdão do querelante extingue a punibilidade do réu.",
+     "gabarito": "E",
+     "comentario": "A subsidiária continua sendo, na essência, ação pública: não admite perdão nem perempção.",
+     "dispositivo": "CPP, art. 29; CP, art. 105",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a203-b8",
+   "titulo": "A queixa: procuração e requisitos",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CPP, arts. 41 e 44",
+    "texto": "Art. 41. A denúncia ou queixa conterá a exposição do fato criminoso, com todas as suas circunstâncias, a qualificação do acusado ou esclarecimentos pelos quais se possa identificá-lo, a classificação do crime e, quando necessário, o rol das testemunhas.\n\nArt. 44. A queixa poderá ser dada por procurador com poderes especiais, devendo constar do instrumento do mandato o nome do querelante e a menção do fato criminoso, salvo quando tais esclarecimentos dependerem de diligências que devem ser previamente requeridas no juízo criminal."
+   },
+   "explicacao": "A **queixa** segue os mesmos **requisitos da denúncia** (art. 41): o fato com todas as circunstâncias, a identificação do acusado, a classificação do crime e, se necessário, o rol de testemunhas.\n\nComo a vítima age por **advogado**, a lei exige uma **procuração com poderes especiais** (art. 44). Nela devem constar o **nome do querelante** e a **menção do fato criminoso**. A ideia é que fique claro que a vítima autorizou **aquela** acusação, porque quem acusa falsamente pode responder por denunciação caluniosa. Os tribunais aceitam que a procuração apenas indique o fato e o artigo, sem narrá-lo em detalhes. Falhas na procuração podem ser corrigidas, mas só **dentro do prazo decadencial** de 6 meses.\n\nPrazos para lembrar: o **MP** tem **5 dias** (réu preso) ou **15 dias** (réu solto) para a denúncia (art. 46). A **vítima** tem **6 meses** da ciência da autoria para a queixa (art. 38).",
+   "resumo": [
+    "Queixa: mesmos requisitos da denúncia (art. 41).",
+    "Procuração com poderes especiais, com nome do querelante e menção do fato (art. 44).",
+    "Falha na procuração: corrigível só dentro do prazo decadencial.",
+    "Denúncia: 5 dias (preso) ou 15 dias (solto). Queixa: 6 meses."
+   ],
+   "macete": "Procuração da queixa: NOME de quem acusa + FATO que acusa.",
+   "pegadinhas": [
+    "Dizer que basta procuração com poderes gerais (ad judicia).",
+    "Dizer que a falha na procuração pode ser corrigida a qualquer tempo.",
+    "Confundir o prazo da queixa (6 meses) com o da denúncia (5 ou 15 dias)."
+   ],
+   "questoes": [
+    {
+     "id": "a203-q44",
+     "tipo": "ce",
+     "enunciado": "A queixa poderá ser oferecida por procurador com poderes especiais, devendo constar da procuração o nome do querelante e a menção do fato criminoso.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 44 do CPP.",
+     "dispositivo": "CPP, art. 44",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q45",
+     "tipo": "ce",
+     "enunciado": "Para oferecer a queixa-crime, basta que o advogado tenha procuração com a cláusula geral para o foro (ad judicia).",
+     "gabarito": "E",
+     "comentario": "A lei exige poderes especiais, com o nome do querelante e a menção do fato.",
+     "dispositivo": "CPP, art. 44",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q46",
+     "tipo": "ce",
+     "enunciado": "A queixa-crime deve conter a exposição do fato criminoso com todas as suas circunstâncias, a qualificação do acusado ou esclarecimentos pelos quais se possa identificá-lo e a classificação do crime.",
+     "gabarito": "C",
+     "comentario": "Os requisitos do art. 41 valem para a denúncia e para a queixa.",
+     "dispositivo": "CPP, art. 41",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q47",
+     "tipo": "ce",
+     "enunciado": "Defeitos na procuração outorgada para o oferecimento da queixa podem ser sanados a qualquer tempo, até a sentença.",
+     "gabarito": "E",
+     "comentario": "A correção só é possível enquanto não se esgotar o prazo decadencial de seis meses.",
+     "dispositivo": "CPP, arts. 38, 44 e 569",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a203-q48",
+     "tipo": "ce",
+     "enunciado": "Estando o réu preso, o prazo para o oferecimento da denúncia é de cinco dias, contado da data em que o Ministério Público receber os autos do inquérito.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 46 (15 dias se o réu estiver solto ou afiançado).",
+     "dispositivo": "CPP, art. 46",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -29,9 +29,7 @@
   .assunto { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 0 1.5rem; align-items: start; }
   .assunto-corpo { min-width: 0; }
   .metodos { grid-template-columns: repeat(5, 1fr); }
-  .athena { display: flex; position: sticky; inset: auto; top: calc(var(--altura-topo, 62px) + 0.8rem); z-index: 5; height: calc(100vh - var(--altura-topo, 62px) - var(--altura-abas) - 2rem); min-height: 380px; border: 1px solid var(--borda); border-radius: var(--raio); box-shadow: var(--sombra-flutua); }
   .athena header { padding-top: 12px; }
-  .athena-fechar, .athena-chamar { display: none; }
   .assunto .navegar { margin-bottom: 0; }
 }
 .metodos .metodo-link { display: grid; place-items: center; text-align: center; min-height: 48px; padding: 0.5rem 0.25rem; font-size: 0.86rem; font-weight: 700; text-decoration: none; color: var(--texto); background: var(--papel); border: 1px dashed var(--borda-forte); border-radius: var(--raio); }

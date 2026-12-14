@@ -140,16 +140,20 @@ export async function telaBloco(raiz, materiaId, aulaId, n) {
     <p class="mini">Tópico ${i + 1} de ${aula.blocos.length} · <span class="inc inc-${b.incidencia}">${incidenciaRotulo[b.incidencia]}</span></p>
     <h2>${esc(b.titulo)}</h2>
 
-    <div class="assunto">
-    <div class="assunto-corpo">
-    <div class="metodos" role="tablist" aria-label="Como você quer estudar">
-      <button type="button" role="tab" data-metodo="aula">Aula</button>
-      <button type="button" role="tab" data-metodo="resumo">Resumo</button>
-      <button type="button" role="tab" data-metodo="lei">Lei</button>
-      ${temLacunas ? '<button type="button" role="tab" data-metodo="lacunas">Lacunas</button>' : ''}
-      <button type="button" role="tab" data-metodo="questoes">Questões (${treino.length})</button>
-      <a class="metodo-link" id="metodo-cartoes" href="#/cartoes/${esc(aulaId)}">Flashcards</a>
-    </div>
+    <div class="bl-grade">
+    <aside class="bl-lado">
+    <nav class="sumario" aria-label="Ir para uma parte do tópico">
+      <button type="button" data-alvo="sec-pratica">Na prática</button>
+      <button type="button" data-alvo="sec-lei">Lei</button>
+      <button type="button" data-alvo="sec-resumo">Resumo</button>
+      <button type="button" data-alvo="sec-macete">Macete</button>
+      <button type="button" data-alvo="sec-pegadinhas">Pegadinhas</button>
+      ${temLacunas ? '<button type="button" data-alvo="sec-lacunas">Complete a lei</button>' : ''}
+      <button type="button" data-alvo="sec-exercicios">Exercícios (${treino.length})</button>
+      <a class="sumario-link" href="#/cartoes/${esc(aulaId)}">Flashcards</a>
+    </nav>
+    </aside>
+    <div class="bl-corpo assunto-corpo">
 
     <div class="painel" data-painel="aula">
     <section class="bloco" id="sec-pratica">
@@ -169,7 +173,6 @@ ${figurasHtml(b.figuras)}
       ${b.revisarLei ? '<p class="aviso">[CONFERIR NA LEGISLAÇÃO ATUALIZADA]</p>' : ''}
     </details>
     </div>
-    ${temLacunas ? `<div class="painel" data-painel="lacunas">${htmlLacunas(lacunas, b.lei.artigo)}</div>` : ''}
     <div class="painel" data-painel="resumo">
     <section class="bloco" id="sec-resumo">
       <h3><span class="rotulo">Quadro-resumo</span></h3>
@@ -185,6 +188,7 @@ ${figurasHtml(b.figuras)}
       <h3><span class="rotulo rotulo-alerta">Pegadinhas</span></h3>
       ${lista(b.pegadinhas)}
     </section>
+    ${temLacunas ? `<div id="sec-lacunas">${htmlLacunas(lacunas, b.lei.artigo)}</div>` : ''}
 
     </div>
     <div class="painel" data-painel="questoes">
@@ -206,15 +210,17 @@ ${figurasHtml(b.figuras)}
 
   raiz.querySelector('#lido').addEventListener('change', (e) => marcarLido(b.id, e.target.checked))
 
-  // métodos de estudo: um painel por vez
-  const abrirMetodo = (m) => {
-    raiz.querySelectorAll('.painel').forEach((x) => (x.hidden = x.dataset.painel !== m))
-    raiz.querySelectorAll('[data-metodo]').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.metodo === m)))
-  }
-  raiz.querySelectorAll('[data-metodo]').forEach((x) => x.addEventListener('click', () => abrirMetodo(x.dataset.metodo)))
-  abrirMetodo('aula')
+  // índice do tópico: tudo numa página só; os botões levam a cada parte (o texto de lei abre se estiver recolhido)
+  raiz.querySelectorAll('[data-alvo]').forEach((x) =>
+    x.addEventListener('click', () => {
+      const alvo = raiz.querySelector(`#${x.dataset.alvo}`)
+      if (!alvo) return
+      if (alvo.tagName === 'DETAILS' && !alvo.open) alvo.open = true
+      alvo.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }),
+  )
   ligarLacunas(raiz)
-  const athena = montarAthena(raiz.querySelector('.assunto'), b, { materia: materiaId, aula: aulaId })
+  const athena = montarAthena(raiz.querySelector('.bl-grade'), b, { materia: materiaId, aula: aulaId })
   const oferecerAthena = (alvo, q, numero) => {
     if (alvo.querySelector('.pedir-athena')) return
     alvo.insertAdjacentHTML('beforeend', '<button type="button" class="botao botao-sec pedir-athena">Não entendi, perguntar à Athena</button>')
@@ -252,7 +258,6 @@ ${figurasHtml(b.figuras)}
     raiz.querySelector('h2').after(aviso)
     const primeira = marcas[0]
     if (primeira) {
-      abrirMetodo(primeira.closest('.painel')?.dataset.painel || 'aula')
       if (marcas.some((m) => m.closest('#sec-lei')) && !detalheLei.open) {
         abertoPelaBusca = true
         detalheLei.open = true
@@ -335,13 +340,11 @@ ${figurasHtml(b.figuras)}
     caixa.innerHTML = ''
     mostradas = 0
     mostrarMais()
-    abrirMetodo('questoes')
     raiz.querySelector('#sec-exercicios').scrollIntoView({ block: 'start' })
   })
 
   // quem volta a um bloco que já estudava, com questões por fazer, vai direto para a próxima
   if (jaEstudado && proximaQuestao >= 0 && !termo) {
-    abrirMetodo('questoes')
     const alvo = caixa.children[proximaQuestao]
     alvo.classList.add('alvo-continuar')
     alvo.insertAdjacentHTML('afterbegin', '<p class="continue-daqui">Continue daqui</p>')

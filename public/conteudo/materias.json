@@ -20,6 +20,14 @@
       "pasta": "direito-penal",
       "cor": "#1b4a96",
       "ativa": true
+    },
+    {
+      "id": "direito-processual-penal",
+      "nome": "Direito Processual Penal",
+      "descricao": "Ação penal, provas, investigação e prisão do edital, a partir do texto legal.",
+      "pasta": "direito-processual-penal",
+      "cor": "#1b4a96",
+      "ativa": true
     }
   ]
 }

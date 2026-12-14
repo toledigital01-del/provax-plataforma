@@ -1,0 +1,176 @@
+{
+ "id": "direito-processual-penal",
+ "nome": "Direito Processual Penal",
+ "edital": {
+  "origem": "Edital PRF/Cebraspe nº 1, de 18/01/2021 (último edital publicado).",
+  "itens": [
+   "1 Ação penal. 1.1 Conceito. 1.2 Características. 1.3 Espécies. 1.4 Condições.",
+   "2 Termo Circunstanciado de Ocorrência (Lei nº 9.099/1995). 2.1 Atos processuais: forma, lugar e tempo.",
+   "3 Prova. 3.1 Conceito, objeto, classificação. 3.2 Preservação de local de crime. 3.3 Requisitos e ônus da prova. 3.4 Provas ilícitas. 3.5 Meios de prova: pericial, interrogatório, confissão, perguntas ao ofendido, testemunhas, reconhecimento de pessoas e coisas, acareação, documentos, indícios. 3.6 Busca e apreensão: pessoal, domiciliar, requisitos, restrições, horários.",
+   "4 Prisão. 4.1 Conceito, formalidades, espécies e mandado de prisão e cumprimento. 4.2 Prisão em flagrante.",
+   "5 Identificação Criminal (art. 5º, LVIII, da Constituição Federal e art. 3º da Lei nº 12.037/2009).",
+   "6 Diligências Investigatórias (art. 6º e 13 do CPP)."
+  ]
+ },
+ "trilhaNota": "Por que nesta ordem: primeiro como a acusação nasce, depois como os fatos se provam e, por fim, o trabalho de rua do policial: investigação e prisão.",
+ "orientacao": "Siga as aulas na ordem. As que aparecem “em breve” ainda estão sendo escritas.",
+ "modulos": [
+  {
+   "id": "m1",
+   "titulo": "Módulo 1 · Ação penal",
+   "objetivo": "Quem acusa, quando pode acusar e como o processo começa.",
+   "aulas": [
+    {
+     "id": "aula-01",
+     "numero": 1,
+     "titulo": "Ação penal: conceito, condições e ação pública",
+     "peso": 5,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-02",
+     "numero": 2,
+     "titulo": "Ação pública condicionada: representação e requisição",
+     "peso": 4,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-03",
+     "numero": 3,
+     "titulo": "Ação privada, subsidiária, denúncia e queixa",
+     "peso": 4,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-04",
+     "numero": 4,
+     "titulo": "Termo circunstanciado, Juizado Especial e ANPP",
+     "peso": 5,
+     "status": "pronta"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "titulo": "Módulo 2 · Prova",
+   "objetivo": "Como os fatos se provam no processo e o que não pode ser usado.",
+   "aulas": [
+    {
+     "id": "aula-05",
+     "numero": 5,
+     "titulo": "Teoria da prova: conceito, objeto, classificação e ônus",
+     "peso": 4,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-06",
+     "numero": 6,
+     "titulo": "Provas ilícitas e derivadas",
+     "peso": 5,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-07",
+     "numero": 7,
+     "titulo": "Perícia, corpo de delito, cadeia de custódia e local de crime",
+     "peso": 5,
+     "status": "breve"
+    },
+    {
+     "id": "aula-08",
+     "numero": 8,
+     "titulo": "Interrogatório, confissão e ofendido",
+     "peso": 3,
+     "status": "breve"
+    },
+    {
+     "id": "aula-09",
+     "numero": 9,
+     "titulo": "Testemunhas, reconhecimento, acareação, documentos e indícios",
+     "peso": 3,
+     "status": "breve"
+    },
+    {
+     "id": "aula-10",
+     "numero": 10,
+     "titulo": "Busca e apreensão",
+     "peso": 5,
+     "status": "breve"
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "titulo": "Módulo 3 · Investigação e prisão",
+   "objetivo": "O trabalho da polícia antes do processo e as regras da prisão.",
+   "aulas": [
+    {
+     "id": "aula-11",
+     "numero": 11,
+     "titulo": "Inquérito policial e diligências investigatórias",
+     "peso": 5,
+     "status": "breve"
+    },
+    {
+     "id": "aula-12",
+     "numero": 12,
+     "titulo": "Prazos, arquivamento do inquérito e identificação criminal",
+     "peso": 4,
+     "status": "breve"
+    },
+    {
+     "id": "aula-13",
+     "numero": 13,
+     "titulo": "Prisão: conceito, espécies, mandado e cumprimento",
+     "peso": 4,
+     "status": "breve"
+    },
+    {
+     "id": "aula-14",
+     "numero": 14,
+     "titulo": "Prisão em flagrante",
+     "peso": 5,
+     "status": "breve"
+    }
+   ]
+  }
+ ],
+ "aulas": [
+  {
+   "id": "aula-01",
+   "arquivo": "aula-01.json",
+   "numero": 1,
+   "titulo": "Ação penal: conceito, condições e ação pública"
+  },
+  {
+   "id": "aula-02",
+   "arquivo": "aula-02.json",
+   "numero": 2,
+   "titulo": "Ação pública condicionada: representação e requisição"
+  },
+  {
+   "id": "aula-03",
+   "arquivo": "aula-03.json",
+   "numero": 3,
+   "titulo": "Ação privada, subsidiária, denúncia e queixa"
+  },
+  {
+   "id": "aula-04",
+   "arquivo": "aula-04.json",
+   "numero": 4,
+   "titulo": "Termo circunstanciado, Juizado Especial e ANPP"
+  },
+  {
+   "id": "aula-05",
+   "arquivo": "aula-05.json",
+   "numero": 5,
+   "titulo": "Teoria da prova: conceito, objeto, classificação e ônus"
+  },
+  {
+   "id": "aula-06",
+   "arquivo": "aula-06.json",
+   "numero": 6,
+   "titulo": "Provas ilícitas e derivadas"
+  }
+ ]
+}

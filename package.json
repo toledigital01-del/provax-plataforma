@@ -9,7 +9,7 @@
     "preview": "vite preview --port 4174",
     "icones": "node scripts/gerar-icones.mjs",
     "validar": "node scripts/validar-conteudo.mjs",
-    "teste": "node scripts/teste-athena.mjs && node scripts/teste-cursos.mjs && node scripts/teste-plano.mjs && node scripts/teste-revisao.mjs && node scripts/teste-cartoes.mjs && node scripts/teste-merge.mjs && node scripts/teste-taf.mjs && node scripts/assinatura/teste-hotmart.mjs && node scripts/assinatura/teste-conteudo-api.mjs && node scripts/assinatura/teste-conteudo-web.mjs && node scripts/conta/teste-sincronia.mjs"
+    "teste": "node scripts/teste-athena.mjs && node scripts/teste-cursos.mjs && node scripts/teste-plano.mjs && node scripts/teste-revisao.mjs && node scripts/teste-treino.mjs && node scripts/teste-foco.mjs && node scripts/teste-diagnostico.mjs && node scripts/teste-cartoes.mjs && node scripts/teste-merge.mjs && node scripts/teste-taf.mjs && node scripts/assinatura/teste-hotmart.mjs && node scripts/assinatura/teste-conteudo-api.mjs && node scripts/assinatura/teste-conteudo-web.mjs && node scripts/conta/teste-sincronia.mjs"
   },
   "devDependencies": {
     "sharp": "^0.33.5",

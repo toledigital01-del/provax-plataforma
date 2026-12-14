@@ -3,67 +3,971 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Prova X · Cursos para concurso policial</title>
+<meta name="description" content="Cursos para concurso policial com aulas de todas as matérias do edital, o texto da lei nas disciplinas jurídicas, questões comentadas, simulados e revisão espaçada. PRF completo e Legislação de Trânsito." />
 <link rel="canonical" href="https://www.provaxai.com.br/" />
-<title>Prova X · Cursos para concurso</title>
-<meta name="description" content="Plataforma de estudo para concurso: escolha o curso e estude por disciplina, com aulas, questões, simulados, revisão espaçada e podcast. Cursos para a Polícia Rodoviária Federal." />
-<meta name="theme-color" content="#0b1f42" />
+<meta name="theme-color" content="#0a1f44" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Prova X · Cursos para concurso policial" />
+<meta property="og:description" content="Todas as matérias do concurso num app só, do jeito que a banca cobra. A primeira aula de cada disciplina é grátis." />
+<meta property="og:image" content="https://www.provaxai.com.br/icons/og-imagem.png" />
 <link rel="icon" href="/favicon-v2.ico" />
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-v2.png" />
-<link rel="stylesheet" href="/vitrine/estilo.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --asfalto:#071329;
+  --azul:#0a1f44;
+  --azul-2:#12306a;
+  --amarelo:#f4b70a;
+  --amarelo-2:#ffd45c;
+  --papel:#f6f2e7;
+  --tinta:#0d1a33;
+  --suave:#5a6682;
+  --branco:#ffffff;
+  --certo:#1f9d62;
+  --errado:#d1473d;
+  --raio:18px;
+  --serif:'Fraunces','Iowan Old Style','Palatino Linotype',Georgia,serif;
+  --sans:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --pad:clamp(20px,5vw,56px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--tinta);background:var(--papel);line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0 0 1rem}
+.wrap{width:min(1120px,100% - 2*var(--pad));margin-inline:auto}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:.9rem 1.7rem;border-radius:999px;font-weight:800;font-size:1.05rem;text-decoration:none;border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s}
+.btn-amarelo{background:var(--amarelo);color:#1a1300;box-shadow:0 10px 24px -10px rgba(0,0,0,.45),inset 0 -3px 0 rgba(0,0,0,.14)}
+.btn-amarelo:hover{transform:translateY(-2px);background:var(--amarelo-2);box-shadow:0 16px 30px -10px rgba(0,0,0,.5),inset 0 -3px 0 rgba(0,0,0,.14)}
+.btn-amarelo:active{transform:translateY(0)}
+.btn-fantasma{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.btn-fantasma:hover{box-shadow:inset 0 0 0 2px var(--amarelo);color:var(--amarelo-2)}
+.btn-escuro{background:var(--azul);color:#fff}
+.btn-escuro:hover{background:var(--azul-2)}
+.seta{transition:transform .2s}.btn:hover .seta{transform:translateX(4px)}
+
+/* topo */
+.topo{position:absolute;inset:0 0 auto 0;z-index:5;padding:calc(env(safe-area-inset-top) + 16px) 0}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:center;gap:.12rem;text-decoration:none;color:#fff;font-family:var(--serif);font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
+.logo img{width:28px;height:28px;margin-top:.15rem}
+.topo nav{display:none;gap:1.8rem}
+.topo nav a{color:#cfd8ee;text-decoration:none;font-weight:600;font-size:.95rem}
+.topo nav a:hover{color:var(--amarelo-2)}
+.topo .btn{min-height:44px;padding:.5rem 1.2rem;font-size:.95rem}
+@media(min-width:860px){.topo nav{display:flex}}
+
+/* herói */
+.heroi{position:relative;isolation:isolate;background:radial-gradient(120% 90% at 80% 0%,#14357a 0%,var(--azul) 45%,var(--asfalto) 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 120px) 0 0;overflow:hidden}
+.heroi::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.heroi .wrap{display:grid;gap:3rem;align-items:center;position:relative;z-index:2}
+.etiqueta{display:inline-flex;align-items:center;gap:.55rem;padding:.4rem .9rem;border-radius:999px;background:rgba(255,255,255,.09);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:#dbe5ff;margin-bottom:1.4rem}
+.etiqueta i{width:8px;height:8px;border-radius:50%;background:var(--amarelo);box-shadow:0 0 0 4px rgba(244,183,10,.25);animation:pulsa 2s infinite}
+@keyframes pulsa{50%{box-shadow:0 0 0 8px rgba(244,183,10,0)}}
+.tag-novo{display:inline-block;vertical-align:.12em;margin-left:.35rem;padding:.12rem .55rem;border-radius:999px;background:var(--amarelo);color:#1a1300;font-family:var(--sans);font-style:normal;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.heroi h1{font-size:clamp(2.5rem,7.4vw,4.9rem);font-weight:800;font-variation-settings:'opsz' 144;line-height:1;margin-bottom:1.3rem}
+.placa{display:inline-block;background:var(--amarelo);color:#1a1300;padding:.02em .22em .06em;border-radius:.16em;transform:rotate(-2deg);box-shadow:0 .08em 0 rgba(0,0,0,.3);margin-inline:.04em;font-style:normal}
+.heroi h1 em{font-style:italic;font-weight:600;color:var(--amarelo-2)}
+.sub{font-size:clamp(1.05rem,2.3vw,1.28rem);color:#cdd8f2;max-width:36rem;margin-bottom:2rem}
+.sub b{color:#fff}
+.acoes{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.6rem}
+.garantias{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;list-style:none;padding:0;margin:0;color:#b9c7e6;font-size:.92rem;font-weight:600}
+.garantias li::before{content:"✓";color:var(--amarelo);font-weight:800;margin-right:.45rem}
+
+/* estrada em perspectiva */
+.estrada{position:relative;height:150px;margin-top:3rem;perspective:420px;overflow:hidden;z-index:1}
+.estrada::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent,rgba(7,19,41,.0) 20%,var(--asfalto) 100%);z-index:2}
+.pista{position:absolute;left:50%;bottom:-40px;width:170%;height:260px;margin-left:-85%;transform:rotateX(62deg);transform-origin:bottom;background:linear-gradient(#0b1a38,#050d1e)}
+.pista::before,.pista::after{content:"";position:absolute;top:0;bottom:0;width:6px;background:#e9edf7;opacity:.85}
+.pista::before{left:22%}.pista::after{right:22%}
+.faixa{position:absolute;left:50%;top:0;bottom:0;width:12px;margin-left:-6px;background:repeating-linear-gradient(to bottom,var(--amarelo) 0 46px,transparent 46px 110px);animation:corre 1.1s linear infinite}
+@keyframes corre{to{background-position:0 110px}}
+
+/* celular */
+.aparelho{position:relative;justify-self:center;width:min(100%,330px)}
+.aparelho::before{content:"";position:absolute;inset:8% -14% -6%;background:radial-gradient(closest-side,rgba(244,183,10,.35),transparent 70%);filter:blur(30px);z-index:-1}
+.cel{background:#0b1226;border-radius:42px;padding:11px;box-shadow:0 40px 80px -20px rgba(0,0,0,.7),inset 0 0 0 2px #2a365a,0 0 0 1px #000;transform:rotate(2.5deg);transition:transform .5s}
+.cel:hover{transform:rotate(0)}
+.tela{background:#f5f6f9;border-radius:32px;overflow:hidden;color:#131b2d;min-height:520px;display:flex;flex-direction:column}
+.tela-topo{background:#0e2a55;border-bottom:2px solid #e8b22a;color:#fff;padding:22px 16px 10px;display:flex;align-items:center;gap:2px;font-weight:800;font-family:var(--serif);font-size:1.05rem}
+.tela-topo img{width:22px;height:22px;margin-top:2px}
+.tela-corpo{padding:14px 14px 16px;flex:1;display:flex;flex-direction:column;gap:10px}
+.tela .chip{align-self:flex-start;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#284f93;background:#eef2f9;padding:.25rem .6rem;border-radius:999px}
+.tela .enun{font-weight:700;font-size:.98rem;line-height:1.35;color:#131b2d}
+.opcoes{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.op{width:100%;text-align:left;display:flex;gap:10px;align-items:center;background:#fff;border:1.5px solid #e2e6ee;border-radius:12px;padding:.7rem .8rem;font:inherit;font-weight:600;font-size:.93rem;color:#131b2d;cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+.op:hover:not(:disabled){border-color:#284f93}
+.op:active:not(:disabled){transform:scale(.985)}
+.op b{display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#eef2f9;color:#284f93;font-size:.8rem;flex:none}
+.op.certa{background:#e9f6ef;border-color:var(--certo)}
+.op.certa b{background:var(--certo);color:#fff}
+.op.errada{background:#fbeceb;border-color:var(--errado)}
+.op.errada b{background:var(--errado);color:#fff}
+.op:disabled{cursor:default}
+.explica{font-size:.82rem;line-height:1.45;background:#fbf6e6;border-radius:12px;padding:.7rem .8rem;color:#3b3413;display:none}
+.explica.on{display:block;animation:sobe .35s ease}
+@keyframes sobe{from{opacity:0;transform:translateY(6px)}}
+.demo-dica{font-size:.74rem;text-align:center;color:#56627c;margin-top:auto}
+.opcoes.ce{grid-template-columns:1fr 1fr}
+.opcoes.ce .op{justify-content:center;text-align:center;padding:.8rem .6rem;font-size:1rem;font-weight:800}
+#demo .alvo{transition:background .35s ease}
+#demo mark.alerta-banca{background:rgba(244,183,10,.6);color:inherit;border-radius:4px;padding:0 .15em}
+#demo .explica.acerto{background:#e9f6ef;box-shadow:inset 0 0 0 1.5px #b8e0c9}
+#demo .explica.erro{background:#fbeceb;box-shadow:inset 0 0 0 1.5px #efc1bd}
+#demo .explica.acerto,#demo .explica.erro{color:#1f2a3d}
+#demo .explica .rt{display:block;margin-bottom:.3rem;font-size:.86rem}
+#demo .explica.acerto .rt{color:#167548}#demo .explica.erro .rt{color:#b0332b}
+#demo .explica .disp{color:#3a4660}
+#demo .explica .lei-toggle{display:flex;align-items:center;min-height:36px;margin-top:.4rem;padding:0;border:0;background:none;font:inherit;font-weight:800;font-size:.78rem;color:#284f93;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#demo .explica .lei-trecho[hidden]{display:none}
+#demo .explica .lei-trecho{max-height:150px;overflow:auto;margin-top:.3rem;padding:.55rem .65rem;border-radius:9px;background:#fff;color:#131b2d;line-height:1.45}
+#demo .explica .lei-trecho p{margin:0 0 .4rem;font-size:.76rem;color:inherit}
+#demo .explica .nota{color:#56627c}
+#demo.respondida .alvo{background:rgba(244,183,10,.6);border-radius:4px;padding:0 .15em}
+.explica .disp{display:block;margin-top:.45rem;font-size:.75rem;color:#5b5326}
+.explica .disp b{display:inline-block;background:#0e2a55;color:#fff;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;padding:.1rem .4rem;border-radius:5px;margin-right:.35rem}
+.explica .nota{display:block;margin-top:.45rem;font-size:.72rem;color:#7a6f3a}
+.explica .peg{display:block;margin-top:.5rem;padding:.5rem .6rem;border-radius:9px;background:#fbeceb;color:#5a2420;font-size:.76rem;line-height:1.4}
+.explica .peg b{display:inline-block;background:var(--errado);color:#fff;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;padding:.1rem .4rem;border-radius:5px;margin-right:.35rem}
+.balao{position:absolute;right:-6px;top:-14px;background:var(--amarelo);color:#1a1300;font-weight:800;font-size:.8rem;padding:.45rem .8rem;border-radius:999px;transform:rotate(6deg);box-shadow:0 8px 20px -6px rgba(0,0,0,.5);z-index:3}
+
+@media(min-width:900px){
+  .heroi .wrap{grid-template-columns:1.15fr .85fr;gap:4rem}
+  .heroi{padding-top:150px}
+}
+
+/* faixa de números */
+.numeros{background:var(--amarelo);color:#1a1300;position:relative;z-index:3}
+.numeros .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem 1rem;padding-block:2rem}
+.num{display:flex;flex-direction:column}
+.num strong{font-family:var(--serif);font-size:clamp(2rem,6vw,3.2rem);font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.num span{font-weight:700;font-size:.92rem;opacity:.8}
+.numeros .num:last-child{grid-column:1/-1}
+@media(min-width:760px){.numeros .wrap{grid-template-columns:repeat(5,1fr)}.numeros .num:last-child{grid-column:auto}}
+
+/* seções */
+section{padding:clamp(64px,10vw,120px) 0}
+.rotulo{font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#8a6400;margin-bottom:1rem;display:flex;align-items:center;gap:.7rem}
+.rotulo::before{content:"";width:34px;height:4px;border-radius:4px;background:var(--amarelo)}
+h2{font-size:clamp(2rem,5.2vw,3.5rem);font-weight:800;margin-bottom:1.1rem;font-variation-settings:'opsz' 144}
+h2 em{font-style:italic;font-weight:600;color:var(--azul-2);padding-left:.1em}
+.lead{font-size:1.15rem;color:var(--suave);max-width:40rem}
+
+/* problema */
+.problema{background:var(--papel)}
+
+/* por dentro do app (capturas reais) */
+.dentro{background:#fff;overflow:hidden}
+.dentro .lead{margin-bottom:0}
+.galeria{display:flex;gap:1.3rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:2.6rem var(--pad) 1.4rem;margin-top:.6rem;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.foto{flex:0 0 min(70vw,262px);scroll-snap-align:center;margin:0}
+.moldura{background:#0b1226;border-radius:34px;padding:8px;box-shadow:0 30px 60px -26px rgba(7,19,41,.65),inset 0 0 0 2px #2a365a,0 0 0 1px #000}
+.moldura img{width:100%;height:auto;border-radius:27px;background:#f5f6f9}
+.foto figcaption{padding:1rem .3rem 0}
+.foto figcaption strong{display:block;font-family:var(--serif);font-size:1.12rem;font-weight:800;letter-spacing:-.01em;margin-bottom:.25rem}
+.foto figcaption span{display:block;color:var(--suave);font-size:.93rem;line-height:1.45}
+@media(min-width:1100px){.galeria:not(.auto){display:flex;flex-wrap:wrap;justify-content:center;gap:2.6rem 1.2rem;overflow:visible;width:min(1120px,100% - 2*var(--pad));margin-inline:auto;padding-inline:0}.galeria:not(.auto) .foto{flex:0 0 calc(25% - 1rem)}.galeria:not(.auto) .foto:nth-child(even){transform:translateY(22px)}}
+/* a galeria passa sozinha para a esquerda (o JavaScript duplica as telas para a volta ser contínua) */
+.galeria.auto{scroll-snap-type:none;scrollbar-width:none;padding-inline:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.galeria.auto::-webkit-scrollbar{display:none}
+.galeria.auto .foto{scroll-snap-align:none}
+@media(min-width:1100px){.galeria.auto .foto{flex-basis:270px}}
+.gal-pausa{display:block;margin:.2rem auto 0;min-height:44px;padding:.5rem 1.1rem;background:none;border:1.5px solid #c9d1e3;border-radius:999px;color:var(--suave);font:inherit;font-size:.9rem;font-weight:700;cursor:pointer}
+.gal-pausa:hover{border-color:var(--azul);color:var(--azul)}
+/* lista de aulas (gerada por scripts/gerar-lista-aulas-landing.mjs) */
+.aulas-lista{margin-top:3.4rem}
+.aulas-lista h3{font-size:clamp(1.5rem,4vw,2rem);margin-bottom:.5rem}
+.aulas-lista>p{color:var(--suave);max-width:46rem;margin:0 0 1.2rem}
+.mod{background:#fff;border-radius:var(--raio);margin-top:.7rem;box-shadow:0 1px 0 rgba(13,26,51,.06),0 14px 28px -22px rgba(13,26,51,.4)}
+.mod>summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:58px;padding:.9rem 3.6rem .9rem 1.2rem;cursor:pointer;list-style:none;position:relative;font-weight:800;color:var(--tinta)}
+.mod>summary::-webkit-details-marker{display:none}
+/* seta do módulo: círculo claro com seta azul-marinho; ao abrir, vira amarelo e a seta aponta para cima (sobrepõe o "+" azul do FAQ) */
+.mod>summary::after{content:"";display:block;flex:none;position:absolute;right:1rem;top:50%;width:34px;height:34px;margin-top:-17px;border-radius:50%;background:#eef1f8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a1f44' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/16px 16px no-repeat;box-shadow:inset 0 0 0 1.5px rgba(10,31,68,.18);transform:none;transition:transform .25s,background-color .2s}
+.mod[open]>summary::after{transform:rotate(180deg);background-color:var(--amarelo);box-shadow:none}
+.mod .qtd{font-weight:600;color:var(--suave);font-size:.88rem;text-align:right}
+.mod ol{list-style:none;margin:0;padding:0 1.2rem 1rem}
+.mod li{display:flex;align-items:baseline;gap:.7rem;padding:.6rem 0;border-top:1px solid rgba(13,26,51,.08);font-size:.97rem;line-height:1.35}
+.mod li b{flex:none;width:2.2rem;color:var(--azul-2)}
+.mod li .q{margin-left:auto;color:var(--suave);font-size:.85rem;white-space:nowrap;padding-left:.5rem}
+.mod .grupo-nome{font-weight:800;color:var(--azul-2);padding:.9rem 1.2rem .1rem;margin:0;font-size:.88rem;text-transform:uppercase;letter-spacing:.06em}
+.tag-gratis{display:inline-block;margin-left:.5rem;background:var(--amarelo);color:#1a1300;font-size:.7rem;font-weight:800;padding:.1rem .5rem;border-radius:6px;text-transform:uppercase;letter-spacing:.05em;vertical-align:middle}
+@media(max-width:560px){.mod>summary{flex-direction:column;align-items:flex-start;gap:.1rem}.mod .qtd{text-align:left}.mod li{flex-wrap:wrap}.mod li .t{flex:1 1 calc(100% - 3rem)}.mod li .q{margin-left:2.9rem;padding-left:0}}
+/* como funciona */
+
+/* método: artigo por artigo */
+.metodo{background:radial-gradient(110% 80% at 12% 0%,#14357a 0%,var(--azul) 50%,var(--asfalto) 100%);color:#fff;position:relative;overflow:hidden}
+.metodo h2{color:#fff;font-size:clamp(1.9rem,4.8vw,3.1rem);max-width:24ch}
+.metodo h2 em{color:var(--amarelo-2)}
+.metodo .rotulo{color:var(--amarelo-2)}
+.metodo .lead{color:#b9c7e6}
+.metodo-grade{display:grid;gap:1.6rem;margin-top:2.4rem;align-items:start}
+.etapas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}
+.etapa{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;gap:.45rem;text-align:center;background:rgba(255,255,255,.06);border:0;border-radius:16px;padding:.8rem .3rem;color:#c5d1ee;font:inherit;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);transition:background .2s,box-shadow .2s,color .2s}
+.etapa .n{flex:none;width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:rgba(255,255,255,.12);color:#fff;font-family:var(--serif);font-weight:800;font-size:1.1rem;transition:background .2s,color .2s}
+.etapa strong{font-size:.76rem;line-height:1.15;font-weight:800}
+.etapa .tx{display:block}
+.etapa .longo,.etapa .desc{display:none}
+.etapa[aria-selected="true"]{background:rgba(244,183,10,.14);color:#fff;box-shadow:inset 0 0 0 2px var(--amarelo)}
+.etapa[aria-selected="true"] .n{background:var(--amarelo);color:#1a1300}
+.etapa:hover{color:#fff}
+.metodo .aparelho{width:min(100%,340px)}
+.metodo .cel{transform:none}
+.metodo .tela{min-height:540px}
+.metodo .tela-corpo{gap:10px}
+.pn{display:none;flex-direction:column;gap:10px;flex:1}
+.pn.on{display:flex;animation:sobe .35s ease}
+.pn .chip{align-self:flex-start}
+.chip.lei{color:#7a5a00;background:#fbf0cf}
+.chip.exp{color:#284f93;background:#e8effb}
+.chip.peg{color:#a6352c;background:#fbeceb}
+.chip.prova{color:#14663f;background:#e5f5ec}
+.lei-txt{font-family:var(--serif);font-size:.86rem;line-height:1.5;color:#1f2a44;background:#fffdf5;border:1px solid rgba(232,178,42,.55);border-radius:12px;padding:.75rem .8rem}
+.lei-txt p{margin:0 0 .5rem}.lei-txt p:last-child{margin:0}
+.lei-txt mark{background:rgba(244,183,10,.55);color:inherit;border-radius:3px;padding:0 .12em}
+.exp-txt{font-size:.9rem;line-height:1.5;color:#1b243b;margin:0}
+.exp-txt b{color:#0e2a55}
+.macete{background:#0e2a55;color:#fff;border-radius:12px;padding:.7rem .85rem;font-size:.84rem;line-height:1.4}
+.macete b{display:block;color:var(--amarelo-2);text-transform:uppercase;letter-spacing:.07em;font-size:.64rem;margin-bottom:.25rem}
+.peg-lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.peg-lista li{display:flex;gap:.6rem;align-items:flex-start;background:#fff;border:1.5px solid #f0d4d1;border-radius:12px;padding:.6rem .7rem;font-size:.86rem;line-height:1.35;color:#3a2220;font-weight:600}
+.peg-lista li::before{content:"!";flex:none;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--errado);color:#fff;font-weight:800;font-size:.75rem;margin-top:.05rem}
+.pn .enun mark{background:rgba(244,183,10,.55);color:inherit;border-radius:3px;padding:0 .12em}
+.pn .explica{margin:0}
+.prox{align-self:flex-end;margin-top:auto;background:var(--azul);color:#fff;border:0;border-radius:999px;padding:.55rem 1rem;font:inherit;font-weight:800;font-size:.84rem;cursor:pointer}
+.prox:hover{background:var(--azul-2)}
+.nota-demo{font-size:.82rem;line-height:1.45;color:#9fb0d4;text-align:center;margin:1.1rem auto 0;max-width:26rem}
+@media(min-width:900px){
+  .metodo-grade{grid-template-columns:1fr 360px;gap:4rem;align-items:center}
+  .etapas{grid-template-columns:1fr;gap:.8rem}
+  .etapa{flex-direction:row;align-items:flex-start;text-align:left;gap:1rem;padding:1.1rem 1.2rem}
+  .etapa .n{width:44px;height:44px;font-size:1.4rem;border-radius:12px}
+  .etapa strong{font-size:1.15rem;font-family:var(--serif);letter-spacing:-.01em}
+  .etapa .curto{display:none}.etapa .longo{display:inline}
+  .etapa .desc{display:block;font-size:.95rem;line-height:1.4;font-weight:500;color:#b9c7e6;margin-top:.2rem}
+  .etapa[aria-selected="true"] .desc{color:#dbe5ff}
+}
+
+/* o que leva */
+.leva{background:var(--papel)}
+
+/* transparência */
+/* treino do TAF */
+.taf{background:radial-gradient(110% 80% at 88% 0%,#14357a 0%,var(--azul) 50%,var(--asfalto) 100%);color:#fff;position:relative;overflow:hidden}
+.taf h2{color:#fff;font-size:clamp(1.9rem,4.8vw,3.1rem);max-width:22ch}
+.taf h2 em{color:var(--amarelo-2)}
+.taf .rotulo{color:var(--amarelo-2)}
+.taf .lead{color:#b9c7e6}
+.taf .foto figcaption strong{color:#fff}
+.taf .foto figcaption span{color:#b9c7e6}
+.taf-divisao{display:grid;gap:1rem;margin-top:2.6rem}
+.taf-col{border-radius:var(--raio);padding:1.5rem 1.5rem 1.3rem}
+.taf-col h3{font-size:1.35rem;margin:0 0 .7rem}
+.taf-col ul{margin:0;padding-left:1.15rem}
+.taf-col li{margin-bottom:.4rem}
+.taf-col.gratis{background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+.taf-col.gratis li{color:#d8e1f6}
+.taf-col.assina{background:var(--amarelo);color:#1a1300}
+.taf-col.assina h3{color:#1a1300}
+@media(min-width:760px){.taf-divisao{grid-template-columns:1fr 1fr}}
+.taf .acoes{margin-top:1.8rem}
+.taf-aviso{margin:1.6rem 0 0;max-width:64ch;color:#9fb0d4;font-size:.9rem}
+.transp{background:#fff}
+.barra{background:#eef1f7;border-radius:999px;height:20px;overflow:hidden;display:flex;margin:1.4rem 0 .7rem;box-shadow:inset 0 1px 3px rgba(0,0,0,.12)}
+.barra i{display:block;height:100%;background:linear-gradient(90deg,var(--azul-2),var(--azul));transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.barra i.on{transform:scaleX(1)}
+.barra i+i{background:var(--amarelo)}
+.legenda{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font-size:.92rem;font-weight:600}
+.legenda span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:.45rem;vertical-align:-1px;background:var(--azul-2)}
+.legenda span+span::before{background:var(--amarelo)}
+
+/* planos */
+.planos{background:radial-gradient(100% 80% at 50% 0%,#14357a,var(--azul) 55%,var(--asfalto));color:#fff;position:relative;overflow:hidden}
+.planos h2{color:#fff}.planos h2 em{color:var(--amarelo-2)}
+.planos .rotulo{color:var(--amarelo-2)}
+.planos .lead{color:#b9c7e6}
+.cards{display:grid;gap:1.4rem;margin-top:3.2rem;align-items:stretch}
+.plano{position:relative;display:flex;flex-direction:column;background:rgba(255,255,255,.07);border-radius:24px;padding:2rem 1.7rem;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);backdrop-filter:blur(4px)}
+.plano h3{font-size:1.3rem;font-family:var(--sans);font-weight:800;letter-spacing:0;color:#dbe5ff}
+.preco{display:flex;align-items:baseline;gap:.4rem;margin:.9rem 0 .2rem}
+.preco small{font-size:1.1rem;font-weight:700;color:#b9c7e6}
+.preco strong{font-family:var(--serif);font-size:3.6rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.por-mes{color:#b9c7e6;font-weight:600;margin-bottom:1.4rem;font-size:.95rem}
+.plano ul{list-style:none;padding:0;margin:0 0 1.8rem;display:grid;gap:.6rem;font-size:.97rem;color:#d7e0f6}
+.plano li::before{content:"✓";color:var(--amarelo);font-weight:800;margin-right:.6rem}
+.plano .btn{margin-top:auto;width:100%}
+.plano.top{background:linear-gradient(180deg,#fff,#fff8e0);color:var(--tinta);box-shadow:0 30px 60px -20px rgba(244,183,10,.5),0 0 0 3px var(--amarelo)}
+.plano.top h3{color:var(--azul)}
+.plano.top .preco small,.plano.top .por-mes{color:#5b5230}
+.plano.top ul{color:#2b2f40}
+.fita{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--azul);color:var(--amarelo-2);font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:.5rem 1.1rem;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px -6px rgba(0,0,0,.5)}
+.selo-garantia{display:flex;gap:1.1rem;align-items:center;max-width:46rem;margin:2.6rem auto 0;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);border-radius:20px;padding:1.2rem 1.4rem}
+.selo-garantia .sel{flex:none;width:66px;height:66px;border-radius:50%;background:var(--amarelo);color:#1a1300;display:grid;place-items:center;text-align:center;font-weight:800;line-height:1;font-family:var(--serif);box-shadow:0 0 0 5px rgba(244,183,10,.25)}
+.selo-garantia .sel b{font-size:1.9rem;display:block}.selo-garantia .sel small{font-size:.62rem;font-family:var(--sans);letter-spacing:.08em}
+.selo-garantia p{margin:0;color:#d3def5}
+.selo-garantia strong{color:#fff}
+.como-pagar{max-width:46rem;margin:1.8rem auto 0;text-align:center;color:#d3def5;font-size:.98rem;line-height:1.55}
+.como-pagar strong{color:#fff}
+.pag{text-align:center;color:#9fb0d4;font-size:.88rem;margin-top:1.4rem}
+.preco-parcela strong{font-size:3.6rem}
+.preco-vista strong{font-size:4.4rem}
+.planos .preco.preco-vista strong{font-size:3.9rem}
+.ou-parcela{margin:-.8rem 0 1.2rem;font-size:.85rem;font-weight:500;color:#5b5230;opacity:.85}
+.nota-parcela{margin:.9rem 0 0;font-size:.8rem;line-height:1.4;color:#5b5230;text-align:center}
+@media(min-width:900px){.cards{grid-template-columns:repeat(2,1fr);gap:1.6rem;max-width:46rem;margin-inline:auto}.plano.top{transform:translateY(-14px);padding-block:2.4rem}}
+
+/* faq */
+.faq{background:var(--papel)}
+.faq .wrap{max-width:820px}
+.perguntas{margin-top:2.4rem;display:grid;gap:.8rem}
+details{background:#fff;border-radius:16px;box-shadow:0 1px 0 rgba(13,26,51,.06),0 14px 28px -24px rgba(13,26,51,.4);overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:1.15rem 1.3rem;font-weight:700;font-size:1.05rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+summary::-webkit-details-marker{display:none}
+/* seta dos recolhíveis (perguntas e módulos): círculo claro com seta azul-marinho; aberto = amarelo e seta para cima */
+summary::after{content:"";display:block;flex:none;width:34px;height:34px;border-radius:50%;background:#eef1f8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a1f44' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/16px 16px no-repeat;box-shadow:inset 0 0 0 1.5px rgba(10,31,68,.18);transition:transform .25s,background-color .2s}
+details[open] summary::after{transform:rotate(180deg);background-color:var(--amarelo);box-shadow:none}
+details p{padding:0 1.3rem 1.2rem;margin:0;color:#44506b}
+details[open]{box-shadow:0 0 0 2px var(--amarelo),0 14px 28px -24px rgba(13,26,51,.4)}
+
+/* chamada final */
+.final{background:var(--amarelo);text-align:center;position:relative;overflow:hidden}
+.final :focus-visible{outline-color:#0d1a33}
+.final::before,.final::after{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,var(--azul) 0 38px,transparent 38px 76px);opacity:.9}
+.final::before{top:26px}.final::after{bottom:26px}
+.final h2{color:#1a1300;max-width:18ch;margin-inline:auto}
+.final h2 em{color:var(--azul)}
+.final p{color:#3b3000;font-size:1.12rem;max-width:34rem;margin:0 auto 2rem}
+.final .acoes{justify-content:center;margin:0}
+
+/* rodapé */
+footer{background:var(--asfalto);color:#9fb0d4;padding:3rem 0 7.5rem;font-size:.9rem}
+footer .wrap{display:grid;gap:1.4rem}
+footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+footer a{color:#cfd8ee;text-underline-offset:3px}
+footer a:hover{color:var(--amarelo-2)}
+.aviso{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;font-size:.82rem;line-height:1.55;max-width:60rem}
+
+/* barra fixa no celular */
+.barra-fixa{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(env(safe-area-inset-bottom) + 10px);background:rgba(7,19,41,.92);backdrop-filter:blur(10px);box-shadow:0 -1px 0 rgba(255,255,255,.12);display:flex;gap:10px;transform:translateY(110%);transition:transform .35s}
+.barra-fixa.on{transform:none}
+.barra-fixa .btn{flex:1;min-height:50px;padding:.6rem 1rem;font-size:.98rem}
+@media(min-width:900px){.barra-fixa{display:none}footer{padding-bottom:3rem}}
+
+/* revelar ao rolar */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.on{opacity:1;transform:none}
+.entra{animation:entra .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes entra{from{opacity:0;transform:translateY(22px)}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+}
+
+/* player do podcast no herói */
+.pod{position:relative;display:flex;align-items:center;gap:1.05rem;max-width:34rem;margin:0 0 .8rem;padding:.95rem 1.15rem .95rem 1.05rem;border-radius:24px;background:radial-gradient(90% 140% at 0% 50%,rgba(244,183,10,.26),transparent 60%),linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.03));box-shadow:inset 0 0 0 1px rgba(255,212,92,.55),0 22px 40px -26px rgba(0,0,0,.75);overflow:hidden}
+.pod::before{content:"";position:absolute;top:0;left:14%;right:14%;height:1.5px;background:linear-gradient(90deg,transparent,rgba(255,212,92,.95),transparent)}
+.pod-play{flex:none;display:grid;place-items:center;width:62px;height:62px;padding:0;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(180deg,#ffdf76 0%,#f4b70a 55%,#d99f00 100%);color:#13233f;box-shadow:0 0 0 6px rgba(244,183,10,.18),0 12px 24px -10px rgba(244,183,10,.8),inset 0 1px 0 rgba(255,255,255,.65);transition:transform .15s ease,box-shadow .15s}
+.pod-play:hover{transform:scale(1.05);box-shadow:0 0 0 8px rgba(244,183,10,.22),0 14px 26px -10px rgba(244,183,10,.85),inset 0 1px 0 rgba(255,255,255,.65)}
+.pod-play svg{display:block;width:30px;height:30px}
+.pod-play .i-pausa{display:none}.pod-play.tocando .i-play{display:none}.pod-play.tocando .i-pausa{display:block}
+.pod-txt{min-width:0;flex:1}
+.pod-rot{display:block;font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--amarelo-2)}
+.pod strong{display:block;margin:.2rem 0 .5rem;font-family:var(--serif);font-weight:800;font-size:1.25rem;line-height:1.12;letter-spacing:-.01em;color:#fff}
+.pod-prog{display:flex;align-items:center;gap:.65rem}
+.pod-barra{flex:1;height:5px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.pod-barra i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--amarelo-2),var(--amarelo))}
+.pod-tempo{font-size:.8rem;font-weight:600;color:#e3ebfb;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(min-width:560px){.pod{padding:.95rem 1.4rem .95rem .95rem}.pod strong{font-size:1.4rem}}
+
+/* computador: título um pouco menor para o player do podcast aparecer na primeira tela */
+@media(min-width:900px){.heroi{padding-top:118px}.heroi h1{font-size:clamp(3rem,5.6vw,4.2rem)}}
+
+/* teste "Você passaria?" dentro do celular do herói (visual do app) */
+.aparelho{scroll-margin-top:84px}
+.teste-cab{margin:0 0 1.1rem;text-align:center}
+.teste-cab strong{display:block;font-family:var(--serif);font-weight:800;font-size:1.45rem;line-height:1.15;letter-spacing:-.01em;color:#fff}
+.teste-cab span{display:block;margin-top:.35rem;font-size:.9rem;font-weight:600;color:var(--amarelo-2)}
+@media(min-width:900px){.teste-cab strong{font-size:1.6rem}}
+.aparelho-nota{margin:1rem 0 0;font-size:.8rem;line-height:1.45;text-align:center;color:#c5d1ee}
+.q-barra{height:6px;border-radius:6px;background:#e4e9f2;overflow:hidden}
+.q-barra i{display:block;height:100%;border-radius:6px;background:#284f93;transition:width .35s ease}
+#demo .enun{outline:0}
+#demo .q-branco{align-self:center;min-height:40px;border:0;background:none;font:inherit;font-weight:700;font-size:.8rem;color:#56627c;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#demo .q-branco:disabled{display:none}
+#demo .op.escolhida{box-shadow:0 0 0 2px rgba(10,31,68,.25)}
+#demo .q-prox,#demo .q-btn{display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:46px;padding:.6rem 1rem;border-radius:999px;border:0;font:inherit;font-weight:800;font-size:.92rem;text-decoration:none;cursor:pointer;box-shadow:inset 0 -3px 0 rgba(0,0,0,.16)}
+#demo .q-prox,#demo .q-btn.escuro{background:#0e2a55;color:#fff}
+#demo .q-btn.amarelo{background:#e8b22a;color:#1a1300}
+#demo .q-res{display:flex;flex-direction:column;gap:.55rem;text-align:center}
+#demo .q-nota{font-family:var(--serif);font-weight:800;font-size:3.4rem;line-height:1;color:#0e2a55}
+#demo .q-nota small{font-size:.38em;font-weight:700;color:#56627c}
+#demo .q-conta{margin:0;font-size:.82rem;color:#56627c}
+#demo .q-msg{margin:.2rem 0 .3rem;font-size:.9rem;line-height:1.45;color:#131b2d}
+#demo .q-refazer{align-self:center;min-height:40px;border:0;background:none;font:inherit;font-weight:700;font-size:.82rem;color:#284f93;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#demo.respondida .alvo{background:rgba(244,183,10,.6);border-radius:4px;padding:0 .15em}
+
+/* ---------- página enxuta ---------- */
+section:not(.taf):not(.dentro) h2{text-wrap:balance}
+.heroi .acoes{margin-bottom:.9rem}
+.heroi .garantias{margin-bottom:1.5rem}
+.taf-chip{display:flex;align-items:center;gap:.8rem;max-width:34rem;padding:.6rem .9rem .6rem .6rem;border-radius:16px;text-decoration:none;color:#fff;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1.5px rgba(244,183,10,.55)}
+.taf-chip .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--amarelo);color:#1a1300;display:grid;place-items:center}
+.taf-chip .ic svg{width:24px;height:24px}
+.taf-chip strong{display:block;font-weight:800;font-size:1rem}
+.taf-chip small{display:block;color:#c5d1ee;font-size:.84rem;font-weight:600}
+.taf-chip .seta{margin-left:auto;color:var(--amarelo-2);font-weight:800}
+.numeros .num:last-child{grid-column:auto}
+@media(min-width:760px){.numeros .wrap{grid-template-columns:repeat(4,1fr)}}
+.problema .lead{margin-bottom:1.4rem}
+.dores{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;list-style:none;padding:0;margin:0}
+.dores li{display:flex;flex-direction:column;gap:.55rem;background:#fff;border-radius:16px;padding:.95rem;box-shadow:0 1px 0 rgba(13,26,51,.06),0 14px 30px -22px rgba(13,26,51,.35)}
+.dores .ic{width:32px;height:32px;border-radius:10px;background:#fdecea;color:var(--errado);display:grid;place-items:center;font-weight:800}
+.dores strong{font-size:.98rem;line-height:1.3}
+.saida{margin:1.3rem 0 0;font-size:1.15rem;text-align:center;color:var(--tinta)}
+@media(min-width:860px){.dores{grid-template-columns:repeat(4,1fr)}}
+.meio-cta{display:flex;justify-content:center;margin-top:2rem}
+/* ferramentas, na mesma ordem da tela inicial do app */
+.kit{background:#fff}
+.kit h2 em{display:block;padding-left:0}
+.grifo{display:inline-block;padding:0 .18em;margin-left:-.08em;background:linear-gradient(transparent 56%,var(--amarelo) 56%,var(--amarelo) 91%,transparent 91%)}
+.passos{list-style:none;padding:0;margin:2.4rem 0 0;display:grid;gap:1rem}
+.passo{background:var(--papel);border-radius:22px;padding:1.1rem}
+.passo h3{display:grid;grid-template-columns:auto 1fr;column-gap:.8rem;align-items:center;margin:0 0 .9rem;font-size:1.65rem}
+.passo h3 b{grid-row:span 2;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--azul);color:var(--amarelo);font-family:var(--sans);font-size:1.2rem;font-weight:800;letter-spacing:0}
+.passo h3 small{font-family:var(--sans);font-size:.9rem;font-weight:600;letter-spacing:0;color:var(--suave);line-height:1.35;margin-top:.15rem}
+.passo ul,.extras{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.passo li,.extras li{display:flex;gap:.85rem;align-items:flex-start;background:#fff;border-radius:16px;padding:.85rem 1rem;box-shadow:0 1px 0 rgba(13,26,51,.06),0 14px 28px -22px rgba(13,26,51,.4)}
+.kit .ico{flex:none;width:40px;height:40px;border-radius:12px;background:var(--azul);color:var(--amarelo-2);display:grid;place-items:center}
+.kit .ico svg{width:22px;height:22px}
+.passo h4{margin:0 0 .15rem;font-size:1.02rem;font-weight:800;line-height:1.25}
+.passo p,.extras p{margin:0;color:var(--suave);font-size:.92rem;line-height:1.4}
+.extras{margin-top:1rem}
+.extras li{background:var(--azul);color:#fff}
+.extras .ico{background:var(--amarelo);color:#1a1300}
+.extras h3{font-family:var(--sans);font-size:1.02rem;font-weight:800;letter-spacing:0;margin:0 0 .15rem;line-height:1.25}
+.extras p{color:#c5d1ee}
+.extras a{color:var(--amarelo-2);font-weight:800}
+.pc{margin:2.6rem auto 0;max-width:960px}
+.pc-janela{background:#0b1226;border-radius:16px;padding:0 6px 6px;box-shadow:0 36px 70px -34px rgba(7,19,41,.7),0 0 0 1px #000}
+.pc-barra{display:flex;align-items:center;gap:6px;padding:9px 8px}
+.pc-barra i{width:9px;height:9px;border-radius:50%;background:#44527c}
+.pc-barra span{margin-left:.8rem;font-size:.72rem;font-weight:600;color:#9fb0d8}
+.pc img{width:100%;height:auto;border-radius:0 0 11px 11px;background:#e9edf6}
+.pc figcaption{margin-top:.9rem;text-align:center;color:var(--suave);font-weight:600;font-size:.95rem}
+@media(min-width:640px){.passo ul{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.extras{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.passo{display:grid;grid-template-columns:210px 1fr;gap:1.2rem;align-items:center;padding:1.2rem}.passo h3{margin:0}.passo ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}.passo li{flex-direction:column;gap:.65rem}.passo:first-child li{flex-direction:row;align-items:center}}
+.leva .aulas-lista{margin-top:0}
+.leva .aulas-lista h3{font-size:clamp(2rem,5.2vw,3.5rem);font-weight:800;margin-bottom:1rem}
+.taf .galeria{margin-top:0}
+.foto-demo .td-fone{display:flex;flex-direction:column;aspect-ratio:780/1688;border-radius:27px;overflow:hidden;background:#f5f6f9;color:var(--tinta)}
+.foto-demo .tela-topo{padding:14px 14px 8px;font-size:.95rem}
+.foto-demo .tela-topo img{width:18px;height:18px;border-radius:0;background:none}
+.foto-demo .td-anim img{border-radius:0;background:transparent}
+.foto-demo .td-anim img.fim{background:#d9eefb}
+.td-corpo{flex:1;display:flex;flex-direction:column;gap:.5rem;padding:.65rem .6rem;min-height:0}
+.td-topo{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.td-topo strong{font-family:var(--serif);font-size:1.05rem}
+.td-pausa{font:inherit;font-size:.72rem;font-weight:700;min-height:32px;padding:0 .65rem;border-radius:999px;border:1px solid rgba(13,26,51,.25);background:#fff;color:var(--tinta);cursor:pointer}
+.td-pausa[hidden]{visibility:hidden;display:block}
+.td-chips{display:flex;gap:.3rem}
+.td-chips button{flex:1 1 auto;font:inherit;font-size:.72rem;font-weight:800;min-height:36px;padding:0 .4rem;border-radius:999px;border:2px solid var(--azul);background:#fff;color:var(--azul);cursor:pointer}
+.td-chips button[aria-pressed="true"]{background:var(--amarelo);border-color:var(--amarelo);color:#1a1300}
+.td-anim{position:relative;flex:none;aspect-ratio:1;border-radius:14px;overflow:hidden;background:#d9eefb}
+.td-anim img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.td-anim .fim{background:#d9eefb;animation:td-alterna 2.8s ease-in-out infinite}
+.td-fone.parado .fim{animation-play-state:paused}
+@keyframes td-alterna{0%,36%{opacity:0}50%,86%{opacity:1}100%{opacity:0}}
+.td-leg{margin:0;font-size:.8rem;font-weight:600;line-height:1.4}
+@media(prefers-reduced-motion:reduce){.td-anim .fim{display:none}.td-pausa{display:none}}
+@media(min-width:1100px){.taf .galeria:not(.auto) .foto:nth-child(n){transform:none}.taf .galeria{display:flex;flex-wrap:nowrap;justify-content:center;gap:1.1rem;overflow:visible;width:min(1180px,100% - 2*var(--pad));margin-inline:auto;padding-inline:0}.taf .galeria .foto{flex:1 1 0;min-width:0;transform:none}.foto-demo .tela-topo{padding:10px 10px 6px;font-size:.82rem}.td-corpo{gap:.35rem;padding:.45rem}.td-topo strong{font-size:.9rem}.td-chips button{font-size:.62rem;min-height:30px;padding:0 .2rem;border-width:1.5px}.td-leg{font-size:.68rem;line-height:1.3}}
+.taf-col p{margin:0}
+.taf-aviso{margin:1.2rem auto 0;text-align:center}
+.taf-col.gratis p{color:#d8e1f6}
+.taf-col h3{margin-bottom:.35rem}
+.confianca{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:.7rem}
+.confianca li{position:relative;background:var(--papel);border-radius:16px;padding:.9rem 1rem .9rem 3rem}
+.confianca li::before{content:"✓";position:absolute;left:.9rem;top:.9rem;width:24px;height:24px;border-radius:50%;background:var(--amarelo);color:#1a1300;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.confianca strong{display:block;font-size:1.02rem;line-height:1.3}
+.confianca span{display:block;color:#3a4562;font-size:.92rem;line-height:1.45}
+@media(min-width:760px){.confianca{grid-template-columns:1fr 1fr}}
+.origem{margin-top:1.6rem}
+.origem p{margin:0}
+.todos{list-style:none;padding:0;margin:1.6rem auto 0;display:grid;gap:.45rem;max-width:52rem;color:#d7e0f6;font-weight:600;font-size:.98rem}
+.todos li::before{content:"✓";color:var(--amarelo);font-weight:800;margin-right:.6rem}
+@media(min-width:700px){.todos{grid-template-columns:1fr 1fr;gap:.5rem 2rem}}
+.planos .cards{margin-top:2.2rem}
+.planos .plano{padding:1.5rem 1.4rem}
+.planos .preco{margin:.4rem 0 .1rem}
+.planos .preco strong{font-size:3.1rem}
+.planos .preco .mes{font-size:.95rem}
+.planos .por-mes{margin-bottom:1rem}
+.planos .como-pagar{margin-top:1.4rem;font-size:.92rem}
+.planos .como-pagar a,.planos .pag a{color:var(--amarelo-2)}
+.cards.cards-unico{max-width:26rem;margin-inline:auto;grid-template-columns:1fr}@media(min-width:900px){.cards.cards-unico{grid-template-columns:1fr;max-width:26rem}.cards-unico .plano.top{transform:none}}
+@media(max-width:899px){.planos .plano.top{order:-1}.planos .cards .plano:first-child{order:1}}
+@media(min-width:900px){.planos .cards{margin-top:2.6rem}.planos .plano .btn{margin-top:auto}}
+.btn-contorno{border:2px solid var(--azul);color:var(--azul);background:transparent}
+.final .acoes .btn-contorno{order:2}
+
+/* ---------- primeira tela no celular: tudo até o TAF aparece sem rolar (letras no mesmo tamanho) ---------- */
+@media(max-width:899px){
+  .topo{padding-top:calc(env(safe-area-inset-top) + 10px)}
+  .heroi{padding-top:calc(env(safe-area-inset-top) + 66px)}
+  .heroi .wrap{gap:1.8rem}
+  .heroi .etiqueta{margin-bottom:.6rem}
+  .heroi h1{margin-bottom:.6rem}
+  .heroi .sub{margin-bottom:.8rem}
+  .heroi .acoes{margin-bottom:.55rem}
+  .heroi .acoes{display:grid;gap:.5rem}
+  .heroi .acoes .btn-fantasma{display:flex;justify-content:center}
+  .heroi .garantias{gap:.2rem 1.1rem;margin-bottom:.7rem}
+  .heroi .garantias li:nth-child(3){display:none}
+  .heroi .pod{margin-bottom:.55rem;padding:.6rem .9rem .6rem .75rem;gap:.85rem;border-radius:20px}
+  .heroi .pod-play{width:54px;height:54px}
+  .heroi .pod strong{margin:.05rem 0 .2rem}
+  .heroi .taf-chip{padding:.45rem .8rem .45rem .5rem}
+}
+/* só no celular: botão principal e a linha de garantias no centro */
+@media(max-width:599px){
+  .heroi .acoes,.heroi .garantias{justify-content:center}
+}
+/* celular: a estrada começa logo depois do aviso do teste */
+@media(max-width:899px){
+  .heroi .estrada{height:104px;margin-top:.5rem}
+}
+/* celular com pouca altura visível (barras do navegador): sai a etiqueta, que repete o título */
+@media(max-width:899px) and (max-height:740px){
+  .heroi .etiqueta{display:none}
+}
+@media(max-width:899px) and (max-height:640px){
+  .heroi .garantias{display:none}
+  .heroi .sub{margin-bottom:.6rem}
+}
+
+/* ---------- herói: o teste de 2 min é a ação principal ---------- */
+.btn-teste{flex-direction:column;gap:.15rem;min-height:68px;padding:.75rem 1.9rem;font-size:1.2rem;text-align:center;animation:pulsa-btn 2.6s ease-in-out 1.2s 3}
+.btn-teste .btn-teste-tx{display:inline-flex;align-items:center;gap:.5rem}
+.btn-teste small{font-size:.82rem;font-weight:700;color:#4a3a05;letter-spacing:0}
+.btn-teste .seta{display:inline-block;animation:desce 1.6s ease-in-out infinite}
+@keyframes desce{50%{transform:translateY(3px)}}
+@keyframes pulsa-btn{50%{box-shadow:0 10px 24px -10px rgba(0,0,0,.45),inset 0 -3px 0 rgba(0,0,0,.14),0 0 0 9px rgba(244,183,10,.22)}}
+.btn:hover .seta.seta{transform:none}
+.link-aula{align-self:center;color:#dbe5ff;font-weight:700;font-size:.98rem;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.4);padding:.55rem .4rem}
+.link-aula:hover{color:#fff;text-decoration-color:var(--amarelo)}
+@media(prefers-reduced-motion:reduce){.btn-teste,.btn-teste .seta{animation:none}}
+/* celular: primeira tela só com título, botão do teste e o teste logo abaixo; podcast e TAF descem para depois do teste */
+@media(max-width:899px){
+  .heroi .wrap>div:first-child{display:contents}
+  .heroi .wrap{gap:0;align-items:stretch}
+  .heroi .etiqueta{order:1;justify-self:start}
+  .heroi h1{order:2;font-size:clamp(2rem,9.2vw,2.5rem);margin-bottom:.55rem}
+  .heroi .sub{order:3;font-size:1rem;margin-bottom:.9rem}
+  .heroi .acoes{order:4;display:flex;flex-direction:column;align-items:stretch;gap:.1rem;margin-bottom:.5rem}
+  .heroi .acoes .link-aula{text-align:center}
+  .heroi .garantias{order:5;margin-bottom:1.1rem}
+  .heroi .aparelho{order:6;margin-bottom:1.1rem}
+  .heroi .pod{order:7}
+  .heroi .taf-chip{order:8}
+  .heroi .garantias li:nth-child(n+3){display:none}
+  .heroi .garantias{font-size:.84rem;gap:.15rem .9rem;flex-wrap:nowrap}
+  .topo .btn{padding:.5rem .95rem;font-size:.9rem}
+}
+@media(min-width:900px){.heroi .acoes{align-items:center}}
+/* celular: etiqueta, título e texto no centro, alinhados com o botão e as garantias */
+@media(max-width:899px){
+  .heroi .etiqueta{justify-self:center}
+  .heroi h1,.heroi .sub{text-align:center}
+  .heroi .sub{margin-left:auto;margin-right:auto}
+}
+
+/* PRF completo: quadro das disciplinas no herói */
+.edital{background:#fff;color:var(--tinta);border-radius:24px;padding:1.4rem 1.3rem 1.1rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.65),0 0 0 3px rgba(244,183,10,.55);max-width:430px;width:100%;justify-self:center}
+.edital-cab strong{display:block;font-family:var(--serif);font-size:1.35rem;font-weight:800;letter-spacing:-.01em;line-height:1.15}
+.edital-cab span{display:block;color:var(--suave);font-size:.85rem;margin-top:.2rem}
+.edital-bloco{margin-top:1rem;padding-top:.9rem;border-top:1px solid #e6e1d2}
+.edital-nome{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 .45rem;font-weight:800;font-size:.95rem;color:var(--azul)}
+.edital-nome small{font-weight:600;color:var(--suave);font-size:.8rem}
+.edital ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.35rem}
+.edital li{font-size:.8rem;font-weight:600;line-height:1.2;padding:.32rem .6rem;border-radius:999px;background:#f1efe8;color:#6b7186}
+.edital li.pronta{background:var(--amarelo);color:#1a1300;font-weight:800;box-shadow:inset 0 -2px 0 rgba(0,0,0,.12)}
+.edital li.pronta::before{content:"✓";margin-right:.35rem}
+.edital-legenda{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:1rem 0 0;font-size:.78rem;color:var(--suave);font-weight:600}
+.edital-legenda span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:#e4e1d8;margin-right:.4rem;vertical-align:-1px}
+.edital-legenda .ok::before{background:var(--amarelo)}
+.edital li.andamento{background:#fff6d6;color:#1a1300;font-weight:700;box-shadow:inset 0 0 0 1.5px var(--amarelo)}
+.edital li.andamento::before{content:"◐";margin-right:.35rem}
+.edital-legenda .meio::before{background:#fff6d6;box-shadow:inset 0 0 0 1.5px var(--amarelo)}
+.disc.disc-andamento{border-top-style:dashed}
+.heroi .link-aula{color:#cfd8ee}
+@media(max-width:899px){.edital{margin-top:.4rem}}
+/* PRF completo: disciplinas prontas */
+.prontas{background:var(--papel)}
+.disc-grade{display:grid;gap:1.2rem;margin-top:2.4rem}
+@media(min-width:800px){.disc-grade{grid-template-columns:1fr 1fr;gap:1.6rem}}
+.disc{background:#fff;border-radius:var(--raio);padding:1.6rem 1.5rem;box-shadow:0 1px 0 rgba(13,26,51,.06),0 18px 36px -26px rgba(13,26,51,.45);border-top:5px solid var(--amarelo)}
+.disc-bloco{margin:0 0 .5rem;font-size:.82rem;font-weight:800;color:#8a6400}
+.disc h3{font-size:1.7rem;font-weight:800;margin-bottom:.55rem}
+.disc>p{color:var(--suave)}
+.disc ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem .8rem}
+.disc li{font-size:.95rem;color:#2b2f40}
+.disc li b{font-family:var(--serif);font-size:1.25rem;color:var(--azul);margin-right:.15rem}
+.disc-nota{margin:1.6rem 0 0;max-width:46rem;color:var(--suave);font-size:.98rem}
+/* dois planos lado a lado */
+.planos .plano:not(.top) .btn{margin-top:auto}
+.planos .plano:not(.top) .por-mes{margin-bottom:1.4rem}
+
+/* Página principal */
+.heroi-marca{padding-bottom:5.5rem;text-align:center}
+.heroi-marca .wrap{grid-template-columns:1fr!important;justify-items:center}
+.heroi-marca h1{max-width:15ch;margin-inline:auto}
+.heroi-marca .sub{max-width:40rem;margin-inline:auto}
+.heroi-marca .acoes{justify-content:center;align-items:center}
+.heroi-marca .link-aula{color:#cfd8ee}
+.inicio .prontas .wrap>.rotulo,.inicio .prontas .wrap>h2,.inicio .prontas .wrap>.lead,.inicio .disc-nota{text-align:center;margin-inline:auto}
+.disc ul.curso-lista{grid-template-columns:1fr;gap:0;margin:1.2rem 0 1.4rem}
+.curso-lista li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid #ece8dc;font-size:.95rem}
+.curso-lista li span{color:var(--suave);text-align:right}
+.curso{display:flex;flex-direction:column}
+.curso-acoes{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem}
+.curso-entrar{color:var(--azul);font-weight:700;font-size:.95rem}
+@media(min-width:760px){.inicio .numeros .wrap{grid-template-columns:repeat(4,1fr)}}
+</style>
 </head>
-<body>
-<div class="alto">
-  <div class="larg">
-    <header class="barra">
-      <a class="marca" href="/">Prova<img src="/icons/emblema.png" width="30" height="30" alt="X" /></a>
-      <a class="entrar" href="/#/conta">Entrar</a>
-    </header>
-    <div class="heroi">
-      <h1>Escolha o curso e estude disciplina por disciplina.</h1>
-      <p>Aulas baseadas no texto da lei, questões comentadas, simulados e revisão no dia certo, no computador e no celular.</p>
-    </div>
-    <div class="cursos" id="cursos">
-      <div class="curso">
-        <h2>PRF completo</h2>
-        <p>Policial Rodoviário Federal, com as disciplinas do edital.</p>
-        <ul>
-          <li><strong>Legislação de Trânsito</strong><span>Disponível</span></li>
-          <li><strong>Direito Penal</strong><span>Curso completo, 14 aulas</span></li>
-          <li><strong>Outras 12 disciplinas</strong><span>Em preparação</span></li>
-          <li><strong>Treino do TAF</strong><span>Plano e cronômetros</span></li>
-        </ul>
-        <div class="acoes"><a class="botao" href="/#/curso/prf">Entrar no curso</a><a class="saiba" href="/prf/">Conhecer o curso</a></div>
-      </div>
-      <div class="curso">
-        <h2>Legislação de Trânsito</h2>
-        <p>Só a disciplina de trânsito para o concurso da PRF.</p>
-        <ul>
-          <li><strong>55 aulas</strong><span>Mais de 6.000 questões</span></li>
-          <li><strong>Podcast das aulas</strong><span>66 episódios e 1.720 cartões</span></li>
-          <li><strong>Treino do TAF</strong><span>Plano e cronômetros</span></li>
-        </ul>
-        <div class="acoes"><a class="botao" href="https://app.provaxai.com.br/">Entrar no curso</a><a class="saiba" href="/legislacao-transito/">Conhecer o curso</a></div>
+<body class="inicio">
+
+<header class="topo">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Prova X, página inicial">Prova<img src="/icons/emblema.png" alt="" width="28" height="28" /></a>
+    <nav aria-label="Seções">
+      <a href="#cursos">Cursos</a>
+      <a href="#ferramentas">Ferramentas</a>
+      <a href="#metodo">Como funciona</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="btn btn-amarelo" href="/#/conta">Entrar</a>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- HERÓI -->
+<div class="heroi heroi-marca">
+  <div class="wrap">
+    <div>
+      <span class="etiqueta entra"><i></i>Cursos para concurso policial</span>
+      <h1 class="entra" style="--d:.08s">Estude para o concurso <em>do jeito que a banca cobra.</em></h1>
+      <p class="sub entra" style="--d:.14s">Aulas curtas de todas as matérias do edital, com o texto da lei nas disciplinas jurídicas, questões comentadas no estilo da banca, simulados e revisão no dia certo. Num app só, no celular e no computador.</p>
+      <div class="acoes entra" style="--d:.18s">
+        <a class="btn btn-amarelo" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↓</span></a>
+        <a class="link-aula" href="/#/conta">Já tenho conta: entrar</a>
       </div>
     </div>
   </div>
+  <div class="estrada" aria-hidden="true"><div class="pista"><div class="faixa"></div></div></div>
 </div>
 
-<main class="larg">
-  <section aria-labelledby="t-metodo">
-    <h2 id="t-metodo">Como você estuda cada aula</h2>
+<!-- NÚMEROS -->
+<div class="numeros">
+  <div class="wrap">
+    <div class="num"><strong data-n="75">75</strong><span>aulas prontas</span></div>
+    <div class="num"><strong data-n="7100" data-suf="+">7.100+</strong><span>questões com gabarito</span></div>
+    <div class="num"><strong data-n="2100" data-suf="+">2.100+</strong><span>flashcards para revisar</span></div>
+    <div class="num"><strong data-n="66">66</strong><span>episódios de podcast</span></div>
+  </div>
+</div>
+
+<!-- CURSOS -->
+<section class="prontas" id="cursos">
+  <div class="wrap">
+    <p class="rotulo rv">Cursos</p>
+    <h2 class="rv" style="--d:.05s">Escolha o seu <em>curso.</em></h2>
+    <p class="lead rv" style="--d:.1s">Os dois cursos usam o mesmo jeito de estudar. A diferença é o que vem dentro e a forma de pagamento.</p>
+    <div class="disc-grade cursos">
+      <article class="disc curso rv">
+        <p class="disc-bloco">Assinatura · concurso completo</p>
+        <h3>PRF completo</h3>
+        <p>Policial Rodoviário Federal, com as disciplinas do edital. Cada disciplina nova entra na assinatura sem custo a mais.</p>
+        <ul class="curso-lista">
+          <li><strong>Legislação de Trânsito</strong><span>Disponível</span></li>
+          <li><strong>Direito Penal</strong><span>Curso completo, 14 aulas</span></li>
+          <li><strong>Direito Processual Penal</strong><span>Primeiras aulas liberadas</span></li>
+          <li><strong>Outras 11 disciplinas</strong><span>Em preparação</span></li>
+          <li><strong>Treino do TAF</strong><span>Plano e cronômetros</span></li>
+        </ul>
+        <div class="curso-acoes">
+          <a class="btn btn-escuro" href="/prf/">Conhecer o curso <span class="seta" aria-hidden="true">→</span></a>
+          <a class="curso-entrar" href="/#/curso/prf">Já sou aluno: entrar</a>
+        </div>
+      </article>
+      <article class="disc curso rv" style="--d:.08s">
+        <p class="disc-bloco">Pagamento único · uma disciplina</p>
+        <h3>Legislação de Trânsito</h3>
+        <p>Só a disciplina de trânsito para o concurso da PRF, com o CTB e as resoluções do CONTRAN artigo por artigo.</p>
+        <ul class="curso-lista">
+          <li><strong>55 aulas</strong><span>Mais de 6.000 questões</span></li>
+          <li><strong>Podcast das aulas</strong><span>66 episódios e 1.720 cartões</span></li>
+          <li><strong>Tabela de infrações</strong><span>235 infrações com busca</span></li>
+          <li><strong>Treino do TAF</strong><span>Plano e cronômetros</span></li>
+        </ul>
+        <div class="curso-acoes">
+          <a class="btn btn-escuro" href="/legislacao-transito/">Conhecer o curso <span class="seta" aria-hidden="true">→</span></a>
+          <a class="curso-entrar" href="https://app.provaxai.com.br/">Já sou aluno: entrar</a>
+        </div>
+      </article>
+    </div>
+    <p class="disc-nota rv">A primeira aula de cada disciplina é grátis. Crie a sua conta e experimente antes de decidir.</p>
+  </div>
+</section>
+
+<section class="kit" id="ferramentas">
+  <div class="wrap">
+    <p class="rotulo rv">O que vem no app</p>
+    <h2 class="rv" style="--d:.05s"><span class="grifo">Ferramentas</span> <em>iguais em todas as disciplinas.</em></h2>
+    <p class="lead rv" style="--d:.1s">Na tela inicial do app elas ficam nesta ordem: você ouve, estuda, treina e revisa.</p>
     <ol class="passos">
-      <li><strong>Ouça</strong><span>O podcast dá a visão geral em poucos minutos.</span></li>
-      <li><strong>Estude</strong><span>Tópicos curtos, com explicação simples, texto de lei e macete.</span></li>
-      <li><strong>Treine</strong><span>Questões em cada tópico e o simulado da aula no fim.</span></li>
-      <li><strong>Revise</strong><span>O que você erra volta em 1, 3, 7, 15, 30, 60 e 120 dias.</span></li>
+      <li class="passo rv">
+        <h3><b aria-hidden="true">1</b><span>Ouça</span><small>visão geral da aula</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="14" width="4.5" height="7" rx="1.6"/></svg></span><div><h4>Podcast das aulas</h4><p>Uma conversa por aula, para o ônibus ou a academia. Hoje, 66 episódios de trânsito.</p></div></li>
+        </ul>
+      </li>
+      <li class="passo rv">
+        <h3><b aria-hidden="true">2</b><span>Estude</span><small>entenda a matéria, um tópico por vez</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><div><h4>Aulas em trilha</h4><p>Do básico ao detalhe que cai. Nas matérias jurídicas, a partir do texto da lei.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><div><h4>Radar da prova</h4><p>O que mais cai e as pegadinhas da banca.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><div><h4>Busca rápida</h4><p>Digite “cinto” ou “legítima defesa” e ache o trecho.</p></div></li>
+        </ul>
+      </li>
+      <li class="passo rv">
+        <h3><b aria-hidden="true">3</b><span>Treine</span><small>tente lembrar, mesmo errando</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg></span><div><h4>Mais de 7.000 questões</h4><p>Gabarito comentado e, nas matérias jurídicas, o artigo da lei.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span><div><h4>Simulados com cronômetro</h4><p>No ritmo da prova: item errado anula um certo.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></svg></span><div><h4>Tabela de infrações</h4><p>Em trânsito: 235 infrações com busca.</p></div></li>
+        </ul>
+      </li>
+      <li class="passo rv">
+        <h3><b aria-hidden="true">4</b><span>Revise</span><small>volte no dia certo</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></span><div><h4>Revisão de erros</h4><p>O erro volta em 1, 3, 7, 15, 30, 60 e 120 dias.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></span><div><h4>Flashcards</h4><p>Mais de 2.000: números, prazos e o resumo das aulas.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg></span><div><h4>Meu caderno</h4><p>Guarde questões e escreva suas anotações.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4m-7 8 2 2 4-4"/></svg></span><div><h4>Questão do dia</h4><p>3 questões rápidas, uns 2 minutos.</p></div></li>
+        </ul>
+      </li>
     </ol>
-  </section>
+    <ul class="extras rv">
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg></span><div><h3>Prova física: Treino do TAF</h3><p>Nota, plano até a prova e cronômetros. <a href="#taf">Ver o treino</a></p></div></li>
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><div><h3>Celular, computador e sem internet</h3><p>Instale na tela inicial; com uma conta, o progresso acompanha você.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+
+
+<section class="metodo" id="metodo">
+  <div class="wrap">
+    <p class="rotulo rv">Como funciona</p>
+    <h2 class="rv" style="--d:.05s">Não basta decorar. <em>Aprenda como cai na prova.</em></h2>
+    <p class="lead rv" style="--d:.1s">Cada tópico da aula passa por quatro etapas: a base (nas matérias jurídicas, o texto da lei; nas outras, a teoria), a explicação simples, as pegadinhas e a questão. Toque para experimentar com um trecho real da Aula 1 de Legislação de Trânsito.</p>
+
+    <div class="metodo-grade">
+      <ol class="etapas rv" role="tablist" aria-label="As quatro etapas de cada bloco" style="--d:.1s">
+        <li role="presentation"><button class="etapa" type="button" role="tab" id="et1" aria-controls="pn1" aria-selected="true" data-i="0"><span class="n">1</span><span class="tx"><strong><span class="curto">Lei</span><span class="longo">Texto da lei</span></strong><span class="desc">O artigo do CTB, para você estudar direto na fonte, com os números que importam em destaque.</span></span></button></li>
+        <li role="presentation"><button class="etapa" type="button" role="tab" id="et2" aria-controls="pn2" aria-selected="false" tabindex="-1" data-i="1"><span class="n">2</span><span class="tx"><strong><span class="curto">Explicação</span><span class="longo">Explicação simplificada</span></strong><span class="desc">A linguagem jurídica vira explicação direta, com um macete para guardar.</span></span></button></li>
+        <li role="presentation"><button class="etapa" type="button" role="tab" id="et3" aria-controls="pn3" aria-selected="false" tabindex="-1" data-i="2"><span class="n">3</span><span class="tx"><strong><span class="curto">Pegadinhas</span><span class="longo">Pegadinhas da banca</span></strong><span class="desc">Exceções, trocas de palavra e números parecidos que derrubam muito candidato.</span></span></button></li>
+        <li role="presentation"><button class="etapa" type="button" role="tab" id="et4" aria-controls="pn4" aria-selected="false" tabindex="-1" data-i="3"><span class="n">4</span><span class="tx"><strong><span class="curto">Na prova</span><span class="longo">Como cai na prova</span></strong><span class="desc">Uma questão de certo ou errado no estilo Cebraspe, para testar o que você entendeu.</span></span></button></li>
+      </ol>
+
+      <div class="rv" style="--d:.16s">
+        <div class="aparelho">
+          <div class="cel">
+            <div class="tela">
+              <div class="tela-topo">Prova<img src="/icons/emblema.png" alt="" /></div>
+              <div class="tela-corpo">
+
+                <div class="pn on" id="pn1" role="tabpanel" aria-labelledby="et1">
+                  <span class="chip lei">Texto da lei · CTB, art. 61, § 1º, II</span>
+                  <div class="lei-txt">
+                    <p>II - nas vias rurais:</p>
+                    <p>a) nas rodovias de pista dupla:<br>1. <mark>110 km/h</mark> para automóveis, camionetas, caminhonetes e motocicletas;<br>2. <mark>90 km/h</mark> para os demais veículos;</p>
+                    <p>b) nas rodovias de pista simples:<br>1. <mark>100 km/h</mark> para automóveis, camionetas, caminhonetes e motocicletas;<br>2. <mark>90 km/h</mark> para os demais veículos;</p>
+                    <p>c) nas estradas: <mark>60 km/h</mark>.</p>
+                  </div>
+                  <button class="prox" type="button" data-vai="1">Próxima etapa →</button>
+                </div>
+
+                <div class="pn" id="pn2" role="tabpanel" aria-labelledby="et2" hidden>
+                  <span class="chip exp">Explicação · O que isso quer dizer</span>
+                  <p class="exp-txt">Guarde o quadro. Na <b>pista dupla</b>: 110 para automóveis, camionetas, caminhonetes e motocicletas, e 90 para os demais. Na <b>pista simples</b>: 100 para esse mesmo grupo, e 90 para os demais. Nas <b>estradas</b>: 60 para todo mundo.</p>
+                  <p class="exp-txt">Os “demais veículos” são os que não estão no primeiro grupo, como ônibus, micro-ônibus e caminhões.</p>
+                  <div class="macete"><b>Macete</b>Pista DUPLA = 110; SIMPLES = 100; DEMAIS = 90 nos dois; ESTRADA = 60 pra todos.</div>
+                  <button class="prox" type="button" data-vai="2">Próxima etapa →</button>
+                </div>
+
+                <div class="pn" id="pn3" role="tabpanel" aria-labelledby="et3" hidden>
+                  <span class="chip peg">Pegadinhas da banca</span>
+                  <ul class="peg-lista">
+                    <li>Dizer que pista simples também é 110.</li>
+                    <li>Aplicar 110 ou 100 a ônibus e caminhões (são “demais veículos”: 90).</li>
+                    <li>Dar limites diferentes por veículo nas estradas: é 60 km/h para todos.</li>
+                    <li>Esquecer que o limite só vale sem sinalização regulamentadora.</li>
+                  </ul>
+                  <button class="prox" type="button" data-vai="3">Próxima etapa →</button>
+                </div>
+
+                <div class="pn" id="pn4" role="tabpanel" aria-labelledby="et4" hidden>
+                  <span class="chip prova">Certo ou errado · MPU 2015 · Cebraspe</span>
+                  <p class="enun">Considerando a classificação dada pelo CTB às vias abertas à circulação e aos respectivos limites de velocidade, a velocidade máxima em estradas desprovidas de sinalização regulamentadora é de <mark>110 km/h</mark> para automóveis, de <mark>90 km/h</mark> para ônibus e de <mark>80 km/h</mark> para caminhões.</p>
+                  <div class="opcoes ce" role="group" aria-label="Alternativas" id="ops-metodo">
+                    <button class="op" type="button" data-ok="0">Certo</button>
+                    <button class="op" type="button" data-ok="1">Errado</button>
+                  </div>
+                  <p class="explica" id="explica-metodo" role="status" aria-live="polite"></p>
+                  <p class="demo-dica" id="dica-metodo">Toque para responder. É assim dentro do app.</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="nota-demo">Conteúdo real da <b>Aula 1</b> (a que é grátis): bloco “Art. 61: a velocidade nas rodovias e estradas”. A moldura é uma recriação da tela para esta página.</p>
+      </div>
+    </div>
+
+    <div class="meio-cta rv">
+      <a class="btn btn-amarelo" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <p class="rotulo rv">Dúvidas</p>
+    <h2 class="rv" style="--d:.05s">Perguntas <em>frequentes</em></h2>
+    <div class="perguntas rv" style="--d:.1s">
+      <details><summary>O que é o Prova X?</summary><p>Um app de estudo para concurso policial. Cada aula explica a matéria em linguagem simples, mostra as pegadinhas da banca e termina em questões comentadas. Nas disciplinas jurídicas, como Legislação de Trânsito e Direito Penal, o estudo parte do texto da lei; nas outras, como Português e Matemática, da teoria e dos exercícios no estilo da prova. O que você erra volta para revisão no dia certo.</p></details>
+      <details><summary>Qual curso escolher?</summary><p>Se você vai estudar todas as disciplinas da PRF, o <strong>PRF completo</strong> é uma assinatura que já inclui Legislação de Trânsito e recebe cada disciplina nova sem custo a mais. Se quer só trânsito, o curso de <strong>Legislação de Trânsito</strong> tem pagamento único.</p></details>
+      <details><summary>Posso testar antes de pagar?</summary><p>Pode. A primeira aula de cada disciplina é grátis. No PRF completo, você ainda pode liberar 7 dias de acesso completo, sem cartão e sem cobrança automática.</p></details>
+      <details><summary>Funciona no celular e sem internet?</summary><p>Funciona no celular e no computador. Instale na tela inicial e abra uma vez com internet: as aulas ficam guardadas no aparelho, e o progresso sincroniza quando a conexão voltar.</p></details>
+      <details><summary>Terá curso de outros concursos?</summary><p>Novos cursos entram nesta página quando ficarem prontos, um por vez, com o mesmo jeito de estudar.</p></details>
+      <details><summary>É oficial da PRF?</summary><p>Não. O Prova X é um produto independente, sem ligação com a PRF, com bancas ou com qualquer órgão público. O nome do concurso aparece só para indicar o assunto.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <h2 class="rv">Comece pela primeira aula. <em>É grátis.</em></h2>
+    <p class="rv" style="--d:.06s">Escolha o curso, crie a sua conta e veja se o jeito de estudar combina com você.</p>
+    <div class="acoes rv" style="--d:.12s">
+      <a class="btn btn-escuro" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</section>
+
 </main>
 
-<footer class="larg">
-  <p>Prova X é um material de estudo independente, sem vínculo com a Polícia Rodoviária Federal ou com a banca do concurso. Nenhum curso garante aprovação.</p>
-  <p><a href="/#/sobre">Sobre</a><a href="/#/termos">Termos de uso</a><a href="/#/privacidade">Privacidade</a></p>
+<footer>
+  <div class="wrap">
+    <nav aria-label="Informações">
+      <a href="/prf/">PRF completo</a>
+      <a href="/legislacao-transito/">Legislação de Trânsito</a>
+      <a href="/#/sobre">Sobre</a>
+      <a href="/#/termos">Termos de uso</a>
+      <a href="/#/privacidade">Privacidade</a>
+      <a href="mailto:contato@provaxai.com.br">Contato</a>
+    </nav>
+    <p class="aviso">O Prova X é um produto independente e <strong>não tem ligação com a Polícia Rodoviária Federal, com bancas organizadoras ou com órgãos públicos</strong>, nem é aprovado ou recomendado por eles. O conteúdo ajuda no estudo e não garante aprovação. Nas matérias jurídicas, confira sempre o texto oficial vigente da legislação.</p>
+  </div>
 </footer>
+
+<div class="barra-fixa" id="barra-fixa">
+  <a class="btn btn-amarelo" href="#cursos">Escolher meu curso</a>
+</div>
+
 <script src="/links-app.js"></script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9a4b0aed359f4ae9978e3245d0729c09"}'></script>
+<script>
+(function(){
+  // este endereço é só a página de vendas: remove qualquer service worker antigo do app
+  if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})}).catch(function(){})}
+  // revelar ao rolar
+  var itens=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+    itens.forEach(function(i){io.observe(i)});
+  }else itens.forEach(function(i){i.classList.add('on')});
+
+  // contagem dos números
+  var fmt=function(n){return n.toLocaleString('pt-BR')};
+  var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ion=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return; ion.unobserve(e.target);
+    var el=e.target,alvo=+el.dataset.n; if(reduz){return}
+    var t0=performance.now(),dur=1400;
+    (function passo(t){var p=Math.max(0,Math.min(1,(t-t0)/dur)),v=p>=1?alvo:Math.round(alvo*(1-Math.pow(1-p,3)));el.textContent=fmt(v)+(el.dataset.suf||'');if(p<1)requestAnimationFrame(passo)})(t0);
+  })},{threshold:.6});
+  [].forEach.call(document.querySelectorAll('[data-n]'),function(n){ion.observe(n)});
+
+  // barra de proporção
+  var barra=document.querySelector('.barra');
+  if(barra){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){[].forEach.call(barra.querySelectorAll('i'),function(i){i.classList.add('on')});o.disconnect()}},{threshold:.5}).observe(barra)}
+
+  // barra fixa no celular: aparece depois do herói e some nos planos
+  var fixa=document.getElementById('barra-fixa'),heroi=document.querySelector('.heroi'),planos=document.getElementById('cursos');
+  function atualiza(){
+    var y=window.scrollY,h=heroi.offsetHeight*.7,pr=planos.getBoundingClientRect();
+    var nosPlanos=pr.top<window.innerHeight*.6&&pr.bottom>0;
+    fixa.classList.toggle('on',y>h&&!nosPlanos);
+  }
+  window.addEventListener('scroll',atualiza,{passive:true});atualiza();
+
+  // método: as quatro etapas
+  var abas=[].slice.call(document.querySelectorAll('.etapa')),paineis=[].slice.call(document.querySelectorAll('.pn'));
+  function vai(i,foco){
+    abas.forEach(function(a,k){var s=k===i;a.setAttribute('aria-selected',s?'true':'false');a.tabIndex=s?0:-1;if(s&&foco)a.focus()});
+    paineis.forEach(function(p,k){var s=k===i;p.classList.toggle('on',s);if(s)p.removeAttribute('hidden');else p.setAttribute('hidden','')});
+  }
+  abas.forEach(function(a,k){
+    a.addEventListener('click',function(){vai(k)});
+    a.addEventListener('keydown',function(e){
+      var d=(e.key==='ArrowRight'||e.key==='ArrowDown')?1:(e.key==='ArrowLeft'||e.key==='ArrowUp')?-1:0;
+      if(d){e.preventDefault();vai((k+d+abas.length)%abas.length,true)}
+    });
+  });
+  [].forEach.call(document.querySelectorAll('.prox'),function(b){b.addEventListener('click',function(){vai(+b.dataset.vai)})});
+
+  // método: questão da etapa 4 (certo ou errado, MPU 2015 · Cebraspe)
+  var opsM=[].slice.call(document.querySelectorAll('#ops-metodo .op')),exM=document.getElementById('explica-metodo'),feitoM=false;
+  opsM.forEach(function(b){b.addEventListener('click',function(){
+    if(feitoM)return;feitoM=true;
+    var ok=b.dataset.ok==='1';
+    opsM.forEach(function(o){o.disabled=true;if(o.dataset.ok==='1')o.classList.add('certa')});
+    if(!ok)b.classList.add('errada');
+    document.getElementById('dica-metodo').style.display='none';
+    exM.innerHTML='<strong>'+(ok?'Você acertou. ':'Quase. ')+'Gabarito: Errado.</strong> Nas estradas, o limite é de 60 km/h para qualquer veículo. Os valores do item não correspondem à regra do art. 61, § 1º, II, c.<span class="disp"><b>Dispositivo legal</b>CTB, art. 61, § 1º, II, c</span><span class="nota">No app, o artigo da lei abre num toque, ao lado do gabarito comentado.</span>';
+    exM.classList.add('on');
+  })});
+
+})();
+</script>
 </body>
+
 </html>

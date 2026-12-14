@@ -1,0 +1,907 @@
+{
+ "id": "aula-04",
+ "numero": 4,
+ "titulo": "Termo circunstanciado, Juizado Especial e ANPP",
+ "resumoAula": "Infração de menor potencial ofensivo, o TCO e quem pode lavrá-lo, TCO na rodovia (lesão culposa de trânsito e porte de droga para consumo), composição civil, transação penal, rito sumaríssimo, suspensão condicional do processo e o acordo de não persecução penal.",
+ "edital": "Direito Processual Penal, item 2: Termo Circunstanciado de Ocorrência (Lei nº 9.099/1995) (edital PRF/Cebraspe 2021). O ANPP completa o estudo da ação penal consensual.",
+ "tempoEstimadoMin": 85,
+ "radar": {
+  "baseadoEm": "Programa do edital, texto da Lei 9.099/1995, do CTB, da Lei de Drogas, da Lei Maria da Penha e do CPP lido no Planalto em 10/12/2026, súmulas e entendimentos do STF e do STJ.",
+  "peso": "O TCO é item próprio do edital da PRF e está no dia a dia do policial rodoviário. O ANPP é o tema de ação penal mais cobrado pelo Cebraspe desde 2020. Avaliação do curso, não estatística oficial.",
+  "pegadinhasClassicas": [
+   "Usar a pena mínima para a infração de menor potencial (é a máxima).",
+   "Exigir fiança de quem assinou o compromisso de comparecer.",
+   "Esquecer as exceções do art. 291 do CTB (álcool, racha, +50 km/h).",
+   "Dizer que a transação penal gera reincidência.",
+   "Dizer que o juiz pode impor o ANPP."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a204-b1",
+   "titulo": "Infração de menor potencial ofensivo e o Juizado",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "Lei 9.099/1995, arts. 60, 61, 62 e 90-A; Lei 11.340/2006, art. 41",
+    "texto": "Lei 9.099, art. 60. O Juizado Especial Criminal, provido por juízes togados ou togados e leigos, tem competência para a conciliação, o julgamento e a execução das infrações penais de menor potencial ofensivo, respeitadas as regras de conexão e continência.\n\nLei 9.099, art. 61. Consideram-se infrações penais de menor potencial ofensivo, para os efeitos desta Lei, as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 (dois) anos, cumulada ou não com multa.\n\nLei 9.099, art. 62. O processo perante o Juizado Especial orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, objetivando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de pena não privativa de liberdade.\n\nLei 9.099, art. 90-A. As disposições desta Lei não se aplicam no âmbito da Justiça Militar.\n\nLei 11.340, art. 41. Aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei nº 9.099, de 26 de setembro de 1995."
+   },
+   "explicacao": "O **Juizado Especial Criminal** (JECRIM) cuida das **infrações de menor potencial ofensivo** (IMPO). A conta é simples e cai sempre:\n- **Todas as contravenções penais**, seja qual for a pena.\n- **Crimes com pena máxima de até 2 anos**, com ou sem multa.\n\nOlhe a pena **máxima**, nunca a mínima. Exemplos que o policial rodoviário vê na rodovia: **desacato** (até 2 anos), **lesão corporal leve** (até 1 ano), **ameaça** (até 6 meses), **direção sem habilitação gerando perigo** (CTB, art. 309, até 1 ano). Já a **embriaguez ao volante** (CTB, art. 306) tem pena de até **3 anos**: **não** é de menor potencial.\n\nO Juizado busca, sempre que possível, a **reparação do dano** e uma pena **que não seja de prisão**. Seus critérios, que a banca cobra pela lista: **oralidade, simplicidade, informalidade, economia processual e celeridade**.\n\nDuas exclusões expressas: a Lei 9.099 **não se aplica na Justiça Militar** (art. 90-A) nem aos crimes com **violência doméstica e familiar contra a mulher**, qualquer que seja a pena (Lei Maria da Penha, art. 41; STJ, Súmula 536).",
+   "resumo": [
+    "IMPO: todas as contravenções e crimes com pena máxima de até 2 anos.",
+    "Conta-se a pena máxima, com ou sem multa.",
+    "Critérios: oralidade, simplicidade, informalidade, economia processual e celeridade.",
+    "Não se aplica na Justiça Militar (art. 90-A).",
+    "Não se aplica à violência doméstica contra a mulher (LMP, art. 41)."
+   ],
+   "macete": "Menor potencial: MÁXIMA de até DOIS. Contravenção entra sempre.",
+   "pegadinhas": [
+    "Usar a pena mínima para definir a IMPO.",
+    "Dizer que só contravenções com pena até 2 anos são IMPO.",
+    "Aplicar a Lei 9.099 à violência doméstica contra a mulher.",
+    "Achar que a embriaguez ao volante é infração de menor potencial."
+   ],
+   "questoes": [
+    {
+     "id": "a204-q01",
+     "tipo": "ce",
+     "enunciado": "Consideram-se infrações penais de menor potencial ofensivo as contravenções penais e os crimes a que a lei comine pena máxima não superior a dois anos, cumulada ou não com multa.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 61 da Lei 9.099/1995.",
+     "dispositivo": "Lei 9.099/1995, art. 61",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q02",
+     "tipo": "ce",
+     "enunciado": "Crime com pena mínima de um ano e máxima de quatro anos é infração de menor potencial ofensivo, pois a pena mínima não supera dois anos.",
+     "gabarito": "E",
+     "comentario": "O critério é a pena máxima, que não pode passar de dois anos.",
+     "dispositivo": "Lei 9.099/1995, art. 61",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q03",
+     "tipo": "ce",
+     "enunciado": "As contravenções penais só são consideradas infrações de menor potencial ofensivo quando a pena máxima não ultrapassa dois anos.",
+     "gabarito": "E",
+     "comentario": "Todas as contravenções penais são de menor potencial ofensivo, independentemente da pena.",
+     "dispositivo": "Lei 9.099/1995, art. 61",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q04",
+     "tipo": "ce",
+     "enunciado": "Aos crimes praticados com violência doméstica e familiar contra a mulher não se aplica a Lei 9.099/1995, independentemente da pena prevista.",
+     "gabarito": "C",
+     "comentario": "É o art. 41 da Lei Maria da Penha, confirmado pela Súmula 536 do STJ.",
+     "dispositivo": "Lei 11.340/2006, art. 41",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q05",
+     "tipo": "ce",
+     "enunciado": "O processo no Juizado Especial Criminal orienta-se pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 62 da Lei 9.099/1995.",
+     "dispositivo": "Lei 9.099/1995, art. 62",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q06",
+     "tipo": "ce",
+     "enunciado": "As disposições da Lei 9.099/1995 aplicam-se integralmente aos crimes militares de menor potencial ofensivo.",
+     "gabarito": "E",
+     "comentario": "O art. 90-A afasta a Lei 9.099 do âmbito da Justiça Militar.",
+     "dispositivo": "Lei 9.099/1995, art. 90-A",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a204-b2",
+   "titulo": "O Termo Circunstanciado de Ocorrência",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "Lei 9.099/1995, arts. 69 e 77, § 1º",
+    "texto": "Art. 69. A autoridade policial que tomar conhecimento da ocorrência lavrará termo circunstanciado e o encaminhará imediatamente ao Juizado, com o autor do fato e a vítima, providenciando-se as requisições dos exames periciais necessários.\nParágrafo único. Ao autor do fato que, após a lavratura do termo, for imediatamente encaminhado ao juizado ou assumir o compromisso de a ele comparecer, não se imporá prisão em flagrante, nem se exigirá fiança. Em caso de violência doméstica, o juiz poderá determinar, como medida de cautela, seu afastamento do lar, domicílio ou local de convivência com a vítima.\n\nArt. 77, § 1º Para o oferecimento da denúncia, que será elaborada com base no termo de ocorrência referido no art. 69 desta Lei, com dispensa do inquérito policial, prescindir-se-á do exame do corpo de delito quando a materialidade do crime estiver aferida por boletim médico ou prova equivalente."
+   },
+   "explicacao": "Nas infrações de menor potencial, o **inquérito policial dá lugar ao Termo Circunstanciado de Ocorrência (TCO)**: um registro **simples e rápido** do fato, com a versão do autor, da vítima e das testemunhas, e o pedido dos exames periciais necessários. O TCO segue **imediatamente** para o Juizado.\n\n**O ponto que mais cai:** se o autor do fato, depois do TCO, **for levado ao Juizado** ou **assinar o compromisso de comparecer**, **não se lavra auto de prisão em flagrante nem se exige fiança**. Ele pode até ser **capturado** e conduzido no momento do fato, mas é **liberado** com o compromisso. Se **se recusar** a assumir o compromisso, a prisão em flagrante volta a ser possível.\n\n**Quem lavra:** a lei fala em **autoridade policial**. O STF entende que lavrar o TCO **não é investigação** nem função exclusiva da polícia judiciária: na **ADI 5.637** (2022), declarou constitucional lei de Minas Gerais que autoriza a **Polícia Militar** a lavrar TCO. É com base nessa linha que a **PRF** lavra TCO nas rodovias federais.\n\nCom o TCO, a denúncia **dispensa o inquérito** e até o exame de corpo de delito, se houver **boletim médico** ou prova equivalente (art. 77, § 1º).",
+   "resumo": [
+    "Na IMPO, TCO no lugar do inquérito.",
+    "TCO segue imediatamente ao Juizado, com autor e vítima.",
+    "Encaminhado ou com compromisso de comparecer: sem flagrante e sem fiança.",
+    "Recusou o compromisso: flagrante possível.",
+    "STF (ADI 5.637): TCO não é exclusivo da polícia judiciária.",
+    "Denúncia com base no TCO dispensa inquérito; boletim médico supre o corpo de delito."
+   ],
+   "macete": "Assinou o COMPROMISSO, vai para CASA: sem flagrante e sem fiança.",
+   "pegadinhas": [
+    "Dizer que na IMPO o autor nunca pode ser conduzido à delegacia.",
+    "Exigir fiança de quem assumiu o compromisso.",
+    "Dizer que o TCO só pode ser lavrado pelo delegado de polícia.",
+    "Exigir sempre o exame de corpo de delito para a denúncia no Juizado."
+   ],
+   "questoes": [
+    {
+     "id": "a204-q07",
+     "tipo": "ce",
+     "enunciado": "A autoridade policial que tomar conhecimento de infração de menor potencial ofensivo lavrará termo circunstanciado e o encaminhará imediatamente ao Juizado, com o autor do fato e a vítima.",
+     "gabarito": "C",
+     "comentario": "Literalidade do caput do art. 69 da Lei 9.099/1995.",
+     "dispositivo": "Lei 9.099/1995, art. 69",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q08",
+     "tipo": "ce",
+     "enunciado": "Ao autor do fato que, após a lavratura do termo circunstanciado, assumir o compromisso de comparecer ao Juizado, não se imporá prisão em flagrante, mas poderá ser exigida fiança.",
+     "gabarito": "E",
+     "comentario": "Nesse caso, nem flagrante nem fiança (art. 69, parágrafo único).",
+     "dispositivo": "Lei 9.099/1995, art. 69, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q09",
+     "tipo": "ce",
+     "enunciado": "Se o autor de infração de menor potencial ofensivo se recusar a assumir o compromisso de comparecer ao Juizado, será possível a lavratura do auto de prisão em flagrante.",
+     "gabarito": "C",
+     "comentario": "O benefício depende do encaminhamento imediato ou do compromisso. Sem eles, aplica-se a regra geral do flagrante.",
+     "dispositivo": "Lei 9.099/1995, art. 69, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q10",
+     "tipo": "ce",
+     "enunciado": "Segundo o STF, a lavratura do termo circunstanciado de ocorrência é atividade de investigação privativa da polícia judiciária, razão pela qual não pode ser atribuída à polícia militar.",
+     "gabarito": "E",
+     "comentario": "Na ADI 5.637, o STF declarou constitucional a lavratura do TCO pela Polícia Militar: o termo não é ato de investigação.",
+     "dispositivo": "Lei 9.099/1995, art. 69; STF, ADI 5.637",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q11",
+     "tipo": "ce",
+     "enunciado": "Para o oferecimento da denúncia no Juizado Especial Criminal, dispensa-se o inquérito policial, e o exame de corpo de delito pode ser suprido por boletim médico ou prova equivalente.",
+     "gabarito": "C",
+     "comentario": "É o art. 77, § 1º, da Lei 9.099/1995.",
+     "dispositivo": "Lei 9.099/1995, art. 77, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q12",
+     "tipo": "ce",
+     "enunciado": "Em caso de violência doméstica, o juiz do Juizado poderá determinar, como medida de cautela, o afastamento do autor do fato do lar ou local de convivência com a vítima.",
+     "gabarito": "C",
+     "comentario": "Previsão da parte final do parágrafo único do art. 69. Atenção: na violência contra a mulher, a Lei Maria da Penha afasta a Lei 9.099 como um todo.",
+     "dispositivo": "Lei 9.099/1995, art. 69, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a204-b3",
+   "titulo": "TCO na rodovia: crimes de trânsito e porte de droga para consumo",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CTB, art. 291, §§ 1º e 2º; Lei 11.343/2006, art. 48, §§ 2º e 3º",
+    "texto": "CTB, art. 291, § 1º Aplica-se aos crimes de trânsito de lesão corporal culposa o disposto nos arts. 74, 76 e 88 da Lei nº 9.099, de 26 de setembro de 1995, exceto se o agente estiver:\nI - sob a influência de álcool ou qualquer outra substância psicoativa que determine dependência;\nII - participando, em via pública, de corrida, disputa ou competição automobilística, de exibição ou demonstração de perícia em manobra de veículo automotor, não autorizada pela autoridade competente;\nIII - transitando em velocidade superior à máxima permitida para a via em 50 km/h (cinqüenta quilômetros por hora).\n§ 2º Nas hipóteses previstas no § 1º deste artigo, deverá ser instaurado inquérito policial para a investigação da infração penal.\n\nLei 11.343, art. 48, § 2º Tratando-se da conduta prevista no art. 28 desta Lei, não se imporá prisão em flagrante, devendo o autor do fato ser imediatamente encaminhado ao juízo competente ou, na falta deste, assumir o compromisso de a ele comparecer, lavrando-se termo circunstanciado e providenciando-se as requisições dos exames e perícias necessários.\n§ 3º Se ausente a autoridade judicial, as providências previstas no § 2º deste artigo serão tomadas de imediato pela autoridade policial, no local em que se encontrar, vedada a detenção do agente."
+   },
+   "explicacao": "Dois casos do dia a dia do policial rodoviário caem muito.\n\n**1. Lesão corporal culposa no trânsito (CTB, art. 303).** Em regra, aplicam-se três institutos da Lei 9.099: **composição civil** (art. 74), **transação penal** (art. 76) e **representação** da vítima (art. 88). Mas eles **somem** se o motorista estava:\n- sob influência de **álcool** ou outra substância psicoativa;\n- em **racha**, exibição ou manobra perigosa não autorizada;\n- a **mais de 50 km/h acima** da velocidade máxima da via.\n\nNessas três situações, a ação fica **pública incondicionada** e se instaura **inquérito policial**, não TCO (art. 291, § 2º).\n\n**2. Porte de droga para consumo próprio (Lei 11.343, art. 28).** **Nunca** se impõe prisão em flagrante. O usuário vai ao juízo ou assume o compromisso de comparecer, e lavra-se o **TCO**. Na falta do juiz, a autoridade policial faz isso **no local**, sendo **vedada a detenção** do agente.",
+   "resumo": [
+    "Lesão culposa no trânsito: em regra, composição civil, transação e representação.",
+    "Exceções: álcool, racha ou mais de 50 km/h acima do limite.",
+    "Nas exceções: ação incondicionada e inquérito policial.",
+    "Usuário de droga (art. 28): nunca flagrante; TCO e compromisso.",
+    "Sem juiz, a autoridade policial lavra no local, sem deter o agente."
+   ],
+   "macete": "Lesão culposa no trânsito perde o benefício com ÁLCOOL, RACHA ou +50.",
+   "pegadinhas": [
+    "Dizer que basta qualquer excesso de velocidade para afastar a Lei 9.099.",
+    "Dizer que a exceção vale para o homicídio culposo de trânsito (que nunca foi de menor potencial).",
+    "Admitir prisão em flagrante do usuário de droga que se recusa a assinar o termo.",
+    "Lavrar TCO na lesão culposa cometida por motorista embriagado."
+   ],
+   "questoes": [
+    {
+     "id": "a204-q13",
+     "tipo": "ce",
+     "enunciado": "Aos crimes de lesão corporal culposa na direção de veículo automotor aplicam-se a composição civil, a transação penal e a exigência de representação, salvo, entre outras hipóteses, se o agente estiver sob a influência de álcool.",
+     "gabarito": "C",
+     "comentario": "É o art. 291, § 1º, I, do CTB.",
+     "dispositivo": "CTB, art. 291, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q14",
+     "tipo": "ce",
+     "enunciado": "O motorista que, transitando 30 km/h acima da velocidade máxima da via, causar lesão corporal culposa perde o direito à transação penal, devendo ser instaurado inquérito policial.",
+     "gabarito": "E",
+     "comentario": "A exceção do inciso III exige velocidade superior à máxima permitida em 50 km/h.",
+     "dispositivo": "CTB, art. 291, § 1º, III",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q15",
+     "tipo": "ce",
+     "enunciado": "Nas hipóteses em que a lesão corporal culposa de trânsito é cometida em racha não autorizado, deverá ser instaurado inquérito policial para a investigação.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 291, § 2º, combinado com o § 1º, II.",
+     "dispositivo": "CTB, art. 291, §§ 1º e 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q16",
+     "tipo": "ce",
+     "enunciado": "Tratando-se da conduta de portar droga para consumo pessoal, não se imporá prisão em flagrante, devendo ser lavrado termo circunstanciado.",
+     "gabarito": "C",
+     "comentario": "É o art. 48, § 2º, da Lei 11.343/2006.",
+     "dispositivo": "Lei 11.343/2006, art. 48, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q17",
+     "tipo": "ce",
+     "enunciado": "Ausente a autoridade judicial, o usuário de drogas flagrado com pequena quantidade para consumo próprio deverá ser detido na delegacia até que possa ser apresentado ao juiz.",
+     "gabarito": "E",
+     "comentario": "Na falta do juiz, a autoridade policial toma as providências no local, sendo vedada a detenção do agente (art. 48, § 3º).",
+     "dispositivo": "Lei 11.343/2006, art. 48, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q18",
+     "tipo": "ce",
+     "enunciado": "Na lesão corporal culposa de trânsito sem nenhuma das exceções legais, a ação penal depende de representação da vítima.",
+     "gabarito": "C",
+     "comentario": "O art. 291, § 1º, do CTB manda aplicar o art. 88 da Lei 9.099, que exige representação na lesão culposa.",
+     "dispositivo": "CTB, art. 291, § 1º; Lei 9.099/1995, art. 88",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a204-b4",
+   "titulo": "Audiência preliminar e composição dos danos civis",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "Lei 9.099/1995, arts. 72, 74 e 75",
+    "texto": "Art. 72. Na audiência preliminar, presente o representante do Ministério Público, o autor do fato e a vítima e, se possível, o responsável civil, acompanhados por seus advogados, o Juiz esclarecerá sobre a possibilidade da composição dos danos e da aceitação da proposta de aplicação imediata de pena não privativa de liberdade.\n\nArt. 74. A composição dos danos civis será reduzida a escrito e, homologada pelo Juiz mediante sentença irrecorrível, terá eficácia de título a ser executado no juízo civil competente.\nParágrafo único. Tratando-se de ação penal de iniciativa privada ou de ação penal pública condicionada à representação, o acordo homologado acarreta a renúncia ao direito de queixa ou representação.\n\nArt. 75. Não obtida a composição dos danos civis, será dada imediatamente ao ofendido a oportunidade de exercer o direito de representação verbal, que será reduzida a termo.\nParágrafo único. O não oferecimento da representação na audiência preliminar não implica decadência do direito, que poderá ser exercido no prazo previsto em lei."
+   },
+   "explicacao": "Com o TCO no Juizado, vem a **audiência preliminar**: juiz (ou conciliador), MP, autor do fato, vítima e advogados. A ordem das tentativas é sempre a mesma:\n\n1. **Composição dos danos civis:** autor e vítima acertam a indenização. Homologada por **sentença irrecorrível**, vira **título executivo** no cível.\n2. **Efeito penal da composição:** se a ação é **privada** ou **pública condicionada**, o acordo homologado **é renúncia** ao direito de queixa ou de representação. Fim do caso penal. Na ação **incondicionada**, a composição **não impede** a transação penal.\n3. **Sem acordo:** a vítima pode **representar ali mesmo**, oralmente. Se não fizer, **não decai**: ainda tem o **prazo de 6 meses**.\n\nLembre a diferença com o Código Penal: lá, receber indenização **não** é renúncia (CP, art. 104). No Juizado, a composição homologada **é**.",
+   "resumo": [
+    "Audiência preliminar: primeiro a composição dos danos.",
+    "Homologada por sentença irrecorrível; título executivo cível.",
+    "Ação privada ou condicionada: composição homologada = renúncia.",
+    "Sem acordo: representação verbal na hora.",
+    "Não representar na audiência não gera decadência."
+   ],
+   "macete": "Primeiro o BOLSO (composição), depois a PENA (transação).",
+   "pegadinhas": [
+    "Dizer que cabe recurso da sentença que homologa a composição.",
+    "Dizer que a composição extingue o caso também na ação incondicionada.",
+    "Dizer que a vítima decai se não representar na audiência."
+   ],
+   "questoes": [
+    {
+     "id": "a204-q19",
+     "tipo": "ce",
+     "enunciado": "A composição dos danos civis, homologada pelo juiz mediante sentença irrecorrível, terá eficácia de título a ser executado no juízo civil competente.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 74, caput, da Lei 9.099/1995.",
+     "dispositivo": "Lei 9.099/1995, art. 74",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q20",
+     "tipo": "ce",
+     "enunciado": "Tratando-se de crime de ação penal pública condicionada à representação, o acordo de composição dos danos homologado acarreta a renúncia ao direito de representação.",
+     "gabarito": "C",
+     "comentario": "É o parágrafo único do art. 74.",
+     "dispositivo": "Lei 9.099/1995, art. 74, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q21",
+     "tipo": "ce",
+     "enunciado": "O não oferecimento da representação na audiência preliminar implica decadência do direito do ofendido.",
+     "gabarito": "E",
+     "comentario": "O parágrafo único do art. 75 diz o contrário: o direito pode ser exercido no prazo legal.",
+     "dispositivo": "Lei 9.099/1995, art. 75, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q22",
+     "tipo": "ce",
+     "enunciado": "Da sentença que homologa a composição dos danos civis no Juizado Especial Criminal cabe apelação no prazo de dez dias.",
+     "gabarito": "E",
+     "comentario": "A sentença homologatória da composição é irrecorrível (art. 74).",
+     "dispositivo": "Lei 9.099/1995, art. 74",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q23",
+     "tipo": "ce",
+     "enunciado": "Nos crimes de ação penal pública incondicionada, a composição dos danos civis homologada impede a proposta de transação penal pelo Ministério Público.",
+     "gabarito": "E",
+     "comentario": "A renúncia do art. 74 só alcança a ação privada e a pública condicionada. Na incondicionada, o MP ainda pode propor a transação.",
+     "dispositivo": "Lei 9.099/1995, arts. 74 e 76",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a204-b5",
+   "titulo": "Transação penal",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "Lei 9.099/1995, art. 76",
+    "texto": "Art. 76. Havendo representação ou tratando-se de crime de ação penal pública incondicionada, não sendo caso de arquivamento, o Ministério Público poderá propor a aplicação imediata de pena restritiva de direitos ou multas, a ser especificada na proposta.\n§ 2º Não se admitirá a proposta se ficar comprovado:\nI - ter sido o autor da infração condenado, pela prática de crime, à pena privativa de liberdade, por sentença definitiva;\nII - ter sido o agente beneficiado anteriormente, no prazo de cinco anos, pela aplicação de pena restritiva ou multa, nos termos deste artigo;\nIII - não indicarem os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, ser necessária e suficiente a adoção da medida.\n§ 4º Acolhendo a proposta do Ministério Público aceita pelo autor da infração, o Juiz aplicará a pena restritiva de direitos ou multa, que não importará em reincidência, sendo registrada apenas para impedir novamente o mesmo benefício no prazo de cinco anos.\n§ 5º Da sentença prevista no parágrafo anterior caberá a apelação referida no art. 82 desta Lei.\n§ 6º A imposição da sanção de que trata o § 4º deste artigo não constará de certidão de antecedentes criminais, salvo para os fins previstos no mesmo dispositivo, e não terá efeitos civis, cabendo aos interessados propor ação cabível no juízo cível."
+   },
+   "explicacao": "Não houve composição (ou ela não encerra o caso)? O **MP** pode propor a **transação penal**: a aplicação **imediata** de pena **restritiva de direitos ou multa**, **sem processo** e **sem discutir culpa**. O autor aceita com o defensor e o juiz homologa.\n\n**Quando NÃO cabe** (§ 2º):\n- autor já **condenado por crime a pena de prisão**, por sentença definitiva;\n- autor que já recebeu transação nos **últimos 5 anos**;\n- antecedentes, conduta e circunstâncias indicam que a medida **não basta**.\n\n**Efeitos:** a pena **não gera reincidência**, **não aparece** na certidão de antecedentes e **não tem efeito civil**. O registro serve **só** para impedir nova transação em **5 anos**. Da sentença **cabe apelação**, ao contrário da composição civil.\n\n**E se o autor descumprir?** Pela **Súmula Vinculante 35**, a homologação **não faz coisa julgada material**. O MP pode retomar o caso e **oferecer denúncia** ou requisitar inquérito.",
+   "resumo": [
+    "Proposta do MP: pena restritiva ou multa, imediata, sem processo.",
+    "Veda: condenado definitivo a prisão por crime; transação nos últimos 5 anos; circunstâncias desfavoráveis.",
+    "Não gera reincidência nem antecedentes; sem efeito civil.",
+    "Da sentença cabe apelação.",
+    "Descumprida: retoma-se o caso e o MP denuncia (SV 35)."
+   ],
+   "macete": "Transação: aceitou a PENA LEVE, ganhou 5 ANOS de carência.",
+   "pegadinhas": [
+    "Dizer que a transação gera reincidência.",
+    "Dizer que a sentença que homologa a transação é irrecorrível.",
+    "Dizer que, descumprida a transação, a pena vira prisão automaticamente.",
+    "Exigir confissão para a transação penal."
+   ],
+   "questoes": [
+    {
+     "id": "a204-q24",
+     "tipo": "ce",
+     "enunciado": "Na ação penal pública incondicionada, não sendo caso de arquivamento, o Ministério Público poderá propor a aplicação imediata de pena restritiva de direitos ou multa.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 76, caput.",
+     "dispositivo": "Lei 9.099/1995, art. 76",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q25",
+     "tipo": "ce",
+     "enunciado": "A pena aplicada em razão de transação penal importa reincidência e constará da certidão de antecedentes criminais.",
+     "gabarito": "E",
+     "comentario": "Não gera reincidência e não consta da certidão, salvo para impedir novo benefício em cinco anos (§§ 4º e 6º).",
+     "dispositivo": "Lei 9.099/1995, art. 76, §§ 4º e 6º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q26",
+     "tipo": "ce",
+     "enunciado": "Não se admite a proposta de transação penal se o agente tiver sido beneficiado anteriormente, no prazo de cinco anos, pela aplicação de pena restritiva ou multa nos termos da Lei 9.099/1995.",
+     "gabarito": "C",
+     "comentario": "É o art. 76, § 2º, II.",
+     "dispositivo": "Lei 9.099/1995, art. 76, § 2º, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q27",
+     "tipo": "ce",
+     "enunciado": "Descumpridas as cláusulas da transação penal homologada, retoma-se a situação anterior, podendo o Ministério Público oferecer denúncia.",
+     "gabarito": "C",
+     "comentario": "Súmula Vinculante 35: a homologação não faz coisa julgada material.",
+     "dispositivo": "STF, Súmula Vinculante 35",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q28",
+     "tipo": "ce",
+     "enunciado": "Da sentença que homologa a transação penal não cabe recurso.",
+     "gabarito": "E",
+     "comentario": "Cabe a apelação do art. 82 (art. 76, § 5º). Irrecorrível é a sentença da composição civil.",
+     "dispositivo": "Lei 9.099/1995, art. 76, § 5º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q29",
+     "tipo": "ce",
+     "enunciado": "A imposição da sanção decorrente de transação penal não terá efeitos civis, cabendo aos interessados propor a ação cabível no juízo cível.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 76, § 6º.",
+     "dispositivo": "Lei 9.099/1995, art. 76, § 6º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a204-b6",
+   "titulo": "Sem acordo: denúncia oral e o rito sumaríssimo",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "Lei 9.099/1995, arts. 66 e 77",
+    "texto": "Art. 66. A citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado.\nParágrafo único. Não encontrado o acusado para ser citado, o Juiz encaminhará as peças existentes ao Juízo comum para adoção do procedimento previsto em lei.\n\nArt. 77. Na ação penal de iniciativa pública, quando não houver aplicação de pena, pela ausência do autor do fato, ou pela não ocorrência da hipótese prevista no art. 76 desta Lei, o Ministério Público oferecerá ao Juiz, de imediato, denúncia oral, se não houver necessidade de diligências imprescindíveis.\n§ 2º Se a complexidade ou circunstâncias do caso não permitirem a formulação da denúncia, o Ministério Público poderá requerer ao Juiz o encaminhamento das peças existentes, na forma do parágrafo único do art. 66 desta Lei.\n§ 3º Na ação penal de iniciativa do ofendido poderá ser oferecida queixa oral, cabendo ao Juiz verificar se a complexidade e as circunstâncias do caso determinam a adoção das providências previstas no parágrafo único do art. 66 desta Lei."
+   },
+   "explicacao": "Se não houve composição nem transação (porque o autor faltou, recusou ou não tinha direito), o caso segue o **rito sumaríssimo**:\n\n- O MP oferece **denúncia oral**, ali mesmo, com base no **TCO**, se não precisar de diligências imprescindíveis.\n- Na ação privada, a vítima pode oferecer **queixa oral**.\n\n**Quando o caso sai do Juizado e vai para o juízo comum:**\n- **Autor não encontrado para citação.** No Juizado, a citação é **pessoal**; **não há citação por edital**.\n- **Caso complexo** demais para a denúncia no Juizado.\n\nA banca gosta de afirmar que cabe citação por edital no Juizado: **errado**.",
+   "resumo": [
+    "Sem acordo: denúncia oral, com base no TCO.",
+    "Na ação privada: queixa oral.",
+    "Citação pessoal; não há citação por edital no Juizado.",
+    "Autor não encontrado ou caso complexo: peças vão ao juízo comum."
+   ],
+   "macete": "Juizado não procura ninguém por EDITAL: sumiu, vai para o COMUM.",
+   "pegadinhas": [
+    "Admitir citação por edital no Juizado.",
+    "Exigir inquérito policial antes da denúncia oral.",
+    "Dizer que caso complexo deve ser arquivado."
+   ],
+   "questoes": [
+    {
+     "id": "a204-q30",
+     "tipo": "ce",
+     "enunciado": "Não encontrado o acusado para ser citado no Juizado Especial Criminal, o juiz determinará a citação por edital.",
+     "gabarito": "E",
+     "comentario": "Não há citação por edital no Juizado: as peças vão ao juízo comum (art. 66, parágrafo único).",
+     "dispositivo": "Lei 9.099/1995, art. 66, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q31",
+     "tipo": "ce",
+     "enunciado": "Não havendo transação penal, o Ministério Público oferecerá de imediato denúncia oral, se não houver necessidade de diligências imprescindíveis.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 77, caput.",
+     "dispositivo": "Lei 9.099/1995, art. 77",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q32",
+     "tipo": "ce",
+     "enunciado": "Se a complexidade do caso não permitir a formulação da denúncia no Juizado, o Ministério Público poderá requerer o encaminhamento das peças ao juízo comum.",
+     "gabarito": "C",
+     "comentario": "É o art. 77, § 2º.",
+     "dispositivo": "Lei 9.099/1995, art. 77, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q33",
+     "tipo": "ce",
+     "enunciado": "No Juizado Especial Criminal, a ação penal de iniciativa privada exige queixa-crime escrita, sendo vedada a queixa oral.",
+     "gabarito": "E",
+     "comentario": "O art. 77, § 3º, admite queixa oral.",
+     "dispositivo": "Lei 9.099/1995, art. 77, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q34",
+     "tipo": "ce",
+     "enunciado": "No Juizado Especial Criminal, a citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 66, caput.",
+     "dispositivo": "Lei 9.099/1995, art. 66",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a204-b7",
+   "titulo": "Suspensão condicional do processo",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "Lei 9.099/1995, art. 89",
+    "texto": "Art. 89. Nos crimes em que a pena mínima cominada for igual ou inferior a um ano, abrangidas ou não por esta Lei, o Ministério Público, ao oferecer a denúncia, poderá propor a suspensão do processo, por dois a quatro anos, desde que o acusado não esteja sendo processado ou não tenha sido condenado por outro crime, presentes os demais requisitos que autorizariam a suspensão condicional da pena (art. 77 do Código Penal).\n§ 1º Aceita a proposta pelo acusado e seu defensor, na presença do Juiz, este, recebendo a denúncia, poderá suspender o processo, submetendo o acusado a período de prova, sob as seguintes condições:\nI - reparação do dano, salvo impossibilidade de fazê-lo;\nII - proibição de freqüentar determinados lugares;\nIII - proibição de ausentar-se da comarca onde reside, sem autorização do Juiz;\nIV - comparecimento pessoal e obrigatório a juízo, mensalmente, para informar e justificar suas atividades.\n§ 3º A suspensão será revogada se, no curso do prazo, o beneficiário vier a ser processado por outro crime ou não efetuar, sem motivo justificado, a reparação do dano.\n§ 4º A suspensão poderá ser revogada se o acusado vier a ser processado, no curso do prazo, por contravenção, ou descumprir qualquer outra condição imposta.\n§ 5º Expirado o prazo sem revogação, o Juiz declarará extinta a punibilidade.\n§ 6º Não correrá a prescrição durante o prazo de suspensão do processo."
+   },
+   "explicacao": "A **suspensão condicional do processo** (o \"sursis processual\") é diferente da transação em três pontos que a banca troca:\n\n1. **Alcance:** vale para crimes com pena **MÍNIMA de até 1 ano**, estejam ou **não** no Juizado. Ex.: o **furto simples** (1 a 4 anos) não é IMPO, mas admite o sursis processual.\n2. **Momento:** o MP propõe **ao oferecer a denúncia**. Já existe processo: o juiz **recebe a denúncia** e o **suspende**.\n3. **Prazo:** período de prova de **2 a 4 anos**, com condições (reparar o dano, não frequentar certos lugares, não sair da comarca sem autorização, comparecer mensalmente).\n\n**Revogação:** é **obrigatória** se o acusado passa a ser **processado por outro crime** ou não repara o dano sem justificativa; é **facultativa** se for processado por **contravenção** ou descumprir outra condição. Cumprido o prazo, **extingue-se a punibilidade**. Durante a suspensão, **a prescrição não corre**.\n\n**Súmulas:** no concurso de crimes ou crime continuado, soma-se o aumento para ver se a pena mínima passa de 1 ano (STJ 243; STF 723). Se o promotor se recusa a propor, o juiz aplica por analogia o art. 28 do CPP e leva a questão ao órgão superior do MP (STF 696).",
+   "resumo": [
+    "Pena mínima de até 1 ano, dentro ou fora do Juizado.",
+    "Proposta com a denúncia; o juiz recebe e suspende.",
+    "Período de prova de 2 a 4 anos.",
+    "Revoga obrigatoriamente: processo por outro crime ou não reparar o dano.",
+    "Revoga facultativamente: contravenção ou outra condição.",
+    "Prescrição não corre; cumprido, extingue a punibilidade."
+   ],
+   "macete": "TRANSAÇÃO olha a MÁXIMA (até 2). SURSIS olha a MÍNIMA (até 1).",
+   "pegadinhas": [
+    "Usar a pena máxima para a suspensão condicional do processo.",
+    "Dizer que a suspensão só vale para infrações de menor potencial.",
+    "Trocar a revogação obrigatória pela facultativa.",
+    "Dizer que a prescrição corre durante a suspensão."
+   ],
+   "questoes": [
+    {
+     "id": "a204-q35",
+     "tipo": "ce",
+     "enunciado": "A suspensão condicional do processo é cabível nos crimes em que a pena mínima cominada for igual ou inferior a um ano, ainda que não sejam infrações de menor potencial ofensivo.",
+     "gabarito": "C",
+     "comentario": "O art. 89 alcança crimes \"abrangidas ou não por esta Lei\".",
+     "dispositivo": "Lei 9.099/1995, art. 89",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q36",
+     "tipo": "ce",
+     "enunciado": "O período de prova da suspensão condicional do processo é de um a dois anos.",
+     "gabarito": "E",
+     "comentario": "É de dois a quatro anos.",
+     "dispositivo": "Lei 9.099/1995, art. 89",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q37",
+     "tipo": "ce",
+     "enunciado": "A suspensão condicional do processo será obrigatoriamente revogada se, no curso do prazo, o beneficiário vier a ser processado por contravenção.",
+     "gabarito": "E",
+     "comentario": "Por contravenção a revogação é facultativa (§ 4º). É obrigatória quando processado por outro crime ou se não reparar o dano sem motivo (§ 3º).",
+     "dispositivo": "Lei 9.099/1995, art. 89, §§ 3º e 4º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q38",
+     "tipo": "ce",
+     "enunciado": "Durante o prazo de suspensão condicional do processo, não correrá a prescrição.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 89, § 6º.",
+     "dispositivo": "Lei 9.099/1995, art. 89, § 6º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q39",
+     "tipo": "ce",
+     "enunciado": "Expirado o prazo da suspensão condicional do processo sem revogação, o juiz declarará extinta a punibilidade.",
+     "gabarito": "C",
+     "comentario": "Literalidade do art. 89, § 5º.",
+     "dispositivo": "Lei 9.099/1995, art. 89, § 5º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a204-q40",
+     "tipo": "ce",
+     "enunciado": "Furto simples, com pena de reclusão de um a quatro anos, não admite suspensão condicional do processo, por não ser infração de menor potencial ofensivo.",
+     "gabarito": "E",
+     "comentario": "O critério da suspensão é a pena mínima de até um ano, e não a natureza de menor potencial. O furto simples admite o benefício.",
+     "dispositivo": "Lei 9.099/1995, art. 89; CP, art. 155",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a204-b8",
+   "titulo": "Acordo de não persecução penal (ANPP)",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, art. 28-A",
+    "texto": "Art. 28-A. Não sendo caso de arquivamento e tendo o investigado confessado formal e circunstancialmente a prática de infração penal sem violência ou grave ameaça e com pena mínima inferior a 4 (quatro) anos, o Ministério Público poderá propor acordo de não persecução penal, desde que necessário e suficiente para reprovação e prevenção do crime, mediante as seguintes condições ajustadas cumulativa e alternativamente:\nI - reparar o dano ou restituir a coisa à vítima, exceto na impossibilidade de fazê-lo;\nII - renunciar voluntariamente a bens e direitos indicados pelo Ministério Público como instrumentos, produto ou proveito do crime;\nIII - prestar serviço à comunidade ou a entidades públicas por período correspondente à pena mínima cominada ao delito diminuída de um a dois terços, em local a ser indicado pelo juízo da execução, na forma do art. 46 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal);\nIV - pagar prestação pecuniária, a ser estipulada nos termos do art. 45 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a entidade pública ou de interesse social, a ser indicada pelo juízo da execução, que tenha, preferencialmente, como função proteger bens jurídicos iguais ou semelhantes aos aparentemente lesados pelo delito; ou\nV - cumprir, por prazo determinado, outra condição indicada pelo Ministério Público, desde que proporcional e compatível com a infração penal imputada.\n§ 1º Para aferição da pena mínima cominada ao delito a que se refere o caput deste artigo, serão consideradas as causas de aumento e diminuição aplicáveis ao caso concreto.\n§ 2º O disposto no caput deste artigo não se aplica nas seguintes hipóteses:\nI - se for cabível transação penal de competência dos Juizados Especiais Criminais, nos termos da lei;\nII - se o investigado for reincidente ou se houver elementos probatórios que indiquem conduta criminal habitual, reiterada ou profissional, exceto se insignificantes as infrações penais pretéritas;\nIII - ter sido o agente beneficiado nos 5 (cinco) anos anteriores ao cometimento da infração, em acordo de não persecução penal, transação penal ou suspensão condicional do processo; e\nIV - nos crimes praticados no âmbito de violência doméstica ou familiar, ou praticados contra a mulher por razões da condição de sexo feminino, em favor do agressor.\n§ 9º A vítima será intimada da homologação do acordo de não persecução penal e de seu descumprimento.\n§ 11. O descumprimento do acordo de não persecução penal pelo investigado também poderá ser utilizado pelo Ministério Público como justificativa para o eventual não oferecimento de suspensão condicional do processo.\n§ 12. A celebração e o cumprimento do acordo de não persecução penal não constarão de certidão de antecedentes criminais, exceto para os fins previstos no inciso III do § 2º deste artigo.\n§ 13. Cumprido integralmente o acordo de não persecução penal, o juízo competente decretará a extinção de punibilidade.\n§ 14. No caso de recusa, por parte do Ministério Público, em propor o acordo de não persecução penal, o investigado poderá requerer a remessa dos autos a órgão superior, na forma do art. 28 deste Código."
+   },
+   "explicacao": "O **ANPP** veio com o pacote anticrime (Lei 13.964/2019) e é a pergunta preferida do Cebraspe nesta matéria. Acontece **antes da denúncia**, ainda na fase de investigação.\n\n**Requisitos (todos juntos):**\n- não ser caso de **arquivamento**;\n- **confissão formal e circunstanciada**;\n- crime **sem violência ou grave ameaça** à pessoa (violência contra **coisa** não impede);\n- **pena mínima inferior a 4 anos**, já contando **causas de aumento e de diminuição** do caso concreto.\n\n**Não cabe:** se couber **transação penal**; se o investigado for **reincidente** ou criminoso habitual (salvo infrações passadas **insignificantes**); se teve ANPP, transação ou sursis processual nos **5 anos anteriores**; e na **violência doméstica ou contra a mulher por razões de gênero**.\n\n**Condições:** reparar o dano, perder instrumentos e proveito do crime, **serviço à comunidade pela pena mínima reduzida de 1/3 a 2/3**, prestação pecuniária e outra condição proporcional.\n\n**Quem manda:** só o **MP propõe**. O juiz **homologa ou recusa**, mas **não impõe** o acordo, e o STF e o STJ dizem que **não é direito subjetivo** do investigado. Se o MP recusar, o investigado pede **remessa ao órgão superior do MP** (§ 14). A **vítima é intimada** da homologação e do descumprimento. Cumprido, **extingue-se a punibilidade**, sem reincidência nem antecedentes.",
+   "resumo": [
+    "Antes da denúncia; exige confissão formal e circunstanciada.",
+    "Sem violência ou grave ameaça; pena mínima inferior a 4 anos (com aumentos e diminuições).",
+    "Não cabe: transação cabível, reincidente, benefício nos últimos 5 anos, violência doméstica ou de gênero.",
+    "Serviço comunitário: pena mínima reduzida de 1/3 a 2/3.",
+    "Só o MP propõe; juiz não impõe; recusa vai ao órgão superior do MP.",
+    "Cumprido: extinção da punibilidade, sem reincidência."
+   ],
+   "macete": "ANPP = CONFESSOU, SEM VIOLÊNCIA, MÍNIMA MENOR QUE QUATRO.",
+   "pegadinhas": [
+    "Dizer que o juiz pode obrigar o MP a propor o acordo.",
+    "Dizer que o ANPP é direito subjetivo do investigado.",
+    "Admitir ANPP em crime com grave ameaça.",
+    "Contar o serviço comunitário pela pena mínima inteira.",
+    "Dizer que a vítima pode propor o acordo."
+   ],
+   "questoes": [
+    {
+     "id": "a204-q41",
+     "tipo": "ce",
+     "enunciado": "Não se admite a oferta de acordo de não persecução penal ao investigado reincidente, ainda que insignificante a infração penal pretérita.",
+     "gabarito": "E",
+     "comentario": "O art. 28-A, § 2º, II, ressalva as infrações pretéritas insignificantes: nesse caso o ANPP é admissível.",
+     "dispositivo": "CPP, art. 28-A, § 2º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PGE-RN · Procurador do Estado · 2024 (adaptada)"
+     }
+    },
+    {
+     "id": "a204-q42",
+     "tipo": "ce",
+     "enunciado": "Segundo o entendimento do STJ, a possibilidade de oferecimento do acordo de não persecução penal é conferida exclusivamente ao Ministério Público, não cabendo ao Poder Judiciário determinar ao parquet que o faça.",
+     "gabarito": "C",
+     "comentario": "Recusada a proposta, o investigado pode pedir remessa ao órgão superior do MP (§ 14). O juiz não impõe o acordo.",
+     "dispositivo": "CPP, art. 28-A, § 14",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SC · Promotor de Justiça · 2023"
+     }
+    },
+    {
+     "id": "a204-q43",
+     "tipo": "me",
+     "enunciado": "Quanto ao acordo de não persecução penal, assinale a opção correta.",
+     "gabarito": "B",
+     "comentario": "É o § 2º, III. Só a violência contra a pessoa impede o ANPP; a vítima não pode propô-lo; não é direito subjetivo; e a execução cabe ao juízo da execução indicado na homologação.",
+     "dispositivo": "CPP, art. 28-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJDFT · Juiz de Direito · 2023"
+     },
+     "opcoes": [
+      "É incabível quando a infração é cometida com violência contra coisa, ainda que a pena mínima seja inferior a quatro anos.",
+      "Se o agente realizou transação penal nos cinco anos anteriores ao cometimento da infração, não pode ser beneficiado por ANPP.",
+      "Recusado o acordo pelo Ministério Público, a vítima, por meio de advogado, pode propô-lo ao investigado.",
+      "Os tribunais superiores reconhecem o ANPP como direito subjetivo do investigado.",
+      "A execução das condições compete, em qualquer hipótese, ao juízo do atual domicílio do investigado."
+     ]
+    },
+    {
+     "id": "a204-q44",
+     "tipo": "me",
+     "enunciado": "No que se refere ao acordo de não persecução penal, assinale a opção correta.",
+     "gabarito": "B",
+     "comentario": "Reproduz o inciso III. O juiz não assume a proposta; cabível a transação, não cabe ANPP; e a prestação pecuniária é condição prevista no inciso IV.",
+     "dispositivo": "CPP, art. 28-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Prefeitura de Boa Vista · Guarda Civil Municipal · 2023"
+     },
+     "opcoes": [
+      "Preenchidos os requisitos, se o Ministério Público se recusar a oferecer o acordo, a atribuição será transferida ao juiz.",
+      "Uma das condições legais é a prestação de serviços à comunidade pelo tempo correspondente à pena mínima cominada ao delito reduzida de um a dois terços.",
+      "Ainda que cabível a transação penal, admite-se o ANPP por ser medida mais favorável.",
+      "É vedada a prestação pecuniária como condição do ANPP."
+     ]
+    },
+    {
+     "id": "a204-q45",
+     "tipo": "me",
+     "enunciado": "Com relação ao acordo de não persecução penal, assinale a opção correta.",
+     "gabarito": "C",
+     "comentario": "É o § 1º. Violência doméstica veda o ANPP; a vítima é intimada (§ 9º); o juiz pode recusar a homologação (§ 7º); e o descumprimento pode justificar a não oferta do sursis processual (§ 11).",
+     "dispositivo": "CPP, art. 28-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · Oficial · 2023"
+     },
+     "opcoes": [
+      "Admite-se ANPP em crimes praticados no âmbito de violência doméstica ou familiar.",
+      "É dispensável a intimação da vítima na homologação do ANPP.",
+      "Para aferir a pena mínima, consideram-se as causas de aumento e de diminuição aplicáveis ao caso concreto.",
+      "Não se admite a recusa de homologação pelo juiz.",
+      "O descumprimento do ANPP não pode ser usado pelo Ministério Público para não oferecer suspensão condicional do processo."
+     ]
+    },
+    {
+     "id": "a204-q46",
+     "tipo": "ce",
+     "enunciado": "Preenchidos os requisitos legais, o Ministério Público poderá propor acordo de não persecução penal, oferecendo, como uma das obrigações do investigado, prestação de serviço à comunidade ou a entidades públicas por período correspondente à pena mínima cominada ao delito.",
+     "gabarito": "E",
+     "comentario": "O período é o da pena mínima diminuída de um a dois terços (inciso III).",
+     "dispositivo": "CPP, art. 28-A, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PGDF · Procurador · 2022"
+     }
+    },
+    {
+     "id": "a204-q47",
+     "tipo": "me",
+     "enunciado": "Em relação ao acordo de não persecução penal, assinale a opção correta.",
+     "gabarito": "C",
+     "comentario": "O caput exige infração sem violência ou grave ameaça. Não há dever de notificar a recusa, o juiz não impõe o acordo, não é direito subjetivo e o ANPP alcança também fatos anteriores à lei.",
+     "dispositivo": "CPP, art. 28-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-AC · Promotor de Justiça · 2022"
+     },
+     "opcoes": [
+      "O Ministério Público é obrigado a notificar o investigado no caso de recusa.",
+      "O magistrado pode determinar compulsoriamente que o Ministério Público ofereça o acordo se verificar os requisitos.",
+      "Não é cabível o ANPP em crime cometido com grave ameaça, ainda que a pena mínima seja inferior a quatro anos.",
+      "O ANPP constitui direito subjetivo do investigado.",
+      "O ANPP só se aplica a fatos posteriores à Lei 13.964/2019."
+     ]
+    },
+    {
+     "id": "a204-q48",
+     "tipo": "me",
+     "enunciado": "Não sendo oferecido o ANPP pelo promotor, quando em uma primeira análise ele é cabível, deve o defensor público",
+     "gabarito": "D",
+     "comentario": "É o § 14: remessa ao órgão superior do MP, que dá a palavra final dentro da instituição.",
+     "dispositivo": "CPP, art. 28-A, § 14",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-SE · Defensor Público · 2022"
+     },
+     "opcoes": [
+      "requerer ao juiz que ofereça o acordo.",
+      "requerer a remessa dos autos ao órgão superior do Ministério Público, cuja decisão permitirá novo recurso ao Tribunal de Justiça.",
+      "requerer ao juiz que obrigue o promotor a oferecê-lo.",
+      "requerer a remessa dos autos ao órgão superior do Ministério Público, sendo irrecorrível a decisão desse órgão.",
+      "interpor embargos de declaração da decisão do promotor."
+     ]
+    },
+    {
+     "id": "a204-q49",
+     "tipo": "me",
+     "enunciado": "Sobre o acordo de não persecução penal previsto no CPP, assinale a opção correta.",
+     "gabarito": "E",
+     "comentario": "A vedação do § 2º, IV, só alcança a violência doméstica ou familiar e o crime contra a mulher por razões da condição de sexo feminino. Fora disso, o ANPP cabe, com intimação da vítima (§ 9º).",
+     "dispositivo": "CPP, art. 28-A, §§ 2º, IV, e 9º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-PI · Defensor Público · 2022"
+     },
+     "opcoes": [
+      "Admite-se o ANPP quando o investigado confessar crime com violência ou grave ameaça, desde que a pena não ultrapasse quatro anos.",
+      "O descumprimento não pode impedir a proposta de suspensão condicional do processo.",
+      "Pode ser proposto a quem não tenha direito à transação penal por já ter sido beneficiado por ela há menos de cinco anos.",
+      "O juiz que reconhecer a insuficiência das condições remeterá incontinenti os autos ao procurador-geral para reformular a proposta.",
+      "É admissível em crimes cometidos contra vítima do sexo feminino, devendo a vítima ser intimada da homologação e de eventual descumprimento."
+     ]
+    },
+    {
+     "id": "a204-q50",
+     "tipo": "ce",
+     "enunciado": "Presentes os requisitos para a realização do acordo de não persecução penal, a autoridade judiciária poderá impor ao Ministério Público a obrigação de ofertar o acordo.",
+     "gabarito": "E",
+     "comentario": "O juiz não impõe o acordo. A recusa do MP só pode ser revista pelo órgão superior do próprio MP (§ 14).",
+     "dispositivo": "CPP, art. 28-A, § 14",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RS · Defensor Público · 2022"
+     }
+    },
+    {
+     "id": "a204-q51",
+     "tipo": "ce",
+     "enunciado": "Cumprido integralmente o acordo de não persecução penal, o juiz declarará a extinção da punibilidade, não podendo esse acordo ser utilizado em futuro processo para fins de reincidência.",
+     "gabarito": "C",
+     "comentario": "Cumprido o acordo, extingue-se a punibilidade (§ 13), sem efeito de condenação. Ele só consta para impedir novo benefício em cinco anos (§ 12).",
+     "dispositivo": "CPP, art. 28-A, §§ 12 e 13",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · SERIS-AL · Agente Penitenciário · 2021"
+     }
+    },
+    {
+     "id": "a204-q52",
+     "tipo": "ce",
+     "enunciado": "O acordo de não persecução penal terá cabimento quando estiverem presentes os requisitos para a denúncia por crime cuja pena mínima cominada seja inferior a quatro anos, independentemente de este ter sido praticado com violência ou grave ameaça, quando o autor tiver confessado o crime e as condições forem suficientes para a reprovação e prevenção do crime.",
+     "gabarito": "E",
+     "comentario": "O crime não pode ter sido praticado com violência ou grave ameaça (caput).",
+     "dispositivo": "CPP, art. 28-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SC · Promotor de Justiça · 2021"
+     }
+    },
+    {
+     "id": "a204-q53",
+     "tipo": "ce",
+     "enunciado": "A confissão formal e circunstanciada do investigado é um dos requisitos para a propositura de acordo de não persecução penal pelo Ministério Público.",
+     "gabarito": "C",
+     "comentario": "Exigência expressa do caput do art. 28-A.",
+     "dispositivo": "CPP, art. 28-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DEPEN · Agente Federal de Execução Penal · 2021"
+     }
+    }
+   ]
+  }
+ ]
+}

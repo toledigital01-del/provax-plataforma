@@ -6,7 +6,7 @@
 // Lista da PRF: provas objetivas do edital de 2021. Nomes das disciplinas conferidos no texto do edital; blocos e número de questões,
 // em notícia da Folha Dirigida (03/12/2026): conferir o número no edital oficial antes de vender.
 // Ids de questão têm de seguir o padrão a<número>-q<número> (caderno, avisos de erro e banco dependem dele): Trânsito usa a1 a a99,
-// Direito Penal a101 em diante; flashcards de Penal c9001 em diante.
+// Direito Penal a101 em diante, Direito Processual Penal a201 em diante; flashcards de Penal c9001 em diante, de Processo Penal c7001 em diante.
 
 export const CURSOS = [
   {
@@ -40,7 +40,7 @@ export const CURSOS = [
           { nome: 'Direito Administrativo' },
           { nome: 'Direito Constitucional' },
           { nome: 'Direito Penal', id: 'direito-penal' },
-          { nome: 'Direito Processual Penal' },
+          { nome: 'Direito Processual Penal', id: 'direito-processual-penal' },
           { nome: 'Legislação Especial' },
           { nome: 'Direitos Humanos' },
         ],

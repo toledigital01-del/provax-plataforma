@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Prova X · Curso PRF completo</title>
-<meta name="description" content="Curso para o concurso da Polícia Rodoviária Federal: aulas a partir do texto da lei, questões comentadas, simulados, revisão espaçada, podcast e treino do TAF. Legislação de Trânsito e Direito Penal prontos. 7 dias grátis." />
+<meta name="description" content="Curso para o concurso da Polícia Rodoviária Federal: aulas de cada disciplina do edital, com o texto da lei nas matérias jurídicas, questões comentadas, simulados, revisão espaçada, podcast e treino do TAF. Legislação de Trânsito e Direito Penal prontos. 7 dias grátis." />
 <link rel="canonical" href="https://www.provaxai.com.br/prf/" />
 <meta name="theme-color" content="#0a1f44" />
 <meta property="og:type" content="website" />
@@ -606,6 +606,10 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
 .edital-legenda{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:1rem 0 0;font-size:.78rem;color:var(--suave);font-weight:600}
 .edital-legenda span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:#e4e1d8;margin-right:.4rem;vertical-align:-1px}
 .edital-legenda .ok::before{background:var(--amarelo)}
+.edital li.andamento{background:#fff6d6;color:#1a1300;font-weight:700;box-shadow:inset 0 0 0 1.5px var(--amarelo)}
+.edital li.andamento::before{content:"◐";margin-right:.35rem}
+.edital-legenda .meio::before{background:#fff6d6;box-shadow:inset 0 0 0 1.5px var(--amarelo)}
+.disc.disc-andamento{border-top-style:dashed}
 .heroi .link-aula{color:#cfd8ee}
 @media(max-width:899px){.edital{margin-top:.4rem}}
 /* PRF completo: disciplinas prontas */
@@ -649,7 +653,7 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
     <div>
       <span class="etiqueta entra"><i></i>Concurso PRF · Curso completo</span>
       <h1 class="entra" style="--d:.08s">O concurso da <span style="white-space:nowrap"><span class="placa">PRF</span>,</span> disciplina por disciplina, <em>num app só.</em></h1>
-      <p class="sub entra" style="--d:.14s">Aulas a partir do <b>texto da lei</b>, questões comentadas no estilo da banca, simulados, revisão no dia certo e o <b>treino do TAF</b>. Cada disciplina nova entra na sua assinatura, sem pagar a mais.</p>
+      <p class="sub entra" style="--d:.14s">Aulas curtas de cada disciplina do edital, com o <b>texto da lei</b> nas matérias jurídicas, questões comentadas no estilo da banca, simulados, revisão no dia certo e o <b>treino do TAF</b>. Cada disciplina nova entra na sua assinatura, sem pagar a mais.</p>
       <div class="acoes entra" style="--d:.18s">
         <a class="btn btn-amarelo btn-teste" href="https://plataforma.provaxai.com.br/#/teste"><span class="btn-teste-tx">Liberar 7 dias grátis</span><small>Sem cartão e sem cobrança automática</small></a>
         <a class="link-aula" href="#planos">ou veja o preço <span aria-hidden="true">↓</span></a>
@@ -671,7 +675,7 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
           <li>Direito Administrativo</li>
           <li>Direito Constitucional</li>
           <li class="pronta">Direito Penal</li>
-          <li>Direito Processual Penal</li>
+          <li class="andamento">Direito Processual Penal</li>
           <li>Legislação Especial</li>
           <li>Direitos Humanos</li>
         </ul>
@@ -688,7 +692,7 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
           <li>Língua Estrangeira (Inglês ou Espanhol)</li>
         </ul>
       </div>
-      <p class="edital-legenda"><span class="ok">Pronta para estudar</span><span>Em preparação</span></p>
+      <p class="edital-legenda"><span class="ok">Pronta para estudar</span><span class="meio">Primeiras aulas liberadas</span><span>Em preparação</span></p>
     </aside>
   </div>
   <div class="estrada" aria-hidden="true"><div class="pista"><div class="faixa"></div></div></div>
@@ -697,8 +701,8 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
 <!-- NÚMEROS -->
 <div class="numeros">
   <div class="wrap">
-    <div class="num"><strong data-n="69">69</strong><span>aulas prontas</span></div>
-    <div class="num"><strong data-n="6900" data-suf="+">6.900+</strong><span>questões com gabarito</span></div>
+    <div class="num"><strong data-n="75">75</strong><span>aulas prontas</span></div>
+    <div class="num"><strong data-n="7000" data-suf="+">7.000+</strong><span>questões com gabarito</span></div>
     <div class="num"><strong data-n="2000" data-suf="+">2.000+</strong><span>flashcards para revisar</span></div>
     <div class="num"><strong data-n="66">66</strong><span>episódios de podcast</span></div>
   </div>
@@ -733,8 +737,18 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
           <li>Simulado de cada aula</li>
         </ul>
       </article>
+      <article class="disc disc-andamento rv" style="--d:.16s">
+        <p class="disc-bloco">Bloco 3 · em produção</p>
+        <h3>Direito Processual Penal</h3>
+        <p>Ação penal, provas, investigação e prisão, a partir do texto do CPP. As aulas são liberadas conforme ficam prontas.</p>
+        <ul>
+          <li><b>6</b> de 14 aulas liberadas</li>
+          <li><b>280+</b> questões comentadas</li>
+          <li><b>101</b> flashcards</li>
+        </ul>
+      </article>
     </div>
-    <p class="disc-nota rv">As outras 12 disciplinas estão em preparação. A ordem segue o peso de cada uma na prova. O edital de 2021 é o mais recente; o próximo pode mudar a lista.</p>
+    <p class="disc-nota rv">Direito Processual Penal já tem as primeiras aulas liberadas, e as outras 11 disciplinas estão em preparação. A ordem segue o peso de cada uma na prova. O edital de 2021 é o mais recente; o próximo pode mudar a lista.</p>
   </div>
 </section>
 
@@ -751,17 +765,17 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
         </ul>
       </li>
       <li class="passo rv">
-        <h3><b aria-hidden="true">2</b><span>Estude</span><small>entenda a lei, um bloco por vez</small></h3>
+        <h3><b aria-hidden="true">2</b><span>Estude</span><small>entenda a matéria, um tópico por vez</small></h3>
         <ul>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><div><h4>Aulas em trilha</h4><p>Do básico ao detalhe que cai, sempre a partir da lei.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><div><h4>Aulas em trilha</h4><p>Do básico ao detalhe que cai. Nas matérias jurídicas, a partir do texto da lei.</p></div></li>
           <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><div><h4>Radar da prova</h4><p>O que mais cai e as pegadinhas da banca.</p></div></li>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><div><h4>Busca na lei</h4><p>Digite “cinto” ou “legítima defesa” e ache o trecho.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><div><h4>Busca rápida</h4><p>Digite “cinto” ou “legítima defesa” e ache o trecho.</p></div></li>
         </ul>
       </li>
       <li class="passo rv">
         <h3><b aria-hidden="true">3</b><span>Treine</span><small>tente lembrar, mesmo errando</small></h3>
         <ul>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg></span><div><h4>Mais de 6.900 questões</h4><p>Gabarito comentado, com o artigo da lei.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg></span><div><h4>Mais de 7.000 questões</h4><p>Gabarito comentado e, nas matérias jurídicas, o artigo da lei.</p></div></li>
           <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span><div><h4>Simulados com cronômetro</h4><p>No ritmo da prova: item errado anula um certo.</p></div></li>
           <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></svg></span><div><h4>Tabela de infrações</h4><p>Em trânsito: 235 infrações com busca.</p></div></li>
         </ul>
@@ -788,7 +802,7 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
 <section class="taf" id="taf">
   <div class="wrap">
     <p class="rotulo rv">Treino do TAF incluso</p>
-    <h2 class="rv" style="--d:.05s">Estude a lei <em>e treine o TAF no mesmo app.</em></h2>
+    <h2 class="rv" style="--d:.05s">Estude as matérias <em>e treine o TAF no mesmo app.</em></h2>
     <p class="lead rv" style="--d:.1s">São 5 testes eliminatórios: barra fixa, shuttle run, impulsão horizontal, abdominal e corrida de 12 minutos. No edital de 2021, o mínimo era 2,0 em cada um e média 3,0. O app mostra onde você está, como fazer cada teste e monta o treino até a prova.</p>
   </div>
 
@@ -889,13 +903,13 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
     <h2 class="rv" style="--d:.05s">Perguntas <em>frequentes</em></h2>
     <div class="perguntas rv" style="--d:.1s">
       <details><summary>Posso testar antes de pagar?</summary><p>Pode. Crie a sua conta grátis no app e libere <strong>7 dias de acesso completo</strong>, sem cartão e sem cobrança automática: no oitavo dia você volta para o plano grátis, com o seu progresso guardado. A primeira aula de cada disciplina é grátis sempre. Depois de assinar, ainda tem 7 dias de garantia.</p></details>
-      <details><summary>Quais disciplinas já estão prontas?</summary><p>Legislação de Trânsito (55 aulas) e Direito Penal (14 aulas). As outras 12 disciplinas do edital estão em preparação e entram na sua assinatura assim que forem liberadas, sem custo a mais.</p></details>
+      <details><summary>Quais disciplinas já estão prontas?</summary><p>Legislação de Trânsito (55 aulas) e Direito Penal (14 aulas) estão completas. Direito Processual Penal já tem as seis primeiras aulas liberadas, e as outras chegam conforme ficam prontas. As outras 11 disciplinas do edital estão em preparação e entram na sua assinatura assim que forem liberadas, sem custo a mais.</p></details>
       <details><summary>Como funciona a assinatura?</summary><p>Você escolhe o plano mensal (R$&nbsp;29,90 por mês) ou o anual (R$&nbsp;197,00 por 12 meses). A cobrança é feita pela Hotmart e se renova sozinha no fim de cada período. Para parar, é só cancelar a assinatura na Hotmart; o acesso continua até o fim do período já pago.</p></details>
       <details><summary>E se eu não gostar?</summary><p>Nos primeiros 7 dias depois de assinar, você pode pedir o reembolso total pela Hotmart. Veja a <a href="https://plataforma.provaxai.com.br/#/reembolso">política de reembolso</a>.</p></details>
       <details><summary>Como libero o acesso depois de pagar?</summary><p>Crie a sua conta grátis no app com o <strong>mesmo e-mail da compra</strong> e confirme o e-mail. O acesso é liberado automaticamente, em poucos minutos.</p></details>
       <details><summary>Já tenho o curso de Legislação de Trânsito. É o mesmo?</summary><p>Não. O curso de Legislação de Trânsito é outro produto, com outro app e pagamento único. O PRF completo é uma assinatura que já traz Legislação de Trânsito junto com as outras disciplinas.</p></details>
       <details><summary>É oficial da PRF?</summary><p>Não. O Prova X é um produto independente, sem ligação com a PRF, com bancas ou com qualquer órgão público. O nome do concurso aparece só para indicar o assunto.</p></details>
-      <details><summary>Isso garante a minha aprovação?</summary><p>Nenhum material garante. O Prova X organiza o seu estudo e treina com método, mas o resultado depende de você. Confira sempre o texto oficial vigente da lei e o edital do seu concurso.</p></details>
+      <details><summary>Isso garante a minha aprovação?</summary><p>Nenhum material garante. O Prova X organiza o seu estudo e treina com método, mas o resultado depende de você. Confira sempre o edital do seu concurso e, nas matérias jurídicas, o texto oficial vigente da lei.</p></details>
       <details><summary>Funciona no celular e sem internet?</summary><p>Funciona no celular e no computador. Instale na tela inicial e abra uma vez com internet: as aulas ficam guardadas no aparelho, e quem assina também guarda as aulas pagas. O progresso sincroniza quando a conexão voltar. Veja <a href="https://plataforma.provaxai.com.br/#/instalar">como instalar</a>.</p></details>
     </div>
   </div>
@@ -926,7 +940,7 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
       <a href="https://plataforma.provaxai.com.br/#/instalar">Como instalar</a>
       <a href="mailto:contato@provaxai.com.br">Contato</a>
     </nav>
-    <p class="aviso">O Prova X é um produto independente e <strong>não tem ligação com a Polícia Rodoviária Federal, com bancas organizadoras ou com órgãos públicos</strong>, nem é aprovado ou recomendado por eles. O conteúdo ajuda no estudo, não garante aprovação e deve ser conferido com o texto oficial vigente da legislação. Pagamentos e assinaturas são processados pela Hotmart.</p>
+    <p class="aviso">O Prova X é um produto independente e <strong>não tem ligação com a Polícia Rodoviária Federal, com bancas organizadoras ou com órgãos públicos</strong>, nem é aprovado ou recomendado por eles. O conteúdo ajuda no estudo e não garante aprovação. Nas matérias jurídicas, confira sempre o texto oficial vigente da legislação. Pagamentos e assinaturas são processados pela Hotmart.</p>
     <p class="aviso">Ilustrações de exercícios: <a href="https://repdb.co" rel="nofollow noopener" target="_blank">Exercise data by RepDB (repdb.co)</a></p>
   </div>
 </footer>

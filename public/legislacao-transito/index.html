@@ -415,7 +415,20 @@ footer a:hover{color:var(--amarelo-2)}
 #demo .q-nota small{font-size:.38em;font-weight:700;color:#56627c}
 #demo .q-conta{margin:0;font-size:.82rem;color:#56627c}
 #demo .q-msg{margin:.2rem 0 .3rem;font-size:.9rem;line-height:1.45;color:#131b2d}
-#demo .q-refazer{align-self:center;min-height:40px;border:0;background:none;font:inherit;font-weight:700;font-size:.82rem;color:#284f93;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#demo .q-nota:focus{outline:0}
+#demo .q-nota{scroll-margin-top:140px}
+#demo .q-form{display:flex;flex-direction:column;gap:.55rem;margin:0}
+#demo .q-form input[type=email],#demo .q-form input[type=tel]{box-sizing:border-box;width:100%;min-height:46px;padding:.6rem .8rem;border:1.5px solid #9fb0d0;border-radius:12px;font:inherit;font-size:1rem;background:#fff;color:#131b2d}
+#demo .q-form .q-btn{width:100%}
+#demo .q-form .q-btn:disabled{opacity:.7;cursor:default}
+#demo .q-aceite{display:flex;gap:.55rem;align-items:flex-start;text-align:left;font-size:.76rem;line-height:1.35;color:#46536d;cursor:pointer}
+#demo .q-aceite input{width:20px;height:20px;flex:none;margin:0;accent-color:#0e2a55}
+#demo .q-erro{margin:0;font-size:.82rem;font-weight:700;color:#b0332b}
+#demo .q-priv{margin:0;font-size:.72rem;color:#56627c}
+#demo .q-priv a{color:inherit}
+#demo .q-links{display:flex;flex-wrap:wrap;justify-content:center;column-gap:1rem;margin:0}
+#demo .q-links a,#demo .q-links button{display:inline-flex;align-items:center;min-height:40px;padding:0;border:0;background:none;font:inherit;font-weight:700;font-size:.8rem;color:#284f93;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#teste.no-resultado .cel{transform:none}
 #demo.respondida .alvo{background:rgba(244,183,10,.6);border-radius:4px;padding:0 .15em}
 
 /* ---------- página enxuta ---------- */
@@ -1157,8 +1170,9 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
 // Contador simples, sem cookies e sem identificar ninguém: quantas pessoas veem o teste, começam, terminam, clicam e tocam o podcast.
 // Cada tipo de evento conta uma vez por visita. Tabela public.eventos_landing (supabase/migracoes/0003). Respeita "Não rastrear".
 var PX_EV='https://lcojdyrlvsmyehtqrpqp.supabase.co/rest/v1/eventos_landing',PX_CH='sb_publishable_wm5Y8eFatqwfssYKtiLuBw_xzQtRCz0';
+var PX_LEAD=PX_EV.replace('/eventos_landing','/rpc/registrar_lead');
 function pxReg(ev,valor){
-  if(ev==='teste_terminou'){try{if(window.pxMeta)window.pxMeta('Lead')}catch(e){}}
+  if(ev==='teste_terminou'){try{if(window.pxMeta)window.pxMeta('TesteConcluido')}catch(e){}}
   try{
     if(navigator.doNotTrack==='1'||window.doNotTrack==='1')return;
     var k='px_ev_'+ev; if(sessionStorage.getItem(k))return; sessionStorage.setItem(k,'1');
@@ -1194,7 +1208,7 @@ function pxReg(ev,valor){
   }
   function responder(r){
     pxReg('teste_comecou');
-    if(!window._pxIni){window._pxIni=1;try{if(window.pxMeta)window.pxMeta('Aula1Iniciada')}catch(e){}}
+    if(!window._pxIni){window._pxIni=1;try{if(window.pxMeta)window.pxMeta('TesteIniciado')}catch(e){}}
     var it=ITENS[i],ok=r===it.g,titulo,cls='';
     if(r==='B'){br++;titulo='Em branco'}
     else if(ok){ac++;titulo='Você acertou';cls='acerto'}
@@ -1224,17 +1238,69 @@ function pxReg(ev,valor){
     p.addEventListener('click',function(){ if(ultimo){fim()} else {i++;item()} });
     ex.insertAdjacentElement('afterend',p); p.focus({preventScroll:true});
   }
+  // Resultado: acertos em destaque, um convite (Aula 1 grátis) e o e-mail, sem senha. O e-mail vai para public.leads
+  // pela mesma função do app (registrar_lead). "Lead" no Pixel só conta quando o e-mail é gravado.
   function fim(){
-    var nota=Math.max(0,ac-er),txt;
+    var nota=Math.max(0,ac-er),total=ITENS.length,origem='',enviando=false;
+    try{origem=sessionStorage.getItem('px_origem')||''}catch(e){}
     pxReg('teste_terminou',nota);
-    if(nota>=8) txt='Ótima base. Os detalhes que a banca troca (“todas”, “somente” e os números) ainda podem custar pontos. A Aula 1 grátis mostra como o app trabalha isso.';
-    else if(nota>=5) txt='Boa base, mas com buracos. Os itens que você errou ou deixou em branco mostram por onde começar.';
-    else txt='Aqui a banca tira pontos. Dá para estudar isso artigo por artigo. Comece pela Aula 1, que é grátis.';
+    var convite=er>0?'Estude o que você errou: faça a Aula 1 grátis, sem cartão'
+      :br>0?'Estude o que ficou em branco: faça a Aula 1 grátis, sem cartão'
+      :'Continue estudando: faça a Aula 1 grátis, sem cartão';
+    var destino='https://app.provaxai.com.br/?de=teste'+(origem?'&utm_source='+encodeURIComponent(origem):'')+'#/aula/legislacao-transito/aula-01';
+    var caixa=document.getElementById('teste');
+    if(caixa)caixa.classList.add('no-resultado');
     tela.classList.remove('respondida');
-    tela.innerHTML='<span class="chip">Resultado do teste</span><div class="q-res"><div class="q-nota">'+nota+'<small> de '+ITENS.length+'</small></div><p class="q-conta">'+ac+' '+(ac===1?'acerto':'acertos')+' − '+er+' '+(er===1?'erro':'erros')+' · '+br+' em branco</p><p class="q-msg">'+txt+'</p><a class="q-btn amarelo" href="'+APP+'">Estudar a Aula 1 grátis <span aria-hidden="true">→</span></a><a class="q-btn escuro" href="#planos">Ver os planos</a><button class="q-refazer" type="button" id="q-refazer">Refazer o teste</button></div>';
-    tela.querySelector('.q-btn.amarelo').addEventListener('click',function(){pxReg('teste_clicou_aula1')});
-    tela.querySelector('.q-btn.escuro').addEventListener('click',function(){pxReg('teste_clicou_planos')});
-    document.getElementById('q-refazer').addEventListener('click',function(){i=0;ac=0;er=0;br=0;item()});
+    tela.innerHTML='<span class="chip">Resultado do teste</span><div class="q-res">'+
+      '<div class="q-nota" tabindex="-1">'+ac+'<small> '+(ac===1?'acerto':'acertos')+' de '+total+'</small></div>'+
+      '<p class="q-conta">'+er+' '+(er===1?'erro':'erros')+' · '+br+' em branco · na regra da banca, em que um erro anula um acerto: '+nota+' '+(nota===1?'ponto':'pontos')+'</p>'+
+      '<p class="q-msg"><strong>'+convite+'</strong></p>'+
+      '<form class="q-form" id="q-form" novalidate>'+
+        '<input id="q-email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="Seu e-mail" aria-label="Seu e-mail">'+
+        '<input id="q-zap" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="WhatsApp com DDD (opcional)" aria-label="WhatsApp com DDD, opcional">'+
+        '<label class="q-aceite"><input type="checkbox" id="q-aceite"><span>Quero receber avisos e novidades do Prova X por e-mail e, se informei, por WhatsApp. Posso sair quando quiser.</span></label>'+
+        '<p class="q-erro" id="q-erro" role="alert" hidden></p>'+
+        '<button class="q-btn amarelo" type="submit">Fazer a Aula 1 grátis <span aria-hidden="true">→</span></button>'+
+      '</form>'+
+      '<p class="q-priv">Ao continuar, você aceita a <a href="https://app.provaxai.com.br/#/privacidade" target="_blank" rel="noopener">Política de privacidade</a>.</p>'+
+      '<p class="q-links"><a id="q-sem" href="'+destino+'">Continuar sem e-mail</a><a id="q-planos" href="#planos">Ver planos</a><button type="button" id="q-refazer">Refazer o teste</button></p></div>';
+
+    var form=document.getElementById('q-form'),botao=form.querySelector('button'),rotulo=botao.innerHTML,erro=document.getElementById('q-erro');
+    function avisar(t){erro.textContent=t;erro.hidden=!t}
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      if(enviando)return;
+      var email=document.getElementById('q-email').value.trim().toLowerCase();
+      var digitado=document.getElementById('q-zap').value.trim();
+      var zap=digitado.replace(/\D/g,'').replace(/^55(?=\d{10,11}$)/,'');
+      var aceite=document.getElementById('q-aceite').checked;
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>160)return avisar('Confira o e-mail digitado.');
+      if(digitado&&!/^\d{10,11}$/.test(zap))return avisar('Confira o WhatsApp, com DDD. Ou deixe o campo vazio.');
+      if(digitado&&!aceite)return avisar('Para guardar o WhatsApp, marque a caixinha. Ou deixe o campo vazio.');
+      avisar('');
+      enviando=true; botao.disabled=true; botao.textContent='Abrindo a Aula 1…';
+      pxReg('teste_clicou_aula1');
+      var envio=fetch(PX_LEAD,{method:'POST',keepalive:true,headers:{'apikey':PX_CH,'Content-Type':'application/json'},
+        body:JSON.stringify({p_email:email,p_whatsapp:digitado?'55'+zap:null,p_marketing:aceite,p_origem:(origem||'landing').replace(/_/g,'-')})})
+        .then(function(r){ if(r.ok){pxReg('lead_enviado');try{if(window.pxMeta)window.pxMeta('Lead')}catch(e){}} })
+        .catch(function(){});
+      // a Aula 1 abre mesmo se a gravação falhar ou demorar; a pequena espera deixa os contadores saírem
+      Promise.race([envio,new Promise(function(ok){setTimeout(ok,6000)})]).then(function(){setTimeout(function(){location.href=destino},300)});
+    });
+    // voltando do app pelo botão "voltar", o botão não pode ficar travado
+    window.addEventListener('pageshow',function(e){if(e.persisted){enviando=false;botao.disabled=false;botao.innerHTML=rotulo}});
+    document.getElementById('q-sem').addEventListener('click',function(){pxReg('teste_clicou_aula1')});
+    document.getElementById('q-planos').addEventListener('click',function(){pxReg('teste_clicou_planos')});
+    document.getElementById('q-refazer').addEventListener('click',function(){i=0;ac=0;er=0;br=0;if(caixa)caixa.classList.remove('no-resultado');item()});
+
+    var marca=tela.querySelector('.q-nota');
+    marca.focus({preventScroll:true});
+    // a tela encolhe ao trocar a explicação pelo resultado: depois do ajuste do navegador, garante a nota à vista
+    setTimeout(function(){var r=marca.getBoundingClientRect();if(r.top<80||r.bottom>window.innerHeight)marca.scrollIntoView({block:'start'})},80);
+    if('IntersectionObserver' in window){
+      var visto=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){pxReg('teste_resultado_visto',nota);visto.disconnect()}})},{threshold:.6});
+      visto.observe(marca);
+    }else pxReg('teste_resultado_visto',nota);
   }
   item();
   if('IntersectionObserver' in window){var ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){pxReg('teste_visto');ob.disconnect()}})},{threshold:.5});ob.observe(tela)}

@@ -25,12 +25,18 @@ for (const curso of CURSOS) {
   }
 }
 
+function estadoDaMateria(m) {
+  if (!m.id) return ''
+  const trilha = JSON.parse(ler(`public/conteudo/${m.id}/materia.json`)).modulos.flatMap((x) => x.aulas)
+  return trilha.every((a) => a.status === 'pronta') ? 'pronta' : 'andamento'
+}
 const decodifica = (t) => t.replace(/&amp;/g, '&').trim()
 for (const b of prf.blocos) {
   const ul = paginaPrf.match(new RegExp(`<ul data-bloco="${b.nome}"[^>]*>([\\s\\S]*?)</ul>`))
   assert.ok(ul, `a página da PRF tem o ${b.nome}`)
-  const itens = [...ul[1].matchAll(/<li( class="pronta")?>([^<]+)<\/li>/g)].map((m) => ({ nome: decodifica(m[2]), pronta: Boolean(m[1]) }))
-  assert.deepEqual(itens, b.materias.map((m) => ({ nome: m.nome, pronta: Boolean(m.id) })), `página da PRF igual ao catálogo no ${b.nome}`)
+  // Com conteúdo e todas as aulas da trilha prontas: "pronta"; com conteúdo, mas ainda faltando aulas: "andamento"; sem conteúdo: em preparação.
+  const itens = [...ul[1].matchAll(/<li(?: class="(pronta|andamento)")?>([^<]+)<\/li>/g)].map((m) => ({ nome: decodifica(m[2]), estado: m[1] || '' }))
+  assert.deepEqual(itens, b.materias.map((m) => ({ nome: m.nome, estado: estadoDaMateria(m) })), `página da PRF igual ao catálogo no ${b.nome}`)
 }
 
 const materia = JSON.parse(ler('public/conteudo/legislacao-transito/materia.json'))

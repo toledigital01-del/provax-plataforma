@@ -15,6 +15,9 @@ import { telaCartoes } from './telas/cartoes.js'
 import { telaBusca } from './telas/busca.js'
 import { telaInfracoes } from './telas/infracoes.js'
 import { telaHoje } from './telas/hoje.js'
+import { telaTreino } from './telas/treino.js'
+import { telaFoco } from './telas/foco.js'
+import { telaDiagnostico } from './telas/diagnostico.js'
 import { telaCaderno } from './telas/caderno.js'
 import { medir } from './nucleo/medir.js'
 import { iniciarPixel, pixelEvento } from './nucleo/pixel.js'
@@ -83,6 +86,9 @@ const rotas = [
   [/^#\/busca(?:\?(.*))?$/, (m, t) => telaBusca(t, m[1]), 'busca'],
   [/^#\/infracoes$/, (m, t) => telaInfracoes(t), 'inicio'],
   [/^#\/hoje$/, (m, t) => telaHoje(t), 'inicio'],
+  [/^#\/treino$/, (m, t) => telaTreino(t), 'inicio'],
+  [/^#\/foco$/, (m, t) => telaFoco(t), 'stats'],
+  [/^#\/diagnostico$/, (m, t) => telaDiagnostico(t), 'inicio'],
   [/^#\/caderno$/, (m, t) => telaCaderno(t), 'revisao'],
   [/^#\/conta(?:\?(.*))?$/, (m, t) => telaConta(t, m[1]), 'conta'],
   [/^#\/assinar$/, (m, t) => telaAssinar(t), 'conta'],

@@ -15,3 +15,6 @@ kit-de-marca/
 # podcast: áudio gerado e cache (não vão para o repositório; os roteiros vão)
 podcast/cache/
 podcast/saida/
+
+# Python: arquivos temporários
+__pycache__/

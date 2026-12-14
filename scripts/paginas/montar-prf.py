@@ -1,7 +1,8 @@
 # Monta a página de vendas do PRF completo (public/prf/index.html).
 # Usa o visual da página de Legislação de Trânsito (public/legislacao-transito/index.html): o mesmo estilo,
 # as seções de ferramentas e do TAF e os scripts de animação; o texto do curso fica em prf-corpo.html.
-# Rodar de novo sempre que mudar prf-corpo.html ou a página de Legislação:  python scripts/paginas/montar-prf.py
+# Também monta a página principal (public/vitrine/index.html) a partir de inicio-corpo.html.
+# Rodar de novo sempre que mudar prf-corpo.html, inicio-corpo.html, o conteúdo ou a página de Legislação:  python scripts/paginas/montar-prf.py
 import re
 from pathlib import Path
 
@@ -38,6 +39,10 @@ EXTRA = """
 .edital-legenda{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:1rem 0 0;font-size:.78rem;color:var(--suave);font-weight:600}
 .edital-legenda span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:#e4e1d8;margin-right:.4rem;vertical-align:-1px}
 .edital-legenda .ok::before{background:var(--amarelo)}
+.edital li.andamento{background:#fff6d6;color:#1a1300;font-weight:700;box-shadow:inset 0 0 0 1.5px var(--amarelo)}
+.edital li.andamento::before{content:"◐";margin-right:.35rem}
+.edital-legenda .meio::before{background:#fff6d6;box-shadow:inset 0 0 0 1.5px var(--amarelo)}
+.disc.disc-andamento{border-top-style:dashed}
 .heroi .link-aula{color:#cfd8ee}
 @media(max-width:899px){.edital{margin-top:.4rem}}
 /* PRF completo: disciplinas prontas */
@@ -64,7 +69,7 @@ head = f"""<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Prova X · Curso PRF completo</title>
-<meta name="description" content="Curso para o concurso da Polícia Rodoviária Federal: aulas a partir do texto da lei, questões comentadas, simulados, revisão espaçada, podcast e treino do TAF. Legislação de Trânsito e Direito Penal prontos. 7 dias grátis." />
+<meta name="description" content="Curso para o concurso da Polícia Rodoviária Federal: aulas de cada disciplina do edital, com o texto da lei nas matérias jurídicas, questões comentadas, simulados, revisão espaçada, podcast e treino do TAF. Legislação de Trânsito e Direito Penal prontos. 7 dias grátis." />
 <link rel="canonical" href="https://www.provaxai.com.br/prf/" />
 <meta name="theme-color" content="#0a1f44" />
 <meta property="og:type" content="website" />
@@ -89,10 +94,12 @@ for a, b in [
     ('<em>para a prova de trânsito.</em>', '<em>iguais em todas as disciplinas.</em>'),
     ('66 episódios, uma conversa por aula, para o ônibus ou a academia.', 'Uma conversa por aula, para o ônibus ou a academia. Hoje, 66 episódios de trânsito.'),
     ('Mais de 50 aulas em trilha', 'Aulas em trilha'),
-    ('Do básico do CTB às resoluções do CONTRAN.', 'Do básico ao detalhe que cai, sempre a partir da lei.'),
+    ('Do básico do CTB às resoluções do CONTRAN.', 'Do básico ao detalhe que cai. Nas matérias jurídicas, a partir do texto da lei.'),
+    ('entenda a lei, um bloco por vez', 'entenda a matéria, um tópico por vez'),
+    ('<h4>Busca na lei</h4>', '<h4>Busca rápida</h4>'),
     ('Digite “cinto” ou “882” e ache o trecho.', 'Digite “cinto” ou “legítima defesa” e ache o trecho.'),
-    ('Mais de 6.000 questões', 'Mais de 6.900 questões'),
-    ('Gabarito comentado; quase todas inéditas.', 'Gabarito comentado, com o artigo da lei.'),
+    ('Mais de 6.000 questões', 'Mais de 7.000 questões'),
+    ('Gabarito comentado; quase todas inéditas.', 'Gabarito comentado e, nas matérias jurídicas, o artigo da lei.'),
     ('235 infrações com busca. A consulta é grátis.', 'Em trânsito: 235 infrações com busca.'),
     ('Mais de 1.700: números, prazos e o resumo das aulas.', 'Mais de 2.000: números, prazos e o resumo das aulas.'),
 ]:
@@ -102,6 +109,8 @@ for a, b in [
 taf = trecho('<section class="taf"', '<section class="transp">')
 assert 'Com o acesso de 1 ano' in taf
 taf = taf.replace('Com o acesso de 1 ano', 'Com a assinatura')
+assert 'Estude a lei <em>' in taf
+taf = taf.replace('Estude a lei <em>', 'Estude as matérias <em>')
 
 # Scripts: animações, barra fixa, galeria do TAF e origem da visita (sem o teste de trânsito do herói)
 blocos = re.findall(r'<script>[\s\S]*?</script>', lt)
@@ -116,3 +125,89 @@ pagina = para_plataforma(pagina)
 pixel = (RAIZ / 'public/legislacao-transito/pixel.js').read_text(encoding='utf-8')
 (RAIZ / 'public/prf/pixel.js').write_text(para_plataforma(pixel), encoding='utf-8', newline='\n')
 print('ok', len(pagina))
+
+
+# ---------------------------------------------------------------------------------------------
+# Página principal (www.provaxai.com.br/ = public/vitrine/index.html): apresenta o Prova X e leva a cada curso.
+# Mesmo visual; texto em inicio-corpo.html; números contados direto do conteúdo publicado.
+import json
+conteudo = RAIZ / 'public/conteudo'
+n_aulas = n_q = n_c = n_ep = 0
+for m in json.loads((conteudo / 'materias.json').read_text(encoding='utf-8'))['materias']:
+    if not m.get('ativa'):
+        continue
+    pasta = conteudo / m['pasta']
+    for f in pasta.glob('aula-*.json'):
+        n_aulas += 1
+        n_q += sum(len(b['questoes']) for b in json.loads(f.read_text(encoding='utf-8'))['blocos'])
+    n_c += len(json.loads((pasta / 'flashcards.json').read_text(encoding='utf-8'))['cartoes'])
+    n_ep += len(json.loads((pasta / 'podcast.json').read_text(encoding='utf-8'))['episodios'])
+centena = lambda n: n // 100 * 100
+milhar = lambda n: f'{n:,}'.replace(',', '.')
+
+metodo = trecho('<section class="metodo"', '<!-- POR DENTRO DO APP -->')
+for a, b in [
+    ('Cada bloco da aula passa por quatro etapas. Toque para experimentar com um trecho real da Aula 1.',
+     'Cada tópico da aula passa por quatro etapas: a base (nas matérias jurídicas, o texto da lei; nas outras, a teoria), a explicação simples, as pegadinhas e a questão. Toque para experimentar com um trecho real da Aula 1 de Legislação de Trânsito.'),
+    ('<p class="rotulo rv">Dentro de cada bloco</p>', '<p class="rotulo rv">Como funciona</p>'),
+    ('Não basta decorar a lei. <em>Aprenda como ela cai.</em>', 'Não basta decorar. <em>Aprenda como cai na prova.</em>'),
+]:
+    assert a in metodo, a
+    metodo = metodo.replace(a, b)
+metodo = re.sub(r'<div class="meio-cta rv">[\s\S]*?</div>', '<div class="meio-cta rv">\n      <a class="btn btn-amarelo" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↑</span></a>\n    </div>', metodo, count=1)
+
+EXTRA_INICIO = """
+/* Página principal */
+.heroi-marca{padding-bottom:5.5rem;text-align:center}
+.heroi-marca .wrap{grid-template-columns:1fr!important;justify-items:center}
+.heroi-marca h1{max-width:15ch;margin-inline:auto}
+.heroi-marca .sub{max-width:40rem;margin-inline:auto}
+.heroi-marca .acoes{justify-content:center;align-items:center}
+.heroi-marca .link-aula{color:#cfd8ee}
+.inicio .prontas .wrap>.rotulo,.inicio .prontas .wrap>h2,.inicio .prontas .wrap>.lead,.inicio .disc-nota{text-align:center;margin-inline:auto}
+.disc ul.curso-lista{grid-template-columns:1fr;gap:0;margin:1.2rem 0 1.4rem}
+.curso-lista li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid #ece8dc;font-size:.95rem}
+.curso-lista li span{color:var(--suave);text-align:right}
+.curso{display:flex;flex-direction:column}
+.curso-acoes{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem}
+.curso-entrar{color:var(--azul);font-weight:700;font-size:.95rem}
+@media(min-width:760px){.inicio .numeros .wrap{grid-template-columns:repeat(4,1fr)}}
+"""
+
+head_inicio = f"""<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Prova X · Cursos para concurso policial</title>
+<meta name="description" content="Cursos para concurso policial com aulas de todas as matérias do edital, o texto da lei nas disciplinas jurídicas, questões comentadas, simulados e revisão espaçada. PRF completo e Legislação de Trânsito." />
+<link rel="canonical" href="https://www.provaxai.com.br/" />
+<meta name="theme-color" content="#0a1f44" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Prova X · Cursos para concurso policial" />
+<meta property="og:description" content="Todas as matérias do concurso num app só, do jeito que a banca cobra. A primeira aula de cada disciplina é grátis." />
+<meta property="og:image" content="https://www.provaxai.com.br/icons/og-imagem.png" />
+<link rel="icon" href="/favicon-v2.ico" />
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon-v2.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script>document.documentElement.classList.add('js')</script>
+<style>{css}{EXTRA_INICIO}</style>
+</head>
+"""
+
+animacoes = next(b for b in blocos if 'revelar ao rolar' in b)
+assert "planos=document.getElementById('planos')" in animacoes
+animacoes = animacoes.replace("planos=document.getElementById('planos')", "planos=document.getElementById('cursos')")
+scripts_inicio = "<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"9a4b0aed359f4ae9978e3245d0729c09\"}'></script>\n" + animacoes
+
+inicio = (RAIZ / 'scripts/paginas/inicio-corpo.html').read_text(encoding='utf-8')
+for a, b in [('<!--N_AULAS-->', str(n_aulas)), ('<!--N_QUESTOES-->', str(centena(n_q))), ('<!--T_QUESTOES-->', milhar(centena(n_q))),
+             ('<!--N_CARTOES-->', str(centena(n_c))), ('<!--T_CARTOES-->', milhar(centena(n_c))), ('<!--N_EPISODIOS-->', str(n_ep)),
+             ('<!--KIT-->', para_plataforma(kit)), ('<!--METODO-->', para_plataforma(metodo)), ('<!--SCRIPTS-->', scripts_inicio)]:
+    inicio = inicio.replace(a, b)
+assert '<!--' not in inicio.replace('<!-- ', '')
+pagina_inicio = head_inicio + inicio + '\n</html>\n'  # sem trocar endereços: Legislação continua no app antigo
+(RAIZ / 'public/vitrine/index.html').write_text(pagina_inicio, encoding='utf-8', newline='\n')
+print('página principal ok', len(pagina_inicio), n_aulas, 'aulas', n_q, 'questões', n_c, 'cartões', n_ep, 'episódios')

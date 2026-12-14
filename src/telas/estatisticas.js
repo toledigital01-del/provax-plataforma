@@ -62,6 +62,7 @@ export async function telaEstatisticas(raiz) {
   raiz.innerHTML = `
     <a class="voltar" href="#/">‹ Início</a>
     <header class="tela-cab"><h2>Estatísticas</h2><p class="suave">Como você está indo nas questões e onde vale reforçar.</p></header>
+    <a class="card fo-atalho" href="#/foco"><strong>Onde focar</strong><span class="suave">Veja o que estudar primeiro em todas as matérias ›</span></a>
     <section class="res-hero est-hero" aria-label="Seu desempenho">
       <p class="res-nota"><strong>${temTaxa ? pct(acertos, respondidas.length) : respondidas.length}</strong>${temTaxa ? '<span>%</span>' : ''}</p>
       <p class="res-leg">${temTaxa ? 'de acerto nas questões respondidas' : 'questões respondidas: o % de acerto aparece a partir de 10'}</p>

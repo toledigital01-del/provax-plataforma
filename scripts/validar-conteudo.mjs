@@ -39,7 +39,7 @@ for (const m of materias) {
     const aula = ler(arq)
     if (aula.id !== ref.id) erro(`${arq}: id "${aula.id}" diferente do índice "${ref.id}"`)
     for (const campo of ['titulo', 'resumoAula', 'edital', 'radar', 'blocos']) if (!aula[campo]) erro(`${arq}: falta "${campo}"`)
-    indice.aulas[ref.id] = { numero: aula.numero, busca: [aula.titulo, aula.resumoAula, ...(aula.blocos || []).map((b) => b.titulo)].join(' '), blocos: (aula.blocos || []).map((b) => ({ id: b.id, titulo: b.titulo, qs: (b.questoes || []).map((q) => q.id), qt: (b.questoes || []).filter((q) => !q.soSimulado).map((q) => q.id) })) }
+    indice.aulas[ref.id] = { numero: aula.numero, busca: [aula.titulo, aula.resumoAula, ...(aula.blocos || []).map((b) => b.titulo)].join(' '), blocos: (aula.blocos || []).map((b) => ({ id: b.id, titulo: b.titulo, inc: b.incidencia, qs: (b.questoes || []).map((q) => q.id), qt: (b.questoes || []).filter((q) => !q.soSimulado).map((q) => q.id) })) }
     ;(aula.blocos || []).forEach((bloco, bi) => {
       totalBlocos += 1
       busca.itens.push({

@@ -1,0 +1,161 @@
+"""Trilha, índice e flashcards de Direito Processual Penal. Rodar depois das aulas: python -I materia.py"""
+import json, sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from comum import DEST
+
+ler = lambda n: json.loads((DEST / f'aula-{n:02d}.json').read_text(encoding='utf-8'))
+grava = lambda nome, d: (DEST / nome).write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+
+# --- trilha: as 14 aulas planejadas a partir do edital; só as prontas abrem ---
+plano = [
+    ('Módulo 1 · Ação penal', 'Quem acusa, quando pode acusar e como o processo começa.', [
+        (1, 'Ação penal: conceito, condições e ação pública', 5),
+        (2, 'Ação pública condicionada: representação e requisição', 4),
+        (3, 'Ação privada, subsidiária, denúncia e queixa', 4),
+        (4, 'Termo circunstanciado, Juizado Especial e ANPP', 5)]),
+    ('Módulo 2 · Prova', 'Como os fatos se provam no processo e o que não pode ser usado.', [
+        (5, 'Teoria da prova: conceito, objeto, classificação e ônus', 4),
+        (6, 'Provas ilícitas e derivadas', 5),
+        (7, 'Perícia, corpo de delito, cadeia de custódia e local de crime', 5),
+        (8, 'Interrogatório, confissão e ofendido', 3),
+        (9, 'Testemunhas, reconhecimento, acareação, documentos e indícios', 3),
+        (10, 'Busca e apreensão', 5)]),
+    ('Módulo 3 · Investigação e prisão', 'O trabalho da polícia antes do processo e as regras da prisão.', [
+        (11, 'Inquérito policial e diligências investigatórias', 5),
+        (12, 'Prazos, arquivamento do inquérito e identificação criminal', 4),
+        (13, 'Prisão: conceito, espécies, mandado e cumprimento', 4),
+        (14, 'Prisão em flagrante', 5)]),
+]
+prontas = {1, 2, 3, 4, 5, 6}
+modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
+grava('materia.json', {
+    'id': 'direito-processual-penal', 'nome': 'Direito Processual Penal',
+    'edital': {'origem': 'Edital PRF/Cebraspe nº 1, de 18/01/2021 (último edital publicado).', 'itens': [
+        '1 Ação penal. 1.1 Conceito. 1.2 Características. 1.3 Espécies. 1.4 Condições.',
+        '2 Termo Circunstanciado de Ocorrência (Lei nº 9.099/1995). 2.1 Atos processuais: forma, lugar e tempo.',
+        '3 Prova. 3.1 Conceito, objeto, classificação. 3.2 Preservação de local de crime. 3.3 Requisitos e ônus da prova. 3.4 Provas ilícitas. 3.5 Meios de prova: pericial, interrogatório, confissão, perguntas ao ofendido, testemunhas, reconhecimento de pessoas e coisas, acareação, documentos, indícios. 3.6 Busca e apreensão: pessoal, domiciliar, requisitos, restrições, horários.',
+        '4 Prisão. 4.1 Conceito, formalidades, espécies e mandado de prisão e cumprimento. 4.2 Prisão em flagrante.',
+        '5 Identificação Criminal (art. 5º, LVIII, da Constituição Federal e art. 3º da Lei nº 12.037/2009).',
+        '6 Diligências Investigatórias (art. 6º e 13 do CPP).']},
+    'trilhaNota': 'Por que nesta ordem: primeiro como a acusação nasce, depois como os fatos se provam e, por fim, o trabalho de rua do policial: investigação e prisão.',
+    'orientacao': 'Siga as aulas na ordem. As que aparecem “em breve” ainda estão sendo escritas.',
+    'modulos': modulos,
+    'aulas': [{'id': f'aula-{n:02d}', 'arquivo': f'aula-{n:02d}.json', 'numero': n, 'titulo': ler(n)['titulo']} for n in sorted(prontas)],
+})
+grava('podcast.json', {'versao': 1, 'episodios': []})
+
+# --- flashcards: (tema, aula, tópico, pergunta, resposta) ---
+C = []
+def c(tema, aula, bloco, p, r): C.append((tema, aula, bloco, p, r))
+
+c('acao', 1, 1, 'Qual peça inicia a ação pública e qual inicia a privada?', 'Denúncia (Ministério Público) e queixa (ofendido).')
+c('acao', 1, 1, 'O que a denúncia ou a queixa precisa conter (art. 41)?', 'Fato com circunstâncias, qualificação do acusado, classificação do crime e, quando necessário, rol de testemunhas.')
+c('acao', 1, 1, 'Por que se diz que a ação penal é abstrata?', 'Porque existe mesmo que o pedido de condenação seja julgado improcedente.')
+c('acao', 1, 2, 'Três casos de rejeição da denúncia (art. 395)?', 'Inépcia; falta de pressuposto processual ou condição da ação; falta de justa causa.')
+c('acao', 1, 2, 'Condições genéricas da ação penal?', 'Possibilidade jurídica do pedido, interesse de agir e legitimidade.')
+c('acao', 1, 2, 'Recurso contra a decisão que não recebe a denúncia?', 'Recurso em sentido estrito (CPP, art. 581, I).')
+c('acao', 1, 3, 'O que é justa causa?', 'Lastro mínimo: prova da materialidade e indícios suficientes de autoria.')
+c('especies', 1, 4, 'Se a lei nada diz, qual é a ação penal?', 'Pública incondicionada (CP, art. 100).')
+c('especies', 1, 4, 'Ação penal nas contravenções?', 'Pública incondicionada (LCP, art. 17).')
+c('especies', 1, 4, 'Crime contra patrimônio ou interesse da União, Estado ou Município: qual ação?', 'Pública, seja qual for o crime (CPP, art. 24, § 2º).')
+c('especies', 1, 5, 'Quem promove a ação penal pública?', 'Privativamente, o Ministério Público (CF, art. 129, I).')
+c('especies', 1, 5, 'O inquérito é indispensável para a denúncia?', 'Não. O MP o dispensa se já tem elementos (CPP, art. 39, § 5º).')
+c('principios', 1, 6, 'Prazo para o MP oferecer denúncia?', '5 dias com réu preso; 15 dias com réu solto ou afiançado (art. 46).')
+c('principios', 1, 6, 'O MP pode desistir da ação penal?', 'Não (art. 42). Pode pedir absolvição, que não vincula o juiz (art. 385).')
+c('principios', 1, 6, 'Exceções à obrigatoriedade?', 'Transação penal e acordo de não persecução penal.')
+c('principios', 1, 7, 'A ação pública é divisível ou indivisível para o STF e o STJ?', 'Divisível. A indivisibilidade é da ação privada (art. 48).')
+c('principios', 1, 7, 'Diferença entre arquivamento implícito e indireto?', 'Implícito: omitir réu ou fato sem justificar (não aceito). Indireto: MP não denuncia por achar o juízo incompetente.')
+c('arquivamento', 1, 8, 'Prazo da vítima para pedir revisão do arquivamento?', '30 dias do recebimento da comunicação (art. 28, § 1º).')
+c('arquivamento', 1, 8, 'Quem mais pode provocar a revisão do arquivamento, segundo o STF?', 'O juiz, em caso de patente ilegalidade ou teratologia.')
+c('arquivamento', 1, 8, 'Arquivado o inquérito, quando pode haver ação penal?', 'Só com novas provas (STF, Súmula 524).')
+c('arquivamento', 1, 8, 'Quando cabe a ação privada subsidiária?', 'Só na inércia do MP no prazo legal. Arquivar ou pedir diligências não é inércia.')
+
+c('condicionada', 2, 1, 'Na ação pública condicionada, quem oferece a denúncia?', 'O Ministério Público. A vítima só autoriza, por representação.')
+c('condicionada', 2, 1, 'Quando um crime é de ação pública condicionada?', 'Só quando a lei diz: "somente se procede mediante representação" (ou requisição).')
+c('condicionada', 2, 2, 'A quem pode ser feita a representação (art. 39)?', 'Ao juiz, ao Ministério Público ou à autoridade policial, por escrito ou oralmente.')
+c('condicionada', 2, 2, 'Sem representação, a polícia pode instaurar inquérito no crime condicionado?', 'Não (CPP, art. 5º, § 4º).')
+c('condicionada', 2, 2, 'Morta a vítima, quem pode representar?', 'Cônjuge (e companheiro), ascendente, descendente ou irmão (art. 24, § 1º).')
+c('condicionada', 2, 3, 'Prazo de decadência da representação e termo inicial?', '6 meses, contados do dia em que a vítima sabe quem é o autor (art. 38).')
+c('condicionada', 2, 3, 'Prazo para representar na violência doméstica contra a mulher?', '12 meses da ciência da autoria (Lei 15.438/2026).')
+c('condicionada', 2, 4, 'Até quando a vítima pode se retratar da representação?', 'Até o OFERECIMENTO da denúncia (art. 25), não o recebimento.')
+c('condicionada', 2, 4, 'Cabe retratação da retratação?', 'Sim: nova representação, se ainda dentro do prazo decadencial.')
+c('condicionada', 2, 5, 'Na Lei Maria da Penha, como e até quando a vítima desiste da representação?', 'Perante o juiz, em audiência própria, antes do RECEBIMENTO da denúncia, ouvido o MP (art. 16).')
+c('condicionada', 2, 5, 'Ação penal na lesão corporal com violência doméstica contra a mulher?', 'Pública incondicionada (Súmula 542 do STJ).')
+c('condicionada', 2, 6, 'Crime contra a honra de servidor em razão das funções: quem pode agir?', 'O ofendido, por queixa, ou o MP, mediante representação (Súmula 714 do STF).')
+c('condicionada', 2, 6, 'A requisição do Ministro da Justiça obriga o MP a denunciar?', 'Não. O MP continua avaliando a justa causa.')
+c('condicionada', 2, 7, 'Lesão leve e lesão culposa: qual ação?', 'Pública condicionada à representação (Lei 9.099, art. 88).')
+c('condicionada', 2, 7, 'Estelionato depende de representação?', 'Não mais: a Lei 15.397/2026 revogou o § 5º do art. 171; é pública incondicionada.')
+c('condicionada', 2, 7, 'Estupro depende de representação?', 'Não: é pública incondicionada desde a Lei 13.718/2018 (CP, art. 225).')
+
+c('privada', 3, 1, 'Em crime de ação privada, a polícia pode abrir inquérito de ofício?', 'Não: só a requerimento de quem pode oferecer a queixa (CPP, art. 5º, § 5º).')
+c('privada', 3, 1, 'Exemplo de ação privada personalíssima?', 'Induzimento a erro essencial no casamento (CP, art. 236): morta a vítima, ninguém a substitui.')
+c('privada', 3, 2, 'Morta a vítima, quem pode oferecer queixa e em que ordem?', 'Cônjuge, ascendente, descendente e irmão, nessa ordem (CPP, arts. 31 e 36).')
+c('privada', 3, 2, 'Vítima menor sem representante ou com interesses em conflito: quem age?', 'Curador especial nomeado pelo juiz, de ofício ou a pedido do MP (CPP, art. 33).')
+c('privada', 3, 3, 'Quais os princípios da ação privada?', 'Oportunidade, disponibilidade e indivisibilidade.')
+c('privada', 3, 3, 'Queixa contra um dos autores obriga a processar quem?', 'Todos (CPP, art. 48), e o MP vela pela indivisibilidade.')
+c('privada', 3, 3, 'Prazo para o MP aditar a queixa?', '3 dias; o silêncio significa que não há o que aditar (CPP, art. 46, § 2º).')
+c('privada', 3, 4, 'Renúncia: quando ocorre e precisa de aceitação?', 'Antes da queixa; é unilateral e se estende a todos os autores (CPP, art. 49).')
+c('privada', 3, 4, 'Receber indenização é renúncia tácita?', 'Não, pelo CP (art. 104). Mas no Juizado a composição civil homologada é renúncia (Lei 9.099, art. 74).')
+c('privada', 3, 5, 'Perdão: até quando e precisa de aceitação?', 'Depois da queixa e até o trânsito em julgado; é bilateral e só vale para quem aceita.')
+c('privada', 3, 5, 'Silêncio do querelado intimado sobre o perdão significa o quê?', 'Aceitação, após 3 dias (CPP, art. 58).')
+c('privada', 3, 6, 'Hipóteses de perempção (CPP, art. 60)?', '30 dias parado; 60 dias sem sucessor; falta injustificada ou sem pedido de condenação; PJ extinta sem sucessor.')
+c('privada', 3, 6, 'Há perempção na ação pública ou na subsidiária?', 'Não. Só na privada exclusiva e personalíssima.')
+c('privada', 3, 7, 'Quando cabe a ação privada subsidiária?', 'Só na inércia do MP no prazo legal; arquivamento ou pedido de diligência não é inércia.')
+c('privada', 3, 7, 'Prazo da subsidiária e o que acontece depois?', '6 meses do fim do prazo do MP; depois o MP ainda pode denunciar (decadência imprópria).')
+c('privada', 3, 8, 'O que a procuração da queixa deve conter?', 'Poderes especiais, nome do querelante e menção do fato criminoso (CPP, art. 44).')
+c('jecrim', 4, 1, 'O que é infração de menor potencial ofensivo?', 'Todas as contravenções e os crimes com pena máxima de até 2 anos, com ou sem multa (Lei 9.099, art. 61).')
+c('jecrim', 4, 1, 'A Lei 9.099 se aplica à violência doméstica contra a mulher?', 'Não, qualquer que seja a pena (Lei Maria da Penha, art. 41).')
+c('jecrim', 4, 2, 'Autor assinou o compromisso de ir ao Juizado. Flagrante? Fiança?', 'Nenhum dos dois (Lei 9.099, art. 69, parágrafo único).')
+c('jecrim', 4, 2, 'Só o delegado pode lavrar TCO?', 'Não. Para o STF (ADI 5.637), o TCO não é ato de investigação e pode ser lavrado por outras polícias.')
+c('jecrim', 4, 3, 'Quando a lesão culposa no trânsito perde os benefícios da Lei 9.099?', 'Álcool ou substância psicoativa, racha, ou mais de 50 km/h acima da máxima (CTB, art. 291, § 1º).')
+c('jecrim', 4, 3, 'Usuário de droga flagrado (art. 28): o que se faz?', 'Nunca flagrante: TCO e compromisso de comparecer; sem juiz, a polícia faz no local, sem detê-lo.')
+c('jecrim', 4, 4, 'Efeito da composição civil homologada na ação privada ou condicionada?', 'Renúncia ao direito de queixa ou representação (Lei 9.099, art. 74, parágrafo único).')
+c('jecrim', 4, 5, 'Transação penal gera reincidência?', 'Não. Só impede novo benefício em 5 anos (Lei 9.099, art. 76, § 4º).')
+c('jecrim', 4, 5, 'Descumpriu a transação penal. E agora?', 'Retoma-se o caso e o MP pode denunciar (Súmula Vinculante 35).')
+c('jecrim', 4, 6, 'Acusado não encontrado no Juizado: citação por edital?', 'Não. As peças vão ao juízo comum (Lei 9.099, art. 66, parágrafo único).')
+c('jecrim', 4, 7, 'Suspensão condicional do processo: qual pena olhar?', 'A mínima, igual ou inferior a 1 ano, dentro ou fora do Juizado (Lei 9.099, art. 89).')
+c('jecrim', 4, 7, 'Período de prova da suspensão do processo?', '2 a 4 anos; a prescrição não corre durante ele.')
+c('anpp', 4, 8, 'Requisitos do ANPP?', 'Confissão formal e circunstanciada, sem violência ou grave ameaça e pena mínima inferior a 4 anos (CPP, art. 28-A).')
+c('anpp', 4, 8, 'O juiz pode obrigar o MP a oferecer o ANPP?', 'Não. Recusado, o investigado pede remessa ao órgão superior do MP (art. 28-A, § 14).')
+c('anpp', 4, 8, 'Serviço à comunidade no ANPP dura quanto?', 'A pena mínima diminuída de um a dois terços (art. 28-A, III).')
+c('anpp', 4, 8, 'Quando não cabe ANPP?', 'Cabível transação; reincidente ou habitual; benefício nos últimos 5 anos; violência doméstica ou contra a mulher por razão de gênero.')
+c('prova', 5, 1, 'O juiz pode condenar só com base no inquérito?', 'Não (CPP, art. 155), salvo provas cautelares, não repetíveis e antecipadas.')
+c('prova', 5, 1, 'Diferença entre prova e elemento informativo?', 'Prova é produzida em juízo, com contraditório; elemento informativo vem da investigação, sem contraditório.')
+c('prova', 5, 2, 'Qual o sistema de apreciação da prova adotado como regra?', 'Livre convencimento motivado (persuasão racional). No júri, íntima convicção; em exceções, prova tarifada.')
+c('prova', 5, 2, 'Exemplos de prova tarifada no CPP?', 'Estado das pessoas pela lei civil (art. 155, par. único) e morte do acusado só com certidão de óbito (art. 62).')
+c('prova', 5, 2, 'A confissão supre o exame de corpo de delito?', 'Não (CPP, art. 158). A confissão vale como as demais provas e é divisível e retratável.')
+c('prova', 5, 3, 'Fato incontroverso precisa de prova no processo penal?', 'Sim. Não há confissão tácita nem presunção de veracidade de fato não impugnado.')
+c('prova', 5, 3, 'O que independe de prova?', 'Fatos axiomáticos, notórios, presunções legais absolutas e fatos inúteis.')
+c('prova', 5, 4, 'Prova real e prova pessoal?', 'Real vem de uma coisa (arma, vestígio); pessoal vem de uma pessoa (depoimento, laudo).')
+c('prova', 5, 4, 'Prova não plena serve para quê?', 'Para medidas cautelares; sozinha, não sustenta condenação.')
+c('prova', 5, 5, 'Só valem as provas previstas no CPP?', 'Não. Admitem-se provas inominadas ou atípicas, desde que lícitas.')
+c('prova', 5, 5, 'Requisito da prova emprestada para o STJ?', 'Contraditório sobre ela; não se exige identidade de partes.')
+c('prova', 5, 6, 'A quem cabe o ônus da prova?', 'A quem alega (CPP, art. 156). Fundada dúvida sobre excludente leva à absolvição (art. 386, VI).')
+c('prova', 5, 7, 'O juiz pode ordenar prova de ofício?', 'Sim: produção antecipada de provas urgentes e relevantes (art. 156, I) e diligências para dúvida relevante (II).')
+c('prova', 5, 7, 'O que o STF decidiu sobre o art. 3º-A?', 'Juiz não substitui as partes, mas pode, pontualmente, determinar diligências para dúvida relevante (ADI 6.298).')
+c('prova', 5, 8, 'Recusar o bafômetro é crime?', 'Não, mas é infração gravíssima (CTB, art. 165-A): multa x10 e suspensão por 12 meses.')
+c('prova', 5, 8, 'O que o investigado não pode recusar?', 'Identificação datiloscópica e reconhecimento de pessoa (postura passiva).')
+
+c('ilicitas', 6, 1, 'O que é prova ilícita (CPP, art. 157)?', 'A obtida com violação a normas constitucionais ou legais. É inadmissível e deve ser desentranhada.')
+c('ilicitas', 6, 1, 'Prova ilícita colhida no inquérito pode ser usada no processo?', 'Não. A inadmissibilidade vale em qualquer fase (CF, art. 5º, LVI).')
+c('ilicitas', 6, 2, 'Diferença entre prova ilícita e ilegítima?', 'Ilícita viola direito material (obtenção); ilegítima viola direito processual (produção) e segue as nulidades.')
+c('ilicitas', 6, 3, 'O que é prova ilícita por derivação?', 'Prova lícita em si, mas descoberta a partir de uma prova ilícita (frutos da árvore envenenada).')
+c('ilicitas', 6, 3, 'Onde está prevista a teoria dos frutos da árvore envenenada?', 'No CPP, art. 157, § 1º. A CF não menciona as derivadas.')
+c('ilicitas', 6, 4, 'Quando a prova derivada é admitida?', 'Quando não há nexo de causalidade ou quando pode ser obtida por fonte independente (art. 157, § 1º).')
+c('ilicitas', 6, 4, 'O que é fonte independente (art. 157, § 2º)?', 'A que, por si só, seguindo os trâmites de praxe da investigação, levaria ao fato objeto da prova.')
+c('ilicitas', 6, 5, 'O que acontece com a prova ilícita no processo?', 'É desentranhada e, preclusa a decisão, inutilizada por decisão judicial; as partes podem acompanhar.')
+c('ilicitas', 6, 5, 'A prova ilícita anula o processo?', 'Não. Cai a prova; o processo segue com as provas válidas.')
+c('ilicitas', 6, 5, 'O juiz que viu a prova ilícita fica impedido de sentenciar?', 'Não. O STF declarou inconstitucional o § 5º do art. 157 (ADI 6.298).')
+c('ilicitas', 6, 6, 'Prova ilícita pode ser usada a favor do réu?', 'Sim, pela proporcionalidade, para provar a inocência. Nunca para condenar.')
+c('ilicitas', 6, 7, 'Quem pode determinar interceptação telefônica?', 'Só o juiz competente (Lei 9.296, art. 1º). Não cabe para crime punido no máximo com detenção.')
+c('ilicitas', 6, 7, 'Gravação de conversa por um dos interlocutores é lícita?', 'Sim, segundo o STF (Tema 237). Não é interceptação.')
+c('ilicitas', 6, 8, 'O policial pode ler o WhatsApp do celular apreendido?', 'Não sem autorização judicial: para o STJ, é prova ilícita.')
+c('ilicitas', 6, 8, 'Quando a busca pessoal dispensa mandado?', 'Na prisão, na fundada suspeita objetiva de arma ou corpo de delito, ou no curso de busca domiciliar (art. 244).')
+c('ilicitas', 6, 8, 'Quando é lícita a entrada em casa sem mandado?', 'Com fundadas razões de flagrante, justificadas depois, a qualquer hora (STF, Tema 280).')
+
+aulas = {n: ler(n) for n in prontas}
+temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas')]
+cartoes = [{'id': f'c7{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
+            'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
+grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})
+print(len(cartoes), 'cartões')

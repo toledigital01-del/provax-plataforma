@@ -15,6 +15,7 @@ import { iconeGrupo } from '../nucleo/capas.js'
 import { carregarEpisodios, episodiosDaAula } from '../nucleo/podcast.js'
 import { cursoEscolhido, materiasDoCurso, CURSOS } from '../nucleo/cursos.js'
 import { materiaAtual, lembrarMateria } from '../nucleo/materia-atual.js'
+import { diagnosticoFeito } from '../nucleo/diagnostico.js'
 
 /** O trecho atual: o bloco aberto por último, ou o seguinte se ele já foi todo respondido. Cada faixa é um bloco da aula. */
 function cartaoContinuar(materia, indice, p) {
@@ -59,6 +60,7 @@ const ICONES = {
   caderno: '<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>',
   livro: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 7h6"/>',
   podcast: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13" width="4" height="7" rx="2"/><rect x="17.5" y="13" width="4" height="7" rx="2"/>',
+  alvo: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
   revisar: '<path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/>',
 }
 
@@ -77,6 +79,9 @@ function ferramentas({ nEpisodios }) {
     nEpisodios ? item('#/podcast', 'podcast', 'Podcast', `${nEpisodios} episódios, uma conversa por aula`) : '',
     item(`#/radar/${materiaAtual()}`, 'radar', 'Radar da prova', 'O que mais cai e as pegadinhas'),
     item('#/busca', 'busca', 'Buscar na lei', 'Ache o trecho exato do texto'),
+    item('#/treino', 'alvo', 'Treino inteligente', 'Questões escolhidas pelo seu desempenho'),
+    item('#/diagnostico', 'radar', 'Diagnóstico', 'Seu ponto de partida em todas as matérias'),
+    item('#/foco', 'stats', 'Onde focar', 'O que estudar primeiro, em todas as matérias'),
     item('#/simulado', 'simulado', 'Simulado', 'No estilo da banca, com cronômetro'),
     item('#/infracoes', 'tabela', 'Tabela de infrações', 'Gravidade, multa e medida'),
     item('#/cartoes', 'cartoes', 'Flashcards', 'Números, prazos e resumos'),
@@ -89,6 +94,9 @@ function ferramentas({ nEpisodios }) {
 function paraHoje({ erros, cartoes, situacao, temPlano }) {
   const dia = situacaoDoDia()
   const linhas = [
+    ...(diagnosticoFeito() ? [] : [linha('#/diagnostico', 'radar', 'Diagnóstico inicial', 'Teste curto em todas as matérias para saber por onde começar', 'Fazer', true)]),
+    linha('#/treino', 'alvo', 'Treino inteligente', 'O app escolhe as questões pelo que você mais erra'),
+    linha('#/foco', 'stats', 'Onde focar', 'O que estudar primeiro, cruzando seus erros com o que mais cai'),
     linha('#/hoje', 'plano', 'Questão do dia', dia.fim ? `Feita hoje: ${dia.acertos} de ${dia.total} certas` : '3 questões rápidas, uns 2 minutos', dia.fim ? 'Feita' : `${dia.feitas} de ${dia.total}`),
     linha('#/revisao', 'revisar', 'Revisão de erros', erros ? 'Questões que você errou e vencem hoje' : 'O que você errar volta no dia certo', erros ? String(erros) : 'Em dia', erros > 0),
   ]
@@ -302,7 +310,7 @@ export async function telaMateria(raiz, id) {
     const busca = normaliza(`aula ${a.numero} ${a.titulo} ${indice.aulas[a.id]?.busca || ''}`)
     if (!prontas.has(a.id)) {
       return `<div class="aula-item aula-linha breve" aria-disabled="true" data-busca="${esc(busca)}">
-        <span class="al-num">Aula ${a.numero}</span>
+        <span class="al-num"><span class="so-leitor">Aula </span>${a.numero}</span>
         <span class="al-corpo"><span class="al-titulo">${esc(a.titulo)}</span><span class="al-meta">Em breve · ${seloPeso(a.peso)}</span></span>
       </div>`
     }
@@ -318,7 +326,7 @@ export async function telaMateria(raiz, id) {
       pr.respondidas ? `${pct(pr.acertos, pr.respondidas)}% de acerto` : '',
     ].filter(Boolean)
     return `<a class="aula-item aula-linha${a.id === proxima ? ' proxima' : ''}${feita ? ' feita' : ''}${travada ? ' travada' : ''}" href="#/aula/${id}/${a.id}" data-busca="${esc(busca)}">
-      <span class="al-num">Aula ${a.numero}</span>
+      <span class="al-num"><span class="so-leitor">Aula </span>${a.numero}</span>
       <span class="al-corpo">
         <span class="al-titulo">${esc(a.titulo)}${etiqueta ? ` ${etiqueta}` : ''}${travada ? ' <span class="tag-prox tag-assinatura">assinatura</span>' : ''}</span>
         <span class="al-meta">${meta.join('<i aria-hidden="true">·</i>')}<i aria-hidden="true">·</i>${seloPeso(a.peso)}</span>
