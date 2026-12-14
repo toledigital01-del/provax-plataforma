@@ -1,4 +1,4 @@
-"""Captura a tela REAL de Estatísticas do app para a landing (public/legislacao-transito/telas/tela-6-estatisticas.webp).
+"""Captura a tela REAL de Estatísticas do app para a landing (public/transito/telas/tela-6-estatisticas.webp).
 Como a tela depende do progresso de quem estuda, o script monta um progresso de EXEMPLO no navegador de teste
 (nada é gravado em conta nenhuma) e a landing avisa que são dados de exemplo.
 Precisa do app rodando em http://localhost:4173 (npm run build && npx vite preview --port 4173).

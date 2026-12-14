@@ -1,4 +1,4 @@
-"""Tira as capturas reais das telas do TAF para a landing (public/legislacao-transito/telas/tela-taf-*.png), com dados de exemplo.
+"""Tira as capturas reais das telas do TAF para a landing (public/transito/telas/tela-taf-*.png), com dados de exemplo.
 Precisa do app rodando em http://localhost:5174 (npm run dev). Depois converte para webp (node scripts/png-para-webp.mjs).
 Uso: python scripts/capturar-telas-taf.py"""
 import asyncio, json, os, time

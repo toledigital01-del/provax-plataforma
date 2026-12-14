@@ -1,4 +1,4 @@
-"""Tira as capturas reais do app para a landing (public/legislacao-transito/telas/*.png).
+"""Tira as capturas reais do app para a landing (public/transito/telas/*.png).
 Precisa do app rodando em http://localhost:4173 (npm run build && npx vite preview --port 4173).
 Uso: python scripts/capturar-telas-landing.py"""
 import asyncio, os

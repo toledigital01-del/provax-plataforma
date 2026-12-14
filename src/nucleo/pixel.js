@@ -3,7 +3,7 @@
 // - Com o ID preenchido, o aviso aparece uma vez. Só depois do "Aceitar" o script da Meta é baixado. "Recusar" não carrega nada.
 // - O sinal "Não rastrear" do navegador conta como recusa, sem mostrar o aviso.
 // - A escolha fica no aparelho (localStorage) e pode ser mudada no link "Cookies" do rodapé.
-// A página de vendas (public/legislacao-transito/pixel.js) tem a própria cópia: ela e o app ficam em endereços diferentes e não dividem a escolha.
+// A página de vendas (public/transito/pixel.js) tem a própria cópia: ela e o app ficam em endereços diferentes e não dividem a escolha.
 import { META_PIXEL_ID } from './config.js'
 
 const CHAVE = 'pxlt:cookies:v1'

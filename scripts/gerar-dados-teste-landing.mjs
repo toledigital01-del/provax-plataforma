@@ -1,4 +1,4 @@
-// Gera os dados dos 10 itens do teste "Você passaria?" do celular do herói da página de vendas (public/legislacao-transito/index.html).
+// Gera os dados dos 10 itens do teste "Você passaria?" do celular do herói da página de vendas (public/transito/index.html).
 // Usa o mesmo código do app (src/nucleo/apoio-questao.js) para marcar o enunciado, achar a pegadinha do bloco e o artigo da lei.
 // Uso: node scripts/gerar-dados-teste-landing.mjs   (imprime o JSON; cole no "var ITENS=" do script "Teste Você passaria?" da página)
 import fs from 'node:fs'

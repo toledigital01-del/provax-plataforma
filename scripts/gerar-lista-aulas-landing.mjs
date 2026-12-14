@@ -1,4 +1,4 @@
-// Monta a lista "O que você vai estudar" da página de vendas (public/legislacao-transito/index.html) a partir do conteúdo real:
+// Monta a lista "O que você vai estudar" da página de vendas (public/transito/index.html) a partir do conteúdo real:
 // módulos, grupos e títulos de materia.json + número de questões de indice.json.
 // Uso: node scripts/gerar-lista-aulas-landing.mjs   (rode de novo sempre que entrarem aulas ou questões novas)
 // A página precisa ter os marcadores <!-- AULAS:INICIO --> e <!-- AULAS:FIM -->.

@@ -49,9 +49,9 @@ assert.ok(vitrine.includes(`Outras ${materiasDoCurso(prf).filter((m) => !m.id).l
 
 assert.ok(vitrine.includes('href="/#/curso/prf"'), 'a vitrine leva ao curso PRF completo')
 // Legislação de Trânsito é vendida e estudada no app antigo: a vitrine leva para lá.
-assert.ok(vitrine.includes('href="https://app.provaxai.com.br/"') && vitrine.includes('href="/legislacao-transito/"'), 'a vitrine leva ao curso de Legislação no app antigo')
+assert.ok(vitrine.includes('href="https://app.provaxai.com.br/"') && vitrine.includes('href="/transito/"'), 'a vitrine leva ao curso de Legislação no app antigo')
 // A página de Legislação de Trânsito é a do curso vendido no app antigo (app.provaxai.com.br, pagamento único): não leva à plataforma.
-const vendas = readFileSync(new URL('../public/legislacao-transito/index.html', import.meta.url), 'utf8')
+const vendas = readFileSync(new URL('../public/transito/index.html', import.meta.url), 'utf8')
 assert.ok(vendas.includes('https://app.provaxai.com.br') && !vendas.includes('plataforma.provaxai'), 'a página de trânsito leva ao app antigo')
 assert.ok(!/legtransito/.test(vendas), 'a página de trânsito não aponta para um endereço que não existe')
 

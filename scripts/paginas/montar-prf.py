@@ -1,5 +1,5 @@
 # Monta a página de vendas do PRF completo (public/prf/index.html).
-# Usa o visual da página de Legislação de Trânsito (public/legislacao-transito/index.html): o mesmo estilo,
+# Usa o visual da página de Legislação de Trânsito (public/transito/index.html): o mesmo estilo,
 # as seções de ferramentas e do TAF e os scripts de animação; o texto do curso fica em prf-corpo.html.
 # Também monta a página principal (public/vitrine/index.html) a partir de inicio-corpo.html.
 # Rodar de novo sempre que mudar prf-corpo.html, inicio-corpo.html, o conteúdo ou a página de Legislação:  python scripts/paginas/montar-prf.py
@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
-lt = (RAIZ / 'public/legislacao-transito/index.html').read_text(encoding='utf-8')
+lt = (RAIZ / 'public/transito/index.html').read_text(encoding='utf-8')
 corpo = (RAIZ / 'scripts/paginas/prf-corpo.html').read_text(encoding='utf-8')
 APP = 'https://plataforma.provaxai.com.br'
 
@@ -131,7 +131,7 @@ pagina = head + corpo.replace('<!--KIT-->', kit).replace('<!--TAF-->', taf).repl
 pagina = para_plataforma(pagina)
 (RAIZ / 'public/prf/index.html').write_text(pagina, encoding='utf-8', newline='\n')
 
-pixel = (RAIZ / 'public/legislacao-transito/pixel.js').read_text(encoding='utf-8')
+pixel = (RAIZ / 'public/transito/pixel.js').read_text(encoding='utf-8')
 (RAIZ / 'public/prf/pixel.js').write_text(para_plataforma(pixel), encoding='utf-8', newline='\n')
 print('ok', len(pagina))
 

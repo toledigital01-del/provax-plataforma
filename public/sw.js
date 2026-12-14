@@ -4,7 +4,7 @@
 //   sem internet, usa a última cópia guardada.
 // Mude VERSAO ao alterar este arquivo.
 
-const VERSAO = 'pxlt-v115'
+const VERSAO = 'pxlt-v116'
 const CASCA = `${VERSAO}-casca`
 const CONTEUDO = `${VERSAO}-conteudo`
 const INICIAIS = ['/', '/manifest.webmanifest', '/favicon-v2.ico', '/icons/icone-192-v2.png', '/icons/icone-512-v2.png', '/icons/emblema.png', '/icons/marca-x.png']
@@ -53,7 +53,7 @@ self.addEventListener('fetch', (evento) => {
   if (url.pathname.startsWith('/api/')) return // conteúdo pago: vai direto ao servidor (a cópia para uso offline é guardada pelo próprio app)
   if (url.pathname.startsWith('/podcast/')) return // áudio grátis: o navegador pede em pedaços (Range) e toca direto, sem passar pelo cache do app
   if (url.pathname.startsWith('/vitrine')) return // página de entrada da plataforma: sempre da rede
-  if (['/legislacao-transito', '/prf', '/vendas', '/links-app.js'].some((c) => url.pathname.startsWith(c))) return // página de vendas: sempre da rede, nunca no lugar da tela inicial do app
+  if (['/transito', '/legislacao-transito', '/prf', '/vendas', '/links-app.js'].some((c) => url.pathname.startsWith(c))) return // página de vendas: sempre da rede, nunca no lugar da tela inicial do app
 
   if (url.pathname.startsWith('/conteudo/')) {
     evento.respondWith(redePrimeiro(req))

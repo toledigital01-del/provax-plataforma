@@ -86,3 +86,5 @@ Limites: 10 perguntas por dia (assinante), 3 (teste grátis), teto padrão de US
 - Ele não gostou de tela com uma coluna comprida e outra curta. Manter blocos pareados com a mesma altura ou lista na largura toda em grade.
 - Início: destaque, duas colunas iguais e ferramentas em grade. Radar: pegadinhas recolhidas por aula. Matéria, Podcast, Infrações, Caderno e TAF sem coluna lateral.
 - Quer clean, minimalista e premium, com degradê nos botões principais, sem cara de site feito por IA. Cores aprovadas.
+
+- **Endereço da página de Legislação (14/12/2026):** `www.provaxai.com.br/transito/` (pasta `public/transito/`). `/legislacao-transito/`, `/ig`, `/vendas` e `app.provaxai.com.br/prf/` redirecionam para lá. A raiz do domínio é a vitrine com todos os cursos.

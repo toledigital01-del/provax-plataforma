@@ -4,7 +4,7 @@
 import { esc } from './ui.js'
 import { medir } from './medir.js'
 
-const LINK = 'https://www.provaxai.com.br/legislacao-transito/?utm_source=app-resultado&utm_medium=compartilhar'
+const LINK = 'https://www.provaxai.com.br/transito/?utm_source=app-resultado&utm_medium=compartilhar'
 const AZUL_1 = '#0a1f44'
 const AZUL_2 = '#071329'
 const AMARELO = '#ffc400'

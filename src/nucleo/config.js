@@ -20,7 +20,7 @@ export const GARANTIA_DIAS = 7
 export const SUPORTE_EMAIL = 'contato@provaxai.com.br'
 
 // ID do Pixel da Meta (Gerenciador de Eventos > Fontes de dados > seu Pixel). Fica vazio até você ter o ID: enquanto estiver vazio,
-// nada é carregado e o aviso de cookies não aparece. Para ligar, preencha aqui E em public/legislacao-transito/pixel.js (a página de vendas tem a própria cópia).
+// nada é carregado e o aviso de cookies não aparece. Para ligar, preencha aqui E em public/transito/pixel.js (a página de vendas tem a própria cópia).
 export const META_PIXEL_ID = ''
 
 // Preços mostrados na tela de assinatura. O valor que vale é o que está cadastrado na Hotmart (produto 9204284, assinatura "Prova X · PRF completo"): mantenha os dois iguais.

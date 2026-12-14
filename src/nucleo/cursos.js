@@ -55,7 +55,7 @@ export const CURSOS = [
     nome: 'Legislação de Trânsito',
     descricao: 'Só a disciplina de trânsito para o concurso da PRF.',
     apresentacao: 'A disciplina de trânsito para o concurso da PRF: 30 das 120 questões objetivas no edital de 2021.',
-    pagina: '/legislacao-transito/',
+    pagina: '/transito/',
     taf: true,
     blocos: [{ materias: [{ nome: 'Legislação de Trânsito', id: 'legislacao-transito' }] }],
   },

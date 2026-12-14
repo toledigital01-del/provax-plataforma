@@ -1,6 +1,6 @@
-"""Recaptura as telas reais do app para a página de vendas (public/legislacao-transito/telas/*.webp).
+"""Recaptura as telas reais do app para a página de vendas (public/transito/telas/*.webp).
 Precisa do app rodando em http://localhost:5174 (npm run dev). Gera n1/n2/n3/n5.png aqui; depois converta com ffmpeg:
-  ffmpeg -y -i n1.png -c:v libwebp -quality 82 public/legislacao-transito/telas/tela-1-aula.webp
+  ffmpeg -y -i n1.png -c:v libwebp -quality 82 public/transito/telas/tela-1-aula.webp
 Tamanho certo: 390x844 com escala 2 (780x1688). Mude os ids das questões e o texto de cada tela para o seu curso."""
 from playwright.sync_api import sync_playwright
 B='http://localhost:5174/'

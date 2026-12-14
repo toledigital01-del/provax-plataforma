@@ -12,7 +12,7 @@
   Cache-Control: no-cache
 /podcast/*
   Cache-Control: no-cache
-/legislacao-transito/*
+/transito/*
   Cache-Control: no-cache
 /prf/*
   Cache-Control: no-cache
@@ -22,7 +22,7 @@
   Cache-Control: public, max-age=31536000, immutable
 /capas/*
   Cache-Control: public, max-age=86400
-/legislacao-transito/telas/*
+/transito/telas/*
   ! Cache-Control
   Cache-Control: public, max-age=86400
 /icons/*
