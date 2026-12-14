@@ -57,6 +57,15 @@ EXTRA = """
 .disc li{font-size:.95rem;color:#2b2f40}
 .disc li b{font-family:var(--serif);font-size:1.25rem;color:var(--azul);margin-right:.15rem}
 .disc-nota{margin:1.6rem 0 0;max-width:46rem;color:var(--suave);font-size:.98rem}
+/* estudo adaptativo */
+.adapta{background:#fff}
+.adapta-grade{list-style:none;margin:2.2rem 0 0;padding:0;display:grid;gap:1.4rem;counter-reset:passo}
+@media(min-width:640px){.adapta-grade{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.adapta-grade{grid-template-columns:repeat(4,1fr)}}
+.adapta-grade li{counter-increment:passo;border-top:4px solid var(--amarelo);padding-top:1rem}
+.adapta-grade li::before{content:counter(passo);display:block;font-family:var(--serif);font-size:1.6rem;font-weight:800;color:var(--azul);line-height:1;margin-bottom:.5rem}
+.adapta-grade h3{font-size:1.15rem;font-weight:800;margin:0 0 .35rem}
+.adapta-grade p{margin:0;color:var(--suave);font-size:.95rem}
 /* dois planos lado a lado */
 .planos .plano:not(.top) .btn{margin-top:auto}
 .planos .plano:not(.top) .por-mes{margin-bottom:1.4rem}

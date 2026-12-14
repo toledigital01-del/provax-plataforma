@@ -90,13 +90,23 @@ function ferramentas({ nEpisodios }) {
   ].join('')}</div>`
 }
 
+/** O destaque do estudo adaptativo: diagnóstico (até ser feito), treino do dia e onde focar. */
+function destaqueAdaptativo() {
+  const feito = diagnosticoFeito()
+  return `<section class="adaptativo" aria-labelledby="t-adapta">
+    <div><h3 id="t-adapta">O app aprende onde você erra e monta o seu treino</h3>
+    <p>${feito ? 'Treino do dia, seus pontos fracos e revisão no momento certo.' : 'Comece pelo diagnóstico: um teste curto em todas as disciplinas mostra o seu ponto de partida.'}</p></div>
+    <div class="adapta-acoes">
+      <a class="botao" href="${feito ? '#/treino' : '#/diagnostico'}">${feito ? 'Treinar agora' : 'Fazer o diagnóstico'}</a>
+      ${feito ? '<a class="botao botao-sec" href="#/foco">Onde focar</a>' : '<a class="botao botao-sec" href="#/treino">Treino inteligente</a><a class="adapta-link" href="#/foco">Onde focar ›</a>'}
+    </div>
+  </section>`
+}
+
 /** A lista "Para hoje": o que pede ação agora, numa superfície só. */
 function paraHoje({ erros, cartoes, situacao, temPlano }) {
   const dia = situacaoDoDia()
   const linhas = [
-    ...(diagnosticoFeito() ? [] : [linha('#/diagnostico', 'radar', 'Diagnóstico inicial', 'Teste curto em todas as matérias para saber por onde começar', 'Fazer', true)]),
-    linha('#/treino', 'alvo', 'Treino inteligente', 'O app escolhe as questões pelo que você mais erra'),
-    linha('#/foco', 'stats', 'Onde focar', 'O que estudar primeiro, cruzando seus erros com o que mais cai'),
     linha('#/hoje', 'plano', 'Questão do dia', dia.fim ? `Feita hoje: ${dia.acertos} de ${dia.total} certas` : '3 questões rápidas, uns 2 minutos', dia.fim ? 'Feita' : `${dia.feitas} de ${dia.total}`),
     linha('#/revisao', 'revisar', 'Revisão de erros', erros ? 'Questões que você errou e vencem hoje' : 'O que você errar volta no dia certo', erros ? String(erros) : 'Em dia', erros > 0),
   ]
@@ -166,6 +176,7 @@ export async function telaInicio(raiz) {
     </header>
     ${continuar}
     ${faixaTeste()}
+    ${destaqueAdaptativo()}
     <div class="ini-dupla">
       <section class="ini-col">
         <h3 class="ini-h">Para hoje</h3>
