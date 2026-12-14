@@ -7,6 +7,6 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/", "/prf", "/prf/", "/legislacao-transito", "/legislacao-transito/", "/api/*", "/conteudo-pago/*", "/vendas", "/vendas/*", "/ig", "/ig/"]
+    "run_worker_first": ["/", "/prf", "/prf/", "/transito", "/transito/", "/legislacao-transito", "/legislacao-transito/", "/api/*", "/conteudo-pago/*", "/vendas", "/vendas/*", "/ig", "/ig/"]
   }
 }

@@ -18,6 +18,13 @@ function vemDeLinkAntigo(q) {
   const campanha = (q.get('utm_campaign') || '').toLowerCase()
   return ORIGENS_ANTIGAS.includes(origem) && !campanha.startsWith('prf')
 }
+const hostDe = (endereco) => {
+  try {
+    return new URL(endereco).hostname
+  } catch {
+    return ''
+  }
+}
 const naoEncontrado = () =>
   new Response(JSON.stringify({ erro: 'não encontrado' }), { status: 404, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } })
 
@@ -27,6 +34,18 @@ export default {
     if (url.pathname.startsWith('/conteudo-pago')) return naoEncontrado()
     if (url.pathname === '/api/athena') return athena(request, env, (caminho) => env.ASSETS.fetch(new URL(caminho, request.url)))
     if (url.pathname === '/api/conteudo' || url.pathname === '/api/podcast') return handler(request, (caminho) => env.ASSETS.fetch(new URL(caminho, request.url)))
+    // Bio do Instagram com o mesmo endereço divulgado (/transito): quem chega pelo Instagram sem origem no link é marcado aqui,
+    // para continuar aparecendo na medição de visitas e vendas. O próprio Instagram às vezes manda "ig": vira "instagram".
+    if (url.pathname === '/transito' || url.pathname === '/transito/') {
+      const origem = url.searchParams.get('utm_source')
+      const veioDoInstagram = /(^|\.)instagram\.com/.test(hostDe(request.headers.get('Referer'))) || /\bInstagram\b/.test(request.headers.get('User-Agent') || '')
+      if (origem === 'ig' || (!origem && veioDoInstagram)) {
+        url.pathname = '/transito/'
+        url.searchParams.set('utm_source', 'instagram')
+        if (!url.searchParams.has('utm_medium')) url.searchParams.set('utm_medium', 'social')
+        return Response.redirect(url.toString(), 302)
+      }
+    }
     // Endereço antigo da página de Legislação (até 14/12/2026): vai para /transito/, mantendo a origem do link.
     if (url.pathname === '/legislacao-transito' || url.pathname === '/legislacao-transito/') return Response.redirect(`${url.origin}/transito/${url.search}`, 301)
     if (url.pathname === '/vendas' || url.pathname.startsWith('/vendas/')) return Response.redirect(`${url.origin}/transito/${url.search}`, 302)
