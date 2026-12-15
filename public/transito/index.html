@@ -62,7 +62,7 @@ p{margin:0 0 1rem}
 .topo{position:absolute;inset:0 0 auto 0;z-index:5;padding:calc(env(safe-area-inset-top) + 16px) 0}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .logo{display:flex;align-items:center;gap:.12rem;text-decoration:none;color:#fff;font-family:var(--serif);font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
-.logo img{width:28px;height:28px;margin-top:.15rem}
+.logo img{width:30px;height:30px;margin-top:.1rem}
 .topo nav{display:none;gap:1.8rem}
 .topo nav a{color:#cfd8ee;text-decoration:none;font-weight:600;font-size:.95rem}
 .topo nav a:hover{color:var(--amarelo-2)}
@@ -890,6 +890,34 @@ h1,h2,h3{text-wrap:balance}
   .num strong{font-size:2.1rem}
 }
 @media(min-width:900px){.numeros .wrap{grid-template-columns:repeat(4,1fr)}}
+
+/* título mais legível: menos contraste e mais espaço entre as letras, sem itálico no título principal */
+h1,h2,h3{font-variation-settings:'opsz' 60}
+h2{letter-spacing:-.012em}
+.heroi h1{font-weight:600;font-variation-settings:'opsz' 48;letter-spacing:-.008em;line-height:1.14;max-width:21ch}
+.heroi h1 em{font-style:normal;font-weight:600;color:var(--azul-2);margin-top:.2em}
+@media(min-width:900px){.heroi h1{font-size:clamp(2.2rem,4vw,3.3rem)}}
+/* celular: texto alinhado à esquerda e parágrafo justificado */
+@media(max-width:899px){
+  .heroi h1{font-size:clamp(1.85rem,7.6vw,2.25rem);max-width:none;line-height:1.16}
+  .h-txt,.h-tag,.heroi h1,.heroi h1 em{text-align:left}
+  .heroi .sub{text-align:justify;hyphens:auto;-webkit-hyphens:auto;margin:0 0 1.5rem;max-width:none}
+  .h-acao{max-width:none;margin:0 0 1.5rem}
+  .h-nota{text-align:left}
+  .h-dif{max-width:none;margin:0}
+  .lead,.g-passos p,.ps-usos span{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+}
+
+/* botões "Aula 1 grátis" com mais destaque */
+.topo .btn-amarelo{background:linear-gradient(180deg,#1b4a93 0%,#0a1f44 100%);color:#fff;box-shadow:0 6px 14px -6px rgba(10,31,68,.55);min-height:42px;padding:.45rem 1.15rem;font-weight:800}
+.topo .btn-amarelo:hover{background:linear-gradient(180deg,#235aa8 0%,#0e2a55 100%);color:#fff;box-shadow:0 8px 18px -6px rgba(10,31,68,.6)}
+.heroi .btn-aula{background:linear-gradient(180deg,#ffd45c 0%,#f4b70a 100%);box-shadow:0 12px 24px -10px rgba(214,150,0,.65),inset 0 -2px 0 rgba(0,0,0,.14)}
+.heroi .btn-aula:hover{background:linear-gradient(180deg,#ffdc78 0%,#f7bf1f 100%);box-shadow:0 14px 26px -10px rgba(214,150,0,.75),inset 0 -2px 0 rgba(0,0,0,.14),0 0 0 5px rgba(244,183,10,.22)}
+
+/* selo "Legislação de Trânsito para a PRF": em destaque, faixa azul com letras brancas e detalhe dourado */
+.h-tag{display:inline-flex;align-items:center;gap:.7rem;margin:0 0 1.5rem;padding:.7rem 1.25rem .7rem 1rem;border-radius:999px;background:linear-gradient(180deg,#1b4a93 0%,#0a1f44 100%);color:#fff;font-weight:800;font-size:1rem;letter-spacing:.09em;text-transform:uppercase;line-height:1.2;box-shadow:0 10px 22px -12px rgba(10,31,68,.7)}
+.h-tag::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--amarelo);box-shadow:0 0 0 4px rgba(244,183,10,.28)}
+@media(max-width:899px){.h-tag{font-size:.86rem;letter-spacing:.07em;padding:.65rem 1.05rem .65rem .9rem;margin-bottom:1.2rem}}
 </style>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9a4b0aed359f4ae9978e3245d0729c09"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/transito/pixel.js" defer></script>
@@ -898,7 +926,7 @@ h1,h2,h3{text-wrap:balance}
 
 <header class="topo">
   <div class="wrap">
-    <a class="logo" href="#topo" aria-label="Prova X">Prova<img src="/icons/emblema.png" alt="" width="28" height="28" /></a>
+    <a class="logo" href="#topo" aria-label="Prova X">Prova<img src="/icons/simbolo-x-fundo-claro.svg" alt="" width="30" height="30" /></a>
     <nav aria-label="Seções">
       <a href="#metodo">Como funciona</a>
       <a href="#podcast">Podcast</a>
@@ -916,7 +944,7 @@ h1,h2,h3{text-wrap:balance}
 <div class="heroi">
   <div class="wrap">
     <div class="h-txt">
-      <p class="h-tag entra">Legislação de trânsito para a PRF</p>
+      <p class="h-tag entra">Legislação de Trânsito para a PRF</p>
       <h1 class="entra" style="--d:.06s">A lei você lê. <em>O que faz a diferença é saber como a banca cobra.</em></h1>
       <p class="sub entra" style="--d:.12s">Estude a Legislação de Trânsito por blocos, compreenda os pontos mais importantes, identifique as pegadinhas do Cebraspe e consolide seu aprendizado com questões comentadas, podcasts e revisões programadas.</p>
       <div class="h-acao entra" style="--d:.18s">
