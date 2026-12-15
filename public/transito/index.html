@@ -856,6 +856,40 @@ h1,h2,h3{text-wrap:balance}
 .podsec .pod{max-width:34rem}
 @media(min-width:900px){.podsec .wrap{grid-template-columns:1fr 290px;gap:6rem}}
 @media(max-width:560px){.ps-usos li{grid-template-columns:1fr;gap:.2rem}}
+
+/* leitura mais confortável: textos pequenos aumentados e faixa de números centralizada */
+.heroi .sub{font-size:clamp(1.15rem,1.7vw,1.3rem)}
+.h-nota{font-size:1.05rem}
+.h-dif b{font-size:.98rem}
+.h-dif small{font-size:.88rem}
+.numeros .wrap{text-align:center}
+.num{align-items:center}
+.num span{font-size:1rem;opacity:.75}
+.numeros .num:last-child{grid-column:auto}
+.g-passos p,.passo p,.extras p,.ps-usos span{font-size:1.02rem}
+.passo h4{font-size:1.08rem}
+.foto figcaption span{font-size:1rem}
+.lead{font-size:1.2rem}
+/* telas de demonstração (conteúdo real da aula e teste) */
+.lei-txt{font-size:1rem;line-height:1.55}
+.exp-txt{font-size:1.02rem}
+.peg-lista li{font-size:.98rem}
+.macete{font-size:.96rem}
+.chip,.tela .chip{font-size:.76rem}
+.pn .enun,.tela .enun{font-size:1.06rem}
+.op{font-size:1rem}
+.explica{font-size:.94rem}
+.prox{font-size:.92rem}
+.nota-demo{font-size:.92rem}
+.demo-dica{font-size:.84rem}
+@media(max-width:899px){
+  .heroi .sub{font-size:1.16rem;line-height:1.5}
+  .h-nota{font-size:1.04rem}
+  .h-dif b{font-size:.86rem}
+  .numeros .wrap{grid-template-columns:1fr 1fr;gap:1.6rem 1rem}
+  .num strong{font-size:2.1rem}
+}
+@media(min-width:900px){.numeros .wrap{grid-template-columns:repeat(4,1fr)}}
 </style>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9a4b0aed359f4ae9978e3245d0729c09"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/transito/pixel.js" defer></script>
