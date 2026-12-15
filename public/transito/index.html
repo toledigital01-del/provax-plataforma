@@ -944,6 +944,14 @@ h2{letter-spacing:-.012em}
 
 /* celular: só o selo "Legislação de Trânsito para a PRF" fica centralizado */
 @media(max-width:899px){.h-tag{display:flex;width:fit-content;max-width:100%;margin-left:auto;margin-right:auto}}
+
+/* bloco "Questões e simulados": tela do app à esquerda no computador */
+.qsec{border-top:1px solid var(--linha)}
+.qsec h2{max-width:15ch}
+.ps-link{font-weight:700;font-size:1rem;color:var(--azul);text-decoration:underline;text-decoration-color:var(--amarelo);text-decoration-thickness:3px;text-underline-offset:5px}
+.ps-link:hover{color:var(--azul-2)}
+@media(min-width:900px){.qsec .wrap{grid-template-columns:290px 1fr;gap:6rem}.qsec .qs-fig{order:-1}}
+@media(max-width:899px){.qsec .qs-fig{width:min(100%,250px);order:2}}
 </style>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9a4b0aed359f4ae9978e3245d0729c09"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/transito/pixel.js" defer></script>
@@ -1123,6 +1131,26 @@ h2{letter-spacing:-.012em}
 
     <div class="meio-cta rv">
       <a class="btn btn-amarelo" href="https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01">Começar a Aula 1 grátis <span class="seta" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- QUESTÕES E SIMULADOS -->
+<section class="podsec qsec" id="questoes">
+  <div class="wrap">
+    <figure class="ps-fig qs-fig rv" style="--d:.14s">
+      <div class="moldura"><img src="/transito/telas/tela-3-questao.webp" width="780" height="1688" loading="lazy" alt="Questão de certo ou errado respondida no Prova X: gabarito comentado, pegadinha do bloco e o artigo da lei aberto" /></div>
+    </figure>
+    <div class="ps-txt">
+      <p class="rotulo rv">Questões e simulados</p>
+      <h2 class="rv" style="--d:.05s">Pratique do jeito <em>que a banca cobra.</em></h2>
+      <p class="lead rv" style="--d:.1s">Cada bloco termina com questões Certo ou Errado, com gabarito comentado e o artigo da lei à mão. Quando quiser, monte um simulado.</p>
+      <ul class="ps-usos rv" style="--d:.12s">
+        <li><b>Questões comentadas</b><span>Entenda por que o item está certo ou errado, com o artigo da lei.</span></li>
+        <li><b>Pegadinhas apontadas</b><span>Veja onde a banca costuma enganar: números, prazos e palavras como “todas” e “sempre”.</span></li>
+        <li><b>Simulados</b><span>De 10 a 120 questões, com cronômetro, no ritmo da prova: item errado anula um certo.</span></li>
+      </ul>
+      <p class="ps-nota rv"><a class="ps-link" href="#teste">Faça o teste de 5 questões →</a></p>
     </div>
   </div>
 </section>
