@@ -4,6 +4,7 @@
 # Também monta a página principal (public/vitrine/index.html) a partir de inicio-corpo.html.
 # Rodar de novo sempre que mudar prf-corpo.html, inicio-corpo.html, o conteúdo ou a página de Legislação:  python scripts/paginas/montar-prf.py
 import re
+import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
@@ -72,6 +73,42 @@ EXTRA = """
 """
 css = css + EXTRA
 
+# Só a página do PRF completo, no visual claro da página de Legislação
+EXTRA_PRF = """
+.h-hoje{margin:-.2rem 0 0;font-size:.95rem;line-height:1.45;color:#5a6682;text-wrap:balance;max-width:34rem}
+@media(max-width:899px){.h-hoje{font-size:.86rem}}
+.edital-sec{background:#fff;border-bottom:1px solid var(--linha)}
+.edital-sec h2{color:var(--azul);max-width:18ch}
+.mapa{margin-top:2.8rem}
+.mapa-bloco{display:grid;gap:.6rem 3rem;padding-top:1.6rem}
+.mapa-bloco h3{margin:0;font-size:1.4rem;color:var(--azul)}
+.mapa-bloco h3 span{display:block;font-family:var(--sans);font-size:.88rem;font-weight:500;letter-spacing:0;color:#6b7794;margin-top:.2rem}
+.mapa-bloco ul{list-style:none;margin:0;padding:0}
+.mapa-bloco li{display:grid;grid-template-columns:1fr auto;gap:.3rem 1.5rem;align-items:center;padding:1.1rem 0;border-top:1px solid var(--linha)}
+.mapa-bloco li b{display:block;font-size:1.12rem;color:var(--azul)}
+.mapa-bloco li p{margin:.15rem 0 0;font-size:1rem;line-height:1.5;color:#4b5873}
+.mapa-bloco li .nums{grid-column:1;font-size:.92rem;font-weight:700;color:var(--azul)}
+.mapa-bloco li em{grid-column:2;grid-row:1;font-style:normal;font-size:.8rem;font-weight:800;padding:.3rem .7rem;border-radius:999px;white-space:nowrap}
+.mapa-bloco .ok em{background:var(--amarelo);color:#1a1300}
+.mapa-bloco .meio em{background:#fff8e1;color:#1a1300;box-shadow:inset 0 0 0 1.5px var(--amarelo)}
+.mapa-bloco .falta em{color:#6b7794;box-shadow:inset 0 0 0 1px var(--linha)}
+.mapa-bloco .falta p{color:#6b7794}
+.mapa-nota{margin:1.4rem 0 0;font-size:.98rem;color:#5a6682}
+@media(min-width:900px){.mapa-bloco{grid-template-columns:15rem 1fr}.mapa-bloco h3{padding-top:1.1rem}}
+@media(max-width:560px){.mapa-bloco li{grid-template-columns:1fr}.mapa-bloco li em{grid-column:1;grid-row:auto;justify-self:start}}
+.planos .plano:not(.top) .btn{margin-top:auto}
+@media(max-width:759px){.planos .cards .plano.top{order:-1}}
+.final .acoes .btn-amarelo{order:1}
+@media(min-width:900px) and (max-height:700px){
+  .heroi{padding-top:calc(env(safe-area-inset-top) + 84px)}
+  .h-tag{margin-bottom:.7rem}
+  .heroi h1{font-size:2.45rem;margin-bottom:.7rem}
+  .heroi .sub{font-size:1.04rem;margin-bottom:1rem}
+  .h-acao{gap:.45rem;margin-bottom:.8rem}
+  .heroi .btn-aula{min-height:52px}
+}
+"""
+
 head = f"""<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -92,12 +129,12 @@ head = f"""<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <script>document.documentElement.classList.add('js')</script>
 <script src="/prf/pixel.js" defer></script>
-<style>{css}</style>
+<style>{css}{EXTRA_PRF}</style>
 </head>
 """
 
 # Ferramentas: mesmas da página de Legislação, com os números do curso todo
-kit = trecho('<section class="kit"', '<!-- POR DENTRO DE CADA BLOCO -->')
+kit = trecho('<section class="kit"', '<!-- POR DENTRO DO APP -->')
 kit = re.sub(r'\s*<figure class="pc rv">[\s\S]*?</figure>', '', kit)
 for a, b in [
     ('<em>para a prova de trânsito.</em>', '<em>iguais em todas as disciplinas.</em>'),
@@ -115,11 +152,21 @@ for a, b in [
     assert a in kit, a
     kit = kit.replace(a, b)
 
-taf = trecho('<section class="taf"', '<section class="transp">')
+taf = trecho('<section class="taf"', '<!-- AS AULAS -->')
 assert 'Com o acesso de 1 ano' in taf
 taf = taf.replace('Com o acesso de 1 ano', 'Com a assinatura')
 assert 'Estude a lei <em>' in taf
 taf = taf.replace('Estude a lei <em>', 'Estude as matérias <em>')
+
+# As quatro etapas de cada tópico, com a demonstração interativa da página de Legislação
+metodo_prf = trecho('<section class="metodo"', '<!-- QUESTÕES E SIMULADOS -->')
+metodo_prf, n = re.subn(r'<p class="lead rv"[^>]*>[\s\S]*?</p>', '<p class="lead rv" style="--d:.1s">Cada tópico segue o mesmo caminho: a base (o texto da lei nas matérias jurídicas, a teoria nas outras), a explicação, as pegadinhas e a questão. Toque nas etapas para ver com um trecho real da Aula 1 de Trânsito.</p>', metodo_prf, count=1)
+assert n == 1
+metodo_prf, n = re.subn(r'<div class="meio-cta rv">[\s\S]*?</div>', '<div class="meio-cta rv">\n      <a class="btn btn-amarelo" href="https://plataforma.provaxai.com.br/#/teste">Começar 7 dias grátis <span class="seta" aria-hidden="true">→</span></a>\n    </div>', metodo_prf, count=1)
+assert n == 1
+for a, b in [('<p class="rotulo rv">Dentro de cada bloco</p>', '<p class="rotulo rv">Como funciona</p>'), ('Do artigo à questão,', 'Do conteúdo à questão,')]:
+    assert a in metodo_prf, a
+    metodo_prf = metodo_prf.replace(a, b)
 
 # Scripts: animações, barra fixa, galeria do TAF e origem da visita (sem o teste de trânsito do herói)
 blocos = re.findall(r'<script>[\s\S]*?</script>', lt)
@@ -127,13 +174,17 @@ usar = [b for b in blocos if ('revelar ao rolar' in b or 'Por dentro do app' in 
 assert len(usar) == 4, len(usar)
 scripts = "<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"9a4b0aed359f4ae9978e3245d0729c09\"}'></script>\n" + '\n'.join(usar)
 
-pagina = head + corpo.replace('<!--KIT-->', kit).replace('<!--TAF-->', taf).replace('<!--SCRIPTS-->', scripts) + '\n</html>\n'
+pagina = head + corpo.replace('<!--METODO-->', metodo_prf).replace('<!--KIT-->', kit).replace('<!--TAF-->', taf).replace('<!--SCRIPTS-->', scripts) + '\n</html>\n'
 pagina = para_plataforma(pagina)
 (RAIZ / 'public/prf/index.html').write_text(pagina, encoding='utf-8', newline='\n')
 
 pixel = (RAIZ / 'public/transito/pixel.js').read_text(encoding='utf-8')
 (RAIZ / 'public/prf/pixel.js').write_text(para_plataforma(pixel), encoding='utf-8', newline='\n')
 print('ok', len(pagina))
+
+# A vitrine só é refeita quando pedida: o estilo e os textos da página de Legislação mudaram e ela precisa ser revisada antes
+if '--vitrine' not in sys.argv:
+    sys.exit(0)
 
 
 # ---------------------------------------------------------------------------------------------

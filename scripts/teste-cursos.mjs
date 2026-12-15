@@ -35,8 +35,10 @@ for (const b of prf.blocos) {
   const ul = paginaPrf.match(new RegExp(`<ul data-bloco="${b.nome}"[^>]*>([\\s\\S]*?)</ul>`))
   assert.ok(ul, `a página da PRF tem o ${b.nome}`)
   // Com conteúdo e todas as aulas da trilha prontas: "pronta"; com conteúdo, mas ainda faltando aulas: "andamento"; sem conteúdo: em preparação.
-  const itens = [...ul[1].matchAll(/<li(?: class="(pronta|andamento)")?>([^<]+)<\/li>/g)].map((m) => ({ nome: decodifica(m[2]), estado: m[1] || '' }))
-  assert.deepEqual(itens, b.materias.map((m) => ({ nome: m.nome, estado: estadoDaMateria(m) })), `página da PRF igual ao catálogo no ${b.nome}`)
+  // cada matéria vem marcada com data-materia e data-estado; a ordem na página pode juntar as em preparação numa frase
+  const itens = [...ul[1].matchAll(/data-materia="([^"]+)" data-estado="(pronta|andamento|)"/g)].map((m) => ({ nome: decodifica(m[1]), estado: m[2] }))
+  const porNome = (x, y) => x.nome.localeCompare(y.nome)
+  assert.deepEqual(itens.sort(porNome), b.materias.map((m) => ({ nome: m.nome, estado: estadoDaMateria(m) })).sort(porNome), `página da PRF igual ao catálogo no ${b.nome}`)
 }
 
 const materia = JSON.parse(ler('public/conteudo/legislacao-transito/materia.json'))
