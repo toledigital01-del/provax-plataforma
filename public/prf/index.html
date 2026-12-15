@@ -952,6 +952,12 @@ h2{letter-spacing:-.012em}
 .ps-link:hover{color:var(--azul-2)}
 @media(min-width:900px){.qsec .wrap{grid-template-columns:290px 1fr;gap:6rem}.qsec .qs-fig{order:-1}}
 @media(max-width:899px){.qsec .qs-fig{width:min(100%,250px);order:2}}
+/* quem já é aluno: um link discreto ao lado do botão do topo */
+.topo-acoes{display:flex;align-items:center;gap:1.1rem}
+.topo .ja-aluno{display:inline-flex;align-items:center;min-height:44px;padding:0 .25rem;color:#4b5873;font-weight:600;font-size:.92rem;text-decoration:none;white-space:nowrap}
+.topo .ja-aluno:hover{color:var(--azul);text-decoration:underline}
+.topo .topo-acoes .btn{white-space:nowrap}
+@media(max-width:359px){.topo-acoes{gap:.5rem}.topo .ja-aluno{font-size:.85rem}.topo .topo-acoes .btn{padding:.4rem .6rem;font-size:.82rem}}
 
 /* PRF completo: quadro das disciplinas no herói */
 .edital{background:#fff;color:var(--tinta);border-radius:24px;padding:1.4rem 1.3rem 1.1rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.65),0 0 0 3px rgba(244,183,10,.55);max-width:430px;width:100%;justify-self:center}
@@ -1044,7 +1050,7 @@ h2{letter-spacing:-.012em}
       <a href="#planos">Preço</a>
       <a href="#faq">Dúvidas</a>
     </nav>
-    <a class="btn btn-amarelo" href="https://plataforma.provaxai.com.br/#/teste">7 dias grátis</a>
+    <div class="topo-acoes"><a class="ja-aluno" href="https://plataforma.provaxai.com.br/#/conta">Entrar</a><a class="btn btn-amarelo" href="https://plataforma.provaxai.com.br/#/teste">7 dias grátis</a></div>
   </div>
 </header>
 
