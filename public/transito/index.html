@@ -918,6 +918,29 @@ h2{letter-spacing:-.012em}
 .h-tag{display:inline-flex;align-items:center;gap:.7rem;margin:0 0 1.5rem;padding:.7rem 1.25rem .7rem 1rem;border-radius:999px;background:linear-gradient(180deg,#1b4a93 0%,#0a1f44 100%);color:#fff;font-weight:800;font-size:1rem;letter-spacing:.09em;text-transform:uppercase;line-height:1.2;box-shadow:0 10px 22px -12px rgba(10,31,68,.7)}
 .h-tag::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--amarelo);box-shadow:0 0 0 4px rgba(244,183,10,.28)}
 @media(max-width:899px){.h-tag{font-size:.86rem;letter-spacing:.07em;padding:.65rem 1.05rem .65rem .9rem;margin-bottom:1.2rem}}
+
+/* primeira tela compacta: os três diferenciais precisam aparecer sem rolar a página */
+@media(min-width:900px){
+  .heroi{padding-top:calc(env(safe-area-inset-top) + 100px);padding-bottom:clamp(48px,6vw,80px)}
+  .h-tag{margin-bottom:1.1rem;padding-top:.55rem;padding-bottom:.55rem}
+  .heroi h1{font-size:clamp(2.1rem,3.5vw,2.9rem);line-height:1.1;margin-bottom:1rem;max-width:23ch}
+  .heroi .sub{max-width:38rem;font-size:1.12rem;line-height:1.5;margin-bottom:1.5rem}
+  .h-acao{margin-bottom:1.3rem;gap:.7rem}
+  .h-dif{padding-top:1rem;max-width:38rem}
+  .heroi .wrap{align-items:start}
+  .heroi .wrap>div:first-child{padding-top:.6rem}
+}
+@media(max-width:899px){
+  .heroi{padding-top:calc(env(safe-area-inset-top) + 76px)}
+  .heroi .wrap{gap:1.6rem}
+  .h-tag{font-size:.78rem;padding:.5rem .9rem .5rem .8rem;margin-bottom:.9rem;letter-spacing:.06em}
+  .heroi h1{font-size:clamp(1.65rem,7vw,2rem);line-height:1.14;margin-bottom:.8rem}
+  .heroi .sub{font-size:1.02rem;line-height:1.45;margin-bottom:1.1rem}
+  .h-acao{margin-bottom:.9rem;gap:.6rem}
+  .h-nota{font-size:.92rem}
+  .h-dif{padding-top:.8rem}
+  .h-dif a{gap:.25rem}
+}
 </style>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9a4b0aed359f4ae9978e3245d0729c09"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/transito/pixel.js" defer></script>
