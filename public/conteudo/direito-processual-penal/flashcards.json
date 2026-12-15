@@ -40,6 +40,10 @@
   {
    "id": "ilicitas",
    "nome": "Provas ilícitas"
+  },
+  {
+   "id": "pericia",
+   "nome": "Perícia e cadeia de custódia"
   }
  ],
  "cartoes": [
@@ -951,6 +955,168 @@
    "aula": "aula-06",
    "bloco": 8,
    "fonte": "Aula 6 · Na abordagem: celular, busca pessoal e entrada em casa"
+  },
+  {
+   "id": "c7102",
+   "tema": "pericia",
+   "p": "O que é corpo de delito?",
+   "r": "O conjunto de vestígios deixados pela infração.",
+   "aula": "aula-07",
+   "bloco": 1,
+   "fonte": "Aula 7 · Exame de corpo de delito: o que é e quando é obrigatório"
+  },
+  {
+   "id": "c7103",
+   "tema": "pericia",
+   "p": "A confissão supre o exame de corpo de delito?",
+   "r": "Não. Havendo vestígios, o exame é indispensável (art. 158).",
+   "aula": "aula-07",
+   "bloco": 1,
+   "fonte": "Aula 7 · Exame de corpo de delito: o que é e quando é obrigatório"
+  },
+  {
+   "id": "c7104",
+   "tema": "pericia",
+   "p": "Vestígios desapareceram: o que pode suprir o exame?",
+   "r": "A prova testemunhal (art. 167).",
+   "aula": "aula-07",
+   "bloco": 2,
+   "fonte": "Aula 7 · Exame direto e indireto, prioridade e quando o laudo é substituído"
+  },
+  {
+   "id": "c7105",
+   "tema": "pericia",
+   "p": "Quais crimes têm prioridade no exame de corpo de delito?",
+   "r": "Violência doméstica contra a mulher e violência contra criança, adolescente, idoso ou pessoa com deficiência.",
+   "aula": "aula-07",
+   "bloco": 2,
+   "fonte": "Aula 7 · Exame direto e indireto, prioridade e quando o laudo é substituído"
+  },
+  {
+   "id": "c7106",
+   "tema": "pericia",
+   "p": "Quantos peritos: oficial e não oficial?",
+   "r": "Um oficial; na falta, duas pessoas idôneas com diploma superior, que prestam compromisso.",
+   "aula": "aula-07",
+   "bloco": 3,
+   "fonte": "Aula 7 · Peritos e assistente técnico"
+  },
+  {
+   "id": "c7107",
+   "tema": "pericia",
+   "p": "Quando o assistente técnico começa a atuar?",
+   "r": "Depois de admitido pelo juiz e de concluído o laudo oficial.",
+   "aula": "aula-07",
+   "bloco": 3,
+   "fonte": "Aula 7 · Peritos e assistente técnico"
+  },
+  {
+   "id": "c7108",
+   "tema": "pericia",
+   "p": "Prazo do laudo pericial?",
+   "r": "Até 10 dias, prorrogável em casos excepcionais.",
+   "aula": "aula-07",
+   "bloco": 4,
+   "fonte": "Aula 7 · Laudo: prazo, divergência e o juiz"
+  },
+  {
+   "id": "c7109",
+   "tema": "pericia",
+   "p": "O juiz fica preso ao laudo?",
+   "r": "Não. Pode aceitar ou rejeitar, no todo ou em parte (art. 182).",
+   "aula": "aula-07",
+   "bloco": 4,
+   "fonte": "Aula 7 · Laudo: prazo, divergência e o juiz"
+  },
+  {
+   "id": "c7110",
+   "tema": "pericia",
+   "p": "Prazo mínimo para a autópsia?",
+   "r": "Pelo menos 6 horas depois do óbito, salvo sinais evidentes de morte.",
+   "aula": "aula-07",
+   "bloco": 5,
+   "fonte": "Aula 7 · Perícias específicas: morte, lesões, obstáculo, escritos e instrumentos"
+  },
+  {
+   "id": "c7111",
+   "tema": "pericia",
+   "p": "Onde começa a cadeia de custódia?",
+   "r": "Na preservação do local ou no procedimento em que se detecta o vestígio.",
+   "aula": "aula-07",
+   "bloco": 6,
+   "fonte": "Aula 7 · Cadeia de custódia: conceito, início e responsáveis"
+  },
+  {
+   "id": "c7112",
+   "tema": "pericia",
+   "p": "Quem responde por preservar o vestígio reconhecido?",
+   "r": "O agente público que o reconheceu.",
+   "aula": "aula-07",
+   "bloco": 6,
+   "fonte": "Aula 7 · Cadeia de custódia: conceito, início e responsáveis"
+  },
+  {
+   "id": "c7113",
+   "tema": "pericia",
+   "p": "Quais são as dez etapas da cadeia de custódia?",
+   "r": "Reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.",
+   "aula": "aula-07",
+   "bloco": 7,
+   "fonte": "Aula 7 · As dez etapas da cadeia de custódia"
+  },
+  {
+   "id": "c7114",
+   "tema": "pericia",
+   "p": "O que é a fixação do vestígio?",
+   "r": "A descrição detalhada dele como e onde foi encontrado.",
+   "aula": "aula-07",
+   "bloco": 7,
+   "fonte": "Aula 7 · As dez etapas da cadeia de custódia"
+  },
+  {
+   "id": "c7115",
+   "tema": "pericia",
+   "p": "A quebra da cadeia de custódia anula a prova?",
+   "r": "Não automaticamente: o juiz avalia a confiabilidade com as outras provas (STJ).",
+   "aula": "aula-07",
+   "bloco": 8,
+   "fonte": "Aula 7 · Quebra da cadeia de custódia"
+  },
+  {
+   "id": "c7116",
+   "tema": "pericia",
+   "p": "Quando os objetos do local podem ser apreendidos?",
+   "r": "Depois de liberados pelos peritos (art. 6º, II).",
+   "aula": "aula-07",
+   "bloco": 9,
+   "fonte": "Aula 7 · Preservação do local de crime"
+  },
+  {
+   "id": "c7117",
+   "tema": "pericia",
+   "p": "Quem pode autorizar a remoção de feridos e veículos antes da perícia no trânsito?",
+   "r": "A autoridade ou o agente policial que primeiro tomar conhecimento (Lei 5.970/1973).",
+   "aula": "aula-07",
+   "bloco": 10,
+   "fonte": "Aula 7 · Sinistro de trânsito: remoção, local e o que o PRF precisa saber"
+  },
+  {
+   "id": "c7118",
+   "tema": "pericia",
+   "p": "Condições para remover os veículos sem exame do local?",
+   "r": "Estar no leito da via, prejudicar o tráfego e haver boletim da ocorrência.",
+   "aula": "aula-07",
+   "bloco": 10,
+   "fonte": "Aula 7 · Sinistro de trânsito: remoção, local e o que o PRF precisa saber"
+  },
+  {
+   "id": "c7119",
+   "tema": "pericia",
+   "p": "Não preservar o local em sinistro com vítima: que infração?",
+   "r": "Gravíssima, multa 5 vezes e suspensão (CTB, art. 176, III).",
+   "aula": "aula-07",
+   "bloco": 10,
+   "fonte": "Aula 7 · Sinistro de trânsito: remoção, local e o que o PRF precisa saber"
   }
  ]
 }

@@ -26,7 +26,7 @@ plano = [
         (13, 'Prisão: conceito, espécies, mandado e cumprimento', 4),
         (14, 'Prisão em flagrante', 5)]),
 ]
-prontas = {1, 2, 3, 4, 5, 6}
+prontas = {1, 2, 3, 4, 5, 6, 7}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direito-processual-penal', 'nome': 'Direito Processual Penal',
@@ -153,8 +153,27 @@ c('ilicitas', 6, 8, 'O policial pode ler o WhatsApp do celular apreendido?', 'N�
 c('ilicitas', 6, 8, 'Quando a busca pessoal dispensa mandado?', 'Na prisão, na fundada suspeita objetiva de arma ou corpo de delito, ou no curso de busca domiciliar (art. 244).')
 c('ilicitas', 6, 8, 'Quando é lícita a entrada em casa sem mandado?', 'Com fundadas razões de flagrante, justificadas depois, a qualquer hora (STF, Tema 280).')
 
+c('pericia', 7, 1, 'O que é corpo de delito?', 'O conjunto de vestígios deixados pela infração.')
+c('pericia', 7, 1, 'A confissão supre o exame de corpo de delito?', 'Não. Havendo vestígios, o exame é indispensável (art. 158).')
+c('pericia', 7, 2, 'Vestígios desapareceram: o que pode suprir o exame?', 'A prova testemunhal (art. 167).')
+c('pericia', 7, 2, 'Quais crimes têm prioridade no exame de corpo de delito?', 'Violência doméstica contra a mulher e violência contra criança, adolescente, idoso ou pessoa com deficiência.')
+c('pericia', 7, 3, 'Quantos peritos: oficial e não oficial?', 'Um oficial; na falta, duas pessoas idôneas com diploma superior, que prestam compromisso.')
+c('pericia', 7, 3, 'Quando o assistente técnico começa a atuar?', 'Depois de admitido pelo juiz e de concluído o laudo oficial.')
+c('pericia', 7, 4, 'Prazo do laudo pericial?', 'Até 10 dias, prorrogável em casos excepcionais.')
+c('pericia', 7, 4, 'O juiz fica preso ao laudo?', 'Não. Pode aceitar ou rejeitar, no todo ou em parte (art. 182).')
+c('pericia', 7, 5, 'Prazo mínimo para a autópsia?', 'Pelo menos 6 horas depois do óbito, salvo sinais evidentes de morte.')
+c('pericia', 7, 6, 'Onde começa a cadeia de custódia?', 'Na preservação do local ou no procedimento em que se detecta o vestígio.')
+c('pericia', 7, 6, 'Quem responde por preservar o vestígio reconhecido?', 'O agente público que o reconheceu.')
+c('pericia', 7, 7, 'Quais são as dez etapas da cadeia de custódia?', 'Reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.')
+c('pericia', 7, 7, 'O que é a fixação do vestígio?', 'A descrição detalhada dele como e onde foi encontrado.')
+c('pericia', 7, 8, 'A quebra da cadeia de custódia anula a prova?', 'Não automaticamente: o juiz avalia a confiabilidade com as outras provas (STJ).')
+c('pericia', 7, 9, 'Quando os objetos do local podem ser apreendidos?', 'Depois de liberados pelos peritos (art. 6º, II).')
+c('pericia', 7, 10, 'Quem pode autorizar a remoção de feridos e veículos antes da perícia no trânsito?', 'A autoridade ou o agente policial que primeiro tomar conhecimento (Lei 5.970/1973).')
+c('pericia', 7, 10, 'Condições para remover os veículos sem exame do local?', 'Estar no leito da via, prejudicar o tráfego e haver boletim da ocorrência.')
+c('pericia', 7, 10, 'Não preservar o local em sinistro com vítima: que infração?', 'Gravíssima, multa 5 vezes e suspensão (CTB, art. 176, III).')
+
 aulas = {n: ler(n) for n in prontas}
-temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas')]
+temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia')]
 cartoes = [{'id': f'c7{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})

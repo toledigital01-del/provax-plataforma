@@ -74,7 +74,7 @@
      "numero": 7,
      "titulo": "Perícia, corpo de delito, cadeia de custódia e local de crime",
      "peso": 5,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-08",
@@ -171,6 +171,12 @@
    "arquivo": "aula-06.json",
    "numero": 6,
    "titulo": "Provas ilícitas e derivadas"
+  },
+  {
+   "id": "aula-07",
+   "arquivo": "aula-07.json",
+   "numero": 7,
+   "titulo": "Perícia, corpo de delito, cadeia de custódia e local de crime"
   }
  ]
 }
