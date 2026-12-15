@@ -569,7 +569,7 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
   .heroi .sub{margin-bottom:.6rem}
 }
 
-/* ---------- herói: o teste de 2 min é a ação principal ---------- */
+/* ---------- herói: a Aula 1 grátis é a ação principal; o teste de 2 min fica como segunda opção ---------- */
 .btn-teste{flex-direction:column;gap:.15rem;min-height:68px;padding:.75rem 1.9rem;font-size:1.2rem;text-align:center;animation:pulsa-btn 2.6s ease-in-out 1.2s 3}
 .btn-teste .btn-teste-tx{display:inline-flex;align-items:center;gap:.5rem}
 .btn-teste small{font-size:.82rem;font-weight:700;color:#4a3a05;letter-spacing:0}
@@ -577,6 +577,8 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
 @keyframes desce{50%{transform:translateY(3px)}}
 @keyframes pulsa-btn{50%{box-shadow:0 10px 24px -10px rgba(0,0,0,.45),inset 0 -3px 0 rgba(0,0,0,.14),0 0 0 9px rgba(244,183,10,.22)}}
 .btn:hover .seta.seta{transform:none}
+.btn-aula .seta{animation:none}
+.gratis-linha{margin:.2rem 0 1rem;max-width:34rem;color:#dbe5ff;font-size:.92rem;line-height:1.5}.gratis-linha b{color:#fff}
 .link-aula{align-self:center;color:#dbe5ff;font-weight:700;font-size:.98rem;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.4);padding:.55rem .4rem}
 .link-aula:hover{color:#fff;text-decoration-color:var(--amarelo)}
 @media(prefers-reduced-motion:reduce){.btn-teste,.btn-teste .seta{animation:none}}
@@ -589,6 +591,7 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
   .heroi .sub{order:3;font-size:1rem;margin-bottom:.9rem}
   .heroi .acoes{order:4;display:flex;flex-direction:column;align-items:stretch;gap:.1rem;margin-bottom:.5rem}
   .heroi .acoes .link-aula{text-align:center}
+  .heroi .gratis-linha{order:5;text-align:center;margin:.3rem auto .8rem;font-size:.86rem}
   .heroi .garantias{order:5;margin-bottom:1.1rem}
   .heroi .aparelho{order:6;margin-bottom:1.1rem}
   .heroi .pod{order:7}
@@ -604,6 +607,19 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
   .heroi h1,.heroi .sub{text-align:center}
   .heroi .sub{margin-left:auto;margin-right:auto}
 }
+
+/* herói com a tela real do app; o teste vira uma seção própria logo abaixo */
+.aparelho-real{width:min(100%,360px)}
+.aparelho-real .cel{transform:rotate(1.5deg)}
+.tela-img{min-height:0;background:#0e2a55}
+.tela-img img{display:block;width:100%;height:auto}
+.secao-teste{position:relative;background:linear-gradient(180deg,var(--asfalto) 0%,#0b1d3d 100%);color:#fff;padding:4rem 0 4.5rem}
+.secao-teste .wrap{display:grid;gap:2.2rem;align-items:center}
+.secao-teste h2{font-family:var(--serif);font-weight:800;font-size:clamp(1.7rem,4.4vw,2.4rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 .8rem;color:#fff;text-wrap:balance}
+.secao-teste p{margin:0 0 .8rem;color:#dbe5ff;font-size:1.05rem;line-height:1.55;max-width:34rem}
+.secao-teste .st-nota{font-size:.88rem;color:#aebbe0}
+@media(min-width:900px){.secao-teste .wrap{grid-template-columns:1fr auto;gap:5rem}}
+@media(max-width:899px){.secao-teste{padding:3rem 0 3.5rem}}
 </style>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9a4b0aed359f4ae9978e3245d0729c09"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/transito/pixel.js" defer></script>
@@ -635,9 +651,10 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
       <h1 class="entra" style="--d:.08s">Legislação de Trânsito da <span style="white-space:nowrap"><span class="placa">PRF</span>,</span> como ela é <em>cobrada na prova.</em></h1>
       <p class="sub entra" style="--d:.14s">Aulas <b>artigo por artigo</b> do CTB, <b>mais de 6.000 questões</b> comentadas, podcast e revisão automática. No celular, até sem internet.</p>
       <div class="acoes entra" style="--d:.18s">
-        <a class="btn btn-amarelo btn-teste" href="#teste"><span class="btn-teste-tx">Fazer o teste de 2 min <span class="seta" aria-hidden="true">↓</span></span><small>Grátis, sem cadastro · 5 questões</small></a>
-        <a class="link-aula" href="https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01">ou comece pela Aula 1 grátis <span aria-hidden="true">→</span></a>
+        <a class="btn btn-amarelo btn-teste btn-aula" href="https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01"><span class="btn-teste-tx">Começar a Aula 1 grátis <span class="seta" aria-hidden="true">→</span></span><small>Abre direto no navegador, sem cadastro</small></a>
+        <a class="link-aula" href="#teste">ou teste seus conhecimentos em 2 min (5 questões) <span aria-hidden="true">↓</span></a>
       </div>
+      <p class="gratis-linha entra" style="--d:.2s"><b>Grátis, sem conta:</b> a Aula 1 inteira com o podcast dela, a consulta à tabela de infrações e uma amostra do treino do TAF. O resto libera por R$&nbsp;67 por 1 ano.</p>
       <ul class="garantias entra" style="--d:.22s">
         <li>Sem conta e sem cartão</li>
         <li>7 dias de garantia</li>
@@ -658,11 +675,25 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
       <a class="taf-chip entra" style="--d:.3s" href="#taf"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg></span><span><strong>Treino do TAF incluso</strong><small>Nota, plano, cronômetros e como fazer</small></span><span class="seta" aria-hidden="true">↓</span></a>
     </div>
 
-    <div class="aparelho entra" style="--d:.2s" id="teste">
-      <div class="teste-cab">
-        <strong>Você passaria na parte de trânsito?</strong>
-        <span>Faça o teste de 2 minutos, sem cadastro. <span aria-hidden="true">↓</span></span>
+    <div class="aparelho aparelho-real entra" style="--d:.2s">
+      <div class="cel">
+        <div class="tela tela-img"><img src="/transito/telas/tela-3-questao.webp" width="780" height="1688" alt="Tela real do Prova X: questão de certo ou errado com o gabarito comentado, o artigo da lei e a pegadinha do bloco" fetchpriority="high" /></div>
       </div>
+      <p class="aparelho-nota">Captura real do app: questão com gabarito comentado.</p>
+    </div>
+  </div>
+  <div class="estrada" aria-hidden="true"><div class="pista"><div class="faixa"></div></div></div>
+</div>
+
+<!-- TESTE DE 2 MINUTOS (segunda opção, logo abaixo do herói) -->
+<section class="secao-teste" aria-labelledby="t-teste">
+  <div class="wrap">
+    <div class="st-txt">
+      <h2 id="t-teste">Você passaria na parte de trânsito?</h2>
+      <p>Cinco itens de certo ou errado, tirados da Aula 1. Leva 2 minutos, não pede cadastro e mostra na hora o que você acertou, com a explicação da lei.</p>
+      <p class="st-nota">Na regra da banca, um item errado anula um certo. O resultado é só um retrato do momento e não prevê aprovação.</p>
+    </div>
+    <div class="aparelho entra" style="--d:.1s" id="teste">
       <div class="cel">
         <div class="tela">
           <div class="tela-topo">Prova<img src="/icons/emblema.png" alt="" /></div>
@@ -671,11 +702,9 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
           </div>
         </div>
       </div>
-      <p class="aparelho-nota">Teste de 5 itens da Aula 1, sem cadastro. Na regra da banca, um item errado anula um certo. Não prevê aprovação.</p>
     </div>
   </div>
-  <div class="estrada" aria-hidden="true"><div class="pista"><div class="faixa"></div></div></div>
-</div>
+</section>
 
 <!-- NÚMEROS -->
 <div class="numeros">
