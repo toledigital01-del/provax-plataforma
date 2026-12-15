@@ -61,7 +61,7 @@ p{margin:0 0 1rem}
 .topo{position:absolute;inset:0 0 auto 0;z-index:5;padding:calc(env(safe-area-inset-top) + 16px) 0}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .logo{display:flex;align-items:center;gap:.12rem;text-decoration:none;color:#fff;font-family:var(--serif);font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
-.logo img{width:28px;height:28px;margin-top:.15rem}
+.logo img{width:30px;height:30px;margin-top:.1rem}
 .topo nav{display:none;gap:1.8rem}
 .topo nav a{color:#cfd8ee;text-decoration:none;font-weight:600;font-size:.95rem}
 .topo nav a:hover{color:var(--amarelo-2)}
@@ -568,7 +568,7 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
   .heroi .sub{margin-bottom:.6rem}
 }
 
-/* ---------- herói: o teste de 2 min é a ação principal ---------- */
+/* ---------- herói: a Aula 1 grátis é a ação principal; o teste de 2 min fica como segunda opção ---------- */
 .btn-teste{flex-direction:column;gap:.15rem;min-height:68px;padding:.75rem 1.9rem;font-size:1.2rem;text-align:center;animation:pulsa-btn 2.6s ease-in-out 1.2s 3}
 .btn-teste .btn-teste-tx{display:inline-flex;align-items:center;gap:.5rem}
 .btn-teste small{font-size:.82rem;font-weight:700;color:#4a3a05;letter-spacing:0}
@@ -576,6 +576,8 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
 @keyframes desce{50%{transform:translateY(3px)}}
 @keyframes pulsa-btn{50%{box-shadow:0 10px 24px -10px rgba(0,0,0,.45),inset 0 -3px 0 rgba(0,0,0,.14),0 0 0 9px rgba(244,183,10,.22)}}
 .btn:hover .seta.seta{transform:none}
+.btn-aula .seta{animation:none}
+.gratis-linha{margin:.2rem 0 1rem;max-width:34rem;color:#dbe5ff;font-size:.92rem;line-height:1.5}.gratis-linha b{color:#fff}
 .link-aula{align-self:center;color:#dbe5ff;font-weight:700;font-size:.98rem;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.4);padding:.55rem .4rem}
 .link-aula:hover{color:#fff;text-decoration-color:var(--amarelo)}
 @media(prefers-reduced-motion:reduce){.btn-teste,.btn-teste .seta{animation:none}}
@@ -588,6 +590,7 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
   .heroi .sub{order:3;font-size:1rem;margin-bottom:.9rem}
   .heroi .acoes{order:4;display:flex;flex-direction:column;align-items:stretch;gap:.1rem;margin-bottom:.5rem}
   .heroi .acoes .link-aula{text-align:center}
+  .heroi .gratis-linha{order:5;text-align:center;margin:.3rem auto .8rem;font-size:.86rem}
   .heroi .garantias{order:5;margin-bottom:1.1rem}
   .heroi .aparelho{order:6;margin-bottom:1.1rem}
   .heroi .pod{order:7}
@@ -603,6 +606,351 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
   .heroi h1,.heroi .sub{text-align:center}
   .heroi .sub{margin-left:auto;margin-right:auto}
 }
+
+/* herói com a tela real do app; o teste vira uma seção própria logo abaixo */
+.aparelho-real{width:min(100%,360px)}
+.aparelho-real .cel{transform:rotate(1.5deg)}
+.tela-img{min-height:0;background:#0e2a55}
+.tela-img img{display:block;width:100%;height:auto}
+.secao-teste{position:relative;background:linear-gradient(180deg,var(--asfalto) 0%,#0b1d3d 100%);color:#fff;padding:4rem 0 4.5rem}
+.secao-teste .wrap{display:grid;gap:2.2rem;align-items:center}
+.secao-teste h2{font-family:var(--serif);font-weight:800;font-size:clamp(1.7rem,4.4vw,2.4rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 .8rem;color:#fff;text-wrap:balance}
+.secao-teste p{margin:0 0 .8rem;color:#dbe5ff;font-size:1.05rem;line-height:1.55;max-width:34rem}
+.secao-teste .st-nota{font-size:.88rem;color:#aebbe0}
+@media(min-width:900px){.secao-teste .wrap{grid-template-columns:1fr auto;gap:5rem}}
+@media(max-width:899px){.secao-teste{padding:3rem 0 3.5rem}}
+
+/* =====================================================================
+   Visual v2: fundo claro, poucos quadros, uma ação principal.
+   Vem por último de propósito: substitui o estilo anterior.
+   ===================================================================== */
+:root{--papel:#faf8f3;--linha:rgba(10,31,68,.13);--raio:14px}
+body{background:#faf8f3;font-size:17px}
+h1,h2,h3{font-weight:600}
+h2{font-weight:600;letter-spacing:-.025em}
+h2 em{font-weight:500}
+.rotulo{font-size:.78rem;letter-spacing:.14em;color:#8a6400;margin-bottom:.9rem}
+.rotulo::before{display:none}
+.lead{color:#4b5873}
+section{padding:clamp(72px,10vw,128px) 0}
+
+/* topo: marca e menu discretos sobre fundo claro */
+.topo{padding:calc(env(safe-area-inset-top) + 22px) 0}
+.logo{color:var(--azul);font-weight:700}
+.topo nav{gap:2.2rem}
+.topo nav a{color:#4b5873;font-weight:500;font-size:.95rem}
+.topo nav a:hover{color:var(--azul)}
+.topo .btn-amarelo{min-height:40px;padding:.4rem 1.05rem;font-size:.92rem;font-weight:700;background:transparent;color:var(--azul);box-shadow:inset 0 0 0 1.5px rgba(10,31,68,.28)}
+.topo .btn-amarelo:hover{background:var(--azul);color:#fff;transform:none;box-shadow:none}
+
+/* herói */
+.heroi{background:linear-gradient(180deg,#fbf9f4 0%,#f4f0e5 100%);color:var(--tinta);padding:calc(env(safe-area-inset-top) + 124px) 0 clamp(72px,9vw,120px);border-bottom:1px solid var(--linha)}
+.heroi::before{display:none}
+.heroi .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.7fr);gap:clamp(3rem,7vw,6rem);align-items:center}
+.h-tag{margin:0 0 1.4rem;font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#8a6400}
+.heroi h1{font-size:clamp(2.6rem,5.6vw,4.4rem);font-weight:600;line-height:1.04;letter-spacing:-.03em;color:var(--azul);margin:0 0 1.4rem;max-width:15ch}
+.heroi .sub{font-size:clamp(1.08rem,1.6vw,1.28rem);line-height:1.55;color:#4b5873;max-width:31rem;margin:0 0 2.2rem}
+.h-acao{display:flex;flex-direction:column;align-items:flex-start;gap:.9rem;margin-bottom:2rem}
+.heroi .btn-aula{min-height:62px;padding:.9rem 2.3rem;font-size:1.12rem;font-weight:800;box-shadow:inset 0 -2px 0 rgba(0,0,0,.14);animation:none}
+.heroi .btn-aula:hover{transform:none;box-shadow:inset 0 -2px 0 rgba(0,0,0,.14),0 0 0 6px rgba(244,183,10,.22)}
+.h-nota{margin:0;text-wrap:balance;font-size:.98rem;font-weight:600;color:var(--azul)}
+.h-info{margin:0;padding-top:1.2rem;border-top:1px solid var(--linha);max-width:33rem;text-wrap:balance;font-size:.92rem;line-height:1.5;color:#5a6682}
+.aparelho::before{display:none}
+.aparelho-real{width:min(100%,330px)}
+.heroi .cel,.aparelho-real .cel{transform:none;box-shadow:0 36px 60px -34px rgba(10,31,68,.45),inset 0 0 0 2px #2a365a,0 0 0 1px #000}
+@media(max-width:899px){
+  .heroi{padding:calc(env(safe-area-inset-top) + 92px) 0 0}
+  .heroi .wrap{grid-template-columns:1fr;gap:2.2rem}
+  .heroi .wrap>div:first-child{display:block}
+  .h-txt{text-align:center}
+  .h-tag{margin-bottom:1rem;font-size:.74rem}
+  .heroi h1{font-size:clamp(2.15rem,9.4vw,2.7rem);max-width:none;margin-bottom:1rem}
+  .heroi .sub{font-size:1.04rem;margin:0 auto 1.6rem}
+  .h-acao{align-items:stretch;margin:0 auto 1.4rem;max-width:25rem}
+  .heroi .btn-aula{width:100%}
+  .h-nota{text-align:center;font-size:.92rem}
+  .h-info{margin:0 auto;border-top:0;padding-top:0;font-size:.86rem}
+  .aparelho-real{order:0;margin:0 auto;max-height:330px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+  .heroi .aparelho{order:0;margin-bottom:0}
+  .heroi{border-bottom:0}
+}
+@media(max-width:899px) and (max-height:740px){.heroi .etiqueta{display:none}}
+
+/* faixa de números: uma linha fina, sem fundo colorido */
+.numeros{background:transparent;color:var(--azul);border-bottom:1px solid var(--linha)}
+.numeros .wrap{padding-block:2.2rem}
+.num strong{font-weight:600;font-size:clamp(1.7rem,3.2vw,2.3rem)}
+.num span{font-weight:500;font-size:.9rem;opacity:.7}
+
+/* o problema: lista simples, sem caixas */
+.problema{background:#faf8f3}
+.dores{gap:0 2.4rem}
+.dores li{flex-direction:row;align-items:center;gap:.8rem;background:transparent;box-shadow:none;border-radius:0;border-top:1px solid var(--linha);padding:1rem 0}
+.dores .ic{width:auto;height:auto;background:none;color:var(--errado);font-size:1rem}
+.dores strong{font-weight:600}
+.saida{margin-top:2rem}
+
+/* método: claro, com o celular de demonstração ao lado */
+.metodo{background:#fff;color:var(--tinta)}
+.metodo h2{color:var(--azul);font-size:clamp(2rem,4.4vw,3.1rem);font-weight:600}
+.metodo h2 em{color:var(--azul-2)}
+.metodo .rotulo{color:#8a6400}
+.metodo .lead{color:#4b5873}
+.etapa{background:transparent;color:#4b5873;box-shadow:inset 0 0 0 1px var(--linha);border-radius:12px}
+.etapa .n{background:#eef1f8;color:var(--azul);border-radius:50%}
+.etapa[aria-selected="true"]{background:#fff8e1;color:var(--azul);box-shadow:inset 0 0 0 1.5px var(--amarelo)}
+.etapa[aria-selected="true"] .n{background:var(--amarelo);color:#1a1300}
+.etapa:hover{color:var(--azul)}
+@media(min-width:900px){.etapa .desc{color:#5a6682}.etapa[aria-selected="true"] .desc{color:#3b4660}.etapa strong{font-weight:600}}
+.nota-demo{color:#6b7794}
+.meio-cta{margin-top:2.6rem;text-align:center}
+
+/* estudo guiado */
+.guiado{background:#faf8f3;border-block:1px solid var(--linha)}
+.guiado .wrap{display:grid;gap:3rem;align-items:center}
+.guiado h2{max-width:16ch;color:var(--azul)}
+.guiado h2 em{color:var(--azul-2)}
+.g-passos{list-style:none;margin:2.2rem 0 0;padding:0;display:grid;gap:0;max-width:34rem}
+.g-passos li{display:grid;grid-template-columns:auto 1fr;gap:1.1rem;padding:1.15rem 0;border-top:1px solid var(--linha)}
+.g-passos li:last-child{border-bottom:1px solid var(--linha)}
+.g-passos b{font-family:var(--serif);font-weight:600;font-size:1.5rem;line-height:1.1;color:#b88400;min-width:1.4rem}
+.g-passos h3{font-family:var(--sans);font-size:1.08rem;font-weight:700;letter-spacing:0;line-height:1.3;margin:0 0 .25rem;color:var(--azul)}
+.g-passos p{margin:0;color:#4b5873;font-size:.97rem;line-height:1.5}
+.g-fig{margin:0;justify-self:center;width:min(100%,290px)}
+.g-fig figcaption{margin-top:1rem;text-align:center;font-size:.85rem;color:#6b7794}
+@media(min-width:900px){.guiado .wrap{grid-template-columns:1.1fr .6fr;gap:6rem}}
+
+/* ferramentas: colunas com linhas finas */
+.grifo{background:none!important;padding:0!important}
+.kit{background:#fff}
+.passo{background:transparent;border-radius:0;padding:0}
+.passo h3{font-size:1.5rem;font-weight:600}
+.passo h3 b{background:transparent;color:#b88400;border:1.5px solid #e6c765;width:40px;height:40px;font-size:1.05rem}
+.passo ul,.extras{gap:0 1.8rem}
+.passo li,.extras li{background:transparent;box-shadow:none;border-radius:0;border-top:1px solid var(--linha);padding:.95rem 0}
+.kit .ico{background:transparent;color:var(--azul);width:30px;height:30px;border-radius:0}
+.kit .ico svg{width:24px;height:24px}
+.passo h4{font-weight:700}
+.extras{margin-top:1.6rem;border-bottom:1px solid var(--linha)}
+.extras li{background:transparent;color:var(--tinta)}
+.extras .ico{background:transparent;color:var(--azul)}
+.extras p{color:#4b5873}
+.extras a{color:var(--azul-2);text-decoration:underline;text-underline-offset:3px}
+.pc-janela{box-shadow:0 30px 60px -36px rgba(10,31,68,.4)}
+
+/* galeria de telas */
+.dentro{background:#faf8f3;border-top:1px solid var(--linha)}
+.moldura{box-shadow:0 22px 40px -30px rgba(10,31,68,.5),inset 0 0 0 2px #2a365a,0 0 0 1px #000}
+.foto figcaption strong{font-weight:700;font-family:var(--sans);font-size:1.02rem}
+
+/* podcast: seção própria */
+.podsec{background:#fff;border-bottom:1px solid var(--linha);padding:clamp(64px,8vw,104px) 0}
+.podsec .wrap{display:grid;gap:2.2rem;align-items:center}
+.podsec h2{max-width:14ch;color:var(--azul)}
+.podsec h2 em{color:var(--azul-2)}
+.podsec .pod{margin:0;max-width:30rem;background:#faf8f3;box-shadow:inset 0 0 0 1px var(--linha);border-radius:18px;overflow:visible}
+.podsec .pod::before{display:none}
+.podsec .pod-play{background:var(--amarelo);box-shadow:none;width:58px;height:58px}
+.podsec .pod-play:hover{box-shadow:0 0 0 6px rgba(244,183,10,.25);transform:none}
+.podsec .pod-rot{color:#8a6400;letter-spacing:.1em}
+.podsec .pod strong{color:var(--azul);font-weight:600;font-size:1.25rem}
+.podsec .pod-barra{background:#e1e6f0}
+.podsec .pod-tempo{color:#4b5873}
+@media(min-width:900px){.podsec .wrap{grid-template-columns:1fr 30rem;gap:5rem}}
+
+/* aulas */
+.leva{background:#faf8f3}
+.mod{background:transparent;box-shadow:none;border-radius:0;border-top:1px solid var(--linha);margin-top:0}
+.mod:last-of-type{border-bottom:1px solid var(--linha)}
+.mod[open]{box-shadow:none}
+
+/* teste de 3 questões: faixa azul lisa, é a alternativa */
+.secao-teste{background:var(--azul);padding:clamp(64px,8vw,104px) 0}
+.secao-teste h2{font-weight:600}
+
+/* TAF: claro */
+.taf{background:#faf8f3;color:var(--tinta);border-top:1px solid var(--linha)}
+.taf h2{color:var(--azul);font-weight:600}
+.taf h2 em{color:var(--azul-2)}
+.taf .rotulo{color:#8a6400}
+.taf .lead{color:#4b5873}
+.taf .foto figcaption strong{color:var(--azul)}
+.taf .foto figcaption span{color:#4b5873}
+.taf-col{border-radius:12px}
+.taf-col.gratis{background:transparent;box-shadow:inset 0 0 0 1px var(--linha)}
+.taf-col.gratis li,.taf-col.gratis p{color:#3b4660}
+.taf-col.assina{background:#fff8e1;box-shadow:inset 0 0 0 1.5px var(--amarelo);color:#1a1300}
+.taf-aviso{color:#6b7794}
+
+/* confiança */
+.transp{background:#fff;border-top:1px solid var(--linha)}
+.confianca{gap:0}
+.confianca li{background:transparent;border-radius:0;border-top:1px solid var(--linha);padding:1.1rem 0 1.1rem 2.6rem}
+.confianca li::before{left:0;top:1.15rem}
+.confianca li:last-child{border-bottom:1px solid var(--linha)}
+
+/* preço: única faixa escura, lisa */
+.planos{background:var(--azul)}
+.plano.top{background:#fff;box-shadow:0 0 0 2px var(--amarelo)}
+.selo-garantia{background:transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+
+/* dúvidas */
+.faq{background:#faf8f3}
+details{background:transparent;border-radius:0;box-shadow:none;border-top:1px solid var(--linha)}
+details:last-child{border-bottom:1px solid var(--linha)}
+details[open]{box-shadow:none}
+.perguntas{gap:0}
+summary{padding:1.2rem .2rem;font-weight:600}
+details p{padding:0 .2rem 1.3rem}
+
+/* chamada final: azul liso */
+.final{background:var(--azul);color:#fff}
+.final::before,.final::after{display:none}
+.final :focus-visible{outline-color:var(--amarelo)}
+.final h2{color:#fff;font-weight:600}
+.final h2 em{color:var(--amarelo-2)}
+.final p{color:#cdd8f2}
+.final .btn-contorno{border-color:rgba(255,255,255,.4);color:#fff}
+.final .btn-contorno:hover{border-color:var(--amarelo);color:var(--amarelo-2)}
+.final .acoes .btn-contorno{order:2}
+
+/* barra fixa do celular */
+.barra-fixa{background:rgba(250,248,243,.96);border-top:1px solid var(--linha);backdrop-filter:blur(8px)}
+.barra-fixa .btn-fantasma{color:var(--azul);box-shadow:inset 0 0 0 1.5px rgba(10,31,68,.3)}
+
+/* refino tipográfico */
+body{-webkit-font-smoothing:antialiased;font-optical-sizing:auto}
+p,li,figcaption{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+.heroi h1{font-size:clamp(2.2rem,4.5vw,3.6rem);line-height:1.08;max-width:19ch}
+.heroi h1 em{display:block;margin-top:.15em;font-style:italic;font-weight:500;color:var(--azul-2)}
+.heroi .sub{max-width:33rem}
+@media(max-width:899px){.heroi h1{font-size:clamp(1.9rem,8vw,2.4rem);max-width:none}}
+.lead{line-height:1.6}
+
+/* três diferenciais na primeira tela: linha discreta */
+.h-info{display:none}
+.h-dif{list-style:none;margin:0;padding:1.3rem 0 0;border-top:1px solid var(--linha);max-width:36rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.h-dif a{display:flex;gap:.6rem;align-items:flex-start;text-decoration:none;color:var(--azul)}
+.h-dif svg{flex:none;width:22px;height:22px;margin-top:.1rem;color:#b88400}
+.h-dif b{display:block;font-size:.9rem;font-weight:700;line-height:1.25}
+.h-dif small{display:block;margin-top:.15rem;font-size:.8rem;line-height:1.35;color:#5a6682}
+.h-dif a:hover b{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:899px){
+  .h-dif{margin:0 auto;max-width:25rem;gap:.6rem;padding-top:1rem;text-align:left}
+  .h-dif a{flex-direction:column;align-items:center;text-align:center;gap:.35rem}
+  .h-dif small{display:none}
+  .h-dif b{font-size:.8rem}
+}
+/* podcast valorizado */
+.podsec h2 em{padding-left:0;display:block}
+.podsec .wrap{grid-template-columns:1fr;gap:2.4rem}
+.ps-usos{list-style:none;margin:1.6rem 0 1.8rem;padding:0;max-width:34rem}
+.ps-usos li{display:grid;grid-template-columns:9.5rem 1fr;gap:1rem;padding:.9rem 0;border-top:1px solid var(--linha)}
+.ps-usos li:last-child{border-bottom:1px solid var(--linha)}
+.ps-usos b{font-size:.95rem;font-weight:700;color:var(--azul)}
+.ps-usos span{font-size:.95rem;line-height:1.5;color:#4b5873}
+.ps-nota{margin:.8rem 0 0;font-size:.88rem;color:#6b7794}
+.ps-fig{margin:0;justify-self:center;width:min(100%,270px)}
+.podsec .pod{max-width:34rem}
+@media(min-width:900px){.podsec .wrap{grid-template-columns:1fr 290px;gap:6rem}}
+@media(max-width:560px){.ps-usos li{grid-template-columns:1fr;gap:.2rem}}
+
+/* leitura mais confortável: textos pequenos aumentados e faixa de números centralizada */
+.heroi .sub{font-size:clamp(1.15rem,1.7vw,1.3rem)}
+.h-nota{font-size:1.05rem}
+.h-dif b{font-size:.98rem}
+.h-dif small{font-size:.88rem}
+.numeros .wrap{text-align:center}
+.num{align-items:center}
+.num span{font-size:1rem;opacity:.75}
+.numeros .num:last-child{grid-column:auto}
+.g-passos p,.passo p,.extras p,.ps-usos span{font-size:1.02rem}
+.passo h4{font-size:1.08rem}
+.foto figcaption span{font-size:1rem}
+.lead{font-size:1.2rem}
+/* telas de demonstração (conteúdo real da aula e teste) */
+.lei-txt{font-size:1rem;line-height:1.55}
+.exp-txt{font-size:1.02rem}
+.peg-lista li{font-size:.98rem}
+.macete{font-size:.96rem}
+.chip,.tela .chip{font-size:.76rem}
+.pn .enun,.tela .enun{font-size:1.06rem}
+.op{font-size:1rem}
+.explica{font-size:.94rem}
+.prox{font-size:.92rem}
+.nota-demo{font-size:.92rem}
+.demo-dica{font-size:.84rem}
+@media(max-width:899px){
+  .heroi .sub{font-size:1.16rem;line-height:1.5}
+  .h-nota{font-size:1.04rem}
+  .h-dif b{font-size:.86rem}
+  .numeros .wrap{grid-template-columns:1fr 1fr;gap:1.6rem 1rem}
+  .num strong{font-size:2.1rem}
+}
+@media(min-width:900px){.numeros .wrap{grid-template-columns:repeat(4,1fr)}}
+
+/* título mais legível: menos contraste e mais espaço entre as letras, sem itálico no título principal */
+h1,h2,h3{font-variation-settings:'opsz' 60}
+h2{letter-spacing:-.012em}
+.heroi h1{font-weight:600;font-variation-settings:'opsz' 48;letter-spacing:-.008em;line-height:1.14;max-width:21ch}
+.heroi h1 em{font-style:normal;font-weight:600;color:var(--azul-2);margin-top:.2em}
+@media(min-width:900px){.heroi h1{font-size:clamp(2.2rem,4vw,3.3rem)}}
+/* celular: texto alinhado à esquerda e parágrafo justificado */
+@media(max-width:899px){
+  .heroi h1{font-size:clamp(1.85rem,7.6vw,2.25rem);max-width:none;line-height:1.16}
+  .h-txt,.h-tag,.heroi h1,.heroi h1 em{text-align:left}
+  .heroi .sub{text-align:justify;hyphens:auto;-webkit-hyphens:auto;margin:0 0 1.5rem;max-width:none}
+  .h-acao{max-width:none;margin:0 0 1.5rem}
+  .h-nota{text-align:left}
+  .h-dif{max-width:none;margin:0}
+  .lead,.g-passos p,.ps-usos span{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+}
+
+/* botões "Aula 1 grátis" com mais destaque */
+.topo .btn-amarelo{background:linear-gradient(180deg,#1b4a93 0%,#0a1f44 100%);color:#fff;box-shadow:0 6px 14px -6px rgba(10,31,68,.55);min-height:42px;padding:.45rem 1.15rem;font-weight:800}
+.topo .btn-amarelo:hover{background:linear-gradient(180deg,#235aa8 0%,#0e2a55 100%);color:#fff;box-shadow:0 8px 18px -6px rgba(10,31,68,.6)}
+.heroi .btn-aula{background:linear-gradient(180deg,#ffd45c 0%,#f4b70a 100%);box-shadow:0 12px 24px -10px rgba(214,150,0,.65),inset 0 -2px 0 rgba(0,0,0,.14)}
+.heroi .btn-aula:hover{background:linear-gradient(180deg,#ffdc78 0%,#f7bf1f 100%);box-shadow:0 14px 26px -10px rgba(214,150,0,.75),inset 0 -2px 0 rgba(0,0,0,.14),0 0 0 5px rgba(244,183,10,.22)}
+
+/* selo "Legislação de Trânsito para a PRF": em destaque, faixa azul com letras brancas e detalhe dourado */
+.h-tag{display:inline-flex;align-items:center;gap:.7rem;margin:0 0 1.5rem;padding:.7rem 1.25rem .7rem 1rem;border-radius:999px;background:linear-gradient(180deg,#1b4a93 0%,#0a1f44 100%);color:#fff;font-weight:800;font-size:1rem;letter-spacing:.09em;text-transform:uppercase;line-height:1.2;box-shadow:0 10px 22px -12px rgba(10,31,68,.7)}
+.h-tag::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--amarelo);box-shadow:0 0 0 4px rgba(244,183,10,.28)}
+@media(max-width:899px){.h-tag{font-size:.86rem;letter-spacing:.07em;padding:.65rem 1.05rem .65rem .9rem;margin-bottom:1.2rem}}
+
+/* primeira tela compacta: os três diferenciais precisam aparecer sem rolar a página */
+@media(min-width:900px){
+  .heroi{padding-top:calc(env(safe-area-inset-top) + 100px);padding-bottom:clamp(48px,6vw,80px)}
+  .h-tag{margin-bottom:1.1rem;padding-top:.55rem;padding-bottom:.55rem}
+  .heroi h1{font-size:clamp(2.1rem,3.5vw,2.9rem);line-height:1.1;margin-bottom:1rem;max-width:23ch}
+  .heroi .sub{max-width:38rem;font-size:1.12rem;line-height:1.5;margin-bottom:1.5rem}
+  .h-acao{margin-bottom:1.3rem;gap:.7rem}
+  .h-dif{padding-top:1rem;max-width:38rem}
+  .heroi .wrap{align-items:start}
+  .heroi .wrap>div:first-child{padding-top:.6rem}
+}
+@media(max-width:899px){
+  .heroi{padding-top:calc(env(safe-area-inset-top) + 76px)}
+  .heroi .wrap{gap:1.6rem}
+  .h-tag{font-size:.78rem;padding:.5rem .9rem .5rem .8rem;margin-bottom:.9rem;letter-spacing:.06em}
+  .heroi h1{font-size:clamp(1.65rem,7vw,2rem);line-height:1.14;margin-bottom:.8rem}
+  .heroi .sub{font-size:1.02rem;line-height:1.45;margin-bottom:1.1rem}
+  .h-acao{margin-bottom:.9rem;gap:.6rem}
+  .h-nota{font-size:.92rem}
+  .h-dif{padding-top:.8rem}
+  .h-dif a{gap:.25rem}
+}
+
+/* celular: só o selo "Legislação de Trânsito para a PRF" fica centralizado */
+@media(max-width:899px){.h-tag{display:flex;width:fit-content;max-width:100%;margin-left:auto;margin-right:auto}}
+
+/* bloco "Questões e simulados": tela do app à esquerda no computador */
+.qsec{border-top:1px solid var(--linha)}
+.qsec h2{max-width:15ch}
+.ps-link{font-weight:700;font-size:1rem;color:var(--azul);text-decoration:underline;text-decoration-color:var(--amarelo);text-decoration-thickness:3px;text-underline-offset:5px}
+.ps-link:hover{color:var(--azul-2)}
+@media(min-width:900px){.qsec .wrap{grid-template-columns:290px 1fr;gap:6rem}.qsec .qs-fig{order:-1}}
+@media(max-width:899px){.qsec .qs-fig{width:min(100%,250px);order:2}}
 
 /* PRF completo: quadro das disciplinas no herói */
 .edital{background:#fff;color:var(--tinta);border-radius:24px;padding:1.4rem 1.3rem 1.1rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.65),0 0 0 3px rgba(244,183,10,.55);max-width:430px;width:100%;justify-self:center}
@@ -649,32 +997,48 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
 .planos .plano:not(.top) .btn{margin-top:auto}
 .planos .plano:not(.top) .por-mes{margin-bottom:1.4rem}
 
-/* Página principal */
-.heroi-marca{padding-bottom:5.5rem;text-align:center}
-.heroi-marca .wrap{grid-template-columns:1fr!important;justify-items:center}
-.heroi-marca h1{max-width:15ch;margin-inline:auto}
-.heroi-marca .sub{max-width:40rem;margin-inline:auto}
-.heroi-marca .acoes{justify-content:center;align-items:center}
-.heroi-marca .link-aula{color:#cfd8ee}
-.inicio .prontas .wrap>.rotulo,.inicio .prontas .wrap>h2,.inicio .prontas .wrap>.lead,.inicio .disc-nota{text-align:center;margin-inline:auto}
-.disc ul.curso-lista{grid-template-columns:1fr;gap:0;margin:1.2rem 0 1.4rem}
-.curso-lista li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid #ece8dc;font-size:.95rem}
-.curso-lista li span{color:var(--suave);text-align:right}
-.curso{display:flex;flex-direction:column}
-.curso-acoes{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem}
-.curso-entrar{color:var(--azul);font-weight:700;font-size:.95rem}
-@media(min-width:760px){.inicio .numeros .wrap{grid-template-columns:repeat(4,1fr)}}
+/* Página principal: a escolha entre os dois cursos, sem caixas */
+.cursos-sec{background:#fff;border-bottom:1px solid var(--linha)}
+.cursos-sec h2{color:var(--azul)}
+.dois{display:grid;gap:3.5rem;margin-top:3rem}
+@media(min-width:900px){.dois{grid-template-columns:1fr 1fr;gap:5rem}}
+.curso{display:flex;flex-direction:column;border-top:4px solid var(--azul);padding-top:1.5rem}
+.curso.destaque{border-top-color:var(--amarelo)}
+.curso-tipo{margin:0 0 .6rem;font-size:.88rem;font-weight:700;color:#8a6400}
+.curso h3{margin:0 0 .6rem;font-size:2rem;color:var(--azul)}
+.curso-texto{margin:0;color:#4b5873;font-size:1.05rem;line-height:1.55}
+.curso-lista{list-style:none;margin:1.5rem 0;padding:0}
+.curso-lista li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-top:1px solid var(--linha);font-size:1rem}
+.curso-lista li:last-child{border-bottom:1px solid var(--linha)}
+.curso-lista strong{color:var(--azul)}
+.curso-lista li span{color:#5a6682;text-align:right}
+.curso-preco{margin:auto 0 .2rem;color:#4b5873;font-size:1.05rem}
+.curso-preco strong{font-family:var(--serif);font-size:1.7rem;font-weight:600;color:var(--azul)}
+.curso-nota{margin:0 0 1.4rem;font-size:.95rem;color:#5a6682}
+.curso-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.5rem}
+.curso-entrar{color:var(--azul);font-weight:700;font-size:.98rem}
+.btn-navio{background:var(--azul);color:#fff}
+.btn-navio:hover{background:var(--azul-2);color:#fff}
+.final .acoes .btn-amarelo{order:1}
+@media(min-width:900px) and (max-height:700px){
+  .heroi{padding-top:calc(env(safe-area-inset-top) + 84px)}
+  .h-tag{margin-bottom:.7rem}
+  .heroi h1{font-size:2.45rem;margin-bottom:.7rem}
+  .heroi .sub{font-size:1.04rem;margin-bottom:1rem}
+  .h-acao{gap:.45rem;margin-bottom:.8rem}
+  .heroi .btn-aula{min-height:52px}
+}
 </style>
 </head>
 <body class="inicio">
 
 <header class="topo">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="Prova X, página inicial">Prova<img src="/icons/emblema.png" alt="" width="28" height="28" /></a>
+    <a class="logo" href="/" aria-label="Prova X, página inicial">Prova<img src="/icons/simbolo-x-fundo-claro.svg" alt="" width="30" height="30" /></a>
     <nav aria-label="Seções">
       <a href="#cursos">Cursos</a>
-      <a href="#ferramentas">Ferramentas</a>
       <a href="#metodo">Como funciona</a>
+      <a href="#ferramentas">Ferramentas</a>
       <a href="#faq">Dúvidas</a>
     </nav>
     <a class="btn btn-amarelo" href="/#/conta">Entrar</a>
@@ -684,19 +1048,29 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
 <main id="topo">
 
 <!-- HERÓI -->
-<div class="heroi heroi-marca">
+<div class="heroi">
   <div class="wrap">
-    <div>
-      <span class="etiqueta entra"><i></i>Cursos para concurso policial</span>
-      <h1 class="entra" style="--d:.08s">Estude para o concurso <em>do jeito que a banca cobra.</em></h1>
-      <p class="sub entra" style="--d:.14s">Aulas curtas de todas as matérias do edital, com o texto da lei nas disciplinas jurídicas, questões comentadas no estilo da banca, simulados e revisão no dia certo. Num app só, no celular e no computador.</p>
-      <div class="acoes entra" style="--d:.18s">
-        <a class="btn btn-amarelo" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↓</span></a>
-        <a class="link-aula" href="/#/conta">Já tenho conta: entrar</a>
+    <div class="h-txt">
+      <p class="h-tag entra">Cursos para o concurso da PRF</p>
+      <h1 class="entra" style="--d:.06s">Material não falta. <em>O que faz a diferença é o jeito de estudar.</em></h1>
+      <p class="sub entra" style="--d:.12s">Tópicos curtos, o texto da lei nas matérias jurídicas, questões comentadas e revisão dos seus erros no dia certo. No celular e no computador.</p>
+      <div class="h-acao entra" style="--d:.18s">
+        <a class="btn btn-amarelo btn-aula" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">→</span></a>
+        <p class="h-nota">A primeira aula de cada disciplina é grátis.</p>
+      </div>
+      <ul class="h-dif entra" style="--d:.24s" aria-label="Diferenciais do Prova X">
+        <li><a href="#metodo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.4-4.7-1.8-8-1.5v13c3.3-.3 6 .1 8 1.5 2-1.4 4.7-1.8 8-1.5v-13c-3.3-.3-6 .1-8 1.5Z"/><path d="M12 6v13"/></svg><span><b>Texto da lei</b><small>Junto da explicação.</small></span></a></li>
+        <li><a href="#ferramentas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg><span><b>Revisão dos erros</b><small>No dia certo.</small></span></a></li>
+        <li><a href="/prf/#taf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg><span><b>Treino do TAF</b><small>A prova física junto.</small></span></a></li>
+      </ul>
+    </div>
+
+    <div class="aparelho aparelho-real entra" style="--d:.2s">
+      <div class="cel">
+        <div class="tela tela-img"><img src="/prf/telas/inicio.webp" width="780" height="1688" alt="Tela inicial real do Prova X, com o próximo tópico a estudar e o treino" fetchpriority="high" /></div>
       </div>
     </div>
   </div>
-  <div class="estrada" aria-hidden="true"><div class="pista"><div class="faixa"></div></div></div>
 </div>
 
 <!-- NÚMEROS -->
@@ -710,16 +1084,16 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
 </div>
 
 <!-- CURSOS -->
-<section class="prontas" id="cursos">
+<section class="cursos-sec" id="cursos">
   <div class="wrap">
     <p class="rotulo rv">Cursos</p>
-    <h2 class="rv" style="--d:.05s">Escolha o seu <em>curso.</em></h2>
-    <p class="lead rv" style="--d:.1s">Os dois cursos usam o mesmo jeito de estudar. A diferença é o que vem dentro e a forma de pagamento.</p>
-    <div class="disc-grade cursos">
-      <article class="disc curso rv">
-        <p class="disc-bloco">Assinatura · concurso completo</p>
+    <h2 class="rv" style="--d:.05s">Dois cursos, <em>o mesmo método.</em></h2>
+    <p class="lead rv" style="--d:.1s">A diferença está no que vem dentro e na forma de pagar.</p>
+    <div class="dois">
+      <article class="curso destaque rv">
+        <p class="curso-tipo">Concurso completo · assinatura</p>
         <h3>PRF completo</h3>
-        <p>Policial Rodoviário Federal, com as disciplinas do edital. Cada disciplina nova entra na assinatura sem custo a mais.</p>
+        <p class="curso-texto">Para estudar as disciplinas do edital num lugar só. Cada disciplina nova entra na assinatura, sem custo a mais.</p>
         <ul class="curso-lista">
           <li><strong>Legislação de Trânsito</strong><span>Disponível</span></li>
           <li><strong>Direito Penal</strong><span>Curso completo, 14 aulas</span></li>
@@ -727,89 +1101,46 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
           <li><strong>Outras 11 disciplinas</strong><span>Em preparação</span></li>
           <li><strong>Treino do TAF</strong><span>Plano e cronômetros</span></li>
         </ul>
+        <p class="curso-preco"><strong>R$&nbsp;29,90</strong> por mês ou <strong>R$&nbsp;197</strong> por ano</p>
+        <p class="curso-nota">7 dias grátis para testar, sem cartão.</p>
         <div class="curso-acoes">
-          <a class="btn btn-escuro" href="/prf/">Conhecer o curso <span class="seta" aria-hidden="true">→</span></a>
+          <a class="btn btn-amarelo" href="/prf/">Conhecer o curso <span class="seta" aria-hidden="true">→</span></a>
           <a class="curso-entrar" href="/#/curso/prf">Já sou aluno: entrar</a>
         </div>
       </article>
-      <article class="disc curso rv" style="--d:.08s">
-        <p class="disc-bloco">Pagamento único · uma disciplina</p>
+      <article class="curso rv" style="--d:.08s">
+        <p class="curso-tipo">Uma disciplina · pagamento único</p>
         <h3>Legislação de Trânsito</h3>
-        <p>Só a disciplina de trânsito para o concurso da PRF, com o CTB e as resoluções do CONTRAN artigo por artigo.</p>
+        <p class="curso-texto">Só a matéria de trânsito, com o CTB e as resoluções do CONTRAN artigo por artigo.</p>
         <ul class="curso-lista">
           <li><strong>55 aulas</strong><span>Mais de 6.000 questões</span></li>
-          <li><strong>Podcast das aulas</strong><span>66 episódios e 1.720 cartões</span></li>
+          <li><strong>Podcast das aulas</strong><span>66 episódios</span></li>
+          <li><strong>Flashcards</strong><span>1.720 cartões</span></li>
           <li><strong>Tabela de infrações</strong><span>235 infrações com busca</span></li>
           <li><strong>Treino do TAF</strong><span>Plano e cronômetros</span></li>
         </ul>
+        <p class="curso-preco"><strong>R$&nbsp;67</strong> por 1 ano de acesso</p>
+        <p class="curso-nota">Aula 1 grátis, sem cadastro.</p>
         <div class="curso-acoes">
-          <a class="btn btn-escuro" href="/transito/">Conhecer o curso <span class="seta" aria-hidden="true">→</span></a>
+          <a class="btn btn-navio" href="/transito/">Conhecer o curso <span class="seta" aria-hidden="true">→</span></a>
           <a class="curso-entrar" href="https://app.provaxai.com.br/">Já sou aluno: entrar</a>
         </div>
       </article>
     </div>
-    <p class="disc-nota rv">A primeira aula de cada disciplina é grátis. Crie a sua conta e experimente antes de decidir.</p>
   </div>
 </section>
-
-<section class="kit" id="ferramentas">
-  <div class="wrap">
-    <p class="rotulo rv">O que vem no app</p>
-    <h2 class="rv" style="--d:.05s"><span class="grifo">Ferramentas</span> <em>iguais em todas as disciplinas.</em></h2>
-    <p class="lead rv" style="--d:.1s">Na tela inicial do app elas ficam nesta ordem: você ouve, estuda, treina e revisa.</p>
-    <ol class="passos">
-      <li class="passo rv">
-        <h3><b aria-hidden="true">1</b><span>Ouça</span><small>visão geral da aula</small></h3>
-        <ul>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="14" width="4.5" height="7" rx="1.6"/></svg></span><div><h4>Podcast das aulas</h4><p>Uma conversa por aula, para o ônibus ou a academia. Hoje, 66 episódios de trânsito.</p></div></li>
-        </ul>
-      </li>
-      <li class="passo rv">
-        <h3><b aria-hidden="true">2</b><span>Estude</span><small>entenda a matéria, um tópico por vez</small></h3>
-        <ul>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><div><h4>Aulas em trilha</h4><p>Do básico ao detalhe que cai. Nas matérias jurídicas, a partir do texto da lei.</p></div></li>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><div><h4>Radar da prova</h4><p>O que mais cai e as pegadinhas da banca.</p></div></li>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><div><h4>Busca rápida</h4><p>Digite “cinto” ou “legítima defesa” e ache o trecho.</p></div></li>
-        </ul>
-      </li>
-      <li class="passo rv">
-        <h3><b aria-hidden="true">3</b><span>Treine</span><small>tente lembrar, mesmo errando</small></h3>
-        <ul>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg></span><div><h4>Mais de 7.000 questões</h4><p>Gabarito comentado e, nas matérias jurídicas, o artigo da lei.</p></div></li>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span><div><h4>Simulados com cronômetro</h4><p>No ritmo da prova: item errado anula um certo.</p></div></li>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></svg></span><div><h4>Tabela de infrações</h4><p>Em trânsito: 235 infrações com busca.</p></div></li>
-        </ul>
-      </li>
-      <li class="passo rv">
-        <h3><b aria-hidden="true">4</b><span>Revise</span><small>volte no dia certo</small></h3>
-        <ul>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></span><div><h4>Revisão de erros</h4><p>O erro volta em 1, 3, 7, 15, 30, 60 e 120 dias.</p></div></li>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></span><div><h4>Flashcards</h4><p>Mais de 2.000: números, prazos e o resumo das aulas.</p></div></li>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg></span><div><h4>Meu caderno</h4><p>Guarde questões e escreva suas anotações.</p></div></li>
-          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4m-7 8 2 2 4-4"/></svg></span><div><h4>Questão do dia</h4><p>3 questões rápidas, uns 2 minutos.</p></div></li>
-        </ul>
-      </li>
-    </ol>
-    <ul class="extras rv">
-      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg></span><div><h3>Prova física: Treino do TAF</h3><p>Nota, plano até a prova e cronômetros. <a href="#taf">Ver o treino</a></p></div></li>
-      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><div><h3>Celular, computador e sem internet</h3><p>Instale na tela inicial; com uma conta, o progresso acompanha você.</p></div></li>
-    </ul>
-  </div>
-</section>
-
-
 
 <section class="metodo" id="metodo">
   <div class="wrap">
     <p class="rotulo rv">Como funciona</p>
-    <h2 class="rv" style="--d:.05s">Não basta decorar. <em>Aprenda como cai na prova.</em></h2>
-    <p class="lead rv" style="--d:.1s">Cada tópico da aula passa por quatro etapas: a base (nas matérias jurídicas, o texto da lei; nas outras, a teoria), a explicação simples, as pegadinhas e a questão. Toque para experimentar com um trecho real da Aula 1 de Legislação de Trânsito.</p>
+    <h2 class="rv" style="--d:.05s">Do conteúdo à questão, <em>em quatro etapas.</em></h2>
+    <p class="lead rv" style="--d:.1s">Cada tópico segue o mesmo caminho: a base (o texto da lei nas matérias jurídicas, a teoria nas outras), a explicação, as pegadinhas e a questão. Toque nas etapas para ver com um trecho real da Aula 1 de Trânsito.</p>
 
     <div class="metodo-grade">
       <ol class="etapas rv" role="tablist" aria-label="As quatro etapas de cada bloco" style="--d:.1s">
-        <li role="presentation"><button class="etapa" type="button" role="tab" id="et1" aria-controls="pn1" aria-selected="true" data-i="0"><span class="n">1</span><span class="tx"><strong><span class="curto">Lei</span><span class="longo">Texto da lei</span></strong><span class="desc">O artigo do CTB, para você estudar direto na fonte, com os números que importam em destaque.</span></span></button></li>
+        <li role="presentation"><button class="etapa" type="button" role="tab" id="et1" aria-controls="pn1" aria-selected="true" data-i="0"><span class="n">1</span><span class="tx"><strong><span class="curto">Lei</span><span class="longo">Texto da lei</span></strong><span class="desc">O artigo do CTB, direto na fonte, com os números que importam em destaque.</span></span></button></li>
         <li role="presentation"><button class="etapa" type="button" role="tab" id="et2" aria-controls="pn2" aria-selected="false" tabindex="-1" data-i="1"><span class="n">2</span><span class="tx"><strong><span class="curto">Explicação</span><span class="longo">Explicação simplificada</span></strong><span class="desc">A linguagem jurídica vira explicação direta, com um macete para guardar.</span></span></button></li>
-        <li role="presentation"><button class="etapa" type="button" role="tab" id="et3" aria-controls="pn3" aria-selected="false" tabindex="-1" data-i="2"><span class="n">3</span><span class="tx"><strong><span class="curto">Pegadinhas</span><span class="longo">Pegadinhas da banca</span></strong><span class="desc">Exceções, trocas de palavra e números parecidos que derrubam muito candidato.</span></span></button></li>
+        <li role="presentation"><button class="etapa" type="button" role="tab" id="et3" aria-controls="pn3" aria-selected="false" tabindex="-1" data-i="2"><span class="n">3</span><span class="tx"><strong><span class="curto">Pegadinhas</span><span class="longo">Pegadinhas da banca</span></strong><span class="desc">Exceções, trocas de palavra e números parecidos: o que a banca costuma explorar.</span></span></button></li>
         <li role="presentation"><button class="etapa" type="button" role="tab" id="et4" aria-controls="pn4" aria-selected="false" tabindex="-1" data-i="3"><span class="n">4</span><span class="tx"><strong><span class="curto">Na prova</span><span class="longo">Como cai na prova</span></strong><span class="desc">Uma questão de certo ou errado no estilo Cebraspe, para testar o que você entendeu.</span></span></button></li>
       </ol>
 
@@ -877,6 +1208,67 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
 
 
 
+<section class="kit" id="ferramentas">
+  <div class="wrap">
+    <p class="rotulo rv">O que vem no app</p>
+    <h2 class="rv" style="--d:.05s"><span class="grifo">Ferramentas</span> <em>iguais em todas as disciplinas.</em></h2>
+    <p class="lead rv" style="--d:.1s">Ouvir, estudar, treinar e revisar: tudo no mesmo lugar.</p>
+    <ol class="passos">
+      <li class="passo rv">
+        <h3><b aria-hidden="true">1</b><span>Ouça</span><small>visão geral da aula</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="14" width="4.5" height="7" rx="1.6"/></svg></span><div><h4>Podcast das aulas</h4><p>Uma conversa por aula, para o ônibus ou a academia. Hoje, 66 episódios de trânsito.</p></div></li>
+        </ul>
+      </li>
+      <li class="passo rv">
+        <h3><b aria-hidden="true">2</b><span>Estude</span><small>entenda a matéria, um tópico por vez</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><div><h4>Aulas em trilha</h4><p>Do básico ao detalhe que cai. Nas matérias jurídicas, a partir do texto da lei.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><div><h4>Radar da prova</h4><p>O que mais cai e as pegadinhas da banca.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><div><h4>Busca rápida</h4><p>Digite “cinto” ou “legítima defesa” e ache o trecho.</p></div></li>
+        </ul>
+      </li>
+      <li class="passo rv">
+        <h3><b aria-hidden="true">3</b><span>Treine</span><small>tente lembrar, mesmo errando</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg></span><div><h4>Mais de 7.000 questões</h4><p>Gabarito comentado e, nas matérias jurídicas, o artigo da lei.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span><div><h4>Simulados com cronômetro</h4><p>No ritmo da prova: item errado anula um certo.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></svg></span><div><h4>Tabela de infrações</h4><p>Em trânsito: 235 infrações com busca.</p></div></li>
+        </ul>
+      </li>
+      <li class="passo rv">
+        <h3><b aria-hidden="true">4</b><span>Revise</span><small>volte no dia certo</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></span><div><h4>Revisão de erros</h4><p>O erro volta em 1, 3, 7, 15, 30, 60 e 120 dias.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></span><div><h4>Flashcards</h4><p>Mais de 2.000: números, prazos e o resumo das aulas.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg></span><div><h4>Meu caderno</h4><p>Guarde questões e escreva suas anotações.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4m-7 8 2 2 4-4"/></svg></span><div><h4>Questão do dia</h4><p>3 questões rápidas, uns 2 minutos.</p></div></li>
+        </ul>
+      </li>
+    </ol>
+    <ul class="extras rv">
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg></span><div><h3>Prova física: Treino do TAF</h3><p>Nota, plano até a prova e cronômetros. <a href="/prf/#taf">Ver o treino</a></p></div></li>
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><div><h3>Celular, computador e sem internet</h3><p>Instale na tela inicial; com uma conta, o progresso acompanha você.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+
+
+<!-- TRANSPARÊNCIA -->
+<section class="transp">
+  <div class="wrap">
+    <p class="rotulo rv">Sem enrolação</p>
+    <h2 class="rv" style="--d:.05s">Você sabe <em>exatamente</em> o que está levando.</h2>
+    <ul class="confianca rv" style="--d:.1s">
+      <li><strong>Pronto é pronto</strong><span>O que está em preparação aparece marcado.</span></li>
+      <li><strong>Texto oficial vigente</strong><span>Nas matérias jurídicas, o artigo da lei fica junto da explicação.</span></li>
+      <li><strong>Produto independente</strong><span>Sem ligação com a PRF, com bancas ou com órgãos públicos.</span></li>
+      <li><strong>Sem promessa de aprovação</strong><span>O app organiza o estudo. A prova é sua.</span></li>
+    </ul>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section class="faq" id="faq">
   <div class="wrap">
@@ -899,7 +1291,7 @@ section:not(.taf):not(.dentro) h2{text-wrap:balance}
     <h2 class="rv">Comece pela primeira aula. <em>É grátis.</em></h2>
     <p class="rv" style="--d:.06s">Escolha o curso, crie a sua conta e veja se o jeito de estudar combina com você.</p>
     <div class="acoes rv" style="--d:.12s">
-      <a class="btn btn-escuro" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↑</span></a>
+      <a class="btn btn-amarelo" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↑</span></a>
     </div>
   </div>
 </section>

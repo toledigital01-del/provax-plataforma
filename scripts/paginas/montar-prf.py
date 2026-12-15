@@ -182,10 +182,6 @@ pixel = (RAIZ / 'public/transito/pixel.js').read_text(encoding='utf-8')
 (RAIZ / 'public/prf/pixel.js').write_text(para_plataforma(pixel), encoding='utf-8', newline='\n')
 print('ok', len(pagina))
 
-# A vitrine só é refeita quando pedida: o estilo e os textos da página de Legislação mudaram e ela precisa ser revisada antes
-if '--vitrine' not in sys.argv:
-    sys.exit(0)
-
 
 # ---------------------------------------------------------------------------------------------
 # Página principal (www.provaxai.com.br/ = public/vitrine/index.html): apresenta o Prova X e leva a cada curso.
@@ -205,33 +201,43 @@ for m in json.loads((conteudo / 'materias.json').read_text(encoding='utf-8'))['m
 centena = lambda n: n // 100 * 100
 milhar = lambda n: f'{n:,}'.replace(',', '.')
 
-metodo = trecho('<section class="metodo"', '<!-- POR DENTRO DO APP -->')
-for a, b in [
-    ('Cada bloco da aula passa por quatro etapas. Toque para experimentar com um trecho real da Aula 1.',
-     'Cada tópico da aula passa por quatro etapas: a base (nas matérias jurídicas, o texto da lei; nas outras, a teoria), a explicação simples, as pegadinhas e a questão. Toque para experimentar com um trecho real da Aula 1 de Legislação de Trânsito.'),
-    ('<p class="rotulo rv">Dentro de cada bloco</p>', '<p class="rotulo rv">Como funciona</p>'),
-    ('Não basta decorar a lei. <em>Aprenda como ela cai.</em>', 'Não basta decorar. <em>Aprenda como cai na prova.</em>'),
-]:
-    assert a in metodo, a
-    metodo = metodo.replace(a, b)
-metodo = re.sub(r'<div class="meio-cta rv">[\s\S]*?</div>', '<div class="meio-cta rv">\n      <a class="btn btn-amarelo" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↑</span></a>\n    </div>', metodo, count=1)
+metodo, n = re.subn(r'<div class="meio-cta rv">[\s\S]*?</div>', '<div class="meio-cta rv">\n      <a class="btn btn-amarelo" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↑</span></a>\n    </div>', metodo_prf, count=1)
+assert n == 1
+assert 'href="#taf"' in kit
+kit_inicio = kit.replace('href="#taf"', 'href="/prf/#taf"')
 
 EXTRA_INICIO = """
-/* Página principal */
-.heroi-marca{padding-bottom:5.5rem;text-align:center}
-.heroi-marca .wrap{grid-template-columns:1fr!important;justify-items:center}
-.heroi-marca h1{max-width:15ch;margin-inline:auto}
-.heroi-marca .sub{max-width:40rem;margin-inline:auto}
-.heroi-marca .acoes{justify-content:center;align-items:center}
-.heroi-marca .link-aula{color:#cfd8ee}
-.inicio .prontas .wrap>.rotulo,.inicio .prontas .wrap>h2,.inicio .prontas .wrap>.lead,.inicio .disc-nota{text-align:center;margin-inline:auto}
-.disc ul.curso-lista{grid-template-columns:1fr;gap:0;margin:1.2rem 0 1.4rem}
-.curso-lista li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid #ece8dc;font-size:.95rem}
-.curso-lista li span{color:var(--suave);text-align:right}
-.curso{display:flex;flex-direction:column}
-.curso-acoes{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem}
-.curso-entrar{color:var(--azul);font-weight:700;font-size:.95rem}
-@media(min-width:760px){.inicio .numeros .wrap{grid-template-columns:repeat(4,1fr)}}
+/* Página principal: a escolha entre os dois cursos, sem caixas */
+.cursos-sec{background:#fff;border-bottom:1px solid var(--linha)}
+.cursos-sec h2{color:var(--azul)}
+.dois{display:grid;gap:3.5rem;margin-top:3rem}
+@media(min-width:900px){.dois{grid-template-columns:1fr 1fr;gap:5rem}}
+.curso{display:flex;flex-direction:column;border-top:4px solid var(--azul);padding-top:1.5rem}
+.curso.destaque{border-top-color:var(--amarelo)}
+.curso-tipo{margin:0 0 .6rem;font-size:.88rem;font-weight:700;color:#8a6400}
+.curso h3{margin:0 0 .6rem;font-size:2rem;color:var(--azul)}
+.curso-texto{margin:0;color:#4b5873;font-size:1.05rem;line-height:1.55}
+.curso-lista{list-style:none;margin:1.5rem 0;padding:0}
+.curso-lista li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-top:1px solid var(--linha);font-size:1rem}
+.curso-lista li:last-child{border-bottom:1px solid var(--linha)}
+.curso-lista strong{color:var(--azul)}
+.curso-lista li span{color:#5a6682;text-align:right}
+.curso-preco{margin:auto 0 .2rem;color:#4b5873;font-size:1.05rem}
+.curso-preco strong{font-family:var(--serif);font-size:1.7rem;font-weight:600;color:var(--azul)}
+.curso-nota{margin:0 0 1.4rem;font-size:.95rem;color:#5a6682}
+.curso-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.5rem}
+.curso-entrar{color:var(--azul);font-weight:700;font-size:.98rem}
+.btn-navio{background:var(--azul);color:#fff}
+.btn-navio:hover{background:var(--azul-2);color:#fff}
+.final .acoes .btn-amarelo{order:1}
+@media(min-width:900px) and (max-height:700px){
+  .heroi{padding-top:calc(env(safe-area-inset-top) + 84px)}
+  .h-tag{margin-bottom:.7rem}
+  .heroi h1{font-size:2.45rem;margin-bottom:.7rem}
+  .heroi .sub{font-size:1.04rem;margin-bottom:1rem}
+  .h-acao{gap:.45rem;margin-bottom:.8rem}
+  .heroi .btn-aula{min-height:52px}
+}
 """
 
 head_inicio = f"""<!doctype html>
@@ -265,7 +271,7 @@ scripts_inicio = "<script type='module' src='https://static.cloudflareinsights.c
 inicio = (RAIZ / 'scripts/paginas/inicio-corpo.html').read_text(encoding='utf-8')
 for a, b in [('<!--N_AULAS-->', str(n_aulas)), ('<!--N_QUESTOES-->', str(centena(n_q))), ('<!--T_QUESTOES-->', milhar(centena(n_q))),
              ('<!--N_CARTOES-->', str(centena(n_c))), ('<!--T_CARTOES-->', milhar(centena(n_c))), ('<!--N_EPISODIOS-->', str(n_ep)),
-             ('<!--KIT-->', para_plataforma(kit)), ('<!--METODO-->', para_plataforma(metodo)), ('<!--SCRIPTS-->', scripts_inicio)]:
+             ('<!--KIT-->', para_plataforma(kit_inicio)), ('<!--METODO-->', para_plataforma(metodo)), ('<!--SCRIPTS-->', scripts_inicio)]:
     inicio = inicio.replace(a, b)
 assert '<!--' not in inicio.replace('<!-- ', '')
 pagina_inicio = head_inicio + inicio + '\n</html>\n'  # sem trocar endereços: Legislação continua no app antigo

@@ -2,11 +2,11 @@
 
 <header class="topo">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="Prova X, página inicial">Prova<img src="/icons/emblema.png" alt="" width="28" height="28" /></a>
+    <a class="logo" href="/" aria-label="Prova X, página inicial">Prova<img src="/icons/simbolo-x-fundo-claro.svg" alt="" width="30" height="30" /></a>
     <nav aria-label="Seções">
       <a href="#cursos">Cursos</a>
-      <a href="#ferramentas">Ferramentas</a>
       <a href="#metodo">Como funciona</a>
+      <a href="#ferramentas">Ferramentas</a>
       <a href="#faq">Dúvidas</a>
     </nav>
     <a class="btn btn-amarelo" href="/#/conta">Entrar</a>
@@ -16,19 +16,29 @@
 <main id="topo">
 
 <!-- HERÓI -->
-<div class="heroi heroi-marca">
+<div class="heroi">
   <div class="wrap">
-    <div>
-      <span class="etiqueta entra"><i></i>Cursos para concurso policial</span>
-      <h1 class="entra" style="--d:.08s">Estude para o concurso <em>do jeito que a banca cobra.</em></h1>
-      <p class="sub entra" style="--d:.14s">Aulas curtas de todas as matérias do edital, com o texto da lei nas disciplinas jurídicas, questões comentadas no estilo da banca, simulados e revisão no dia certo. Num app só, no celular e no computador.</p>
-      <div class="acoes entra" style="--d:.18s">
-        <a class="btn btn-amarelo" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↓</span></a>
-        <a class="link-aula" href="/#/conta">Já tenho conta: entrar</a>
+    <div class="h-txt">
+      <p class="h-tag entra">Cursos para o concurso da PRF</p>
+      <h1 class="entra" style="--d:.06s">Material não falta. <em>O que faz a diferença é o jeito de estudar.</em></h1>
+      <p class="sub entra" style="--d:.12s">Tópicos curtos, o texto da lei nas matérias jurídicas, questões comentadas e revisão dos seus erros no dia certo. No celular e no computador.</p>
+      <div class="h-acao entra" style="--d:.18s">
+        <a class="btn btn-amarelo btn-aula" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">→</span></a>
+        <p class="h-nota">A primeira aula de cada disciplina é grátis.</p>
+      </div>
+      <ul class="h-dif entra" style="--d:.24s" aria-label="Diferenciais do Prova X">
+        <li><a href="#metodo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.4-4.7-1.8-8-1.5v13c3.3-.3 6 .1 8 1.5 2-1.4 4.7-1.8 8-1.5v-13c-3.3-.3-6 .1-8 1.5Z"/><path d="M12 6v13"/></svg><span><b>Texto da lei</b><small>Junto da explicação.</small></span></a></li>
+        <li><a href="#ferramentas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg><span><b>Revisão dos erros</b><small>No dia certo.</small></span></a></li>
+        <li><a href="/prf/#taf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg><span><b>Treino do TAF</b><small>A prova física junto.</small></span></a></li>
+      </ul>
+    </div>
+
+    <div class="aparelho aparelho-real entra" style="--d:.2s">
+      <div class="cel">
+        <div class="tela tela-img"><img src="/prf/telas/inicio.webp" width="780" height="1688" alt="Tela inicial real do Prova X, com o próximo tópico a estudar e o treino" fetchpriority="high" /></div>
       </div>
     </div>
   </div>
-  <div class="estrada" aria-hidden="true"><div class="pista"><div class="faixa"></div></div></div>
 </div>
 
 <!-- NÚMEROS -->
@@ -42,16 +52,16 @@
 </div>
 
 <!-- CURSOS -->
-<section class="prontas" id="cursos">
+<section class="cursos-sec" id="cursos">
   <div class="wrap">
     <p class="rotulo rv">Cursos</p>
-    <h2 class="rv" style="--d:.05s">Escolha o seu <em>curso.</em></h2>
-    <p class="lead rv" style="--d:.1s">Os dois cursos usam o mesmo jeito de estudar. A diferença é o que vem dentro e a forma de pagamento.</p>
-    <div class="disc-grade cursos">
-      <article class="disc curso rv">
-        <p class="disc-bloco">Assinatura · concurso completo</p>
+    <h2 class="rv" style="--d:.05s">Dois cursos, <em>o mesmo método.</em></h2>
+    <p class="lead rv" style="--d:.1s">A diferença está no que vem dentro e na forma de pagar.</p>
+    <div class="dois">
+      <article class="curso destaque rv">
+        <p class="curso-tipo">Concurso completo · assinatura</p>
         <h3>PRF completo</h3>
-        <p>Policial Rodoviário Federal, com as disciplinas do edital. Cada disciplina nova entra na assinatura sem custo a mais.</p>
+        <p class="curso-texto">Para estudar as disciplinas do edital num lugar só. Cada disciplina nova entra na assinatura, sem custo a mais.</p>
         <ul class="curso-lista">
           <li><strong>Legislação de Trânsito</strong><span>Disponível</span></li>
           <li><strong>Direito Penal</strong><span>Curso completo, 14 aulas</span></li>
@@ -59,34 +69,52 @@
           <li><strong>Outras 11 disciplinas</strong><span>Em preparação</span></li>
           <li><strong>Treino do TAF</strong><span>Plano e cronômetros</span></li>
         </ul>
+        <p class="curso-preco"><strong>R$&nbsp;29,90</strong> por mês ou <strong>R$&nbsp;197</strong> por ano</p>
+        <p class="curso-nota">7 dias grátis para testar, sem cartão.</p>
         <div class="curso-acoes">
-          <a class="btn btn-escuro" href="/prf/">Conhecer o curso <span class="seta" aria-hidden="true">→</span></a>
+          <a class="btn btn-amarelo" href="/prf/">Conhecer o curso <span class="seta" aria-hidden="true">→</span></a>
           <a class="curso-entrar" href="/#/curso/prf">Já sou aluno: entrar</a>
         </div>
       </article>
-      <article class="disc curso rv" style="--d:.08s">
-        <p class="disc-bloco">Pagamento único · uma disciplina</p>
+      <article class="curso rv" style="--d:.08s">
+        <p class="curso-tipo">Uma disciplina · pagamento único</p>
         <h3>Legislação de Trânsito</h3>
-        <p>Só a disciplina de trânsito para o concurso da PRF, com o CTB e as resoluções do CONTRAN artigo por artigo.</p>
+        <p class="curso-texto">Só a matéria de trânsito, com o CTB e as resoluções do CONTRAN artigo por artigo.</p>
         <ul class="curso-lista">
           <li><strong>55 aulas</strong><span>Mais de 6.000 questões</span></li>
-          <li><strong>Podcast das aulas</strong><span>66 episódios e 1.720 cartões</span></li>
+          <li><strong>Podcast das aulas</strong><span>66 episódios</span></li>
+          <li><strong>Flashcards</strong><span>1.720 cartões</span></li>
           <li><strong>Tabela de infrações</strong><span>235 infrações com busca</span></li>
           <li><strong>Treino do TAF</strong><span>Plano e cronômetros</span></li>
         </ul>
+        <p class="curso-preco"><strong>R$&nbsp;67</strong> por 1 ano de acesso</p>
+        <p class="curso-nota">Aula 1 grátis, sem cadastro.</p>
         <div class="curso-acoes">
-          <a class="btn btn-escuro" href="/transito/">Conhecer o curso <span class="seta" aria-hidden="true">→</span></a>
+          <a class="btn btn-navio" href="/transito/">Conhecer o curso <span class="seta" aria-hidden="true">→</span></a>
           <a class="curso-entrar" href="https://app.provaxai.com.br/">Já sou aluno: entrar</a>
         </div>
       </article>
     </div>
-    <p class="disc-nota rv">A primeira aula de cada disciplina é grátis. Crie a sua conta e experimente antes de decidir.</p>
   </div>
 </section>
 
+<!--METODO-->
+
 <!--KIT-->
 
-<!--METODO-->
+<!-- TRANSPARÊNCIA -->
+<section class="transp">
+  <div class="wrap">
+    <p class="rotulo rv">Sem enrolação</p>
+    <h2 class="rv" style="--d:.05s">Você sabe <em>exatamente</em> o que está levando.</h2>
+    <ul class="confianca rv" style="--d:.1s">
+      <li><strong>Pronto é pronto</strong><span>O que está em preparação aparece marcado.</span></li>
+      <li><strong>Texto oficial vigente</strong><span>Nas matérias jurídicas, o artigo da lei fica junto da explicação.</span></li>
+      <li><strong>Produto independente</strong><span>Sem ligação com a PRF, com bancas ou com órgãos públicos.</span></li>
+      <li><strong>Sem promessa de aprovação</strong><span>O app organiza o estudo. A prova é sua.</span></li>
+    </ul>
+  </div>
+</section>
 
 <!-- FAQ -->
 <section class="faq" id="faq">
@@ -110,7 +138,7 @@
     <h2 class="rv">Comece pela primeira aula. <em>É grátis.</em></h2>
     <p class="rv" style="--d:.06s">Escolha o curso, crie a sua conta e veja se o jeito de estudar combina com você.</p>
     <div class="acoes rv" style="--d:.12s">
-      <a class="btn btn-escuro" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↑</span></a>
+      <a class="btn btn-amarelo" href="#cursos">Escolher meu curso <span class="seta" aria-hidden="true">↑</span></a>
     </div>
   </div>
 </section>
