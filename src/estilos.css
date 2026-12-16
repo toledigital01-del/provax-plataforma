@@ -186,7 +186,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .bloco.macete { background: var(--amarelo-claro); border-color: color-mix(in srgb, var(--amarelo) 38%, var(--borda)); }
 .bloco.pegadinha { background: color-mix(in srgb, var(--errado) 5%, var(--papel)); border-color: color-mix(in srgb, var(--errado) 32%, var(--borda)); }
 /* "Na prática": texto de estudo com respiro, tópicos em destaque e listas nas enumerações */
-.explicacao { max-width: 68ch; line-height: 1.7; padding-bottom: 0.4rem; }
+.explicacao { line-height: 1.7; padding-bottom: 0.4rem; }
+.explicacao p:has(+ .enum) { margin-bottom: 0.45rem; }
+/* texto de leitura da aula: justificado, com separação de sílabas para não abrir buracos entre as palavras */
+.explicacao, .bl-corpo .bloco li, .bl-corpo .macete p, .bl-corpo .lei blockquote { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 .explicacao p { margin: 0 0 1.05rem; }
 .explicacao strong { font-weight: 650; }
 .explicacao .topico { display: block; margin-bottom: 0.15rem; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--azul-medio); }
@@ -210,8 +213,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 :where(:root[data-tema="dark"]) .rotulo-alerta { background: rgba(255, 143, 135, 0.15); color: #ffb3ad; }
 :root[data-tema="dark"] .explicacao .topico { color: #9fc0ff; }
 .aviso { background: var(--amarelo); color: var(--azul); font-weight: 700; padding: 0.3rem 0.6rem; border-radius: 6px; display: inline-block; }
-.marcar { display: flex; gap: 0.5rem; align-items: center; margin: 0.4rem 0 0.2rem; font-size: 0.95rem; }
-.marcar input { width: 20px; height: 20px; accent-color: var(--azul); }
+.bl-topo { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.bl-topo .mini { margin: 0; }
+.lido-chip { flex: none; min-height: 44px; padding: 0.4rem 0.9rem; border: 1.5px solid var(--borda-forte); border-radius: 999px; background: var(--papel); color: inherit; font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+.lido-chip[aria-pressed="true"], .botao.lido-botao[aria-pressed="true"] { border-color: var(--certo); background: var(--certo-fundo); color: inherit; box-shadow: none; }
+.lido-botao { margin: 0.2rem 0 1.2rem; }
 .radar summary { cursor: pointer; font-weight: 700; margin-bottom: 0.5rem; }
 details summary { cursor: pointer; }
 

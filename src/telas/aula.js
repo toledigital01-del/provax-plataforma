@@ -138,7 +138,10 @@ export async function telaBloco(raiz, materiaId, aulaId, n) {
   largura(raiz, true)
   raiz.innerHTML = `
     <a class="voltar" href="#/aula/${materiaId}/${aulaId}">‹ Aula ${aula.numero}</a>
-    <p class="mini">Tópico ${i + 1} de ${aula.blocos.length} · <span class="inc inc-${b.incidencia}">${incidenciaRotulo[b.incidencia]}</span></p>
+    <div class="bl-topo">
+      <p class="mini">Tópico ${i + 1} de ${aula.blocos.length} · <span class="inc inc-${b.incidencia}">${incidenciaRotulo[b.incidencia]}</span></p>
+      <button type="button" class="lido-chip" data-lido="curto"></button>
+    </div>
     <h2>${esc(b.titulo)}</h2>
 
     <div class="bl-grade">
@@ -190,6 +193,7 @@ ${figurasHtml(b.figuras)}
       ${lista(b.pegadinhas)}
     </section>
     ${temLacunas ? `<div id="sec-lacunas">${htmlLacunas(lacunas, b.lei.artigo)}</div>` : ''}
+    <button type="button" class="botao botao-largo lido-botao" data-lido="longo"></button>
 
     </div>
     <div class="painel" data-painel="questoes">
@@ -200,8 +204,6 @@ ${figurasHtml(b.figuras)}
     <div class="card fim-bloco" id="fim-bloco" hidden></div>
     </div>
 
-    <label class="marcar"><input type="checkbox" id="lido" ${blocoLido(b.id) ? 'checked' : ''}/> Marcar tópico como lido</label>
-
     <nav class="navegar">
       ${anterior ? `<a class="botao botao-sec" href="${anterior}">‹ Anterior</a>` : '<span></span>'}
       ${proximo ? `<a class="botao" href="${proximo}">Próximo tópico ›</a>` : `<a class="botao" href="#/aula/${materiaId}/${aulaId}/revisao">Revisão final ›</a>`}
@@ -209,7 +211,22 @@ ${figurasHtml(b.figuras)}
     </div>
     </div>`
 
-  raiz.querySelector('#lido').addEventListener('change', (e) => marcarLido(b.id, e.target.checked))
+  // "marcar como lido" aparece no topo e no fim da leitura (antes dos exercícios); os dois mostram o mesmo estado
+  const botoesLido = raiz.querySelectorAll('[data-lido]')
+  const pintarLido = () => {
+    const lido = blocoLido(b.id)
+    botoesLido.forEach((x) => {
+      x.setAttribute('aria-pressed', String(lido))
+      x.textContent = x.dataset.lido === 'curto' ? (lido ? '✓ Lido' : 'Marcar como lido') : lido ? '✓ Tópico lido' : 'Marcar tópico como lido'
+    })
+  }
+  botoesLido.forEach((x) =>
+    x.addEventListener('click', () => {
+      marcarLido(b.id, !blocoLido(b.id))
+      pintarLido()
+    }),
+  )
+  pintarLido()
 
   // índice do tópico: tudo numa página só; os botões levam a cada parte (o texto de lei abre se estiver recolhido)
   raiz.querySelectorAll('[data-alvo]').forEach((x) =>
@@ -292,7 +309,7 @@ ${figurasHtml(b.figuras)}
           // quem respondeu uma questão leu o bloco: marca como lido, sem desmarcar à força
           if (!blocoLido(b.id)) {
             marcarLido(b.id, true)
-            raiz.querySelector('#lido').checked = true
+            pintarLido()
           }
           atualizarFim()
         },

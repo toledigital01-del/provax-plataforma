@@ -28,6 +28,66 @@ function itensBalanceados(partes) {
   })
 }
 
+// Parágrafo muito comprido cansa a leitura: é repartido em trechos, sempre no fim de uma frase.
+const FIM_FRASE = /(?<=[.!?](?:\*\*)?)\s+(?=(?:\*\*)?[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9"“([])/
+const ABREVIADO = /(?<![\p{L}\d])(?:art|arts|inc|al|min|rel|des|dr|dra|sr|sra|súm|sum|ex|obs|proc|vs|n|fl|fls|cf|\p{L})\.(?:\*\*)?$/iu
+const visivel = (t) => t.replace(/\*\*/g, '').length
+
+export function repartir(trecho) {
+  if (visivel(trecho) <= 480) return [trecho]
+  const partes = []
+  let atual = ''
+  const frases = trecho.split(FIM_FRASE)
+  frases.forEach((frase, k) => {
+    atual += (atual ? ' ' : '') + frase
+    const falta = visivel(frases.slice(k + 1).join(' '))
+    const parentesesAbertos = atual.split('(').length > atual.split(')').length
+    if (visivel(atual) >= 260 && falta >= 140 && !ABREVIADO.test(atual) && !parentesesAbertos) {
+      partes.push(atual)
+      atual = ''
+    }
+  })
+  if (atual) partes.push(atual)
+  return partes
+}
+
+const paragrafos = (trecho) =>
+  itensBalanceados(repartir(trecho))
+    .map((t) => `<p>${aliviar(comTopico(negrito(t.replace(/\n/g, '<br>'))))}</p>`)
+    .join('')
+
+// linhas que começam com "- " viram lista de tópicos; com "1. " ou "1) ", lista numerada
+const ITEM = /^\s*(?:([-•])|(\d{1,2})[.)])\s+/
+
+// enumerações corridas, "I ...; II ...; III ..." ou "[a] ... [b] ...", passam a ter um item por linha
+const EM_SERIE = [/(?<=[:;])[ ]+(?=[IVX]{1,5} )/g, /(?<=[.;:])[ ]+(?=\[[a-z]\][ ])/g]
+function abrirSeries(bloco) {
+  if (visivel(bloco) <= 480) return bloco
+  return EM_SERIE.reduce((t, re) => ((t.match(re) || []).length >= 3 ? t.replace(re, '\n- ') : t), bloco)
+}
+
+function comListas(bloco) {
+  const grupos = []
+  for (const linha of bloco.split('\n')) {
+    const m = linha.match(ITEM)
+    const tipo = !m ? 'p' : m[1] ? 'ul' : 'ol'
+    const ultimo = grupos[grupos.length - 1]
+    if (ultimo?.tipo === tipo) ultimo.linhas.push(linha)
+    else grupos.push({ tipo, linhas: [linha], inicio: m?.[2] })
+  }
+  // o negrito pode atravessar várias linhas: os ** são equilibrados antes de montar o HTML
+  const limpas = itensBalanceados(grupos.flatMap((g) => g.linhas.map((l) => l.replace(ITEM, ''))))
+  let n = 0
+  return grupos
+    .map((g) => {
+      const linhas = limpas.slice(n, (n += g.linhas.length))
+      if (g.tipo === 'p') return paragrafos(linhas.join('\n').trim())
+      const inicio = g.tipo === 'ol' && g.inicio !== '1' ? ` start="${g.inicio}"` : ''
+      return `<${g.tipo} class="enum"${inicio}>${linhas.map((l) => `<li>${aliviar(negrito(l.trim()))}</li>`).join('')}</${g.tipo}>`
+    })
+    .join('')
+}
+
 /**
  * Texto do "Na prática": o conteúdo vem corrido, com **tópicos:** e enumerações (a), (b), (I), (II)...
  * Aqui ele vira parágrafos por tópico, listas nas enumerações e respiro entre as ideias.
@@ -37,9 +97,10 @@ export function explicacaoHtml(s) {
   const bruto = esc(s).replace(/&#39;/g, "'")
   const blocos = /\n{2,}/.test(bruto) ? bruto.split(/\n{2,}/) : bruto.split(/\s+(?=\*\*[^*]{3,90}:\*\*)/)
   return blocos
-    .map((b) => b.trim())
+    .map((b) => abrirSeries(b.trim()))
     .filter(Boolean)
     .map((b) => {
+      if (b.split('\n').some((l) => ITEM.test(l))) return comListas(b)
       const marcas = [...b.matchAll(ENUM)]
       if (marcas.length >= 3) {
         // um "**" colado antes do marcador abre o negrito do próprio item: ele acompanha o item
@@ -64,11 +125,11 @@ export function explicacaoHtml(s) {
         const limpos = partes.map((p) => p.replace(/[\s;,]+$/, '').replace(/\s+e$/, '').trim())
         // abertura, itens e fecho passam juntos pelo balanceamento, para o negrito que atravessa a lista fechar certo
         const todos = itensBalanceados([...(intro ? [intro] : []), ...limpos, ...(fecho ? [fecho] : [])])
-        const abre = intro ? `<p>${aliviar(comTopico(negrito(todos.shift())))}</p>` : ''
+        const abre = intro ? paragrafos(todos.shift()) : ''
         const fim = fecho ? `<p>${aliviar(negrito(todos.pop()))}</p>` : ''
         return `${abre}<ul class="enum">${todos.map((i) => `<li>${aliviar(negrito(i)).replace(/^(§ ?\d{1,2}º?)\s/, '<strong>$1</strong> ')}</li>`).join('')}</ul>${fim}`
       }
-      return `<p>${aliviar(comTopico(negrito(b.replace(/\n/g, '<br>'))))}</p>`
+      return paragrafos(b)
     })
     .join('')
 }
