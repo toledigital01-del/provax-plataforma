@@ -11,6 +11,7 @@ import { aulaGratis } from '../nucleo/acesso.js'
 import { partirEmLacunas } from '../nucleo/lacunas.js'
 import { htmlLacunas, ligarLacunas } from './lacunas.js'
 import { montarAthena } from './athena.js'
+import { iaLigada } from '../nucleo/athena.js'
 
 /** Tela da aula: um roteiro em passos (ouvir, estudar, revisar, fixar), na mesma ordem do método do curso. */
 export async function telaAula(raiz, materiaId, aulaId) {
@@ -220,9 +221,10 @@ ${figurasHtml(b.figuras)}
     }),
   )
   ligarLacunas(raiz)
-  const athena = montarAthena(raiz.querySelector('.bl-grade'), b, { materia: materiaId, aula: aulaId })
+  // enquanto a Athena estiver desligada (config.js), nada dela aparece na tela
+  const athena = iaLigada() ? montarAthena(raiz.querySelector('.bl-grade'), b, { materia: materiaId, aula: aulaId }) : null
   const oferecerAthena = (alvo, q, numero) => {
-    if (alvo.querySelector('.pedir-athena')) return
+    if (!athena || alvo.querySelector('.pedir-athena')) return
     alvo.insertAdjacentHTML('beforeend', '<button type="button" class="botao botao-sec pedir-athena">Não entendi, perguntar à Athena</button>')
     alvo.querySelector('.pedir-athena').addEventListener('click', () => athena.perguntarSobre(q, numero))
   }
