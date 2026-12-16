@@ -43,7 +43,7 @@
      "numero": 3,
      "titulo": "Declaração Universal dos Direitos Humanos",
      "peso": 4,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-04",
@@ -74,6 +74,12 @@
    "arquivo": "aula-02.json",
    "numero": 2,
    "titulo": "A Constituição e os tratados internacionais de direitos humanos"
+  },
+  {
+   "id": "aula-03",
+   "arquivo": "aula-03.json",
+   "numero": 3,
+   "titulo": "Declaração Universal dos Direitos Humanos"
   }
  ]
 }

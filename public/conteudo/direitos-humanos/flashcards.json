@@ -20,6 +20,10 @@
   {
    "id": "hierarquia",
    "nome": "Tratados: hierarquia e efeitos"
+  },
+  {
+   "id": "dudh",
+   "nome": "Declaração Universal"
   }
  ],
  "cartoes": [
@@ -238,6 +242,105 @@
    "aula": "aula-02",
    "bloco": 6,
    "fonte": "Aula 2 · Controle de constitucionalidade e de convencionalidade"
+  },
+  {
+   "id": "c8025",
+   "tema": "dudh",
+   "p": "A Declaração Universal é tratado?",
+   "r": "Não: é resolução da Assembleia Geral da ONU, de 10/12/1948.",
+   "aula": "aula-03",
+   "bloco": 1,
+   "fonte": "Aula 3 · O que é e que força tem a Declaração"
+  },
+  {
+   "id": "c8026",
+   "tema": "dudh",
+   "p": "A Declaração cria órgão de fiscalização?",
+   "r": "Não; os mecanismos vieram com tratados posteriores.",
+   "aula": "aula-03",
+   "bloco": 1,
+   "fonte": "Aula 3 · O que é e que força tem a Declaração"
+  },
+  {
+   "id": "c8027",
+   "tema": "dudh",
+   "p": "Quantos artigos tem a Declaração?",
+   "r": "Preâmbulo e 30 artigos.",
+   "aula": "aula-03",
+   "bloco": 2,
+   "fonte": "Aula 3 · Preâmbulo, estrutura e dimensões"
+  },
+  {
+   "id": "c8028",
+   "tema": "dudh",
+   "p": "A Declaração trata de meio ambiente?",
+   "r": "Não.",
+   "aula": "aula-03",
+   "bloco": 2,
+   "fonte": "Aula 3 · Preâmbulo, estrutura e dimensões"
+  },
+  {
+   "id": "c8029",
+   "tema": "dudh",
+   "p": "Direitos do artigo 3?",
+   "r": "Vida, liberdade e segurança pessoal.",
+   "aula": "aula-03",
+   "bloco": 3,
+   "fonte": "Aula 3 · Vida, liberdade, igualdade e integridade"
+  },
+  {
+   "id": "c8030",
+   "tema": "dudh",
+   "p": "O que os artigos 4 e 5 proíbem?",
+   "r": "Escravidão e servidão; tortura e tratamento cruel, desumano ou degradante.",
+   "aula": "aula-03",
+   "bloco": 3,
+   "fonte": "Aula 3 · Vida, liberdade, igualdade e integridade"
+  },
+  {
+   "id": "c8031",
+   "tema": "dudh",
+   "p": "O que diz a presunção de inocência do artigo 11?",
+   "r": "Inocente até a culpa ser provada de acordo com a lei, em julgamento público com defesa.",
+   "aula": "aula-03",
+   "bloco": 4,
+   "fonte": "Aula 3 · Prisão, julgamento e presunção de inocência"
+  },
+  {
+   "id": "c8032",
+   "tema": "dudh",
+   "p": "Quando o asilo não pode ser invocado?",
+   "r": "Perseguição legítima por crime comum ou por ato contrário à ONU.",
+   "aula": "aula-03",
+   "bloco": 5,
+   "fonte": "Aula 3 · Vida privada, circulação, asilo e nacionalidade"
+  },
+  {
+   "id": "c8033",
+   "tema": "dudh",
+   "p": "O que inclui a liberdade de expressão?",
+   "r": "Ter opiniões e procurar, receber e transmitir informações, por quaisquer meios e sem fronteiras.",
+   "aula": "aula-03",
+   "bloco": 6,
+   "fonte": "Aula 3 · Pensamento, expressão, reunião e voto"
+  },
+  {
+   "id": "c8034",
+   "tema": "dudh",
+   "p": "Que ensino a Declaração quer gratuito?",
+   "r": "Pelo menos o elementar e o fundamental.",
+   "aula": "aula-03",
+   "bloco": 7,
+   "fonte": "Aula 3 · Trabalho, educação e direitos sociais"
+  },
+  {
+   "id": "c8035",
+   "tema": "dudh",
+   "p": "Como podem ser limitados os direitos?",
+   "r": "Só por lei, pelos direitos alheios, moral, ordem pública e bem-estar democrático.",
+   "aula": "aula-03",
+   "bloco": 8,
+   "fonte": "Aula 3 · Deveres e limites dos direitos"
   }
  ]
 }

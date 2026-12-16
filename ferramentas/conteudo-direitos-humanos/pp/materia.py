@@ -16,7 +16,7 @@ plano = [
         (4, 'Convenção Americana: os direitos protegidos', 5),
         (5, 'Convenção Americana: Comissão, Corte e suspensão de garantias', 4)]),
 ]
-prontas = {1, 2}
+prontas = {1, 2, 3}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direitos-humanos', 'nome': 'Direitos Humanos',
@@ -59,9 +59,20 @@ c('hierarquia', 2, 5, 'O que diz a Súmula Vinculante 25?', 'É ilícita a pris�
 c('hierarquia', 2, 5, 'Quem ainda pode sofrer prisão civil por dívida?', 'O devedor de alimentos, por inadimplemento voluntário e inescusável.')
 c('hierarquia', 2, 6, 'O que é controle de convencionalidade?', 'Conferir se a lei é compatível com os tratados de direitos humanos.')
 c('hierarquia', 2, 6, 'Tratado pode ser declarado inconstitucional?', 'Sim (CF, art. 102, III, b).')
+c('dudh', 3, 1, 'A Declaração Universal é tratado?', 'Não: é resolução da Assembleia Geral da ONU, de 10/12/1948.')
+c('dudh', 3, 1, 'A Declaração cria órgão de fiscalização?', 'Não; os mecanismos vieram com tratados posteriores.')
+c('dudh', 3, 2, 'Quantos artigos tem a Declaração?', 'Preâmbulo e 30 artigos.')
+c('dudh', 3, 2, 'A Declaração trata de meio ambiente?', 'Não.')
+c('dudh', 3, 3, 'Direitos do artigo 3?', 'Vida, liberdade e segurança pessoal.')
+c('dudh', 3, 3, 'O que os artigos 4 e 5 proíbem?', 'Escravidão e servidão; tortura e tratamento cruel, desumano ou degradante.')
+c('dudh', 3, 4, 'O que diz a presunção de inocência do artigo 11?', 'Inocente até a culpa ser provada de acordo com a lei, em julgamento público com defesa.')
+c('dudh', 3, 5, 'Quando o asilo não pode ser invocado?', 'Perseguição legítima por crime comum ou por ato contrário à ONU.')
+c('dudh', 3, 6, 'O que inclui a liberdade de expressão?', 'Ter opiniões e procurar, receber e transmitir informações, por quaisquer meios e sem fronteiras.')
+c('dudh', 3, 7, 'Que ensino a Declaração quer gratuito?', 'Pelo menos o elementar e o fundamental.')
+c('dudh', 3, 8, 'Como podem ser limitados os direitos?', 'Só por lei, pelos direitos alheios, moral, ordem pública e bem-estar democrático.')
 
 aulas = {n: ler(n) for n in prontas}
-temas = [('teoria', 'Teoria geral'), ('principios', 'Princípios fundamentais'), ('fundamentais', 'Direitos fundamentais'), ('tratados', 'Tratados: incorporação'), ('hierarquia', 'Tratados: hierarquia e efeitos')]
+temas = [('teoria', 'Teoria geral'), ('principios', 'Princípios fundamentais'), ('fundamentais', 'Direitos fundamentais'), ('tratados', 'Tratados: incorporação'), ('hierarquia', 'Tratados: hierarquia e efeitos'), ('dudh', 'Declaração Universal')]
 cartoes = [{'id': f'c8{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})
