@@ -26,7 +26,7 @@ plano = [
         (13, 'Prisão: conceito, espécies, mandado e cumprimento', 4),
         (14, 'Prisão em flagrante', 5)]),
 ]
-prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13}
+prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direito-processual-penal', 'nome': 'Direito Processual Penal',
@@ -258,8 +258,22 @@ c('prisao', 13, 7, 'Pode atirar em veículo que fura bloqueio?', 'Só se houver 
 c('prisao', 13, 8, 'Quando um deputado pode ser preso antes da condenação?', 'Em flagrante de crime inafiançável.')
 c('prisao', 13, 8, 'Diploma superior dá direito a prisão especial?', 'Não (STF, ADPF 334).')
 
+c('flagrante', 14, 1, 'No flagrante, quem pode e quem deve prender?', 'Qualquer pessoa pode; autoridades policiais e agentes devem.')
+c('flagrante', 14, 2, 'Perseguido logo após o crime: qual o flagrante?', 'Impróprio (art. 302, III).')
+c('flagrante', 14, 2, 'Encontrado logo depois com a arma: qual o flagrante?', 'Presumido ou ficto (art. 302, IV).')
+c('flagrante', 14, 3, 'O que diz a Súmula 145 do STF?', 'Não há crime quando o flagrante preparado torna impossível a consumação.')
+c('flagrante', 14, 4, 'Condutor que socorre a vítima é preso em flagrante?', 'Não, nem paga fiança (CTB, art. 301).')
+c('flagrante', 14, 4, 'Droga para consumo pessoal gera prisão em flagrante?', 'Não.')
+c('flagrante', 14, 5, 'O que o STF exige para entrar em casa sem mandado?', 'Fundadas razões antes, justificadas depois (Tema 280).')
+c('flagrante', 14, 6, 'Quem é ouvido primeiro no auto de flagrante?', 'O condutor.')
+c('flagrante', 14, 6, 'Falta de testemunha impede o auto?', 'Não; assinam duas pessoas que viram a apresentação.')
+c('flagrante', 14, 7, 'Quem é comunicado imediatamente da prisão?', 'Juiz, Ministério Público e família ou pessoa indicada.')
+c('flagrante', 14, 7, 'Até que pena o delegado concede fiança?', 'Pena máxima de até 4 anos.')
+c('flagrante', 14, 8, 'O que o juiz pode fazer na audiência de custódia?', 'Relaxar, converter em preventiva ou conceder liberdade provisória.')
+c('flagrante', 14, 8, 'Qual o prazo da audiência de custódia?', 'Até 24 horas da prisão.')
+
 aulas = {n: ler(n) for n in prontas}
-temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido'), ('testemunhas', 'Testemunhas e outros meios de prova'), ('busca', 'Busca e apreensão'), ('inquerito', 'Inquérito policial'), ('prazos', 'Prazos e arquivamento'), ('identificacao', 'Identificação criminal'), ('prisao', 'Prisão: mandado e cumprimento')]
+temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido'), ('testemunhas', 'Testemunhas e outros meios de prova'), ('busca', 'Busca e apreensão'), ('inquerito', 'Inquérito policial'), ('prazos', 'Prazos e arquivamento'), ('identificacao', 'Identificação criminal'), ('prisao', 'Prisão: mandado e cumprimento'), ('flagrante', 'Prisão em flagrante')]
 cartoes = [{'id': f'c7{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})

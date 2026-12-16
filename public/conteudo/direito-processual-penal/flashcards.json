@@ -72,6 +72,10 @@
   {
    "id": "prisao",
    "nome": "Prisão: mandado e cumprimento"
+  },
+  {
+   "id": "flagrante",
+   "nome": "Prisão em flagrante"
   }
  ],
  "cartoes": [
@@ -1865,6 +1869,123 @@
    "aula": "aula-13",
    "bloco": 8,
    "fonte": "Aula 13 · Prisão especial e imunidades"
+  },
+  {
+   "id": "c7200",
+   "tema": "flagrante",
+   "p": "No flagrante, quem pode e quem deve prender?",
+   "r": "Qualquer pessoa pode; autoridades policiais e agentes devem.",
+   "aula": "aula-14",
+   "bloco": 1,
+   "fonte": "Aula 14 · Flagrante: o que é e quem prende"
+  },
+  {
+   "id": "c7201",
+   "tema": "flagrante",
+   "p": "Perseguido logo após o crime: qual o flagrante?",
+   "r": "Impróprio (art. 302, III).",
+   "aula": "aula-14",
+   "bloco": 2,
+   "fonte": "Aula 14 · As quatro situações de flagrante"
+  },
+  {
+   "id": "c7202",
+   "tema": "flagrante",
+   "p": "Encontrado logo depois com a arma: qual o flagrante?",
+   "r": "Presumido ou ficto (art. 302, IV).",
+   "aula": "aula-14",
+   "bloco": 2,
+   "fonte": "Aula 14 · As quatro situações de flagrante"
+  },
+  {
+   "id": "c7203",
+   "tema": "flagrante",
+   "p": "O que diz a Súmula 145 do STF?",
+   "r": "Não há crime quando o flagrante preparado torna impossível a consumação.",
+   "aula": "aula-14",
+   "bloco": 3,
+   "fonte": "Aula 14 · Flagrante esperado, preparado, forjado e adiado"
+  },
+  {
+   "id": "c7204",
+   "tema": "flagrante",
+   "p": "Condutor que socorre a vítima é preso em flagrante?",
+   "r": "Não, nem paga fiança (CTB, art. 301).",
+   "aula": "aula-14",
+   "bloco": 4,
+   "fonte": "Aula 14 · Quando não se prende em flagrante"
+  },
+  {
+   "id": "c7205",
+   "tema": "flagrante",
+   "p": "Droga para consumo pessoal gera prisão em flagrante?",
+   "r": "Não.",
+   "aula": "aula-14",
+   "bloco": 4,
+   "fonte": "Aula 14 · Quando não se prende em flagrante"
+  },
+  {
+   "id": "c7206",
+   "tema": "flagrante",
+   "p": "O que o STF exige para entrar em casa sem mandado?",
+   "r": "Fundadas razões antes, justificadas depois (Tema 280).",
+   "aula": "aula-14",
+   "bloco": 5,
+   "fonte": "Aula 14 · Flagrante dentro de casa"
+  },
+  {
+   "id": "c7207",
+   "tema": "flagrante",
+   "p": "Quem é ouvido primeiro no auto de flagrante?",
+   "r": "O condutor.",
+   "aula": "aula-14",
+   "bloco": 6,
+   "fonte": "Aula 14 · O auto de prisão em flagrante"
+  },
+  {
+   "id": "c7208",
+   "tema": "flagrante",
+   "p": "Falta de testemunha impede o auto?",
+   "r": "Não; assinam duas pessoas que viram a apresentação.",
+   "aula": "aula-14",
+   "bloco": 6,
+   "fonte": "Aula 14 · O auto de prisão em flagrante"
+  },
+  {
+   "id": "c7209",
+   "tema": "flagrante",
+   "p": "Quem é comunicado imediatamente da prisão?",
+   "r": "Juiz, Ministério Público e família ou pessoa indicada.",
+   "aula": "aula-14",
+   "bloco": 7,
+   "fonte": "Aula 14 · Comunicações, nota de culpa e fiança"
+  },
+  {
+   "id": "c7210",
+   "tema": "flagrante",
+   "p": "Até que pena o delegado concede fiança?",
+   "r": "Pena máxima de até 4 anos.",
+   "aula": "aula-14",
+   "bloco": 7,
+   "fonte": "Aula 14 · Comunicações, nota de culpa e fiança"
+  },
+  {
+   "id": "c7211",
+   "tema": "flagrante",
+   "p": "O que o juiz pode fazer na audiência de custódia?",
+   "r": "Relaxar, converter em preventiva ou conceder liberdade provisória.",
+   "aula": "aula-14",
+   "bloco": 8,
+   "fonte": "Aula 14 · Audiência de custódia e decisão do juiz"
+  },
+  {
+   "id": "c7212",
+   "tema": "flagrante",
+   "p": "Qual o prazo da audiência de custódia?",
+   "r": "Até 24 horas da prisão.",
+   "aula": "aula-14",
+   "bloco": 8,
+   "fonte": "Aula 14 · Audiência de custódia e decisão do juiz"
   }
  ]
 }

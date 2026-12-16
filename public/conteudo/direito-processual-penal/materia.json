@@ -130,7 +130,7 @@
      "numero": 14,
      "titulo": "Prisão em flagrante",
      "peso": 5,
-     "status": "breve"
+     "status": "pronta"
     }
    ]
   }
@@ -213,6 +213,12 @@
    "arquivo": "aula-13.json",
    "numero": 13,
    "titulo": "Prisão: conceito, espécies, mandado e cumprimento"
+  },
+  {
+   "id": "aula-14",
+   "arquivo": "aula-14.json",
+   "numero": 14,
+   "titulo": "Prisão em flagrante"
   }
  ]
 }

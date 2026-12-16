@@ -1,0 +1,658 @@
+{
+ "id": "aula-14",
+ "numero": 14,
+ "titulo": "Prisão em flagrante",
+ "resumoAula": "Quem prende, as espécies de flagrante, quando não se prende, a entrada em casa, o auto, as comunicações e a audiência de custódia.",
+ "edital": "Edital PRF 2021, Noções de Direito Processual Penal, item 5: prisão em flagrante.",
+ "tempoEstimadoMin": 50,
+ "radar": {
+  "baseadoEm": "Questões de prova sobre o tema reunidas no material de origem e o texto de lei atualizado.",
+  "peso": "Muito alto: flagrante é a situação mais frequente do trabalho na rodovia e já caiu em prova da PRF.",
+  "pegadinhasClassicas": [
+   "Impróprio trocado por presumido.",
+   "Comunicação imediata trocada por 24 horas.",
+   "Condutor ouvido por último.",
+   "Flagrante esperado confundido com preparado."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a214-b1",
+   "titulo": "Flagrante: o que é e quem prende",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, art. 301; CF, art. 5º, LXI",
+    "texto": "CPP, art. 301. Qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender quem quer que seja encontrado em flagrante delito."
+   },
+   "explicacao": "**O que é:** a prisão de quem é surpreendido cometendo a infração, ou logo depois. **Não depende de ordem do juiz**.\n\n**Quem prende:**\n- **Qualquer pessoa:** **pode** (flagrante **facultativo**). Age no **exercício regular de direito**;\n- **Policiais:** **devem** (flagrante **obrigatório**). Agem no **estrito cumprimento do dever legal**. Não há escolha.\n\n**As etapas:** **captura**, **condução**, **lavratura do auto** e **recolhimento** ao cárcere.\n\n**Quem sofre:** em regra, qualquer pessoa. As exceções estão no tópico 4.",
+   "resumo": [
+    "Povo pode, polícia deve.",
+    "Não precisa de ordem judicial.",
+    "Policial: estrito cumprimento do dever legal.",
+    "Captura, condução, auto e recolhimento."
+   ],
+   "macete": "POVO PODE, POLÍCIA PRECISA.",
+   "pegadinhas": [
+    "Dizer que o policial decide se prende ou não.",
+    "Trocar estrito cumprimento do dever legal por exercício regular de direito para o policial.",
+    "Dizer que o cidadão é obrigado a prender."
+   ],
+   "questoes": [
+    {
+     "id": "a214-q01",
+     "tipo": "ce",
+     "enunciado": "Para o policial, o flagrante é obrigatório, e a ação de prender está amparada pelo exercício regular de direito.",
+     "gabarito": "E",
+     "comentario": "A excludente é o estrito cumprimento do dever legal.",
+     "dispositivo": "CPP, art. 301; CP, art. 23, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2019 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q02",
+     "tipo": "ce",
+     "enunciado": "Qualquer do povo poderá prender quem seja encontrado em flagrante delito.",
+     "gabarito": "C",
+     "comentario": "É o flagrante facultativo.",
+     "dispositivo": "CPP, art. 301",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-AC · Técnico · 2012 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q03",
+     "tipo": "ce",
+     "enunciado": "José portava arma de fogo sem autorização e foi abordado em operação de rotina. Os agentes podem decidir, discricionariamente, sobre a conveniência de prendê-lo em flagrante.",
+     "gabarito": "E",
+     "comentario": "Para autoridades policiais e agentes a prisão é obrigatória.",
+     "dispositivo": "CPP, art. 301",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Agente · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q04",
+     "tipo": "ce",
+     "enunciado": "A prisão em flagrante dispensa ordem escrita e fundamentada do juiz.",
+     "gabarito": "C",
+     "comentario": "É uma das exceções constitucionais à ordem judicial.",
+     "dispositivo": "CF, art. 5º, LXI",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a214-b2",
+   "titulo": "As quatro situações de flagrante",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 302 e 303",
+    "texto": "CPP, art. 302. Considera-se em flagrante delito quem: I - está cometendo a infração penal; II - acaba de cometê-la; III - é perseguido, logo após, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação que faça presumir ser autor da infração; IV - é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele autor da infração.\nArt. 303. Nas infrações permanentes, entende-se o agente em flagrante delito enquanto não cessar a permanência."
+   },
+   "explicacao": "**Os três nomes:**\n- **Próprio (real):** está cometendo ou **acaba** de cometer (I e II);\n- **Impróprio (quase flagrante):** é **perseguido**, **logo após** (III);\n- **Presumido (ficto):** é **encontrado**, **logo depois**, com coisas que o ligam ao crime (IV). Não precisa de perseguição.\n\n**A chave da prova:** teve perseguição? É **impróprio**. Foi apenas encontrado com o objeto? É **presumido**.\n\n**Não existe prazo de 24 horas** para o flagrante: o que vale é a perseguição sem interrupção ou a proximidade no tempo.\n\n**Crime permanente** (cárcere privado, ter droga guardada): flagrante **enquanto durar**.",
+   "resumo": [
+    "I e II: próprio.",
+    "III: impróprio, com perseguição.",
+    "IV: presumido, encontrado com objetos.",
+    "Permanente: enquanto durar."
+   ],
+   "macete": "PERSEGUIDO é impróprio; ENCONTRADO é presumido.",
+   "pegadinhas": [
+    "Chamar de impróprio quem foi só encontrado com a arma.",
+    "Dizer que o flagrante dura 24 horas.",
+    "Negar flagrante em crime permanente porque o fato começou dias antes."
+   ],
+   "questoes": [
+    {
+     "id": "a214-q05",
+     "tipo": "ce",
+     "enunciado": "Policiais rodoviários federais abordaram, em bloqueio a 200 km do local de um homicídio, o autor, que ainda estava com a arma do crime. Trata-se de flagrante presumido ou ficto.",
+     "gabarito": "C",
+     "comentario": "Não houve perseguição; foi encontrado, logo depois, com a arma.",
+     "dispositivo": "CPP, art. 302, IV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2019 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q06",
+     "tipo": "ce",
+     "enunciado": "Marcela trancou Pablo no banheiro e levou seus bens. Na mesma noite, policiais rodoviários a abordaram na rodovia com os itens. Como já não estava sob a vigilância da vítima, a prisão foi ilegal.",
+     "gabarito": "E",
+     "comentario": "Era flagrante presumido.",
+     "dispositivo": "CPP, art. 302, IV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Curso de Formação · 2019 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q07",
+     "tipo": "ce",
+     "enunciado": "No flagrante impróprio, o agente é encontrado, logo depois, com instrumentos, armas ou objetos que façam presumir ser o autor.",
+     "gabarito": "E",
+     "comentario": "Essa é a definição do presumido; o impróprio exige perseguição.",
+     "dispositivo": "CPP, art. 302, III e IV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DEPEN · Agente Penitenciário · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q08",
+     "tipo": "me",
+     "enunciado": "José roubou o carro de Ana com arma de fogo e fugiu, sendo perseguido por outros motoristas. É correto afirmar:",
+     "gabarito": "C",
+     "comentario": "Sem perseguição, ainda é possível o inciso IV.",
+     "dispositivo": "CPP, art. 302, III e IV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-GO · Agente · 2016 (adaptada)"
+     },
+     "opcoes": [
+      "preso, a nota de culpa será entregue em até 48 horas.",
+      "poderá ser preso em flagrante enquanto estiver com o carro, seja qual for o tempo passado.",
+      "interrompida a perseguição, não há o flagrante impróprio, mas pode haver o presumido se for encontrado em seguida com o objeto do crime.",
+      "tem direito à identificação completa da vítima.",
+      "a perseguição por particulares não caracteriza flagrante."
+     ]
+    },
+    {
+     "id": "a214-q09",
+     "tipo": "ce",
+     "enunciado": "Nas infrações permanentes, o agente está em flagrante enquanto não cessar a permanência.",
+     "gabarito": "C",
+     "comentario": "É o art. 303.",
+     "dispositivo": "CPP, art. 303",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a214-b3",
+   "titulo": "Flagrante esperado, preparado, forjado e adiado",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "STF, Súmula 145; Lei 11.343/06, art. 53; Lei 12.850/13, art. 8º",
+    "texto": "STF, Súmula 145. Não há crime, quando a preparação do flagrante pela polícia torna impossível a sua consumação.\nLei 12.850/13, art. 8º Consiste a ação controlada em retardar a intervenção policial ou administrativa relativa à ação praticada por organização criminosa ou a ela vinculada, desde que mantida sob observação e acompanhamento [...].\n§ 1º O retardamento da intervenção policial ou administrativa será previamente comunicado ao juiz competente [...]."
+   },
+   "explicacao": "**Quatro figuras:**\n- **Esperado:** a polícia sabe, **espera** e prende. Ninguém provocou. **Válido**;\n- **Preparado (provocado):** alguém **induz** o crime e impede que se consume. **Crime impossível** (Súmula 145);\n- **Forjado:** o crime **não existiu** e é plantado. **Ilegal**, e quem forja responde por crime;\n- **Adiado (diferido):** a polícia **retarda** a prisão para pegar mais gente ou mais prova.\n\n**Ação controlada:** na **organização criminosa**, há **comunicação prévia ao juiz**. Na **Lei de Drogas**, a não atuação depende de **autorização judicial**.\n\n**Tráfico:** como **guardar** e **trazer consigo** já são crime antes da conversa com o policial disfarçado, não há flagrante preparado quanto a essas condutas.",
+   "resumo": [
+    "Esperado: vale.",
+    "Preparado: crime impossível.",
+    "Forjado: ilegal.",
+    "Ação controlada: retardar para prender melhor."
+   ],
+   "macete": "ESPERAR pode, PROVOCAR não, PLANTAR é crime.",
+   "pegadinhas": [
+    "Confundir esperado com preparado.",
+    "Dizer que toda ação controlada dispensa o juiz.",
+    "Dizer que o flagrante forjado é apenas irregularidade."
+   ],
+   "questoes": [
+    {
+     "id": "a214-q10",
+     "tipo": "ce",
+     "enunciado": "Não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação.",
+     "gabarito": "C",
+     "comentario": "É a Súmula 145.",
+     "dispositivo": "STF, Súmula 145",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Agente · 2009 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q11",
+     "tipo": "ce",
+     "enunciado": "O flagrante forjado não é admitido e constitui, em tese, crime de quem o forjou.",
+     "gabarito": "C",
+     "comentario": "O fato é simulado para incriminar um inocente.",
+     "dispositivo": "CPP, art. 302",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Agente · 2009 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q12",
+     "tipo": "ce",
+     "enunciado": "No flagrante esperado, em que a polícia apenas aguarda o crime sem provocá-lo, a prisão é ilegal.",
+     "gabarito": "E",
+     "comentario": "É válido: não há indução.",
+     "dispositivo": "CPP, art. 302",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a214-q13",
+     "tipo": "ce",
+     "enunciado": "Na investigação de organização criminosa, o retardamento da intervenção policial deve ser previamente comunicado ao juiz competente.",
+     "gabarito": "C",
+     "comentario": "É o art. 8º, § 1º.",
+     "dispositivo": "Lei 12.850/13, art. 8º, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a214-b4",
+   "titulo": "Quando não se prende em flagrante",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CTB, art. 301; Lei 9.099/95, art. 69; Lei 11.343/06, art. 48; CF, arts. 53 e 86",
+    "texto": "CTB, art. 301. Ao condutor de veículo, nos casos de sinistros de trânsito que resultem em vítima, não se imporá a prisão em flagrante nem se exigirá fiança, se prestar pronto e integral socorro àquela.\nLei 9.099/95, art. 69, parágrafo único. Ao autor do fato que, após a lavratura do termo, for imediatamente encaminhado ao juizado ou assumir o compromisso de a ele comparecer, não se imporá prisão em flagrante, nem se exigirá fiança. [...]\nLei 11.343/06, art. 48, § 2º Tratando-se da conduta prevista no art. 28 desta Lei, não se imporá prisão em flagrante [...]."
+   },
+   "explicacao": "**Pela situação:**\n- **Sinistro com vítima:** o condutor que presta **pronto e integral socorro** não é preso em flagrante nem paga fiança;\n- **Menor potencial ofensivo:** assinou o **compromisso** de ir ao Juizado, não há prisão;\n- **Droga para uso próprio:** **nunca** há prisão em flagrante;\n- **Apresentação espontânea:** pela doutrina que prevalece, não há flagrante (pode haver preventiva).\n\n**Pela pessoa:**\n- **Presidente:** não é preso antes de sentença condenatória;\n- **Diplomata:** imunidade;\n- **Parlamentar, juiz e membro do MP:** só em flagrante de crime **inafiançável**;\n- **Adolescente:** é **apreendido**, não preso. **Criança:** vai ao Conselho Tutelar.",
+   "resumo": [
+    "Socorreu a vítima: sem flagrante.",
+    "Compromisso no Juizado: sem flagrante.",
+    "Uso de droga: sem flagrante.",
+    "Menor: apreensão."
+   ],
+   "macete": "SOCORREU, assinou o COMPROMISSO ou era só USO: não vai preso.",
+   "pegadinhas": [
+    "Prender em flagrante o condutor que socorreu a vítima.",
+    "Dizer que o socorro livra o condutor do processo (livra só do flagrante e da fiança).",
+    "Dizer que adolescente é preso em flagrante."
+   ],
+   "questoes": [
+    {
+     "id": "a214-q14",
+     "tipo": "ce",
+     "enunciado": "Paulo, de 17 anos, e João, adulto, foram surpreendidos subtraindo celulares. Ambos devem ser presos, e o juiz comunicado em 24 horas para converter as prisões em preventiva.",
+     "gabarito": "E",
+     "comentario": "O menor é apreendido; e a comunicação da prisão é imediata.",
+     "dispositivo": "CPP, art. 306; ECA",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Câmara dos Deputados · Policial Legislativo · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q15",
+     "tipo": "ce",
+     "enunciado": "Ao condutor que, em sinistro de trânsito com vítima, presta pronto e integral socorro não se imporá prisão em flagrante nem se exigirá fiança.",
+     "gabarito": "C",
+     "comentario": "É o art. 301 do CTB.",
+     "dispositivo": "CTB, art. 301",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a214-q16",
+     "tipo": "ce",
+     "enunciado": "O motorista que causa lesão culposa e socorre a vítima de imediato fica isento de responsabilidade penal.",
+     "gabarito": "E",
+     "comentario": "O benefício é só quanto à prisão em flagrante e à fiança.",
+     "dispositivo": "CTB, art. 301",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a214-q17",
+     "tipo": "ce",
+     "enunciado": "Quem é surpreendido com droga para consumo pessoal deve ser preso em flagrante e recolhido até a audiência de custódia.",
+     "gabarito": "E",
+     "comentario": "Não se impõe prisão em flagrante.",
+     "dispositivo": "Lei 11.343/06, art. 48, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a214-q18",
+     "tipo": "ce",
+     "enunciado": "Nas infrações de menor potencial ofensivo, o autor que assume o compromisso de comparecer ao Juizado não será preso em flagrante.",
+     "gabarito": "C",
+     "comentario": "É o art. 69, parágrafo único.",
+     "dispositivo": "Lei 9.099/95, art. 69",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a214-b5",
+   "titulo": "Flagrante dentro de casa",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, XI; STF, Tema 280",
+    "texto": "CF, art. 5º, XI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial;\nSTF, Tema 280: a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade, e de nulidade dos atos praticados."
+   },
+   "explicacao": "**Regra:** com **flagrante**, pode entrar **de dia ou de noite**, sem mandado.\n\n**Condição do STF:** é preciso ter **fundadas razões** **antes** de entrar, e **justificá-las** depois. O que se acha dentro **não** legitima uma entrada sem motivo.\n\n**Não basta:** denúncia anônima sozinha ou mera suspeita. A denúncia anônima permite **verificar** e **vigiar**.\n\n**Se entrar sem razão:** responsabilidade **disciplinar, civil e penal** e **nulidade** do que foi feito.",
+   "resumo": [
+    "Flagrante permite entrar a qualquer hora.",
+    "Fundadas razões antes de entrar.",
+    "Justificativa depois.",
+    "Achado não convalida entrada ilegal."
+   ],
+   "macete": "Primeiro a RAZÃO, depois a PORTA.",
+   "pegadinhas": [
+    "Dizer que encontrar droga dentro torna a entrada legal.",
+    "Aceitar denúncia anônima isolada como fundada razão.",
+    "Dizer que sem mandado nunca se entra à noite."
+   ],
+   "questoes": [
+    {
+     "id": "a214-q19",
+     "tipo": "ce",
+     "enunciado": "É considerada válida a prisão em flagrante no período noturno, mesmo sem mandado judicial e com ingresso no domicílio do preso.",
+     "gabarito": "C",
+     "comentario": "O flagrante é exceção à inviolabilidade, havendo fundadas razões.",
+     "dispositivo": "CF, art. 5º, XI",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-DF · Oficial de Justiça · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q20",
+     "tipo": "ce",
+     "enunciado": "Para o STF, a entrada em domicílio sem mandado exige fundadas razões, justificadas posteriormente, de que ali ocorre flagrante delito.",
+     "gabarito": "C",
+     "comentario": "É a tese do Tema 280.",
+     "dispositivo": "STF, Tema 280",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a214-q21",
+     "tipo": "ce",
+     "enunciado": "A apreensão de drogas dentro da casa torna lícita a entrada feita sem qualquer razão prévia.",
+     "gabarito": "E",
+     "comentario": "As razões precisam existir antes da entrada.",
+     "dispositivo": "STF, Tema 280",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a214-q22",
+     "tipo": "ce",
+     "enunciado": "Havendo flagrante, o policial só pode ingressar na casa durante o dia.",
+     "gabarito": "E",
+     "comentario": "A limitação ao dia é da ordem judicial.",
+     "dispositivo": "CF, art. 5º, XI",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a214-b6",
+   "titulo": "O auto de prisão em flagrante",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 304, 305, 307 e 308",
+    "texto": "CPP, art. 304. Apresentado o preso à autoridade competente, ouvirá esta o condutor e colherá, desde logo, sua assinatura, entregando a este cópia do termo e recibo de entrega do preso. Em seguida, procederá à oitiva das testemunhas que o acompanharem e ao interrogatório do acusado [...].\n§ 2º A falta de testemunhas da infração não impedirá o auto de prisão em flagrante; mas, nesse caso, com o condutor, deverão assiná-lo pelo menos duas pessoas que hajam testemunhado a apresentação do preso à autoridade.\nArt. 305. Na falta ou no impedimento do escrivão, qualquer pessoa designada pela autoridade lavrará o auto, depois de prestado o compromisso legal."
+   },
+   "explicacao": "**A ordem (a PRF costuma ser o condutor):**\n- 1º **condutor**, que assina, recebe cópia e **recibo do preso** e é **liberado**;\n- 2º **testemunhas**;\n- 3º **preso** (interrogatório).\n\n**Sem testemunha do crime:** o auto **sai mesmo assim**; assinam com o condutor **duas pessoas** que viram a apresentação do preso.\n\n**Preso não assina:** duas testemunhas que **ouviram a leitura**.\n\n**Deve constar:** se o preso tem **filhos**, idades, deficiência e quem cuida deles.\n\n**Sem escrivão:** qualquer pessoa designada, com **compromisso**.\n**Sem autoridade no local:** leva à do **lugar mais próximo**.",
+   "resumo": [
+    "Condutor é o primeiro.",
+    "Falta de testemunha não impede o auto.",
+    "Constam os filhos do preso.",
+    "Sem escrivão: designado com compromisso."
+   ],
+   "macete": "CTP: Condutor, Testemunhas, Preso.",
+   "pegadinhas": [
+    "Ouvir o condutor por último.",
+    "Dizer que sem testemunha não há auto.",
+    "Ouvir o preso antes das testemunhas."
+   ],
+   "questoes": [
+    {
+     "id": "a214-q23",
+     "tipo": "ce",
+     "enunciado": "No auto de prisão em flagrante, o policial rodoviário condutor deve ser ouvido depois das testemunhas e do interrogatório do preso.",
+     "gabarito": "E",
+     "comentario": "O condutor é o primeiro.",
+     "dispositivo": "CPP, art. 304",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2019 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q24",
+     "tipo": "ce",
+     "enunciado": "Impedido o escrivão, a autoridade policial pode designar qualquer pessoa para lavrar o auto, depois do compromisso legal.",
+     "gabarito": "C",
+     "comentario": "É o art. 305.",
+     "dispositivo": "CPP, art. 305",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Escrivão · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q25",
+     "tipo": "ce",
+     "enunciado": "A falta de testemunhas da infração impede a lavratura do auto de prisão em flagrante.",
+     "gabarito": "E",
+     "comentario": "Assinam duas pessoas que presenciaram a apresentação.",
+     "dispositivo": "CPP, art. 304, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-CE · Técnico · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q26",
+     "tipo": "ce",
+     "enunciado": "O auto de prisão em flagrante deve informar a existência de filhos do preso, suas idades e eventual deficiência.",
+     "gabarito": "C",
+     "comentario": "É o art. 304, § 4º.",
+     "dispositivo": "CPP, art. 304, § 4º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a214-b7",
+   "titulo": "Comunicações, nota de culpa e fiança",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 306 e 322",
+    "texto": "CPP, art. 306. A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente, ao Ministério Público e à família do preso ou à pessoa por ele indicada.\n§ 1º Em até 24 (vinte e quatro) horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante e, caso o autuado não informe o nome de seu advogado, cópia integral para a Defensoria Pública.\n§ 2º No mesmo prazo, será entregue ao preso, mediante recibo, a nota de culpa, assinada pela autoridade, com o motivo da prisão, o nome do condutor e os das testemunhas.\nArt. 322. A autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 (quatro) anos."
+   },
+   "explicacao": "**Imediatamente:** avisar **juiz**, **MP** e **família** (ou quem o preso indicar) sobre a prisão e o local.\n\n**Em até 24 horas:**\n- **auto** ao juiz;\n- **cópia integral** à **Defensoria**, se o preso não indicar advogado;\n- **nota de culpa** ao preso, com recibo.\n\n**Nota de culpa tem:** motivo da prisão, nome do condutor e das testemunhas, assinatura da autoridade.\n\n**Fiança pelo delegado:** pena máxima de **até 4 anos**. Acima disso, pede-se ao **juiz**, que decide em **48 horas**.",
+   "resumo": [
+    "Avisos: imediatos.",
+    "Auto e nota de culpa: 24 horas.",
+    "Defensoria se não houver advogado.",
+    "Delegado: fiança até 4 anos."
+   ],
+   "macete": "AVISA na hora, MANDA o papel em 24.",
+   "pegadinhas": [
+    "Trocar comunicação imediata por 24 horas.",
+    "Esquecer o MP entre os comunicados.",
+    "Dizer que o delegado dá fiança para pena de até 8 anos."
+   ],
+   "questoes": [
+    {
+     "id": "a214-q27",
+     "tipo": "ce",
+     "enunciado": "A prisão e o local onde se encontre o preso são comunicados imediatamente ao juiz, ao Ministério Público e à família ou pessoa indicada; o auto segue ao juiz em até 24 horas, com cópia à Defensoria se não houver advogado.",
+     "gabarito": "C",
+     "comentario": "Reproduz o art. 306 e o § 1º.",
+     "dispositivo": "CPP, art. 306",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRE-RJ · Analista · 2012 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q28",
+     "tipo": "ce",
+     "enunciado": "A autoridade policial tem até 24 horas para comunicar a prisão em flagrante ao juiz, ao MP e à família.",
+     "gabarito": "E",
+     "comentario": "A comunicação é imediata.",
+     "dispositivo": "CPP, art. 306",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Escrivão · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q29",
+     "tipo": "ce",
+     "enunciado": "A comunicação imediata da prisão deve ser feita ao juiz e à família, mas não necessariamente ao Ministério Público.",
+     "gabarito": "E",
+     "comentario": "O MP também deve ser comunicado.",
+     "dispositivo": "CPP, art. 306",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-CE · Inspetor · 2012 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q30",
+     "tipo": "ce",
+     "enunciado": "A autoridade policial pode conceder fiança nos crimes com pena máxima de até oito anos.",
+     "gabarito": "E",
+     "comentario": "O limite é de 4 anos.",
+     "dispositivo": "CPP, art. 322",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SE · Notarial · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a214-q31",
+     "tipo": "ce",
+     "enunciado": "A nota de culpa deve ser entregue ao preso, mediante recibo, em até 24 horas após a prisão.",
+     "gabarito": "C",
+     "comentario": "É o art. 306, § 2º.",
+     "dispositivo": "CPP, art. 306, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a214-b8",
+   "titulo": "Audiência de custódia e decisão do juiz",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 310 e 310-A (Leis 15.272/2025 e 15.358/2026)",
+    "texto": "CPP, art. 310. Após receber o auto de prisão em flagrante, no prazo máximo de até 24 (vinte e quatro) horas após a realização da prisão, o juiz deverá promover, por meio de videoconferência em tempo real, audiência de custódia [...], e, nessa audiência, o juiz deverá, fundamentadamente: I - relaxar a prisão ilegal; ou II - converter a prisão em flagrante em preventiva, quando presentes os requisitos constantes do art. 312 [...]; ou III - conceder liberdade provisória, com ou sem fiança.\n§ 2º Se o juiz verificar que o agente é reincidente ou que integra organização criminosa armada ou milícia, ou que porta arma de fogo de uso restrito, deverá denegar a liberdade provisória, com ou sem medidas cautelares."
+   },
+   "explicacao": "**Prazo:** até **24 horas** da prisão.\n\n**Três caminhos:**\n- prisão **ilegal:** **relaxa**;\n- presentes os requisitos e insuficientes as cautelares: **converte em preventiva** (nunca de ofício);\n- nos demais casos: **liberdade provisória**, com ou sem fiança.\n\n**Novidades de 2025 e 2026:**\n- a lei passou a prever a audiência por **videoconferência** como regra (presencial só por **força maior**). A mudança é **discutida no STF**, que antes a admitia apenas em caso de urgência;\n- a lei lista circunstâncias que **recomendam** a preventiva (reiteração, violência, soltura anterior em custódia, fuga, risco à prova);\n- em crimes **violentos**, **sexuais**, **hediondos** ou de organização armada, o MP ou o delegado deve pedir a coleta do **perfil genético**.\n\n**Sem audiência:** quem deu causa sem motivo responde; a ilegalidade da prisão **não** é automática, segundo o STF.",
+   "resumo": [
+    "24 horas da prisão.",
+    "Relaxar, converter ou soltar.",
+    "Videoconferência virou regra na lei.",
+    "Juiz não converte de ofício."
+   ],
+   "macete": "RELAXA o ilegal, CONVERTE o necessário, SOLTA o resto.",
+   "pegadinhas": [
+    "Dizer que o juiz converte em preventiva sem pedido.",
+    "Dizer que prisão ilegal gera liberdade provisória (gera relaxamento).",
+    "Dizer que crime hediondo impede a liberdade provisória."
+   ],
+   "questoes": [
+    {
+     "id": "a214-q32",
+     "tipo": "me",
+     "enunciado": "Ivo, primário, com endereço fixo, foi preso em flagrante por homicídio qualificado, que é hediondo. Sendo o flagrante legal, cabe ao juiz:",
+     "gabarito": "C",
+     "comentario": "Hediondo é inafiançável, mas admite liberdade provisória sem fiança.",
+     "dispositivo": "CPP, art. 310; CF, art. 5º, XLIII",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRE-BA · Analista · 2017 (adaptada)"
+     },
+     "opcoes": [
+      "manter a prisão, porque o crime não admite liberdade provisória.",
+      "conceder liberdade provisória pela primariedade, ainda que presentes os requisitos da preventiva.",
+      "ausentes os requisitos da preventiva, conceder liberdade provisória sem fiança.",
+      "ausentes os requisitos da preventiva, conceder liberdade provisória com fiança.",
+      "manter a prisão mesmo que o flagrante fosse ilegal."
+     ]
+    },
+    {
+     "id": "a214-q33",
+     "tipo": "ce",
+     "enunciado": "Verificando que a prisão em flagrante é ilegal, o juiz deve relaxá-la.",
+     "gabarito": "C",
+     "comentario": "É o inciso I.",
+     "dispositivo": "CPP, art. 310, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a214-q34",
+     "tipo": "ce",
+     "enunciado": "O juiz pode converter a prisão em flagrante em preventiva de ofício, sem pedido do Ministério Público ou da polícia.",
+     "gabarito": "E",
+     "comentario": "A conversão depende de provocação.",
+     "dispositivo": "CPP, arts. 282, § 2º, e 311",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a214-q35",
+     "tipo": "ce",
+     "enunciado": "Pela redação atual do CPP, a audiência de custódia deve ser promovida no prazo de até 24 horas da prisão, por videoconferência em tempo real, admitida a forma presencial em situações excepcionais de força maior.",
+     "gabarito": "C",
+     "comentario": "É a redação dada em 2026.",
+     "dispositivo": "CPP, art. 310, caput e § 13",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a214-q36",
+     "tipo": "ce",
+     "enunciado": "A lei exige que o juiz examine, na decisão da custódia, as circunstâncias que recomendam a preventiva, como o agente ter praticado o fato na pendência de inquérito ou ação penal.",
+     "gabarito": "C",
+     "comentario": "É o art. 310, §§ 5º e 6º.",
+     "dispositivo": "CPP, art. 310, §§ 5º e 6º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}
