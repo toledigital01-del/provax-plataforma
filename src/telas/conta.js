@@ -262,34 +262,44 @@ function formRecuperar(raiz, emailInicial = '') {
 
 function telaLogado(raiz, aviso) {
   document.documentElement.dataset.tela = 'leitura'
+  const dataBr = (d) => new Date(d).toLocaleDateString('pt-BR')
+  const plano = () => {
+    if (!COBRANCA) return ''
+    const teste = dadosTeste()
+    const caixa = (estado, frase, acao, ativo = false) =>
+      `<section class="card mc-plano"><p class="mc-estado${ativo ? ' ativo' : ''}">${estado}</p><p class="mc-frase">${frase}</p>${acao}</section>`
+    if (teste)
+      return caixa('Teste grátis ativo', `Tudo liberado até <strong>${dataBr(teste.valida_ate)}</strong> (${teste.diasRestantes === 1 ? 'último dia' : teste.diasRestantes + ' dias'}). Depois volta ao plano grátis, sem cobrança.`, '<a class="botao" href="#/assinar">Ver os planos</a>', true)
+    if (temAcesso())
+      return caixa('Assinatura ativa', `Todas as aulas liberadas até <strong>${dataBr(dadosAssinatura().valida_ate)}</strong>.`, '<a class="mc-link" href="#/assinar">Ver minha assinatura ›</a>', true)
+    if (situacaoTeste() === 'disponivel')
+      return caixa('Plano grátis', 'Libere <strong>7 dias de acesso completo</strong>. Sem cartão e sem cobrança automática.', '<a class="botao" href="#/teste">Começar meus 7 dias grátis</a>')
+    return caixa('Plano grátis', `${situacaoTeste() === 'encerrado' ? 'Seu teste grátis terminou. ' : ''}Você tem a Aula 1 grátis. Assine para liberar todas as aulas.`, '<a class="botao" href="#/assinar">Assinar</a>')
+  }
   raiz.innerHTML = `
     <a class="voltar" href="#/">‹ Início</a>
-    <h2>Sua conta</h2>
-    ${aviso ? `<p class="msg-conta ok" role="status">${esc(aviso)}</p>` : ''}
-    ${
-      COBRANCA
-        ? `<div class="card"><p class="selo">${dadosTeste() ? 'Teste grátis ativo' : temAcesso() ? 'Assinatura ativa' : 'Plano grátis'}</p>${
-            dadosTeste()
-              ? `<p class="mini">Você tem acesso a tudo até ${new Date(dadosTeste().valida_ate).toLocaleDateString('pt-BR')} (${dadosTeste().diasRestantes === 1 ? 'último dia' : dadosTeste().diasRestantes + ' dias'}). Depois disso, volta ao plano grátis, sem cobrança.</p><a class="botao botao-sec" href="#/assinar">Ver os planos</a>`
-              : temAcesso()
-                ? `<p class="mini">Acesso a todas as aulas até ${new Date(dadosAssinatura().valida_ate).toLocaleDateString('pt-BR')}.</p><a class="botao botao-sec" href="#/assinar">Ver minha assinatura</a>`
-                : situacaoTeste() === 'disponivel'
-                  ? '<p class="mini">Libere <strong>7 dias de acesso completo, grátis</strong>. Sem cartão e sem cobrança automática.</p><a class="botao" href="#/teste">Começar meus 7 dias grátis</a>'
-                  : `<p class="mini">${situacaoTeste() === 'encerrado' ? 'Seu teste grátis terminou. ' : ''}Você tem a Aula 1 grátis. Assine para liberar todas as aulas.</p><a class="botao" href="#/assinar">Assinar</a>`
-          }</div>`
-        : ''
-    }
-    <div class="card">
-      <p>Você está conectado como <strong>${esc(emailLogado())}</strong>.</p>
-      <p class="mini" id="sync-info" role="status" aria-live="polite"></p>
-      <button id="sincronizar" class="botao botao-largo" type="button">Sincronizar agora</button>
-    </div>
-    <p class="mini">O seu progresso é salvo na nuvem sozinho, alguns segundos depois de cada resposta. Sem internet, ele fica neste aparelho e é enviado quando a conexão voltar.</p>
-    <button id="sair" class="botao botao-sec botao-largo" type="button">Sair deste aparelho</button>
-    <h3 class="secao">Seus dados</h3>
-    <div class="card">
-      <p class="mini">Guardamos o seu e-mail e o seu progresso de estudo (respostas, tópicos lidos, flashcards, simulados e a data dos estudos). Não usamos esses dados para outra coisa. Ao excluir a conta, o login e o progresso são apagados da nuvem. <strong>Isso não cancela a assinatura na Hotmart:</strong> cancele lá antes, para não ser cobrado de novo.</p>
-      <button id="excluir" class="botao botao-perigo" type="button">Excluir minha conta</button>
+    <div class="minha-conta">
+      <header class="mc-quem">
+        <span class="mc-avatar" aria-hidden="true">${esc(emailLogado().slice(0, 1))}</span>
+        <div><h2>Sua conta</h2><p class="mc-email">${esc(emailLogado())}</p></div>
+      </header>
+      ${aviso ? `<p class="msg-conta ok" role="status">${esc(aviso)}</p>` : ''}
+      ${plano()}
+      <section class="card mc-lista">
+        <div class="mc-linha">
+          <div><h3>Progresso salvo na conta</h3><p id="sync-info" role="status" aria-live="polite"></p></div>
+          <button id="sincronizar" class="mc-botao" type="button">Sincronizar</button>
+        </div>
+        <div class="mc-linha">
+          <div><h3>Sair deste aparelho</h3><p>O progresso continua guardado na sua conta.</p></div>
+          <button id="sair" class="mc-botao" type="button">Sair</button>
+        </div>
+      </section>
+      <details class="card mc-dados">
+        <summary>Seus dados e exclusão da conta</summary>
+        <p>Guardamos o seu e-mail e o seu progresso de estudo (respostas, tópicos lidos, flashcards, simulados e a data dos estudos). Não usamos esses dados para outra coisa. Ao excluir a conta, o login e o progresso são apagados da nuvem. <strong>Isso não cancela a assinatura na Hotmart:</strong> cancele lá antes, para não ser cobrado de novo.</p>
+        <button id="excluir" class="mc-excluir" type="button">Excluir minha conta</button>
+      </details>
     </div>`
 
   const info = raiz.querySelector('#sync-info')
@@ -301,7 +311,8 @@ function telaLogado(raiz, aviso) {
       info.textContent =
         e.motivo === 'offline' ? 'Sem internet agora: o que você fizer fica salvo neste aparelho e será enviado depois.' : `Não consegui sincronizar: ${e.mensagem || 'tente de novo.'}`
     } else {
-      info.textContent = `Última sincronização: ${quandoSync(ultimaSincronizacao())}.${temAlteracaoPendente() ? ' (apagamento pendente)' : ''}`
+      const quando = ultimaSincronizacao()
+      info.textContent = `${quando ? `Sincronizado ${quandoSync(quando)}` : 'Ainda não sincronizou'}. O app salva sozinho.${temAlteracaoPendente() ? ' (apagamento pendente)' : ''}`
     }
   }
   pintar()
