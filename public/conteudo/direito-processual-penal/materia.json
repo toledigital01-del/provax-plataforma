@@ -81,7 +81,7 @@
      "numero": 8,
      "titulo": "Interrogatório, confissão e ofendido",
      "peso": 3,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-09",
@@ -177,6 +177,12 @@
    "arquivo": "aula-07.json",
    "numero": 7,
    "titulo": "Perícia, corpo de delito, cadeia de custódia e local de crime"
+  },
+  {
+   "id": "aula-08",
+   "arquivo": "aula-08.json",
+   "numero": 8,
+   "titulo": "Interrogatório, confissão e ofendido"
   }
  ]
 }

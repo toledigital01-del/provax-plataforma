@@ -44,6 +44,10 @@
   {
    "id": "pericia",
    "nome": "Perícia e cadeia de custódia"
+  },
+  {
+   "id": "interrogatorio",
+   "nome": "Interrogatório, confissão e ofendido"
   }
  ],
  "cartoes": [
@@ -1117,6 +1121,150 @@
    "aula": "aula-07",
    "bloco": 10,
    "fonte": "Aula 7 · Sinistro de trânsito: remoção, local e o que o PRF precisa saber"
+  },
+  {
+   "id": "c7120",
+   "tema": "interrogatorio",
+   "p": "Em que momento da instrução o réu é interrogado?",
+   "r": "Por último, depois do ofendido e das testemunhas (CPP, art. 400).",
+   "aula": "aula-08",
+   "bloco": 1,
+   "fonte": "Aula 8 · Interrogatório: o que é, quando acontece e o defensor"
+  },
+  {
+   "id": "c7121",
+   "tema": "interrogatorio",
+   "p": "Falta de defesa e defesa deficiente: qual a diferença?",
+   "r": "A falta é nulidade absoluta; a deficiência só anula com prova de prejuízo (STF, Súmula 523).",
+   "aula": "aula-08",
+   "bloco": 1,
+   "fonte": "Aula 8 · Interrogatório: o que é, quando acontece e o defensor"
+  },
+  {
+   "id": "c7122",
+   "tema": "interrogatorio",
+   "p": "O silêncio do réu pode pesar contra ele?",
+   "r": "Não (art. 186, parágrafo único). A parte final do art. 198 está superada.",
+   "aula": "aula-08",
+   "bloco": 2,
+   "fonte": "Aula 8 · Direito ao silêncio e o limite da autodefesa"
+  },
+  {
+   "id": "c7123",
+   "tema": "interrogatorio",
+   "p": "Dar nome falso à polícia é autodefesa?",
+   "r": "Não: é crime de falsa identidade (STJ, Súmula 522).",
+   "aula": "aula-08",
+   "bloco": 2,
+   "fonte": "Aula 8 · Direito ao silêncio e o limite da autodefesa"
+  },
+  {
+   "id": "c7124",
+   "tema": "interrogatorio",
+   "p": "Quais as duas partes do interrogatório?",
+   "r": "Sobre a pessoa do acusado e sobre os fatos (art. 187).",
+   "aula": "aula-08",
+   "bloco": 3,
+   "fonte": "Aula 8 · Como o interrogatório é feito"
+  },
+  {
+   "id": "c7125",
+   "tema": "interrogatorio",
+   "p": "Como se interroga o surdo e o mudo?",
+   "r": "Surdo: pergunta escrita, resposta oral. Mudo: pergunta oral, resposta escrita.",
+   "aula": "aula-08",
+   "bloco": 3,
+   "fonte": "Aula 8 · Como o interrogatório é feito"
+  },
+  {
+   "id": "c7126",
+   "tema": "interrogatorio",
+   "p": "Cabe condução coercitiva para interrogatório?",
+   "r": "Não (STF, ADPF 395 e 444).",
+   "aula": "aula-08",
+   "bloco": 4,
+   "fonte": "Aula 8 · Réu preso, videoconferência e condução coercitiva"
+  },
+  {
+   "id": "c7127",
+   "tema": "interrogatorio",
+   "p": "Com que antecedência as partes são avisadas da videoconferência?",
+   "r": "10 dias (art. 185, § 3º).",
+   "aula": "aula-08",
+   "bloco": 4,
+   "fonte": "Aula 8 · Réu preso, videoconferência e condução coercitiva"
+  },
+  {
+   "id": "c7128",
+   "tema": "interrogatorio",
+   "p": "Duas características da confissão (art. 200)?",
+   "r": "É divisível e retratável.",
+   "aula": "aula-08",
+   "bloco": 5,
+   "fonte": "Aula 8 · Confissão: valor, espécies e características"
+  },
+  {
+   "id": "c7129",
+   "tema": "interrogatorio",
+   "p": "Existe confissão ficta no processo penal?",
+   "r": "Não. Silêncio e revelia não tornam o fato verdadeiro.",
+   "aula": "aula-08",
+   "bloco": 5,
+   "fonte": "Aula 8 · Confissão: valor, espécies e características"
+  },
+  {
+   "id": "c7130",
+   "tema": "interrogatorio",
+   "p": "O juiz precisa usar a confissão para haver atenuante?",
+   "r": "Não (STJ, Súmula 545 revista em 2025).",
+   "aula": "aula-08",
+   "bloco": 6,
+   "fonte": "Aula 8 · Confissão e redução da pena: a mudança do STJ"
+  },
+  {
+   "id": "c7131",
+   "tema": "interrogatorio",
+   "p": "Retratou a confissão: ainda há atenuante?",
+   "r": "Só se a confissão inicial serviu à apuração dos fatos (STJ, Tema 1.194).",
+   "aula": "aula-08",
+   "bloco": 6,
+   "fonte": "Aula 8 · Confissão e redução da pena: a mudança do STJ"
+  },
+  {
+   "id": "c7132",
+   "tema": "interrogatorio",
+   "p": "O ofendido presta compromisso?",
+   "r": "Não. Ele presta declarações e não responde por falso testemunho.",
+   "aula": "aula-08",
+   "bloco": 7,
+   "fonte": "Aula 8 · Ofendido: não é testemunha"
+  },
+  {
+   "id": "c7133",
+   "tema": "interrogatorio",
+   "p": "O ofendido pode ser conduzido?",
+   "r": "Sim, se faltar sem motivo justo (art. 201, § 1º).",
+   "aula": "aula-08",
+   "bloco": 7,
+   "fonte": "Aula 8 · Ofendido: não é testemunha"
+  },
+  {
+   "id": "c7134",
+   "tema": "interrogatorio",
+   "p": "Escuta especializada × depoimento especial?",
+   "r": "Escuta: rede de proteção. Depoimento especial: autoridade policial ou judiciária.",
+   "aula": "aula-08",
+   "bloco": 8,
+   "fonte": "Aula 8 · Proteção da vítima: revitimização e depoimento especial"
+  },
+  {
+   "id": "c7135",
+   "tema": "interrogatorio",
+   "p": "Quando o depoimento especial é prova antecipada?",
+   "r": "Criança com menos de 7 anos ou violência sexual (Lei 13.431, art. 11, § 1º).",
+   "aula": "aula-08",
+   "bloco": 8,
+   "fonte": "Aula 8 · Proteção da vítima: revitimização e depoimento especial"
   }
  ]
 }

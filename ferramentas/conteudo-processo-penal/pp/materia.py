@@ -26,7 +26,7 @@ plano = [
         (13, 'Prisão: conceito, espécies, mandado e cumprimento', 4),
         (14, 'Prisão em flagrante', 5)]),
 ]
-prontas = {1, 2, 3, 4, 5, 6, 7}
+prontas = {1, 2, 3, 4, 5, 6, 7, 8}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direito-processual-penal', 'nome': 'Direito Processual Penal',
@@ -172,8 +172,25 @@ c('pericia', 7, 10, 'Quem pode autorizar a remoção de feridos e veículos ante
 c('pericia', 7, 10, 'Condições para remover os veículos sem exame do local?', 'Estar no leito da via, prejudicar o tráfego e haver boletim da ocorrência.')
 c('pericia', 7, 10, 'Não preservar o local em sinistro com vítima: que infração?', 'Gravíssima, multa 5 vezes e suspensão (CTB, art. 176, III).')
 
+c('interrogatorio', 8, 1, 'Em que momento da instrução o réu é interrogado?', 'Por último, depois do ofendido e das testemunhas (CPP, art. 400).')
+c('interrogatorio', 8, 1, 'Falta de defesa e defesa deficiente: qual a diferença?', 'A falta é nulidade absoluta; a deficiência só anula com prova de prejuízo (STF, Súmula 523).')
+c('interrogatorio', 8, 2, 'O silêncio do réu pode pesar contra ele?', 'Não (art. 186, parágrafo único). A parte final do art. 198 está superada.')
+c('interrogatorio', 8, 2, 'Dar nome falso à polícia é autodefesa?', 'Não: é crime de falsa identidade (STJ, Súmula 522).')
+c('interrogatorio', 8, 3, 'Quais as duas partes do interrogatório?', 'Sobre a pessoa do acusado e sobre os fatos (art. 187).')
+c('interrogatorio', 8, 3, 'Como se interroga o surdo e o mudo?', 'Surdo: pergunta escrita, resposta oral. Mudo: pergunta oral, resposta escrita.')
+c('interrogatorio', 8, 4, 'Cabe condução coercitiva para interrogatório?', 'Não (STF, ADPF 395 e 444).')
+c('interrogatorio', 8, 4, 'Com que antecedência as partes são avisadas da videoconferência?', '10 dias (art. 185, § 3º).')
+c('interrogatorio', 8, 5, 'Duas características da confissão (art. 200)?', 'É divisível e retratável.')
+c('interrogatorio', 8, 5, 'Existe confissão ficta no processo penal?', 'Não. Silêncio e revelia não tornam o fato verdadeiro.')
+c('interrogatorio', 8, 6, 'O juiz precisa usar a confissão para haver atenuante?', 'Não (STJ, Súmula 545 revista em 2025).')
+c('interrogatorio', 8, 6, 'Retratou a confissão: ainda há atenuante?', 'Só se a confissão inicial serviu à apuração dos fatos (STJ, Tema 1.194).')
+c('interrogatorio', 8, 7, 'O ofendido presta compromisso?', 'Não. Ele presta declarações e não responde por falso testemunho.')
+c('interrogatorio', 8, 7, 'O ofendido pode ser conduzido?', 'Sim, se faltar sem motivo justo (art. 201, § 1º).')
+c('interrogatorio', 8, 8, 'Escuta especializada × depoimento especial?', 'Escuta: rede de proteção. Depoimento especial: autoridade policial ou judiciária.')
+c('interrogatorio', 8, 8, 'Quando o depoimento especial é prova antecipada?', 'Criança com menos de 7 anos ou violência sexual (Lei 13.431, art. 11, § 1º).')
+
 aulas = {n: ler(n) for n in prontas}
-temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia')]
+temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido')]
 cartoes = [{'id': f'c7{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})
