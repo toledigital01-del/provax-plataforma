@@ -50,7 +50,7 @@
      "numero": 4,
      "titulo": "Convenção Americana: os direitos protegidos",
      "peso": 5,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-05",
@@ -80,6 +80,12 @@
    "arquivo": "aula-03.json",
    "numero": 3,
    "titulo": "Declaração Universal dos Direitos Humanos"
+  },
+  {
+   "id": "aula-04",
+   "arquivo": "aula-04.json",
+   "numero": 4,
+   "titulo": "Convenção Americana: os direitos protegidos"
   }
  ]
 }

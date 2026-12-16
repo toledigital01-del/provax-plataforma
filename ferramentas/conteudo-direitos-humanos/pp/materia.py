@@ -16,7 +16,7 @@ plano = [
         (4, 'Convenção Americana: os direitos protegidos', 5),
         (5, 'Convenção Americana: Comissão, Corte e suspensão de garantias', 4)]),
 ]
-prontas = {1, 2, 3}
+prontas = {1, 2, 3, 4}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direitos-humanos', 'nome': 'Direitos Humanos',
@@ -70,9 +70,20 @@ c('dudh', 3, 5, 'Quando o asilo não pode ser invocado?', 'Perseguição legíti
 c('dudh', 3, 6, 'O que inclui a liberdade de expressão?', 'Ter opiniões e procurar, receber e transmitir informações, por quaisquer meios e sem fronteiras.')
 c('dudh', 3, 7, 'Que ensino a Declaração quer gratuito?', 'Pelo menos o elementar e o fundamental.')
 c('dudh', 3, 8, 'Como podem ser limitados os direitos?', 'Só por lei, pelos direitos alheios, moral, ordem pública e bem-estar democrático.')
+c('cadh', 4, 1, 'Quando o Brasil aderiu à Convenção e quando reconheceu a Corte?', 'Adesão em 1992 (Decreto 678); Corte em 1998.')
+c('cadh', 4, 1, 'Que declaração o Brasil fez ao aderir?', 'Visitas e inspeções da Comissão dependem de anuência expressa.')
+c('cadh', 4, 2, 'Quais os deveres do artigo 1?', 'Respeitar e garantir os direitos, sem discriminação.')
+c('cadh', 4, 3, 'Desde quando a vida é protegida?', 'Em geral, desde a concepção.')
+c('cadh', 4, 3, 'Quem não pode sofrer pena de morte?', 'Menor de 18, maior de 70 (no momento do delito) e grávida.')
+c('cadh', 4, 4, 'Finalidade essencial da pena privativa de liberdade?', 'Reforma e readaptação social.')
+c('cadh', 4, 5, 'Direitos do detido no artigo 7?', 'Saber os motivos e a acusação e ir sem demora ao juiz.')
+c('cadh', 4, 6, 'O que diz o artigo 8.4?', 'Absolvido com trânsito em julgado não é processado de novo pelos mesmos fatos.')
+c('cadh', 4, 7, 'Quem pode ter o direito de associação restringido?', 'Membros das forças armadas e da polícia (art. 16.3).')
+c('cadh', 4, 8, 'O que a Convenção proíbe sobre estrangeiros?', 'A expulsão coletiva.')
+c('cadh', 4, 9, 'Como a Convenção trata os direitos sociais?', 'Desenvolvimento progressivo (art. 26).')
 
 aulas = {n: ler(n) for n in prontas}
-temas = [('teoria', 'Teoria geral'), ('principios', 'Princípios fundamentais'), ('fundamentais', 'Direitos fundamentais'), ('tratados', 'Tratados: incorporação'), ('hierarquia', 'Tratados: hierarquia e efeitos'), ('dudh', 'Declaração Universal')]
+temas = [('teoria', 'Teoria geral'), ('principios', 'Princípios fundamentais'), ('fundamentais', 'Direitos fundamentais'), ('tratados', 'Tratados: incorporação'), ('hierarquia', 'Tratados: hierarquia e efeitos'), ('dudh', 'Declaração Universal'), ('cadh', 'Convenção Americana')]
 cartoes = [{'id': f'c8{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})

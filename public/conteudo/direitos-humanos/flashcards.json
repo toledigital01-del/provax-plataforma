@@ -24,6 +24,10 @@
   {
    "id": "dudh",
    "nome": "Declaração Universal"
+  },
+  {
+   "id": "cadh",
+   "nome": "Convenção Americana"
   }
  ],
  "cartoes": [
@@ -341,6 +345,105 @@
    "aula": "aula-03",
    "bloco": 8,
    "fonte": "Aula 3 · Deveres e limites dos direitos"
+  },
+  {
+   "id": "c8036",
+   "tema": "cadh",
+   "p": "Quando o Brasil aderiu à Convenção e quando reconheceu a Corte?",
+   "r": "Adesão em 1992 (Decreto 678); Corte em 1998.",
+   "aula": "aula-04",
+   "bloco": 1,
+   "fonte": "Aula 4 · A Convenção e o Brasil"
+  },
+  {
+   "id": "c8037",
+   "tema": "cadh",
+   "p": "Que declaração o Brasil fez ao aderir?",
+   "r": "Visitas e inspeções da Comissão dependem de anuência expressa.",
+   "aula": "aula-04",
+   "bloco": 1,
+   "fonte": "Aula 4 · A Convenção e o Brasil"
+  },
+  {
+   "id": "c8038",
+   "tema": "cadh",
+   "p": "Quais os deveres do artigo 1?",
+   "r": "Respeitar e garantir os direitos, sem discriminação.",
+   "aula": "aula-04",
+   "bloco": 2,
+   "fonte": "Aula 4 · Obrigações do Estado"
+  },
+  {
+   "id": "c8039",
+   "tema": "cadh",
+   "p": "Desde quando a vida é protegida?",
+   "r": "Em geral, desde a concepção.",
+   "aula": "aula-04",
+   "bloco": 3,
+   "fonte": "Aula 4 · Direito à vida e pena de morte"
+  },
+  {
+   "id": "c8040",
+   "tema": "cadh",
+   "p": "Quem não pode sofrer pena de morte?",
+   "r": "Menor de 18, maior de 70 (no momento do delito) e grávida.",
+   "aula": "aula-04",
+   "bloco": 3,
+   "fonte": "Aula 4 · Direito à vida e pena de morte"
+  },
+  {
+   "id": "c8041",
+   "tema": "cadh",
+   "p": "Finalidade essencial da pena privativa de liberdade?",
+   "r": "Reforma e readaptação social.",
+   "aula": "aula-04",
+   "bloco": 4,
+   "fonte": "Aula 4 · Integridade pessoal e trabalho forçado"
+  },
+  {
+   "id": "c8042",
+   "tema": "cadh",
+   "p": "Direitos do detido no artigo 7?",
+   "r": "Saber os motivos e a acusação e ir sem demora ao juiz.",
+   "aula": "aula-04",
+   "bloco": 5,
+   "fonte": "Aula 4 · Liberdade pessoal"
+  },
+  {
+   "id": "c8043",
+   "tema": "cadh",
+   "p": "O que diz o artigo 8.4?",
+   "r": "Absolvido com trânsito em julgado não é processado de novo pelos mesmos fatos.",
+   "aula": "aula-04",
+   "bloco": 6,
+   "fonte": "Aula 4 · Garantias judiciais, legalidade e erro judiciário"
+  },
+  {
+   "id": "c8044",
+   "tema": "cadh",
+   "p": "Quem pode ter o direito de associação restringido?",
+   "r": "Membros das forças armadas e da polícia (art. 16.3).",
+   "aula": "aula-04",
+   "bloco": 7,
+   "fonte": "Aula 4 · Honra, crença, expressão, reunião e associação"
+  },
+  {
+   "id": "c8045",
+   "tema": "cadh",
+   "p": "O que a Convenção proíbe sobre estrangeiros?",
+   "r": "A expulsão coletiva.",
+   "aula": "aula-04",
+   "bloco": 8,
+   "fonte": "Aula 4 · Família, nacionalidade, propriedade e circulação"
+  },
+  {
+   "id": "c8046",
+   "tema": "cadh",
+   "p": "Como a Convenção trata os direitos sociais?",
+   "r": "Desenvolvimento progressivo (art. 26).",
+   "aula": "aula-04",
+   "bloco": 9,
+   "fonte": "Aula 4 · Direitos políticos, igualdade, recurso e direitos sociais"
   }
  ]
 }

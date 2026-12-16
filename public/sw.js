@@ -4,7 +4,7 @@
 //   sem internet, usa a última cópia guardada.
 // Mude VERSAO ao alterar este arquivo.
 
-const VERSAO = 'pxlt-v129'
+const VERSAO = 'pxlt-v130'
 const CASCA = `${VERSAO}-casca`
 const CONTEUDO = `${VERSAO}-conteudo`
 const INICIAIS = ['/', '/manifest.webmanifest', '/favicon-v2.ico', '/icons/icone-192-v2.png', '/icons/icone-512-v2.png', '/icons/emblema.png', '/icons/marca-x.png']
