@@ -12,6 +12,14 @@
   {
    "id": "fundamentais",
    "nome": "Direitos fundamentais"
+  },
+  {
+   "id": "tratados",
+   "nome": "Tratados: incorporação"
+  },
+  {
+   "id": "hierarquia",
+   "nome": "Tratados: hierarquia e efeitos"
   }
  ],
  "cartoes": [
@@ -131,6 +139,105 @@
    "aula": "aula-01",
    "bloco": 7,
    "fonte": "Aula 1 · Tribunal Penal Internacional e federalização"
+  },
+  {
+   "id": "c8014",
+   "tema": "tratados",
+   "p": "Quem celebra e quem aprova um tratado?",
+   "r": "O Presidente celebra; o Congresso aprova por decreto legislativo.",
+   "aula": "aula-02",
+   "bloco": 1,
+   "fonte": "Aula 2 · Como um tratado entra no Brasil"
+  },
+  {
+   "id": "c8015",
+   "tema": "tratados",
+   "p": "O que dá efeito interno ao tratado já aprovado e ratificado?",
+   "r": "O decreto de promulgação do Presidente.",
+   "aula": "aula-02",
+   "bloco": 1,
+   "fonte": "Aula 2 · Como um tratado entra no Brasil"
+  },
+  {
+   "id": "c8016",
+   "tema": "tratados",
+   "p": "Rito para o tratado equivaler a emenda?",
+   "r": "Cada Casa, dois turnos, três quintos dos membros.",
+   "aula": "aula-02",
+   "bloco": 2,
+   "fonte": "Aula 2 · O rito de emenda constitucional"
+  },
+  {
+   "id": "c8017",
+   "tema": "tratados",
+   "p": "Qual emenda criou o § 3º do art. 5º?",
+   "r": "A EC 45, de 2004.",
+   "aula": "aula-02",
+   "bloco": 2,
+   "fonte": "Aula 2 · O rito de emenda constitucional"
+  },
+  {
+   "id": "c8018",
+   "tema": "tratados",
+   "p": "Quais tratados têm força de emenda?",
+   "r": "Pessoas com deficiência (e Protocolo), Marraqueche e a Convenção Interamericana contra o Racismo.",
+   "aula": "aula-02",
+   "bloco": 3,
+   "fonte": "Aula 2 · Os tratados com força de emenda"
+  },
+  {
+   "id": "c8019",
+   "tema": "hierarquia",
+   "p": "Status do tratado de direitos humanos sem o rito do § 3º?",
+   "r": "Supralegal: acima das leis, abaixo da Constituição.",
+   "aula": "aula-02",
+   "bloco": 4,
+   "fonte": "Aula 2 · Status supralegal e a hierarquia"
+  },
+  {
+   "id": "c8020",
+   "tema": "hierarquia",
+   "p": "Status do Pacto de São José?",
+   "r": "Supralegal.",
+   "aula": "aula-02",
+   "bloco": 4,
+   "fonte": "Aula 2 · Status supralegal e a hierarquia"
+  },
+  {
+   "id": "c8021",
+   "tema": "hierarquia",
+   "p": "O que diz a Súmula Vinculante 25?",
+   "r": "É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.",
+   "aula": "aula-02",
+   "bloco": 5,
+   "fonte": "Aula 2 · Prisão civil e depositário infiel"
+  },
+  {
+   "id": "c8022",
+   "tema": "hierarquia",
+   "p": "Quem ainda pode sofrer prisão civil por dívida?",
+   "r": "O devedor de alimentos, por inadimplemento voluntário e inescusável.",
+   "aula": "aula-02",
+   "bloco": 5,
+   "fonte": "Aula 2 · Prisão civil e depositário infiel"
+  },
+  {
+   "id": "c8023",
+   "tema": "hierarquia",
+   "p": "O que é controle de convencionalidade?",
+   "r": "Conferir se a lei é compatível com os tratados de direitos humanos.",
+   "aula": "aula-02",
+   "bloco": 6,
+   "fonte": "Aula 2 · Controle de constitucionalidade e de convencionalidade"
+  },
+  {
+   "id": "c8024",
+   "tema": "hierarquia",
+   "p": "Tratado pode ser declarado inconstitucional?",
+   "r": "Sim (CF, art. 102, III, b).",
+   "aula": "aula-02",
+   "bloco": 6,
+   "fonte": "Aula 2 · Controle de constitucionalidade e de convencionalidade"
   }
  ]
 }

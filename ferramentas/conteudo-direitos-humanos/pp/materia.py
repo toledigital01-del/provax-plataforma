@@ -16,7 +16,7 @@ plano = [
         (4, 'Convenção Americana: os direitos protegidos', 5),
         (5, 'Convenção Americana: Comissão, Corte e suspensão de garantias', 4)]),
 ]
-prontas = {1}
+prontas = {1, 2}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direitos-humanos', 'nome': 'Direitos Humanos',
@@ -48,9 +48,20 @@ c('fundamentais', 1, 5, 'Quais são as três primeiras gerações?', 'Liberdade,
 c('fundamentais', 1, 6, 'Emenda pode abolir direitos individuais?', 'Não: é cláusula pétrea.')
 c('fundamentais', 1, 7, 'Quem pede a federalização e a quem?', 'O Procurador-Geral da República, ao STJ.')
 c('fundamentais', 1, 7, 'A que tribunal penal internacional o Brasil se submete?', 'Àquele a cuja criação tenha manifestado adesão.')
+c('tratados', 2, 1, 'Quem celebra e quem aprova um tratado?', 'O Presidente celebra; o Congresso aprova por decreto legislativo.')
+c('tratados', 2, 1, 'O que dá efeito interno ao tratado já aprovado e ratificado?', 'O decreto de promulgação do Presidente.')
+c('tratados', 2, 2, 'Rito para o tratado equivaler a emenda?', 'Cada Casa, dois turnos, três quintos dos membros.')
+c('tratados', 2, 2, 'Qual emenda criou o § 3º do art. 5º?', 'A EC 45, de 2004.')
+c('tratados', 2, 3, 'Quais tratados têm força de emenda?', 'Pessoas com deficiência (e Protocolo), Marraqueche e a Convenção Interamericana contra o Racismo.')
+c('hierarquia', 2, 4, 'Status do tratado de direitos humanos sem o rito do § 3º?', 'Supralegal: acima das leis, abaixo da Constituição.')
+c('hierarquia', 2, 4, 'Status do Pacto de São José?', 'Supralegal.')
+c('hierarquia', 2, 5, 'O que diz a Súmula Vinculante 25?', 'É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.')
+c('hierarquia', 2, 5, 'Quem ainda pode sofrer prisão civil por dívida?', 'O devedor de alimentos, por inadimplemento voluntário e inescusável.')
+c('hierarquia', 2, 6, 'O que é controle de convencionalidade?', 'Conferir se a lei é compatível com os tratados de direitos humanos.')
+c('hierarquia', 2, 6, 'Tratado pode ser declarado inconstitucional?', 'Sim (CF, art. 102, III, b).')
 
 aulas = {n: ler(n) for n in prontas}
-temas = [('teoria', 'Teoria geral'), ('principios', 'Princípios fundamentais'), ('fundamentais', 'Direitos fundamentais')]
+temas = [('teoria', 'Teoria geral'), ('principios', 'Princípios fundamentais'), ('fundamentais', 'Direitos fundamentais'), ('tratados', 'Tratados: incorporação'), ('hierarquia', 'Tratados: hierarquia e efeitos')]
 cartoes = [{'id': f'c8{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})

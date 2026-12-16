@@ -29,7 +29,7 @@
      "numero": 2,
      "titulo": "A Constituição e os tratados internacionais de direitos humanos",
      "peso": 5,
-     "status": "breve"
+     "status": "pronta"
     }
    ]
   },
@@ -68,6 +68,12 @@
    "arquivo": "aula-01.json",
    "numero": 1,
    "titulo": "A Constituição de 1988 e os direitos humanos"
+  },
+  {
+   "id": "aula-02",
+   "arquivo": "aula-02.json",
+   "numero": 2,
+   "titulo": "A Constituição e os tratados internacionais de direitos humanos"
   }
  ]
 }

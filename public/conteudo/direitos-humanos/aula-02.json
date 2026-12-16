@@ -1,0 +1,499 @@
+{
+ "id": "aula-02",
+ "numero": 2,
+ "titulo": "A Constituição e os tratados internacionais de direitos humanos",
+ "resumoAula": "Como o tratado entra no Brasil, o rito de emenda, os tratados com essa força, o status supralegal, a prisão civil e o controle de convencionalidade.",
+ "edital": "Edital PRF 2021, Direitos Humanos, item 1.1: a Constituição Federal e os tratados internacionais de direitos humanos.",
+ "tempoEstimadoMin": 35,
+ "radar": {
+  "baseadoEm": "Item expresso do edital, o texto da Constituição, o quadro oficial de tratados aprovados e a posição do STF.",
+  "peso": "Muito alto: é o item 1.1 do edital e a hierarquia dos tratados é cobrança clássica.",
+  "pegadinhasClassicas": [
+   "Pacto de São José com força de emenda.",
+   "Dois terços no lugar de três quintos.",
+   "Supralegal acima da Constituição.",
+   "Depositário infiel ainda preso."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a302-b1",
+   "titulo": "Como um tratado entra no Brasil",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CF, arts. 84, VIII, e 49, I",
+    "texto": "CF, art. 84. Compete privativamente ao Presidente da República: [...] VIII - celebrar tratados, convenções e atos internacionais, sujeitos a referendo do Congresso Nacional;\nArt. 49. É da competência exclusiva do Congresso Nacional: I - resolver definitivamente sobre tratados, acordos ou atos internacionais que acarretem encargos ou compromissos gravosos ao patrimônio nacional;"
+   },
+   "explicacao": "**Quatro passos:**\n1. **celebração** (assinatura): **Presidente da República**;\n2. **aprovação:** **Congresso Nacional**, por **decreto legislativo**;\n3. **ratificação:** o Brasil confirma o compromisso no plano internacional;\n4. **promulgação:** **decreto do Presidente**, que dá efeito **interno**.\n\n**Assinar não basta:** sem o Congresso, o tratado não se incorpora.",
+   "resumo": [
+    "Presidente celebra.",
+    "Congresso aprova por decreto legislativo.",
+    "Decreto presidencial promulga.",
+    "Assinatura, sozinha, não incorpora."
+   ],
+   "macete": "CE-A-RA-PRO: CElebra, Aprova, RAtifica, PROmulga.",
+   "pegadinhas": [
+    "Dizer que o Congresso celebra o tratado.",
+    "Dizer que a assinatura já produz efeito interno.",
+    "Dizer que o Presidente dispensa o Congresso."
+   ],
+   "questoes": [
+    {
+     "id": "a302-q01",
+     "tipo": "ce",
+     "enunciado": "Os direitos previstos em tratados sobre direitos humanos assumem estatuto de norma constitucional automaticamente, no momento da assinatura pelo Brasil.",
+     "gabarito": "E",
+     "comentario": "Dependem de aprovação e, para status de emenda, do rito do § 3º.",
+     "dispositivo": "CF, art. 5º, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRT 7ª Região · 2017 (adaptada)"
+     }
+    },
+    {
+     "id": "a302-q02",
+     "tipo": "ce",
+     "enunciado": "Compete privativamente ao Presidente da República celebrar tratados internacionais, sujeitos a referendo do Congresso Nacional.",
+     "gabarito": "C",
+     "comentario": "Art. 84, VIII.",
+     "dispositivo": "CF, art. 84, VIII",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q03",
+     "tipo": "ce",
+     "enunciado": "Compete ao Congresso Nacional celebrar tratados internacionais, sujeitos a referendo do Presidente da República.",
+     "gabarito": "E",
+     "comentario": "É o inverso: o Presidente celebra, o Congresso referenda.",
+     "dispositivo": "CF, arts. 84, VIII, e 49, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q04",
+     "tipo": "me",
+     "enunciado": "Qual ato o Congresso Nacional usa para aprovar um tratado internacional?",
+     "gabarito": "C",
+     "comentario": "A aprovação é por decreto legislativo; o decreto presidencial vem depois, na promulgação.",
+     "dispositivo": "CF, art. 49, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "Lei ordinária.",
+      "Lei complementar.",
+      "Decreto legislativo.",
+      "Medida provisória.",
+      "Decreto do Presidente."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a302-b2",
+   "titulo": "O rito de emenda constitucional",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, § 3º",
+    "texto": "CF, art. 5º, § 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais."
+   },
+   "explicacao": "**Duas condições juntas:**\n- **conteúdo:** **direitos humanos**;\n- **forma:** **cada Casa**, **dois turnos**, **três quintos** dos membros.\n\n**Resultado:** **equivale a emenda constitucional**.\n\n**Quem trouxe:** a **Emenda Constitucional nº 45, de 2004**.\n\n**Cuidado:** o tratado **não vira** texto da Constituição; ele **equivale** a emenda.",
+   "resumo": [
+    "Direitos humanos.",
+    "Duas Casas, dois turnos.",
+    "Três quintos dos membros.",
+    "Equivalente a emenda (EC 45/2004)."
+   ],
+   "macete": "2 CASAS, 2 TURNOS, 3/5.",
+   "pegadinhas": [
+    "Trocar três quintos por dois terços ou maioria absoluta.",
+    "Dizer \"um turno\".",
+    "Dizer que todo tratado vira emenda."
+   ],
+   "questoes": [
+    {
+     "id": "a302-q05",
+     "tipo": "ce",
+     "enunciado": "Admite-se que tratados sobre direitos humanos tenham força de emenda constitucional, observado o procedimento qualificado.",
+     "gabarito": "C",
+     "comentario": "Art. 5º, § 3º.",
+     "dispositivo": "CF, art. 5º, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRT 7ª Região · 2017 (adaptada)"
+     }
+    },
+    {
+     "id": "a302-q06",
+     "tipo": "me",
+     "enunciado": "Para equivaler a emenda constitucional, o tratado de direitos humanos deve ser aprovado, em cada Casa do Congresso:",
+     "gabarito": "B",
+     "comentario": "Art. 5º, § 3º.",
+     "dispositivo": "CF, art. 5º, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "em um turno, por maioria absoluta.",
+      "em dois turnos, por três quintos dos membros.",
+      "em dois turnos, por dois terços dos membros.",
+      "em sessão unicameral, por três quintos.",
+      "em um turno, por três quintos dos presentes."
+     ]
+    },
+    {
+     "id": "a302-q07",
+     "tipo": "ce",
+     "enunciado": "Todo tratado internacional aprovado em dois turnos por três quintos dos membros de cada Casa equivale a emenda constitucional, seja qual for o assunto.",
+     "gabarito": "E",
+     "comentario": "O § 3º vale só para tratados sobre direitos humanos.",
+     "dispositivo": "CF, art. 5º, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q08",
+     "tipo": "ce",
+     "enunciado": "A regra que permite a equivalência de tratados de direitos humanos a emendas constitucionais foi incluída pela Emenda Constitucional nº 45, de 2004.",
+     "gabarito": "C",
+     "comentario": "É a chamada Reforma do Judiciário.",
+     "dispositivo": "CF, art. 5º, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a302-b3",
+   "titulo": "Os tratados com força de emenda",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, § 3º (atos aprovados)",
+    "texto": "Atos aprovados na forma do art. 5º, § 3º (quadro oficial do Planalto):\n- Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo (DLG 186/2008; Decreto 6.949/2009);\n- Tratado de Marraqueche, sobre acesso a obras por pessoas cegas ou com deficiência visual (DLG 261/2015; Decreto 9.522/2018);\n- Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância (DLG 1/2021; Decreto 10.932/2022)."
+   },
+   "explicacao": "**Hoje são três temas:**\n- **pessoas com deficiência** (Convenção de Nova York **e** Protocolo Facultativo);\n- **Marraqueche** (livros acessíveis a pessoas cegas ou com deficiência visual);\n- **racismo** (Convenção Interamericana).\n\n**Fora da lista:** o **Pacto de São José** e os **Pactos de 1966**. Eles **não** têm força de emenda.",
+   "resumo": [
+    "Pessoas com deficiência.",
+    "Tratado de Marraqueche.",
+    "Convenção Interamericana contra o Racismo.",
+    "Pacto de São José está fora."
+   ],
+   "macete": "DEFICIÊNCIA, MARRAQUECHE e RACISMO.",
+   "pegadinhas": [
+    "Colocar o Pacto de São José na lista.",
+    "Colocar a Declaração Universal na lista.",
+    "Dizer que não há nenhum tratado aprovado pelo § 3º."
+   ],
+   "questoes": [
+    {
+     "id": "a302-q09",
+     "tipo": "ce",
+     "enunciado": "A Convenção sobre os Direitos das Pessoas com Deficiência equivale a emenda constitucional no Brasil.",
+     "gabarito": "C",
+     "comentario": "Aprovada pelo rito do § 3º (DLG 186/2008).",
+     "dispositivo": "CF, art. 5º, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q10",
+     "tipo": "ce",
+     "enunciado": "O Pacto de São José da Costa Rica foi aprovado pelo rito do § 3º do art. 5º e, por isso, equivale a emenda constitucional.",
+     "gabarito": "E",
+     "comentario": "É anterior à EC 45/2004 e não passou por esse rito.",
+     "dispositivo": "CF, art. 5º, § 3º; Decreto 678/1992",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q11",
+     "tipo": "me",
+     "enunciado": "Assinale o tratado que tem força de emenda constitucional:",
+     "gabarito": "D",
+     "comentario": "Marraqueche foi aprovado pelo rito do § 3º.",
+     "dispositivo": "CF, art. 5º, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "Convenção Americana sobre Direitos Humanos.",
+      "Pacto Internacional sobre Direitos Civis e Políticos.",
+      "Declaração Universal dos Direitos Humanos.",
+      "Tratado de Marraqueche.",
+      "Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais."
+     ]
+    },
+    {
+     "id": "a302-q12",
+     "tipo": "ce",
+     "enunciado": "A Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância foi aprovada pelo rito do art. 5º, § 3º.",
+     "gabarito": "C",
+     "comentario": "DLG 1/2021 e Decreto 10.932/2022.",
+     "dispositivo": "CF, art. 5º, § 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a302-b4",
+   "titulo": "Status supralegal e a hierarquia",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "STF, RE 466.343",
+    "texto": "CF, art. 5º, § 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.\nEntendimento do STF (RE 466.343, 2008): tratado de direitos humanos não aprovado pelo rito do § 3º tem status supralegal."
+   },
+   "explicacao": "**Três níveis (posição do STF):**\n- tratado de **direitos humanos** aprovado pelo **§ 3º**: **emenda constitucional**;\n- tratado de **direitos humanos** **sem** esse rito: **supralegal** (acima das leis, abaixo da Constituição);\n- tratado sobre **outros temas**: em regra, **força de lei**.\n\n**Efeito do supralegal:** não revoga a Constituição, mas **paralisa** a lei contrária, anterior ou posterior.\n\n**Divergência:** parte da doutrina defende status constitucional pelo § 2º, mas **não é** a posição do STF.",
+   "resumo": [
+    "Emenda, supralegal, lei.",
+    "Supralegal: acima da lei, abaixo da CF.",
+    "Pacto de São José é supralegal.",
+    "O STF não adotou o status constitucional pelo § 2º."
+   ],
+   "macete": "Com 3/5 SOBE para a CF; sem 3/5 fica ENTRE a CF e a lei.",
+   "pegadinhas": [
+    "Dizer que supralegal está acima da Constituição.",
+    "Dizer que todo tratado de direitos humanos é constitucional.",
+    "Dizer que o supralegal equivale a lei ordinária."
+   ],
+   "questoes": [
+    {
+     "id": "a302-q13",
+     "tipo": "ce",
+     "enunciado": "Segundo o STF, os tratados de direitos humanos não aprovados pelo rito do art. 5º, § 3º, têm status supralegal.",
+     "gabarito": "C",
+     "comentario": "Posição firmada no RE 466.343.",
+     "dispositivo": "STF, RE 466.343",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q14",
+     "tipo": "ce",
+     "enunciado": "Tratado com status supralegal está hierarquicamente acima da Constituição Federal.",
+     "gabarito": "E",
+     "comentario": "Fica abaixo da Constituição e acima das leis.",
+     "dispositivo": "STF, RE 466.343",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q15",
+     "tipo": "me",
+     "enunciado": "Um tratado de direitos humanos aprovado pelo Congresso por maioria simples, em um turno, tem, segundo o STF:",
+     "gabarito": "B",
+     "comentario": "Sem o rito do § 3º, o status é supralegal.",
+     "dispositivo": "STF, RE 466.343",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "força de emenda constitucional.",
+      "status supralegal.",
+      "status de lei complementar.",
+      "status de decreto.",
+      "nenhum valor interno."
+     ]
+    },
+    {
+     "id": "a302-q16",
+     "tipo": "ce",
+     "enunciado": "Tratado internacional que não verse sobre direitos humanos tem, em regra, força de lei.",
+     "gabarito": "C",
+     "comentario": "Não se aplica a ele o § 3º nem a supralegalidade.",
+     "dispositivo": "CF, arts. 102, III, b, e 105, III, a",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a302-b5",
+   "titulo": "Prisão civil e depositário infiel",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, LXVII, e Súmula Vinculante 25",
+    "texto": "CF, art. 5º, LXVII - não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel;\nSTF, Súmula Vinculante 25: É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito."
+   },
+   "explicacao": "**A Constituição prevê dois casos:** devedor de **alimentos** e **depositário infiel**.\n\n**O Pacto de São José só admite um:** o de **alimentos**.\n\n**Solução do STF:** como o Pacto é **supralegal**, a lei que regulava a prisão do depositário ficou **paralisada**.\n\n**Resultado:** hoje só se prende o **devedor de alimentos** (inadimplemento **voluntário e inescusável**).\n\n**Atenção:** o texto da Constituição **não mudou**.",
+   "resumo": [
+    "CF: alimentos e depositário.",
+    "Pacto: só alimentos.",
+    "SV 25: depositário infiel não é preso.",
+    "O texto da CF continua o mesmo."
+   ],
+   "macete": "Preso por dívida: só quem deve PENSÃO.",
+   "pegadinhas": [
+    "Dizer que o inciso LXVII foi revogado.",
+    "Dizer que o depositário infiel ainda pode ser preso em certas modalidades de depósito.",
+    "Dizer que qualquer atraso de alimentos prende, mesmo justificado."
+   ],
+   "questoes": [
+    {
+     "id": "a302-q17",
+     "tipo": "ce",
+     "enunciado": "Como regra, não se admite a privação da liberdade de locomoção em razão de dívidas.",
+     "gabarito": "C",
+     "comentario": "A exceção hoje aplicada é a do devedor de alimentos.",
+     "dispositivo": "CF, art. 5º, LXVII",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · STJ · 2015 (adaptada)"
+     }
+    },
+    {
+     "id": "a302-q18",
+     "tipo": "ce",
+     "enunciado": "Salvo exceções, a Constituição proíbe a prisão civil por dívidas.",
+     "gabarito": "C",
+     "comentario": "Art. 5º, LXVII.",
+     "dispositivo": "CF, art. 5º, LXVII",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-AM · 2007 (adaptada)"
+     }
+    },
+    {
+     "id": "a302-q19",
+     "tipo": "ce",
+     "enunciado": "É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.",
+     "gabarito": "C",
+     "comentario": "Texto da Súmula Vinculante 25.",
+     "dispositivo": "STF, Súmula Vinculante 25",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q20",
+     "tipo": "ce",
+     "enunciado": "O Pacto de São José revogou o inciso da Constituição que prevê a prisão civil do depositário infiel.",
+     "gabarito": "E",
+     "comentario": "Tratado supralegal não revoga a Constituição; paralisa a lei que a regulamenta.",
+     "dispositivo": "CF, art. 5º, LXVII",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q21",
+     "tipo": "ce",
+     "enunciado": "No Brasil, admite-se a prisão civil do devedor de alimentos quando o inadimplemento é voluntário e inescusável.",
+     "gabarito": "C",
+     "comentario": "Art. 5º, LXVII.",
+     "dispositivo": "CF, art. 5º, LXVII",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a302-b6",
+   "titulo": "Controle de constitucionalidade e de convencionalidade",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CF, arts. 102, III, b, e 105, III, a",
+    "texto": "CF, art. 102. Compete ao Supremo Tribunal Federal [...] III - julgar, mediante recurso extraordinário [...] quando a decisão recorrida: [...] b) declarar a inconstitucionalidade de tratado ou lei federal;\nArt. 105. Compete ao Superior Tribunal de Justiça: [...] III - julgar, em recurso especial [...] quando a decisão recorrida: a) contrariar tratado ou lei federal, ou negar-lhes vigência;"
+   },
+   "explicacao": "**Controle de constitucionalidade:** compara a norma com a **Constituição**. O tratado com força de emenda **entra** nesse parâmetro (bloco de constitucionalidade).\n\n**Controle de convencionalidade:** compara a lei com os **tratados de direitos humanos**.\n\n**O tratado também pode ser controlado:** pode ser declarado **inconstitucional**.\n\n**Recursos:** contra decisão que declara o tratado inconstitucional, recurso **extraordinário** (STF); que o contraria ou nega vigência, recurso **especial** (STJ).",
+   "resumo": [
+    "Constitucionalidade: parâmetro é a CF.",
+    "Convencionalidade: parâmetro é o tratado.",
+    "Tratado pode ser declarado inconstitucional.",
+    "Contrariar tratado: recurso especial."
+   ],
+   "macete": "Inconstitucionalidade vai ao STF; contrariar tratado vai ao STJ.",
+   "pegadinhas": [
+    "Dizer que tratado nunca pode ser declarado inconstitucional.",
+    "Trocar STF por STJ.",
+    "Confundir convencionalidade com constitucionalidade."
+   ],
+   "questoes": [
+    {
+     "id": "a302-q22",
+     "tipo": "ce",
+     "enunciado": "O controle de convencionalidade verifica a compatibilidade das leis internas com os tratados de direitos humanos.",
+     "gabarito": "C",
+     "comentario": "O parâmetro é o tratado.",
+     "dispositivo": "CF, art. 5º, §§ 2º e 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q23",
+     "tipo": "ce",
+     "enunciado": "Tratado internacional não pode ser declarado inconstitucional no Brasil.",
+     "gabarito": "E",
+     "comentario": "A própria CF prevê a hipótese.",
+     "dispositivo": "CF, art. 102, III, b",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a302-q24",
+     "tipo": "me",
+     "enunciado": "Decisão que contraria tratado ou nega-lhe vigência pode ser atacada, preenchidos os requisitos, por:",
+     "gabarito": "B",
+     "comentario": "Art. 105, III, a.",
+     "dispositivo": "CF, art. 105, III, a",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "recurso extraordinário ao STF.",
+      "recurso especial ao STJ.",
+      "reclamação ao Senado.",
+      "recurso ordinário ao TSE.",
+      "mandado de injunção."
+     ]
+    },
+    {
+     "id": "a302-q25",
+     "tipo": "ce",
+     "enunciado": "Cabe recurso extraordinário quando a decisão recorrida declarar a inconstitucionalidade de tratado.",
+     "gabarito": "C",
+     "comentario": "Art. 102, III, b.",
+     "dispositivo": "CF, art. 102, III, b",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}
