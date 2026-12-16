@@ -26,7 +26,7 @@ plano = [
         (13, 'Prisão: conceito, espécies, mandado e cumprimento', 4),
         (14, 'Prisão em flagrante', 5)]),
 ]
-prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direito-processual-penal', 'nome': 'Direito Processual Penal',
@@ -217,8 +217,21 @@ c('busca', 10, 7, 'Busca veicular precisa de mandado?', 'Não, havendo fundada s
 c('busca', 10, 7, 'Quem revista mulher?', 'Outra mulher, se isso não atrasar ou prejudicar a diligência.')
 c('busca', 10, 8, 'Celular apreendido no flagrante: quando abrir os dados?', 'Com consentimento expresso e livre do dono ou ordem judicial (Tema 977).')
 
+c('inquerito', 11, 1, 'Quem preside o inquérito policial?', 'O delegado de polícia. O MP não preside inquérito.')
+c('inquerito', 11, 2, 'Oficiosidade × oficialidade?', 'Oficiosidade: instaura de ofício. Oficialidade: conduzido por órgão do Estado.')
+c('inquerito', 11, 2, 'O delegado pode arquivar o inquérito?', 'Não (art. 17).')
+c('inquerito', 11, 3, 'O juiz pode condenar só com o inquérito?', 'Não, salvo provas cautelares, não repetíveis e antecipadas. Absolver, pode.')
+c('inquerito', 11, 4, 'Recurso contra o indeferimento de abertura de inquérito?', 'Para o chefe de polícia (art. 5º, § 2º).')
+c('inquerito', 11, 5, 'Denúncia anônima basta para instaurar inquérito?', 'Não: exige verificação preliminar, salvo quando é o próprio corpo de delito.')
+c('inquerito', 11, 6, 'Quando apreender os objetos no local do crime?', 'Depois de liberados pelos peritos (art. 6º, II).')
+c('inquerito', 11, 7, 'Prazos dos arts. 13-A e 13-B?', 'Cadastro: 24 h para atender. Localização: juiz tem 12 h; sinal até 30 dias, renovável uma vez.')
+c('inquerito', 11, 8, 'O que o defensor acessa no inquérito?', 'O que já está documentado (SV 14); não as diligências em andamento.')
+c('inquerito', 11, 8, 'Quem indicia?', 'Só o delegado, por ato fundamentado.')
+c('inquerito', 11, 8, 'O que garante o art. 14-A?', 'Defensor para agente de segurança investigado por uso de força letal; 48 horas para constituir.')
+c('inquerito', 11, 9, 'Até quando atua o juiz das garantias?', 'Até o oferecimento da denúncia; fora Júri e violência doméstica.')
+
 aulas = {n: ler(n) for n in prontas}
-temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido'), ('testemunhas', 'Testemunhas e outros meios de prova'), ('busca', 'Busca e apreensão')]
+temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido'), ('testemunhas', 'Testemunhas e outros meios de prova'), ('busca', 'Busca e apreensão'), ('inquerito', 'Inquérito policial')]
 cartoes = [{'id': f'c7{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})

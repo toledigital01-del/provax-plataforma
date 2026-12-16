@@ -1,0 +1,840 @@
+{
+ "id": "aula-11",
+ "numero": 11,
+ "titulo": "Inquérito policial e diligências investigatórias",
+ "resumoAula": "O que é o inquérito e suas características, como começa, a denúncia anônima, as primeiras providências, os dados do art. 13, a defesa, o indiciamento e a investigação pelo MP.",
+ "edital": "Direito Processual Penal, item 4 (inquérito policial) (edital PRF/Cebraspe 2021).",
+ "tempoEstimadoMin": 120,
+ "radar": {
+  "baseadoEm": "Programa do edital, texto do CPP lido no Planalto, decisões do STF e questões do Cebraspe e de outras provas.",
+  "peso": "É um dos temas mais cobrados de Processo Penal, principalmente as características e a instauração. Avaliação do curso, não estatística oficial.",
+  "pegadinhasClassicas": [
+   "Trocar oficiosidade por oficialidade.",
+   "Dizer que o delegado pode arquivar.",
+   "Dizer que o inquérito é indispensável.",
+   "Dizer que a denúncia anônima basta.",
+   "Dizer que o advogado vê diligência em andamento."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a211-b1",
+   "titulo": "O que é o inquérito e quem o conduz",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 4º e 12; Lei 12.830/2013",
+    "texto": "CPP, art. 4º A polícia judiciária será exercida pelas autoridades policiais no território de suas respectivas circunscrições e terá por fim a apuração das infrações penais e da sua autoria.\nParágrafo único. A competência definida neste artigo não excluirá a de autoridades administrativas, a quem por lei seja cometida a mesma função.\n\nCPP, art. 12. O inquérito policial acompanhará a denúncia ou queixa, sempre que servir de base a uma ou outra."
+   },
+   "explicacao": "**Inquérito policial** é o conjunto de diligências para apurar **se houve infração** e **quem foi o autor**, a fim de que o titular da ação possa ir a juízo.\n\n**Natureza:** É **procedimento administrativo**, **antes** do processo. Não é processo: não há acusação formada nem réu (há **investigado** e, depois, **indiciado**).\n\n**Quem conduz:** O **delegado de polícia** (Polícia Civil ou Polícia Federal). O **Ministério Público não preside inquérito**, e o controle externo não lhe permite tomar o inquérito para si.\n\n**E a PRF?** A PRF faz **policiamento ostensivo** das rodovias federais (CF, art. 144, § 2º). Não é polícia judiciária e **não instaura inquérito**: apresenta a ocorrência, as pessoas e o material à autoridade competente. O que você registra é o ponto de partida da investigação.\n\n**Outras investigações existem** (art. 4º, parágrafo único): CPI, fiscalização tributária, inquérito civil, procedimento do MP.",
+   "resumo": [
+    "Procedimento administrativo, anterior ao processo.",
+    "Presidido pelo delegado de polícia.",
+    "PRF não instaura inquérito.",
+    "Outras autoridades também podem apurar."
+   ],
+   "macete": "Inquérito é do DELEGADO; a ocorrência começa com quem está na PISTA.",
+   "pegadinhas": [
+    "Dizer que o inquérito é fase do processo.",
+    "Dizer que o MP preside o inquérito policial.",
+    "Dizer que só a polícia pode investigar infrações."
+   ],
+   "questoes": [
+    {
+     "id": "a211-q01",
+     "tipo": "ce",
+     "enunciado": "O inquérito é procedimento de natureza administrativa, cuja finalidade é obter informações sobre a autoria e a materialidade do delito.",
+     "gabarito": "C",
+     "comentario": "É pré-processual.",
+     "dispositivo": "CPP, art. 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Agente · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q02",
+     "tipo": "ce",
+     "enunciado": "No controle externo da atividade policial, o membro do Ministério Público pode avocar a presidência do inquérito para dar andamento à investigação.",
+     "gabarito": "E",
+     "comentario": "O controle externo não permite assumir a atividade da polícia; o MP pode abrir procedimento próprio.",
+     "dispositivo": "CPP, art. 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-SC · Promotor · 2023 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q03",
+     "tipo": "ce",
+     "enunciado": "O inquérito pode ser presidido por representante do Ministério Público, mediante prévia determinação judicial.",
+     "gabarito": "E",
+     "comentario": "Só a autoridade policial preside o inquérito.",
+     "dispositivo": "Lei 12.830/2013",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-GO · Escrivão · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q04",
+     "tipo": "ce",
+     "enunciado": "A competência da polícia judiciária para apurar infrações exclui a de qualquer outra autoridade administrativa.",
+     "gabarito": "E",
+     "comentario": "O parágrafo único diz o contrário.",
+     "dispositivo": "CPP, art. 4º, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a211-q05",
+     "tipo": "ce",
+     "enunciado": "O inquérito acompanhará a denúncia ou a queixa sempre que servir de base a uma ou outra.",
+     "gabarito": "C",
+     "comentario": "Art. 12.",
+     "dispositivo": "CPP, art. 12",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a211-b2",
+   "titulo": "As características que a banca cobra",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 9º, 14, 17 e 20",
+    "texto": "CPP, art. 9º Todas as peças do inquérito policial serão, num só processado, reduzidas a escrito ou datilografadas e, neste caso, rubricadas pela autoridade.\n\nCPP, art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito.\n\nCPP, art. 20. A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade."
+   },
+   "explicacao": "**As oito características:**\n- **escrito:** tudo é reduzido a escrito (art. 9º);\n- **sigiloso:** para o público (art. 20);\n- **inquisitivo:** sem contraditório pleno;\n- **oficioso:** em ação pública incondicionada, instaura **de ofício**;\n- **oficial:** conduzido por **órgão do Estado**, mesmo em ação privada;\n- **indisponível:** o delegado **não arquiva** (art. 17);\n- **dispensável:** a denúncia pode existir sem ele;\n- **discricionário:** o delegado escolhe **como** conduzir (art. 14), não **se** vai instaurar.\n\n**Par que confunde:** **oficioso** = age de ofício; **oficial** = é feito por órgão do Estado.\n\n**Discricionariedade não é arbitrariedade:** E o **exame de corpo de delito** não pode ser negado (art. 184).",
+   "resumo": [
+    "Escrito, sigiloso e inquisitivo.",
+    "Indisponível: delegado não arquiva.",
+    "Dispensável para a denúncia.",
+    "Oficioso é diferente de oficial."
+   ],
+   "macete": "OFICIOSO age sozinho; OFICIAL é do Estado.",
+   "pegadinhas": [
+    "Trocar oficiosidade por oficialidade.",
+    "Dizer que o delegado arquiva quando o fato é atípico.",
+    "Dizer que o inquérito é indispensável à denúncia."
+   ],
+   "questoes": [
+    {
+     "id": "a211-q06",
+     "tipo": "ce",
+     "enunciado": "O Ministério Público pode oferecer a denúncia ainda que não disponha do inquérito relatado pela autoridade policial.",
+     "gabarito": "C",
+     "comentario": "O inquérito é dispensável.",
+     "dispositivo": "CPP, art. 39, § 5º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2013"
+     }
+    },
+    {
+     "id": "a211-q07",
+     "tipo": "me",
+     "enunciado": "\"O inquérito policial é atividade investigatória realizada por órgãos oficiais, não podendo ficar a cargo do particular, ainda que a ação caiba ao ofendido.\" O texto trata da:",
+     "gabarito": "D",
+     "comentario": "Oficialidade é a condução por órgão do Estado.",
+     "dispositivo": "CPP, art. 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RJ · Delegado · 2022 (adaptada)"
+     },
+     "opcoes": [
+      "natureza escrita.",
+      "indisponibilidade.",
+      "oficiosidade.",
+      "oficialidade.",
+      "dispensabilidade."
+     ]
+    },
+    {
+     "id": "a211-q08",
+     "tipo": "me",
+     "enunciado": "O inquérito policial é um procedimento:",
+     "gabarito": "A",
+     "comentario": "É inquisitivo, dispensável, sigiloso, presidido pelo delegado e oficioso.",
+     "dispositivo": "CPP, arts. 4º e 20",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · Soldado · 2023 (adaptada)"
+     },
+     "opcoes": [
+      "de natureza inquisitiva.",
+      "indispensável.",
+      "público em todos os seus atos.",
+      "passível de ser presidido pelo Ministério Público.",
+      "não oficioso."
+     ]
+    },
+    {
+     "id": "a211-q09",
+     "tipo": "ce",
+     "enunciado": "As investigações policiais são sempre públicas, pelo interesse da sociedade no esclarecimento dos crimes.",
+     "gabarito": "E",
+     "comentario": "O inquérito é sigiloso.",
+     "dispositivo": "CPP, art. 20",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Polícia Científica · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q10",
+     "tipo": "ce",
+     "enunciado": "A autoridade policial pode mandar arquivar o inquérito quando não identificar o autor do fato.",
+     "gabarito": "E",
+     "comentario": "O delegado nunca arquiva.",
+     "dispositivo": "CPP, art. 17",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a211-q11",
+     "tipo": "ce",
+     "enunciado": "A discricionariedade do delegado está na forma de conduzir a investigação, e não em escolher se instaura o inquérito quando a lei manda agir de ofício.",
+     "gabarito": "C",
+     "comentario": "Nos crimes de ação pública incondicionada há poder-dever de instaurar.",
+     "dispositivo": "CPP, arts. 5º, I, e 14",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a211-b3",
+   "titulo": "Quanto vale o que está no inquérito",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, art. 155",
+    "texto": "CPP, art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas."
+   },
+   "explicacao": "O que se colhe no inquérito é **elemento de informação**, com **valor relativo**.\n\n**Condenar:** **Não** só com o inquérito (art. 155).\n**Exceções:** provas **cautelares**, **não repetíveis** e **antecipadas** (exemplo: perícia em vestígio que vai desaparecer).\n**Absolver:** **Pode**, mesmo só com elementos do inquérito, porque a proibição protege o réu.\n\n**Vício do inquérito** (uma irregularidade na investigação) em regra **não anula a ação penal**, porque o inquérito é peça informativa. Isso **não** salva **prova ilícita**: essa é retirada do processo.\n\n**Inquérito em andamento não é maus antecedentes:** Não pode aumentar a pena-base (Súmula 444 do STJ).\n\n**Sem contraditório pleno:** O investigado tem direitos (silêncio, advogado, integridade), mas não há debate entre acusação e defesa como no processo.",
+   "resumo": [
+    "Valor probatório relativo.",
+    "Não condena sozinho; pode absolver.",
+    "Vício do inquérito em regra não anula a ação.",
+    "Inquérito em curso não aumenta a pena."
+   ],
+   "macete": "Só do inquérito: ABSOLVE, mas não CONDENA.",
+   "pegadinhas": [
+    "Dizer que irregularidade no inquérito anula sempre o processo.",
+    "Dizer que o juiz não pode absolver com base no inquérito."
+   ],
+   "questoes": [
+    {
+     "id": "a211-q12",
+     "tipo": "ce",
+     "enunciado": "Como regra, o valor probatório do inquérito é relativo, mas o juiz pode absolver o réu com fundamento exclusivo em elementos colhidos na investigação.",
+     "gabarito": "C",
+     "comentario": "A vedação do art. 155 protege o réu contra a condenação.",
+     "dispositivo": "CPP, art. 155",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Escrivão · 2013"
+     }
+    },
+    {
+     "id": "a211-q13",
+     "tipo": "ce",
+     "enunciado": "Ainda que o contraditório e a ampla defesa não sejam observados no inquérito, não serão inválidas, por isso, a investigação e a ação penal que se segue.",
+     "gabarito": "C",
+     "comentario": "Vícios do inquérito em regra não contaminam a ação.",
+     "dispositivo": "CPP, art. 155",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Câmara dos Deputados · Policial Legislativo · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q14",
+     "tipo": "ce",
+     "enunciado": "No inquérito, de natureza inquisitiva, não se exige a aplicação plena do contraditório.",
+     "gabarito": "C",
+     "comentario": "É o entendimento dominante.",
+     "dispositivo": "CPP, art. 155",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-SE · Delegado · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q15",
+     "tipo": "ce",
+     "enunciado": "O juiz pode condenar com base exclusiva nos elementos informativos do inquérito, desde que sejam coerentes entre si.",
+     "gabarito": "E",
+     "comentario": "Não pode, salvo provas cautelares, não repetíveis e antecipadas.",
+     "dispositivo": "CPP, art. 155",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a211-q16",
+     "tipo": "ce",
+     "enunciado": "Para o STJ, inquéritos em andamento podem ser usados para aumentar a pena-base.",
+     "gabarito": "E",
+     "comentario": "É vedado.",
+     "dispositivo": "STJ, Súmula 444",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a211-b4",
+   "titulo": "Como o inquérito começa",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, art. 5º",
+    "texto": "CPP, art. 5º Nos crimes de ação pública o inquérito policial será iniciado:\nI - de ofício;\nII - mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido ou de quem tiver qualidade para representá-lo.\n§ 2º Do despacho que indeferir o requerimento de abertura de inquérito caberá recurso para o chefe de Polícia.\n§ 4º O inquérito, nos crimes em que a ação pública depender de representação, não poderá sem ela ser iniciado.\n§ 5º Nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la."
+   },
+   "explicacao": "**Depende do tipo de ação:**\n- **pública incondicionada:** **de ofício** (portaria), por **requisição** do MP ou do juiz, por **requerimento** da vítima, ou pelo **auto de prisão em flagrante**;\n- **pública condicionada:** só com **representação** (ou requisição do ministro da Justiça);\n- **privada:** só com **requerimento** de quem pode propor a queixa.\n\n**Requisição × requerimento:**\n- **requisição** do MP: o delegado **cumpre**, salvo se manifestamente ilegal;\n- **requerimento** da vítima: pode **indeferir**, e cabe **recurso ao chefe de polícia** (§ 2º).\n\n**Representação:** A vítima tem **6 meses** a contar de quando sabe quem é o autor (art. 38). A requisição do ministro da Justiça **não tem** prazo de decadência.\n\n**Autoridade com foro** (deputado federal, por exemplo): a investigação depende de autorização e supervisão do **tribunal** que vai julgar, e não da Câmara.",
+   "resumo": [
+    "Incondicionada: de ofício.",
+    "Condicionada: só com representação.",
+    "Privada: só a requerimento.",
+    "Indeferido: recurso ao chefe de polícia."
+   ],
+   "macete": "REQUISIÇÃO manda; REQUERIMENTO pede.",
+   "pegadinhas": [
+    "Dizer que o recurso do indeferimento vai ao juiz ou ao MP.",
+    "Dizer que o inquérito começa sem a representação, exigida só para a ação.",
+    "Dizer que o delegado instaura de ofício em crime de ação privada."
+   ],
+   "questoes": [
+    {
+     "id": "a211-q17",
+     "tipo": "ce",
+     "enunciado": "A representação é imprescindível à ação penal pública condicionada, mas não à instauração do inquérito.",
+     "gabarito": "E",
+     "comentario": "Sem ela o inquérito não começa.",
+     "dispositivo": "CPP, art. 5º, § 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-AL · Delegado · 2023"
+     }
+    },
+    {
+     "id": "a211-q18",
+     "tipo": "ce",
+     "enunciado": "A autoridade policial poderá instaurar inquérito de ofício nos crimes de ação penal privada.",
+     "gabarito": "E",
+     "comentario": "Exige requerimento de quem pode propor a ação.",
+     "dispositivo": "CPP, art. 5º, § 5º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · ABIN · Oficial Técnico · 2018"
+     }
+    },
+    {
+     "id": "a211-q19",
+     "tipo": "ce",
+     "enunciado": "O estupro é crime de ação pública incondicionada, de modo que o delegado pode instaurar o inquérito sem representação da vítima.",
+     "gabarito": "C",
+     "comentario": "Instaura de ofício.",
+     "dispositivo": "CPP, art. 5º, I; CP, art. 225",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-CE · Promotor · 2020 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q20",
+     "tipo": "ce",
+     "enunciado": "Do despacho que indeferir o requerimento de abertura de inquérito cabe recurso ao juiz criminal da comarca.",
+     "gabarito": "E",
+     "comentario": "O recurso é para o chefe de polícia.",
+     "dispositivo": "CPP, art. 5º, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-GO · Escrivão · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q21",
+     "tipo": "ce",
+     "enunciado": "É de seis meses o prazo para o ministro da Justiça requisitar a instauração de inquérito, sob pena de decadência.",
+     "gabarito": "E",
+     "comentario": "A requisição não tem prazo decadencial; os seis meses são da representação.",
+     "dispositivo": "CPP, art. 38",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPU · Analista · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q22",
+     "tipo": "ce",
+     "enunciado": "Para instaurar inquérito contra deputado federal, é necessária autorização prévia da Câmara dos Deputados.",
+     "gabarito": "E",
+     "comentario": "A autorização é do tribunal competente para julgar, no caso o STF.",
+     "dispositivo": "CF, art. 102, I, \"b\"",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Delegado · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q23",
+     "tipo": "ce",
+     "enunciado": "Ainda que a ação seja pública incondicionada, o inquérito não pode ser instaurado só porque o fato foi divulgado pela imprensa.",
+     "gabarito": "E",
+     "comentario": "A autoridade age de ofício ao saber do crime, inclusive pela mídia.",
+     "dispositivo": "CPP, art. 5º, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-AL · Analista · 2021 (adaptada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a211-b5",
+   "titulo": "Notícia do crime e denúncia anônima",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, art. 5º, § 3º; CF, art. 5º, IV",
+    "texto": "CPP, art. 5º, § 3º Qualquer pessoa do povo que tiver conhecimento da existência de infração penal em que caiba ação pública poderá, verbalmente ou por escrito, comunicá-la à autoridade policial, e esta, verificada a procedência das informações, mandará instaurar inquérito."
+   },
+   "explicacao": "**Notitia criminis** é o conhecimento do crime pela autoridade:\n- **espontânea** (imediata): descobre na própria atividade;\n- **provocada** (mediata): chega por expediente (requerimento, requisição);\n- **coercitiva:** vem com o **preso em flagrante**.\n\n**Delatio criminis:**\n- **simples:** qualquer pessoa comunica (§ 3º), e o delegado **verifica** antes;\n- **postulatória:** a vítima comunica e **pede** a instauração;\n- **inqualificada:** a **denúncia anônima**.\n\n**Denúncia anônima:** **Sozinha não basta** para instaurar inquérito nem para medida invasiva. Primeiro, **verificação preliminar**. Exceção: quando o próprio escrito anônimo é o **corpo do delito** (uma carta com ameaça).\n\n**Na pista:** A denúncia anônima serve para **direcionar a atenção**. Para abordar, buscar ou entrar, é preciso confirmar com fatos (reveja a Aula 10).",
+   "resumo": [
+    "Espontânea, provocada e coercitiva.",
+    "Qualquer do povo pode comunicar.",
+    "Anônima exige verificação prévia.",
+    "Vale direto quando é o corpo do delito."
+   ],
+   "macete": "ANÔNIMA: primeiro CONFERE, depois instaura.",
+   "pegadinhas": [
+    "Dizer que a denúncia anônima é proibida e deve ser ignorada.",
+    "Dizer que ela basta para instaurar o inquérito.",
+    "Trocar notícia espontânea por provocada."
+   ],
+   "questoes": [
+    {
+     "id": "a211-q24",
+     "tipo": "ce",
+     "enunciado": "Com base em denúncia anônima, a autoridade policial pode, independentemente de apuração prévia, instaurar inquérito com fundamento exclusivo nela.",
+     "gabarito": "E",
+     "comentario": "É preciso verificar antes.",
+     "dispositivo": "CPP, art. 5º, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RJ · Delegado · 2022"
+     }
+    },
+    {
+     "id": "a211-q25",
+     "tipo": "ce",
+     "enunciado": "Antônio comunicou por escrito um homicídio que presenciou. Antes de instaurar o inquérito, a autoridade deve verificar a procedência das informações.",
+     "gabarito": "C",
+     "comentario": "Art. 5º, § 3º.",
+     "dispositivo": "CPP, art. 5º, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-AL · Soldado · 2017 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q26",
+     "tipo": "ce",
+     "enunciado": "É vedada a instauração de inquérito com base unicamente em denúncia anônima, salvo quando ela própria constituir o corpo de delito.",
+     "gabarito": "C",
+     "comentario": "É a orientação dos tribunais.",
+     "dispositivo": "CF, art. 5º, IV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Delegado · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q27",
+     "tipo": "ce",
+     "enunciado": "Delegado recebeu denúncia anônima, instaurou de imediato o inquérito e pediu interceptação telefônica. Agiu corretamente, pelo princípio da moralidade.",
+     "gabarito": "E",
+     "comentario": "Antes é preciso apurar a procedência.",
+     "dispositivo": "STF, jurisprudência sobre delação apócrifa",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Delegado · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q28",
+     "tipo": "ce",
+     "enunciado": "A notícia do crime é chamada direta quando a própria vítima procura a polícia e comunica o fato.",
+     "gabarito": "E",
+     "comentario": "Essa é a provocada; a direta ocorre quando a autoridade descobre sozinha.",
+     "dispositivo": "CPP, art. 5º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-GO · Escrivão · 2016 (adaptada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a211-b6",
+   "titulo": "Primeiras providências: o art. 6º",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 6º e 7º",
+    "texto": "CPP, art. 6º Logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá:\nI - dirigir-se ao local, providenciando para que não se alterem o estado e conservação das coisas, até a chegada dos peritos criminais;\nII - apreender os objetos que tiverem relação com o fato, após liberados pelos peritos criminais;\nIII - colher todas as provas que servirem para o esclarecimento do fato e suas circunstâncias;\nIV - ouvir o ofendido;\n[...]\n\nCPP, art. 7º Para verificar a possibilidade de haver a infração sido praticada de determinado modo, a autoridade policial poderá proceder à reprodução simulada dos fatos, desde que esta não contrarie a moralidade ou a ordem pública."
+   },
+   "explicacao": "**O roteiro da autoridade (art. 6º):**\n1. ir ao **local** e preservar até os **peritos**;\n2. apreender os objetos **depois de liberados** pelos peritos;\n3. colher as provas;\n4. ouvir o **ofendido**;\n5. ouvir o **indiciado**, com o termo assinado por **duas testemunhas** da leitura;\n6. reconhecimentos e acareações;\n7. exame de corpo de delito e perícias;\n8. identificação datiloscópica, se possível, e antecedentes;\n9. vida pregressa;\n10. **filhos**: idades, deficiência e responsável.\n\n**Reprodução simulada (art. 7º):** Pode, **sem ordem judicial**, desde que não ofenda a **moralidade** ou a **ordem pública**. O investigado **não é obrigado** a participar.\n\n**Quem chega primeiro ao local** (muitas vezes a PRF) já deve **isolar e preservar**: reveja cadeia de custódia na Aula 7.",
+   "resumo": [
+    "Preservar o local até os peritos.",
+    "Apreender depois da liberação pela perícia.",
+    "Ouvir ofendido e indiciado.",
+    "Reprodução simulada tem limite na moral e na ordem pública."
+   ],
+   "macete": "PRESERVA, PERÍCIA, depois APREENDE.",
+   "pegadinhas": [
+    "Dizer que os objetos são apreendidos antes dos peritos.",
+    "Dizer que os instrumentos do crime são devolvidos após a perícia do local.",
+    "Dizer que a reprodução simulada depende de ordem judicial."
+   ],
+   "questoes": [
+    {
+     "id": "a211-q29",
+     "tipo": "me",
+     "enunciado": "Ao tomar conhecimento da infração penal, a autoridade policial deverá:",
+     "gabarito": "C",
+     "comentario": "Art. 6º, I e II.",
+     "dispositivo": "CPP, art. 6º, I e II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Delegado · 2024 (adaptada)"
+     },
+     "opcoes": [
+      "dirigir-se ao local e providenciar que as coisas não se alterem após o término da perícia.",
+      "oficiar o juiz das garantias antes de qualquer diligência.",
+      "dirigir-se ao local, preservar o estado das coisas até a chegada dos peritos e apreender os objetos relacionados após liberados por eles.",
+      "recolher os objetos e liberar o local para a perícia.",
+      "fazer de imediato a reprodução simulada."
+     ]
+    },
+    {
+     "id": "a211-q30",
+     "tipo": "ce",
+     "enunciado": "Concluída a perícia do local, o delegado deve devolver ao proprietário os instrumentos do crime e os demais objetos.",
+     "gabarito": "E",
+     "comentario": "Liberados pelos peritos, os objetos relacionados são apreendidos.",
+     "dispositivo": "CPP, art. 6º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Polícia Científica · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q31",
+     "tipo": "ce",
+     "enunciado": "A autoridade deverá determinar, se for o caso, as perícias necessárias e proceder a acareações.",
+     "gabarito": "C",
+     "comentario": "Art. 6º, VI e VII.",
+     "dispositivo": "CPP, art. 6º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Agente · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q32",
+     "tipo": "ce",
+     "enunciado": "O indiciado ouvido no inquérito terá o termo assinado por duas testemunhas que lhe tenham ouvido a leitura.",
+     "gabarito": "C",
+     "comentario": "Art. 6º, V.",
+     "dispositivo": "CPP, art. 6º, V",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLC-AL · Perito · 2023 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q33",
+     "tipo": "ce",
+     "enunciado": "A reprodução simulada dos fatos só pode ser feita com autorização judicial.",
+     "gabarito": "E",
+     "comentario": "Não exige; o limite é a moralidade e a ordem pública.",
+     "dispositivo": "CPP, art. 7º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Escrivão · 2024 (adaptada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a211-b7",
+   "titulo": "Dados cadastrais e localização: arts. 13-A e 13-B",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CPP, arts. 13-A e 13-B; STF, ADI 5.642",
+    "texto": "CPP, art. 13-A. Nos crimes previstos nos arts. 148, 149 e 149-A, no § 3º do art. 158 e no art. 159 do [Código Penal], e no art. 239 [do ECA], o membro do Ministério Público ou o delegado de polícia poderá requisitar, de quaisquer órgãos do poder público ou de empresas da iniciativa privada, dados e informações cadastrais da vítima ou de suspeitos.\n\nCPP, art. 13-B, § 4º Não havendo manifestação judicial no prazo de 12 (doze) horas, a autoridade competente requisitará às empresas [...] que disponibilizem imediatamente os meios técnicos adequados [...], com imediata comunicação ao juiz."
+   },
+   "explicacao": "**Quais crimes:** Cárcere privado, redução a condição análoga à de escravo, **tráfico de pessoas**, **sequestro-relâmpago**, **extorsão mediante sequestro** e envio ilegal de criança ao exterior.\n\n**Art. 13-A, dados cadastrais:** Delegado ou MP **requisitam direto**, **sem juiz**, atendimento em **24 horas**.\n\n**Art. 13-B, localização** (sinal do celular):\n- em regra, **com autorização judicial**;\n- juiz calado por **12 horas**: requisita direto e **comunica**;\n- **não** dá acesso ao **conteúdo** de ligações e mensagens;\n- até **30 dias**, renovável **uma vez**; além disso, ordem judicial;\n- inquérito em até **72 horas** do registro da ocorrência.\n\nO **STF** declarou os dois artigos **constitucionais** (ADI 5.642, 2024), para os crimes dessa lista.",
+   "resumo": [
+    "Cadastro: sem juiz, em 24 horas.",
+    "Localização: com juiz; 12 horas de silêncio liberam.",
+    "Sem acesso ao conteúdo.",
+    "STF: constitucionais."
+   ],
+   "macete": "CADASTRO direto; SINAL com juiz (ou 12 horas).",
+   "pegadinhas": [
+    "Dizer que a localização dispensa ordem judicial desde o início.",
+    "Dizer que o art. 13-B permite ouvir as conversas.",
+    "Trocar 24 horas (cadastro) por 12 horas (silêncio do juiz)."
+   ],
+   "questoes": [
+    {
+     "id": "a211-q34",
+     "tipo": "me",
+     "enunciado": "No curso de inquérito sobre tráfico de pessoas, é preciso obter informações cadastrais do investigado guardadas por empresa privada. Nesse caso:",
+     "gabarito": "B",
+     "comentario": "É o art. 13-A.",
+     "dispositivo": "CPP, art. 13-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Agente · 2024 (adaptada)"
+     },
+     "opcoes": [
+      "só o MP pode requisitar, com autorização judicial.",
+      "o delegado e o MP podem requisitar diretamente à empresa, que tem 24 horas para atender.",
+      "só o delegado pode requisitar, com autorização judicial.",
+      "ambos podem requisitar, com autorização judicial.",
+      "o delegado depende de autorização judicial; o MP, não."
+     ]
+    },
+    {
+     "id": "a211-q35",
+     "tipo": "ce",
+     "enunciado": "O delegado pode requisitar, sem autorização judicial, dados cadastrais de suspeito de extorsão mediante sequestro.",
+     "gabarito": "C",
+     "comentario": "O art. 159 do CP está na lista.",
+     "dispositivo": "CPP, art. 13-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-AL · Delegado · 2023"
+     }
+    },
+    {
+     "id": "a211-q36",
+     "tipo": "ce",
+     "enunciado": "Para a repressão do tráfico de pessoas, o MP pode requisitar diretamente às operadoras os sinais de localização da vítima, sem autorização judicial.",
+     "gabarito": "E",
+     "comentario": "O art. 13-B exige autorização; só após 12 horas sem resposta é que se requisita direto.",
+     "dispositivo": "CPP, art. 13-B",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · 2023 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q37",
+     "tipo": "ce",
+     "enunciado": "O acesso ao sinal previsto no art. 13-B permite conhecer o conteúdo das comunicações do suspeito.",
+     "gabarito": "E",
+     "comentario": "O conteúdo depende de autorização judicial própria.",
+     "dispositivo": "CPP, art. 13-B, § 2º, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a211-q38",
+     "tipo": "ce",
+     "enunciado": "Segundo o STF, os arts. 13-A e 13-B do CPP são constitucionais.",
+     "gabarito": "C",
+     "comentario": "ADI 5.642.",
+     "dispositivo": "STF, ADI 5.642",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a211-b8",
+   "titulo": "Defesa, sigilo e indiciamento",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 14, 14-A, 20 e 21; SV 14; Lei 12.830/2013",
+    "texto": "Súmula Vinculante 14: É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.\n\nCPP, art. 14. O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade."
+   },
+   "explicacao": "**Pedidos (art. 14):** Vítima e indiciado **requerem**; o delegado **decide**. Já a **requisição** do MP é **obrigatória**.\n\n**Sigilo e advogado (SV 14):** O defensor vê **tudo o que já está documentado**. **Não** vê diligência **em andamento** (uma interceptação que ainda corre, por exemplo).\n\n**Agente de segurança investigado (art. 14-A):** Por uso de **força letal** no serviço:\n- é **citado** da investigação e tem **48 horas** para constituir defensor;\n- se não o fizer, a **instituição** é intimada a indicar um em 48 horas.\nVale para os órgãos do **art. 144**, o que **inclui a PRF**.\n\n**Indiciamento:** É **privativo do delegado**, por ato **fundamentado** (Lei 12.830, art. 2º, § 6º). Só **na investigação**: recebida a denúncia, não se indicia mais. Não vira anotação em atestado (art. 20, parágrafo único).\n\n**Incomunicabilidade (art. 21):** O texto fala em até 3 dias, mas o entendimento é que a **Constituição não a recepcionou**.\n\n**Menor de 18** não é indiciado: responde pelo ECA.",
+   "resumo": [
+    "Requerimento: delegado decide. Requisição: cumpre.",
+    "Defensor acessa o que já foi documentado.",
+    "Força letal: defensor em 48 horas (art. 14-A).",
+    "Indiciamento é privativo do delegado."
+   ],
+   "macete": "DOCUMENTADO, o advogado VÊ; em ANDAMENTO, não.",
+   "pegadinhas": [
+    "Dizer que o defensor tem acesso também às diligências em curso.",
+    "Dizer que o MP ou o juiz podem indiciar.",
+    "Dizer que o delegado é obrigado a fazer a diligência requerida pela vítima."
+   ],
+   "questoes": [
+    {
+     "id": "a211-q39",
+     "tipo": "ce",
+     "enunciado": "O investigado deve ter acesso aos elementos já documentados no inquérito, ressalvadas as diligências em andamento cuja eficácia dependa do sigilo.",
+     "gabarito": "C",
+     "comentario": "É a SV 14.",
+     "dispositivo": "STF, SV 14",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RJ · Delegado · 2022 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q40",
+     "tipo": "ce",
+     "enunciado": "É direito do defensor ter acesso inclusive às interceptações telefônicas em curso e ainda não documentadas.",
+     "gabarito": "E",
+     "comentario": "A SV 14 alcança só o que já está documentado.",
+     "dispositivo": "STF, SV 14",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SE · Notarial · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q41",
+     "tipo": "ce",
+     "enunciado": "A autoridade policial pode, fundamentadamente, recusar diligência requisitada pelo Ministério Público por considerá-la inconveniente.",
+     "gabarito": "E",
+     "comentario": "Requisição se cumpre, salvo ilegalidade; o juízo do art. 14 é para requerimentos.",
+     "dispositivo": "CPP, arts. 13, II, e 14",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-RJ · Delegado · 2022 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q42",
+     "tipo": "ce",
+     "enunciado": "O indiciamento pode ser feito pela autoridade policial depois de oferecida e recebida a denúncia.",
+     "gabarito": "E",
+     "comentario": "É ato da fase de investigação.",
+     "dispositivo": "Lei 12.830/2013, art. 2º, § 6º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Delegado · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q43",
+     "tipo": "ce",
+     "enunciado": "O policial militar investigado em inquérito sobre uso de força letal no exercício profissional poderá constituir defensor.",
+     "gabarito": "C",
+     "comentario": "Art. 14-A.",
+     "dispositivo": "CPP, art. 14-A",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · 2023 (adaptada)"
+     }
+    },
+    {
+     "id": "a211-q44",
+     "tipo": "ce",
+     "enunciado": "O indiciamento autoriza divulgar o andamento das investigações e anotar o fato no atestado de antecedentes.",
+     "gabarito": "E",
+     "comentario": "O sigilo permanece, e o atestado não menciona inquéritos.",
+     "dispositivo": "CPP, art. 20",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Câmara dos Deputados · Policial Legislativo · 2014 (adaptada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a211-b9",
+   "titulo": "Investigação pelo MP e juiz das garantias",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "STF, ADIs 2.943, 3.309 e 3.318; CPP, art. 3º-B",
+    "texto": "STF, ADIs 2.943, 3.309 e 3.318, tese 1: O Ministério Público dispõe de atribuição concorrente para promover, por autoridade própria, e por prazo razoável, investigações de natureza penal, desde que respeitados os direitos e garantias que assistem a qualquer indiciado ou a qualquer pessoa sob investigação do Estado.\n\nCPP, art. 3º-B. O juiz das garantias é responsável pelo controle da legalidade da investigação criminal e pela salvaguarda dos direitos individuais cuja franquia tenha sido reservada à autorização prévia do Poder Judiciário [...]."
+   },
+   "explicacao": "**O MP pode investigar** (STF, 2024), em **concorrência** com a polícia, por **procedimento próprio**, desde que:\n- **comunique o juiz** na abertura e no encerramento;\n- siga os **mesmos prazos** do inquérito; para prorrogar, **autorização judicial**;\n- aplique o **art. 18** (reabrir só com prova nova);\n- respeite a SV 14 e a reserva de jurisdição.\n\nQuando houver suspeita contra **agente de segurança**, ou **morte ou ferimento grave** por arma de fogo de agente, a instauração pelo MP deve ser **motivada**, e a recusa também.\n\n**Juiz das garantias** (art. 3º-B; o STF o considerou obrigatório em 2023):\n- atua **na investigação**: controla a legalidade, recebe o flagrante, decide cautelares e é **informado** de toda investigação;\n- sua competência vai **até o oferecimento da denúncia**; depois, o **juiz da instrução**;\n- **não** atua no **Júri** nem na **violência doméstica**.",
+   "resumo": [
+    "MP investiga por procedimento próprio, sob controle judicial.",
+    "Comunica abertura e encerramento ao juiz.",
+    "Juiz das garantias atua até o oferecimento da denúncia.",
+    "Fora: Júri e violência doméstica."
+   ],
+   "macete": "MP INVESTIGA, mas não PRESIDE inquérito.",
+   "pegadinhas": [
+    "Dizer que o MP não pode investigar.",
+    "Dizer que o juiz das garantias atua até a sentença.",
+    "Dizer que o juiz das garantias atua no Júri."
+   ],
+   "questoes": [
+    {
+     "id": "a211-q45",
+     "tipo": "ce",
+     "enunciado": "Segundo o STF, o Ministério Público dispõe de atribuição concorrente para promover, por autoridade própria, investigações de natureza penal.",
+     "gabarito": "C",
+     "comentario": "É a tese 1.",
+     "dispositivo": "STF, ADIs 2.943, 3.309 e 3.318",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a211-q46",
+     "tipo": "ce",
+     "enunciado": "Ao abrir procedimento investigatório criminal, o MP está dispensado de comunicar o juiz.",
+     "gabarito": "E",
+     "comentario": "A comunicação da abertura e do encerramento é exigida.",
+     "dispositivo": "STF, ADIs 2.943, 3.309 e 3.318",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a211-q47",
+     "tipo": "ce",
+     "enunciado": "A competência do juiz das garantias termina com o oferecimento da denúncia.",
+     "gabarito": "C",
+     "comentario": "Foi o que o STF decidiu ao interpretar a lei.",
+     "dispositivo": "STF, ADIs 6.298, 6.299, 6.300 e 6.305",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a211-q48",
+     "tipo": "ce",
+     "enunciado": "O juiz das garantias atua também nos processos de competência do Tribunal do Júri.",
+     "gabarito": "E",
+     "comentario": "Júri e violência doméstica ficaram de fora.",
+     "dispositivo": "STF, ADIs 6.298, 6.299, 6.300 e 6.305",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

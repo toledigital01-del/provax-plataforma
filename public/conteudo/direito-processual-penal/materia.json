@@ -109,7 +109,7 @@
      "numero": 11,
      "titulo": "Inquérito policial e diligências investigatórias",
      "peso": 5,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-12",
@@ -195,6 +195,12 @@
    "arquivo": "aula-10.json",
    "numero": 10,
    "titulo": "Busca e apreensão"
+  },
+  {
+   "id": "aula-11",
+   "arquivo": "aula-11.json",
+   "numero": 11,
+   "titulo": "Inquérito policial e diligências investigatórias"
   }
  ]
 }

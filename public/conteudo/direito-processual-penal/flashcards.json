@@ -56,6 +56,10 @@
   {
    "id": "busca",
    "nome": "Busca e apreensão"
+  },
+  {
+   "id": "inquerito",
+   "nome": "Inquérito policial"
   }
  ],
  "cartoes": [
@@ -1507,6 +1511,114 @@
    "aula": "aula-10",
    "bloco": 8,
    "fonte": "Aula 10 · Celular apreendido e escritório de advogado"
+  },
+  {
+   "id": "c7162",
+   "tema": "inquerito",
+   "p": "Quem preside o inquérito policial?",
+   "r": "O delegado de polícia. O MP não preside inquérito.",
+   "aula": "aula-11",
+   "bloco": 1,
+   "fonte": "Aula 11 · O que é o inquérito e quem o conduz"
+  },
+  {
+   "id": "c7163",
+   "tema": "inquerito",
+   "p": "Oficiosidade × oficialidade?",
+   "r": "Oficiosidade: instaura de ofício. Oficialidade: conduzido por órgão do Estado.",
+   "aula": "aula-11",
+   "bloco": 2,
+   "fonte": "Aula 11 · As características que a banca cobra"
+  },
+  {
+   "id": "c7164",
+   "tema": "inquerito",
+   "p": "O delegado pode arquivar o inquérito?",
+   "r": "Não (art. 17).",
+   "aula": "aula-11",
+   "bloco": 2,
+   "fonte": "Aula 11 · As características que a banca cobra"
+  },
+  {
+   "id": "c7165",
+   "tema": "inquerito",
+   "p": "O juiz pode condenar só com o inquérito?",
+   "r": "Não, salvo provas cautelares, não repetíveis e antecipadas. Absolver, pode.",
+   "aula": "aula-11",
+   "bloco": 3,
+   "fonte": "Aula 11 · Quanto vale o que está no inquérito"
+  },
+  {
+   "id": "c7166",
+   "tema": "inquerito",
+   "p": "Recurso contra o indeferimento de abertura de inquérito?",
+   "r": "Para o chefe de polícia (art. 5º, § 2º).",
+   "aula": "aula-11",
+   "bloco": 4,
+   "fonte": "Aula 11 · Como o inquérito começa"
+  },
+  {
+   "id": "c7167",
+   "tema": "inquerito",
+   "p": "Denúncia anônima basta para instaurar inquérito?",
+   "r": "Não: exige verificação preliminar, salvo quando é o próprio corpo de delito.",
+   "aula": "aula-11",
+   "bloco": 5,
+   "fonte": "Aula 11 · Notícia do crime e denúncia anônima"
+  },
+  {
+   "id": "c7168",
+   "tema": "inquerito",
+   "p": "Quando apreender os objetos no local do crime?",
+   "r": "Depois de liberados pelos peritos (art. 6º, II).",
+   "aula": "aula-11",
+   "bloco": 6,
+   "fonte": "Aula 11 · Primeiras providências: o art. 6º"
+  },
+  {
+   "id": "c7169",
+   "tema": "inquerito",
+   "p": "Prazos dos arts. 13-A e 13-B?",
+   "r": "Cadastro: 24 h para atender. Localização: juiz tem 12 h; sinal até 30 dias, renovável uma vez.",
+   "aula": "aula-11",
+   "bloco": 7,
+   "fonte": "Aula 11 · Dados cadastrais e localização: arts. 13-A e 13-B"
+  },
+  {
+   "id": "c7170",
+   "tema": "inquerito",
+   "p": "O que o defensor acessa no inquérito?",
+   "r": "O que já está documentado (SV 14); não as diligências em andamento.",
+   "aula": "aula-11",
+   "bloco": 8,
+   "fonte": "Aula 11 · Defesa, sigilo e indiciamento"
+  },
+  {
+   "id": "c7171",
+   "tema": "inquerito",
+   "p": "Quem indicia?",
+   "r": "Só o delegado, por ato fundamentado.",
+   "aula": "aula-11",
+   "bloco": 8,
+   "fonte": "Aula 11 · Defesa, sigilo e indiciamento"
+  },
+  {
+   "id": "c7172",
+   "tema": "inquerito",
+   "p": "O que garante o art. 14-A?",
+   "r": "Defensor para agente de segurança investigado por uso de força letal; 48 horas para constituir.",
+   "aula": "aula-11",
+   "bloco": 8,
+   "fonte": "Aula 11 · Defesa, sigilo e indiciamento"
+  },
+  {
+   "id": "c7173",
+   "tema": "inquerito",
+   "p": "Até quando atua o juiz das garantias?",
+   "r": "Até o oferecimento da denúncia; fora Júri e violência doméstica.",
+   "aula": "aula-11",
+   "bloco": 9,
+   "fonte": "Aula 11 · Investigação pelo MP e juiz das garantias"
   }
  ]
 }
