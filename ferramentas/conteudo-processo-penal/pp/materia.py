@@ -26,7 +26,7 @@ plano = [
         (13, 'Prisão: conceito, espécies, mandado e cumprimento', 4),
         (14, 'Prisão em flagrante', 5)]),
 ]
-prontas = {1, 2, 3, 4, 5, 6, 7, 8}
+prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direito-processual-penal', 'nome': 'Direito Processual Penal',
@@ -189,8 +189,23 @@ c('interrogatorio', 8, 7, 'O ofendido pode ser conduzido?', 'Sim, se faltar sem 
 c('interrogatorio', 8, 8, 'Escuta especializada × depoimento especial?', 'Escuta: rede de proteção. Depoimento especial: autoridade policial ou judiciária.')
 c('interrogatorio', 8, 8, 'Quando o depoimento especial é prova antecipada?', 'Criança com menos de 7 anos ou violência sexual (Lei 13.431, art. 11, § 1º).')
 
+c('testemunhas', 9, 1, 'A testemunha pode levar o depoimento escrito?', 'Não. O depoimento é oral, com breve consulta a apontamentos (art. 204).')
+c('testemunhas', 9, 2, 'Quem não presta compromisso?', 'Doentes e deficientes mentais, menores de 14 anos e os parentes do art. 206.')
+c('testemunhas', 9, 2, 'Quem é proibido de depor?', 'Quem deve guardar segredo pela função ou profissão, salvo se liberado e quiser (art. 207).')
+c('testemunhas', 9, 3, 'Até quando se pode contraditar a testemunha?', 'Antes de iniciado o depoimento (art. 214).')
+c('testemunhas', 9, 3, 'Quantas testemunhas no ordinário e no sumário?', '8 no ordinário e 5 no sumário, para cada lado.')
+c('testemunhas', 9, 4, 'Quem pode depor por escrito?', 'Presidente e Vice da República e presidentes do Senado, da Câmara e do STF.')
+c('testemunhas', 9, 5, 'Primeiro passo do reconhecimento de pessoa?', 'O reconhecedor descreve a pessoa antes de vê-la (art. 226, I).')
+c('testemunhas', 9, 5, 'Quem assina o auto de reconhecimento?', 'A autoridade, o reconhecedor e duas testemunhas presenciais.')
+c('testemunhas', 9, 6, 'Reconhecimento irregular serve para decretar preventiva?', 'Não (STJ, Tema 1.258).')
+c('testemunhas', 9, 6, 'Dá para consertar um reconhecimento viciado repetindo o ato?', 'Não: para o STJ, é prova irrepetível.')
+c('testemunhas', 9, 7, 'Entre quem cabe acareação?', 'Acusados, testemunhas e ofendidos, entre si, quando divergirem sobre fato relevante.')
+c('testemunhas', 9, 8, 'Quando se podem juntar documentos?', 'Em qualquer fase; para o plenário do Júri, 3 dias úteis antes.')
+c('testemunhas', 9, 8, 'O destinatário pode usar a carta particular no processo?', 'Sim, para defender direito seu, mesmo sem consentimento do remetente.')
+c('testemunhas', 9, 9, 'O que é indício (art. 239)?', 'Circunstância conhecida e provada que, por indução, leva a concluir outra.')
+
 aulas = {n: ler(n) for n in prontas}
-temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido')]
+temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido'), ('testemunhas', 'Testemunhas e outros meios de prova')]
 cartoes = [{'id': f'c7{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})

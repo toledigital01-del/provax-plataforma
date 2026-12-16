@@ -88,7 +88,7 @@
      "numero": 9,
      "titulo": "Testemunhas, reconhecimento, acareação, documentos e indícios",
      "peso": 3,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-10",
@@ -183,6 +183,12 @@
    "arquivo": "aula-08.json",
    "numero": 8,
    "titulo": "Interrogatório, confissão e ofendido"
+  },
+  {
+   "id": "aula-09",
+   "arquivo": "aula-09.json",
+   "numero": 9,
+   "titulo": "Testemunhas, reconhecimento, acareação, documentos e indícios"
   }
  ]
 }

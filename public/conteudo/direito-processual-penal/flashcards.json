@@ -48,6 +48,10 @@
   {
    "id": "interrogatorio",
    "nome": "Interrogatório, confissão e ofendido"
+  },
+  {
+   "id": "testemunhas",
+   "nome": "Testemunhas e outros meios de prova"
   }
  ],
  "cartoes": [
@@ -1265,6 +1269,132 @@
    "aula": "aula-08",
    "bloco": 8,
    "fonte": "Aula 8 · Proteção da vítima: revitimização e depoimento especial"
+  },
+  {
+   "id": "c7136",
+   "tema": "testemunhas",
+   "p": "A testemunha pode levar o depoimento escrito?",
+   "r": "Não. O depoimento é oral, com breve consulta a apontamentos (art. 204).",
+   "aula": "aula-09",
+   "bloco": 1,
+   "fonte": "Aula 9 · Testemunha: quem pode ser e como depõe"
+  },
+  {
+   "id": "c7137",
+   "tema": "testemunhas",
+   "p": "Quem não presta compromisso?",
+   "r": "Doentes e deficientes mentais, menores de 14 anos e os parentes do art. 206.",
+   "aula": "aula-09",
+   "bloco": 2,
+   "fonte": "Aula 9 · Quem pode recusar, quem é proibido e quem não jura"
+  },
+  {
+   "id": "c7138",
+   "tema": "testemunhas",
+   "p": "Quem é proibido de depor?",
+   "r": "Quem deve guardar segredo pela função ou profissão, salvo se liberado e quiser (art. 207).",
+   "aula": "aula-09",
+   "bloco": 2,
+   "fonte": "Aula 9 · Quem pode recusar, quem é proibido e quem não jura"
+  },
+  {
+   "id": "c7139",
+   "tema": "testemunhas",
+   "p": "Até quando se pode contraditar a testemunha?",
+   "r": "Antes de iniciado o depoimento (art. 214).",
+   "aula": "aula-09",
+   "bloco": 3,
+   "fonte": "Aula 9 · A audiência: perguntas, contradita, réu na sala e número"
+  },
+  {
+   "id": "c7140",
+   "tema": "testemunhas",
+   "p": "Quantas testemunhas no ordinário e no sumário?",
+   "r": "8 no ordinário e 5 no sumário, para cada lado.",
+   "aula": "aula-09",
+   "bloco": 3,
+   "fonte": "Aula 9 · A audiência: perguntas, contradita, réu na sala e número"
+  },
+  {
+   "id": "c7141",
+   "tema": "testemunhas",
+   "p": "Quem pode depor por escrito?",
+   "r": "Presidente e Vice da República e presidentes do Senado, da Câmara e do STF.",
+   "aula": "aula-09",
+   "bloco": 4,
+   "fonte": "Aula 9 · Comparecimento, autoridades, precatória e prova antecipada"
+  },
+  {
+   "id": "c7142",
+   "tema": "testemunhas",
+   "p": "Primeiro passo do reconhecimento de pessoa?",
+   "r": "O reconhecedor descreve a pessoa antes de vê-la (art. 226, I).",
+   "aula": "aula-09",
+   "bloco": 5,
+   "fonte": "Aula 9 · Reconhecimento: o passo a passo do art. 226"
+  },
+  {
+   "id": "c7143",
+   "tema": "testemunhas",
+   "p": "Quem assina o auto de reconhecimento?",
+   "r": "A autoridade, o reconhecedor e duas testemunhas presenciais.",
+   "aula": "aula-09",
+   "bloco": 5,
+   "fonte": "Aula 9 · Reconhecimento: o passo a passo do art. 226"
+  },
+  {
+   "id": "c7144",
+   "tema": "testemunhas",
+   "p": "Reconhecimento irregular serve para decretar preventiva?",
+   "r": "Não (STJ, Tema 1.258).",
+   "aula": "aula-09",
+   "bloco": 6,
+   "fonte": "Aula 9 · Reconhecimento na jurisprudência: o que o STJ exige"
+  },
+  {
+   "id": "c7145",
+   "tema": "testemunhas",
+   "p": "Dá para consertar um reconhecimento viciado repetindo o ato?",
+   "r": "Não: para o STJ, é prova irrepetível.",
+   "aula": "aula-09",
+   "bloco": 6,
+   "fonte": "Aula 9 · Reconhecimento na jurisprudência: o que o STJ exige"
+  },
+  {
+   "id": "c7146",
+   "tema": "testemunhas",
+   "p": "Entre quem cabe acareação?",
+   "r": "Acusados, testemunhas e ofendidos, entre si, quando divergirem sobre fato relevante.",
+   "aula": "aula-09",
+   "bloco": 7,
+   "fonte": "Aula 9 · Acareação"
+  },
+  {
+   "id": "c7147",
+   "tema": "testemunhas",
+   "p": "Quando se podem juntar documentos?",
+   "r": "Em qualquer fase; para o plenário do Júri, 3 dias úteis antes.",
+   "aula": "aula-09",
+   "bloco": 8,
+   "fonte": "Aula 9 · Prova documental"
+  },
+  {
+   "id": "c7148",
+   "tema": "testemunhas",
+   "p": "O destinatário pode usar a carta particular no processo?",
+   "r": "Sim, para defender direito seu, mesmo sem consentimento do remetente.",
+   "aula": "aula-09",
+   "bloco": 8,
+   "fonte": "Aula 9 · Prova documental"
+  },
+  {
+   "id": "c7149",
+   "tema": "testemunhas",
+   "p": "O que é indício (art. 239)?",
+   "r": "Circunstância conhecida e provada que, por indução, leva a concluir outra.",
+   "aula": "aula-09",
+   "bloco": 9,
+   "fonte": "Aula 9 · Indícios e presunções"
   }
  ]
 }

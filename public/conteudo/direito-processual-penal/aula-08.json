@@ -121,7 +121,7 @@
     "artigo": "CF, art. 5º, LXIII; CPP, arts. 186 e 198; Lei 13.869/2019, arts. 15 e 18",
     "texto": "CPP, art. 186. Depois de devidamente qualificado e cientificado do inteiro teor da acusação, o acusado será informado pelo juiz, antes de iniciar o interrogatório, do seu direito de permanecer calado e de não responder perguntas que lhe forem formuladas.\nParágrafo único. O silêncio, que não importará em confissão, não poderá ser interpretado em prejuízo da defesa.\n\nCPP, art. 198. O silêncio do acusado não importará confissão, mas poderá constituir elemento para a formação do convencimento do juiz."
    },
-   "explicacao": "**O réu pode ficar calado**, no todo ou só em algumas perguntas. E precisa ser **avisado** disso antes.\n\n**Cuidado com o art. 198:** A parte final (\"poderá constituir elemento para o convencimento\") **não vale mais**. Ela bate de frente com a Constituição e com o art. 186, parágrafo único. O silêncio **não é confissão** e **não pesa contra a defesa**.\n\n**O silêncio não cobre tudo:** Vale para o **mérito**, não autoriza mentir sobre **quem você é**. Atribuir-se **falsa identidade** diante da polícia é **crime**, mesmo alegando autodefesa (Súmula 522 do STJ). Guarde esta: cai muito e acontece em abordagem.\n\n**Para o policial (Lei 13.869/2019, abuso de autoridade):**\n- **prosseguir o interrogatório** de quem decidiu ficar calado, ou de quem quer advogado e está sem ele: crime (art. 15, parágrafo único);\n- interrogar o preso **no repouso noturno**: crime, **salvo** se capturado em flagrante ou se, assistido, consentir (art. 18).\n\nO abuso de autoridade exige **finalidade específica**: prejudicar alguém, beneficiar a si ou a terceiro, capricho ou satisfação pessoal (art. 1º, § 1º).\n\n**Aviso na abordagem:** Se a falta do aviso do silêncio **na abordagem** torna a prova ilícita está em julgamento no STF (**Tema 1.185**), **suspenso** em abril de 2026, sem tese.",
+   "explicacao": "**O réu pode ficar calado**, no todo ou só em algumas perguntas. E precisa ser **avisado** disso antes.\n\n**Cuidado com o art. 198:** A parte final (\"poderá constituir elemento para o convencimento\") **não vale mais**. Ela bate de frente com a Constituição e com o art. 186, parágrafo único. O silêncio **não é confissão** e **não pesa contra a defesa**.\n\n**O silêncio não cobre tudo:** Vale para o **mérito**, não autoriza mentir sobre **quem você é**. Atribuir-se **falsa identidade** diante da polícia é **crime**, mesmo alegando autodefesa (Súmula 522 do STJ). É crime **formal**: consuma-se ao **dar o dado falso**, sem precisar de vantagem ou prejuízo (STJ, Tema 1.255). Guarde esta: cai muito e acontece em abordagem.\n\n**Para o policial (Lei 13.869/2019, abuso de autoridade):**\n- **prosseguir o interrogatório** de quem decidiu ficar calado, ou de quem quer advogado e está sem ele: crime (art. 15, parágrafo único);\n- interrogar o preso **no repouso noturno**: crime, **salvo** se capturado em flagrante ou se, assistido, consentir (art. 18).\n\nO abuso de autoridade exige **finalidade específica**: prejudicar alguém, beneficiar a si ou a terceiro, capricho ou satisfação pessoal (art. 1º, § 1º).\n\n**Aviso na abordagem:** Se a falta do aviso do silêncio **na abordagem** torna a prova ilícita está em julgamento no STF (**Tema 1.185**), **suspenso** em abril de 2026, sem tese.",
    "resumo": [
     "O réu deve ser avisado do direito de calar.",
     "Silêncio não é confissão nem pesa contra a defesa.",
@@ -415,18 +415,20 @@
     "artigo": "CPP, arts. 197, 199 e 200",
     "texto": "CPP, art. 197. O valor da confissão se aferirá pelos critérios adotados para os outros elementos de prova, e para a sua apreciação o juiz deverá confrontá-la com as demais provas do processo, verificando se entre ela e estas existe compatibilidade ou concordância.\n\nCPP, art. 199. A confissão, quando feita fora do interrogatório, será tomada por termo nos autos, observado o disposto no art. 195.\n\nCPP, art. 200. A confissão será divisível e retratável, sem prejuízo do livre convencimento do juiz, fundado no exame das provas em conjunto."
    },
-   "explicacao": "**Confissão** é o acusado admitir, contra si, o fato que lhe atribuem.\n\n**Ela não é a rainha das provas.** Vale como as outras e precisa **combinar** com o restante (art. 197). Sozinha, não supre o exame de corpo de delito (art. 158).\n\n**Duas características (art. 200):**\n- **divisível:** o juiz pode aceitar uma parte e rejeitar outra;\n- **retratável:** o réu pode voltar atrás, e o juiz ainda assim avalia o conjunto.\n\n**Espécies:**\n- **judicial** × **extrajudicial** (policial, por exemplo);\n- **simples** (só admite) × **qualificada** (admite, mas alega excludente, como legítima defesa);\n- **ficta:** **não existe** no processo penal. Silêncio e revelia **não** fazem o fato virar verdade.\n\n**Só a confissão do inquérito** não basta para condenar: falta o contraditório (art. 155).\n\n**Fora do interrogatório** também vale: é tomada **por termo** (art. 199).",
+   "explicacao": "**Confissão** é o acusado admitir, contra si, o fato que lhe atribuem.\n\n**Ela não é a rainha das provas.** Vale como as outras e precisa **combinar** com o restante (art. 197). Sozinha, não supre o exame de corpo de delito (art. 158).\n\n**Duas características (art. 200):**\n- **divisível:** o juiz pode aceitar uma parte e rejeitar outra;\n- **retratável:** o réu pode voltar atrás, e o juiz ainda assim avalia o conjunto.\n\n**Espécies:**\n- **judicial** × **extrajudicial** (policial, por exemplo);\n- **simples** (só admite) × **qualificada** (admite, mas alega excludente, como legítima defesa);\n- **ficta:** **não existe** no processo penal. Silêncio e revelia **não** fazem o fato virar verdade.\n\n**Só a confissão do inquérito** não basta para condenar: falta o contraditório (art. 155).\n\n**Fora do interrogatório** também vale: é tomada **por termo** (art. 199).\n\n**Confissão fora do processo (STJ, AREsp 2.123.334, de 2024):**\n- só é **admitida** se for **formal**, **documentada** e feita em **estabelecimento público e oficial**; o preso **não pode renunciar** a essas garantias;\n- sem isso, **não entra**, nem pela boca do policial que a ouviu;\n- mesmo admitida, serve para **buscar outras provas**, e **não** para fundamentar a condenação.\nA própria decisão vale para **fatos posteriores** à sua publicação (02/07/2024).\n\n**Na abordagem:** O que o suspeito \"confessa\" na rua não substitui a prova. Registre os fatos que você viu e apreendeu.",
    "resumo": [
     "Vale como qualquer prova e é confrontada com as demais.",
     "Divisível e retratável.",
     "Não existe confissão ficta.",
-    "Confissão policial sozinha não condena."
+    "Confissão policial sozinha não condena.",
+    "STJ: confissão extrajudicial só entra se formal, documentada e em local oficial."
    ],
    "macete": "Confissão se DIVIDE e se RETIRA; não REINA.",
    "pegadinhas": [
     "Dizer que a confissão tem valor superior às outras provas.",
     "Dizer que a revelia gera confissão ficta.",
-    "Dizer que a confissão fora do interrogatório não tem efeito."
+    "Dizer que a confissão fora do interrogatório não tem efeito.",
+    "Dizer que o policial pode levar ao processo a confissão informal ouvida na rua."
    ],
    "questoes": [
     {
@@ -507,6 +509,42 @@
       "origem": "inedita",
       "texto": "Inédita · Prova X"
      }
+    },
+    {
+     "id": "a208-q31",
+     "tipo": "ce",
+     "enunciado": "Para o STJ, a confissão extrajudicial só é admitida no processo se feita formalmente, de maneira documentada e dentro de estabelecimento público e oficial.",
+     "gabarito": "C",
+     "comentario": "É a primeira tese do AREsp 2.123.334.",
+     "dispositivo": "STJ, AREsp 2.123.334",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a208-q32",
+     "tipo": "ce",
+     "enunciado": "Segundo o STJ, a confissão informal ouvida pelo policial durante a abordagem pode ser levada ao processo pelo depoimento desse policial.",
+     "gabarito": "E",
+     "comentario": "É inadmissível, ainda que introduzida pelo testemunho de quem a ouviu (para fatos posteriores a 02/07/2024).",
+     "dispositivo": "STJ, AREsp 2.123.334",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a208-q33",
+     "tipo": "ce",
+     "enunciado": "Para o STJ, a confissão extrajudicial admissível pode orientar a busca de provas, mas não serve para fundamentar a sentença condenatória.",
+     "gabarito": "C",
+     "comentario": "É a segunda tese.",
+     "dispositivo": "STJ, AREsp 2.123.334",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
     }
    ]
   },
@@ -531,7 +569,7 @@
    ],
    "questoes": [
     {
-     "id": "a208-q31",
+     "id": "a208-q34",
      "tipo": "ce",
      "enunciado": "Segundo o STJ, a confissão possibilita a atenuação da pena mesmo que não tenha sido utilizada na formação do convencimento do julgador.",
      "gabarito": "C",
@@ -543,7 +581,7 @@
      }
     },
     {
-     "id": "a208-q32",
+     "id": "a208-q35",
      "tipo": "ce",
      "enunciado": "De acordo com o entendimento atual do STJ, a atenuante da confissão somente incide quando o juiz a utiliza como fundamento da condenação.",
      "gabarito": "E",
@@ -555,7 +593,7 @@
      }
     },
     {
-     "id": "a208-q33",
+     "id": "a208-q36",
      "tipo": "ce",
      "enunciado": "Mesmo havendo retratação, a atenuante pode ser aplicada se a confissão inicial tiver servido à apuração dos fatos.",
      "gabarito": "C",
@@ -567,7 +605,7 @@
      }
     },
     {
-     "id": "a208-q34",
+     "id": "a208-q37",
      "tipo": "ce",
      "enunciado": "No tráfico de drogas, o acusado que admite a posse para uso próprio e nega o tráfico tem direito à redução na mesma proporção da confissão plena.",
      "gabarito": "E",
@@ -603,7 +641,7 @@
    ],
    "questoes": [
     {
-     "id": "a208-q35",
+     "id": "a208-q38",
      "tipo": "ce",
      "enunciado": "A vítima que, intimada para ser ouvida, deixar de comparecer sem motivo justo não poderá ser conduzida à presença do juiz.",
      "gabarito": "E",
@@ -615,7 +653,7 @@
      }
     },
     {
-     "id": "a208-q36",
+     "id": "a208-q39",
      "tipo": "ce",
      "enunciado": "Caracteriza prova testemunhal a oitiva do ofendido perante a autoridade judiciária, em depoimento prestado oralmente.",
      "gabarito": "E",
@@ -627,7 +665,7 @@
      }
     },
     {
-     "id": "a208-q37",
+     "id": "a208-q40",
      "tipo": "me",
      "enunciado": "Julgue os itens: I) o exame de corpo de delito pode ser suprido pela confissão; II) desaparecidos os vestígios, a prova testemunhal poderá suprir a falta do exame; III) do ofendido não se colhe compromisso, nem ele responde por falso testemunho; IV) reputa-se verdadeira a acusação contra o acusado que silencia no interrogatório. Estão certos apenas os itens:",
      "gabarito": "D",
@@ -646,7 +684,7 @@
      ]
     },
     {
-     "id": "a208-q38",
+     "id": "a208-q41",
      "tipo": "ce",
      "enunciado": "O ofendido será comunicado do ingresso e da saída do acusado da prisão.",
      "gabarito": "C",
@@ -658,7 +696,7 @@
      }
     },
     {
-     "id": "a208-q39",
+     "id": "a208-q42",
      "tipo": "ce",
      "enunciado": "Antes do início da audiência e durante a sua realização, será reservado espaço separado para o ofendido.",
      "gabarito": "C",
@@ -670,7 +708,7 @@
      }
     },
     {
-     "id": "a208-q40",
+     "id": "a208-q43",
      "tipo": "ce",
      "enunciado": "O ofendido presta compromisso de dizer a verdade antes de fazer suas declarações.",
      "gabarito": "E",
@@ -706,7 +744,7 @@
    ],
    "questoes": [
     {
-     "id": "a208-q41",
+     "id": "a208-q44",
      "tipo": "ce",
      "enunciado": "Na audiência de instrução, é vedada a manifestação sobre circunstâncias ou elementos alheios aos fatos objeto de apuração.",
      "gabarito": "C",
@@ -718,7 +756,7 @@
      }
     },
     {
-     "id": "a208-q42",
+     "id": "a208-q45",
      "tipo": "ce",
      "enunciado": "A escuta especializada é o procedimento de oitiva de criança ou adolescente perante autoridade policial ou judiciária.",
      "gabarito": "E",
@@ -730,7 +768,7 @@
      }
     },
     {
-     "id": "a208-q43",
+     "id": "a208-q46",
      "tipo": "ce",
      "enunciado": "O depoimento especial seguirá o rito de antecipação de prova quando a criança tiver menos de sete anos ou em caso de violência sexual.",
      "gabarito": "C",
@@ -742,7 +780,7 @@
      }
     },
     {
-     "id": "a208-q44",
+     "id": "a208-q47",
      "tipo": "ce",
      "enunciado": "Submeter a vítima de infração penal a procedimentos repetitivos e desnecessários que a levem a reviver a violência pode configurar abuso de autoridade.",
      "gabarito": "C",
