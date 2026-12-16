@@ -52,6 +52,10 @@
   {
    "id": "testemunhas",
    "nome": "Testemunhas e outros meios de prova"
+  },
+  {
+   "id": "busca",
+   "nome": "Busca e apreensão"
   }
  ],
  "cartoes": [
@@ -1395,6 +1399,114 @@
    "aula": "aula-09",
    "bloco": 9,
    "fonte": "Aula 9 · Indícios e presunções"
+  },
+  {
+   "id": "c7150",
+   "tema": "busca",
+   "p": "Quem pode determinar busca domiciliar?",
+   "r": "Só o juiz. CPI, delegado e Ministério Público não.",
+   "aula": "aula-10",
+   "bloco": 1,
+   "fonte": "Aula 10 · Busca e apreensão: para que serve e quem manda"
+  },
+  {
+   "id": "c7151",
+   "tema": "busca",
+   "p": "O que o CPP e a Constituição protegem como casa?",
+   "r": "Moradia, quarto de hotel ocupado e local de trabalho não aberto ao público.",
+   "aula": "aula-10",
+   "bloco": 2,
+   "fonte": "Aula 10 · A casa: o que é, horário e abuso de autoridade"
+  },
+  {
+   "id": "c7152",
+   "tema": "busca",
+   "p": "Entre que horas cumprir mandado domiciliar é abuso de autoridade?",
+   "r": "Depois das 21h ou antes das 5h (Lei 13.869, art. 22).",
+   "aula": "aula-10",
+   "bloco": 2,
+   "fonte": "Aula 10 · A casa: o que é, horário e abuso de autoridade"
+  },
+  {
+   "id": "c7153",
+   "tema": "busca",
+   "p": "O que exige o Tema 280 para entrar sem mandado?",
+   "r": "Fundadas razões anteriores de flagrante dentro da casa, justificadas depois.",
+   "aula": "aula-10",
+   "bloco": 3,
+   "fonte": "Aula 10 · Entrar sem mandado: fundadas razões, fuga e consentimento"
+  },
+  {
+   "id": "c7154",
+   "tema": "busca",
+   "p": "Fuga para dentro de casa ao ver a polícia justifica a entrada?",
+   "r": "Para o STF, evidencia fundadas razões (RE 1.492.256).",
+   "aula": "aula-10",
+   "bloco": 3,
+   "fonte": "Aula 10 · Entrar sem mandado: fundadas razões, fuga e consentimento"
+  },
+  {
+   "id": "c7155",
+   "tema": "busca",
+   "p": "O que o mandado de busca deve conter?",
+   "r": "Casa e morador (ou pessoa), motivo e fins, assinatura do juiz e do escrivão.",
+   "aula": "aula-10",
+   "bloco": 4,
+   "fonte": "Aula 10 · O mandado e como cumprir"
+  },
+  {
+   "id": "c7156",
+   "tema": "busca",
+   "p": "Quando a busca pessoal dispensa mandado?",
+   "r": "Na prisão, com fundada suspeita de arma ou corpo de delito, ou durante busca domiciliar.",
+   "aula": "aula-10",
+   "bloco": 5,
+   "fonte": "Aula 10 · Busca pessoal: quando pode revistar"
+  },
+  {
+   "id": "c7157",
+   "tema": "busca",
+   "p": "Nervosismo ou intuição bastam para revistar?",
+   "r": "Não. É preciso fato concreto e descrito (STJ, RHC 158.580).",
+   "aula": "aula-10",
+   "bloco": 6,
+   "fonte": "Aula 10 · O que os tribunais aceitam como fundada suspeita"
+  },
+  {
+   "id": "c7158",
+   "tema": "busca",
+   "p": "O que o STF proíbe como motivo de busca pessoal?",
+   "r": "Raça, sexo, orientação sexual, cor da pele ou aparência física.",
+   "aula": "aula-10",
+   "bloco": 6,
+   "fonte": "Aula 10 · O que os tribunais aceitam como fundada suspeita"
+  },
+  {
+   "id": "c7159",
+   "tema": "busca",
+   "p": "Busca veicular precisa de mandado?",
+   "r": "Não, havendo fundada suspeita; salvo veículo usado como moradia.",
+   "aula": "aula-10",
+   "bloco": 7,
+   "fonte": "Aula 10 · Veículo, busca em mulher e perseguição em outro território"
+  },
+  {
+   "id": "c7160",
+   "tema": "busca",
+   "p": "Quem revista mulher?",
+   "r": "Outra mulher, se isso não atrasar ou prejudicar a diligência.",
+   "aula": "aula-10",
+   "bloco": 7,
+   "fonte": "Aula 10 · Veículo, busca em mulher e perseguição em outro território"
+  },
+  {
+   "id": "c7161",
+   "tema": "busca",
+   "p": "Celular apreendido no flagrante: quando abrir os dados?",
+   "r": "Com consentimento expresso e livre do dono ou ordem judicial (Tema 977).",
+   "aula": "aula-10",
+   "bloco": 8,
+   "fonte": "Aula 10 · Celular apreendido e escritório de advogado"
   }
  ]
 }

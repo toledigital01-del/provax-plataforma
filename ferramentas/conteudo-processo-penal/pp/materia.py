@@ -26,7 +26,7 @@ plano = [
         (13, 'Prisão: conceito, espécies, mandado e cumprimento', 4),
         (14, 'Prisão em flagrante', 5)]),
 ]
-prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9}
+prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direito-processual-penal', 'nome': 'Direito Processual Penal',
@@ -204,8 +204,21 @@ c('testemunhas', 9, 8, 'Quando se podem juntar documentos?', 'Em qualquer fase; 
 c('testemunhas', 9, 8, 'O destinatário pode usar a carta particular no processo?', 'Sim, para defender direito seu, mesmo sem consentimento do remetente.')
 c('testemunhas', 9, 9, 'O que é indício (art. 239)?', 'Circunstância conhecida e provada que, por indução, leva a concluir outra.')
 
+c('busca', 10, 1, 'Quem pode determinar busca domiciliar?', 'Só o juiz. CPI, delegado e Ministério Público não.')
+c('busca', 10, 2, 'O que o CPP e a Constituição protegem como casa?', 'Moradia, quarto de hotel ocupado e local de trabalho não aberto ao público.')
+c('busca', 10, 2, 'Entre que horas cumprir mandado domiciliar é abuso de autoridade?', 'Depois das 21h ou antes das 5h (Lei 13.869, art. 22).')
+c('busca', 10, 3, 'O que exige o Tema 280 para entrar sem mandado?', 'Fundadas razões anteriores de flagrante dentro da casa, justificadas depois.')
+c('busca', 10, 3, 'Fuga para dentro de casa ao ver a polícia justifica a entrada?', 'Para o STF, evidencia fundadas razões (RE 1.492.256).')
+c('busca', 10, 4, 'O que o mandado de busca deve conter?', 'Casa e morador (ou pessoa), motivo e fins, assinatura do juiz e do escrivão.')
+c('busca', 10, 5, 'Quando a busca pessoal dispensa mandado?', 'Na prisão, com fundada suspeita de arma ou corpo de delito, ou durante busca domiciliar.')
+c('busca', 10, 6, 'Nervosismo ou intuição bastam para revistar?', 'Não. É preciso fato concreto e descrito (STJ, RHC 158.580).')
+c('busca', 10, 6, 'O que o STF proíbe como motivo de busca pessoal?', 'Raça, sexo, orientação sexual, cor da pele ou aparência física.')
+c('busca', 10, 7, 'Busca veicular precisa de mandado?', 'Não, havendo fundada suspeita; salvo veículo usado como moradia.')
+c('busca', 10, 7, 'Quem revista mulher?', 'Outra mulher, se isso não atrasar ou prejudicar a diligência.')
+c('busca', 10, 8, 'Celular apreendido no flagrante: quando abrir os dados?', 'Com consentimento expresso e livre do dono ou ordem judicial (Tema 977).')
+
 aulas = {n: ler(n) for n in prontas}
-temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido'), ('testemunhas', 'Testemunhas e outros meios de prova')]
+temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido'), ('testemunhas', 'Testemunhas e outros meios de prova'), ('busca', 'Busca e apreensão')]
 cartoes = [{'id': f'c7{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})
