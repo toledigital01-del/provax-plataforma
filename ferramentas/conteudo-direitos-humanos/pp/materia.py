@@ -16,7 +16,7 @@ plano = [
         (4, 'Convenção Americana: os direitos protegidos', 5),
         (5, 'Convenção Americana: Comissão, Corte e suspensão de garantias', 4)]),
 ]
-prontas = {1, 2, 3, 4}
+prontas = {1, 2, 3, 4, 5}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direitos-humanos', 'nome': 'Direitos Humanos',
@@ -25,7 +25,7 @@ grava('materia.json', {
         '2 Declaração Universal dos Direitos Humanos.',
         '3 Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992).']},
     'trilhaNota': 'Por que nesta ordem: primeiro a Constituição, que é o que o candidato já conhece; depois a porta para os tratados; por fim, os dois documentos internacionais do edital.',
-    'orientacao': 'Siga as aulas na ordem. As que aparecem “em breve” ainda estão sendo escritas.',
+    'orientacao': 'Siga as aulas na ordem.',
     'modulos': modulos,
     'aulas': [{'id': f'aula-{n:02d}', 'arquivo': f'aula-{n:02d}.json', 'numero': n, 'titulo': ler(n)['titulo']} for n in sorted(prontas)],
 })
@@ -81,9 +81,20 @@ c('cadh', 4, 6, 'O que diz o artigo 8.4?', 'Absolvido com trânsito em julgado n
 c('cadh', 4, 7, 'Quem pode ter o direito de associação restringido?', 'Membros das forças armadas e da polícia (art. 16.3).')
 c('cadh', 4, 8, 'O que a Convenção proíbe sobre estrangeiros?', 'A expulsão coletiva.')
 c('cadh', 4, 9, 'Como a Convenção trata os direitos sociais?', 'Desenvolvimento progressivo (art. 26).')
+c('orgaos', 5, 1, 'Quando se podem suspender garantias da Convenção?', 'Guerra, perigo público ou emergência, na medida e pelo tempo necessários.')
+c('orgaos', 5, 1, 'Cite direitos que nunca se suspendem.', 'Vida, integridade, proibição da escravidão, legalidade penal, consciência e religião, direitos políticos.')
+c('orgaos', 5, 2, 'O que é a cláusula federal?', 'O governo nacional cumpre o que é seu e toma medidas para que os entes cumpram o resto.')
+c('orgaos', 5, 3, 'Composição e mandato da Comissão?', '7 membros, 4 anos, uma reeleição.')
+c('orgaos', 5, 4, 'Quem pode peticionar à Comissão?', 'Qualquer pessoa, grupo ou ONG legalmente reconhecida.')
+c('orgaos', 5, 4, 'Prazo para a petição?', 'Seis meses da decisão definitiva interna.')
+c('orgaos', 5, 4, 'Quando se dispensa o esgotamento dos recursos internos?', 'Falta de devido processo, acesso impedido ou demora injustificada.')
+c('orgaos', 5, 5, 'A solução amistosa precisa de homologação da Corte?', 'Não.')
+c('orgaos', 5, 6, 'Composição, mandato e quórum da Corte?', '7 juízes, 6 anos, quórum de 5.')
+c('orgaos', 5, 6, 'Quem pode levar um caso à Corte?', 'Só os Estados-Partes e a Comissão.')
+c('orgaos', 5, 7, 'Cabe recurso da sentença da Corte?', 'Não: é definitiva e inapelável; cabe pedido de interpretação em 90 dias.')
 
 aulas = {n: ler(n) for n in prontas}
-temas = [('teoria', 'Teoria geral'), ('principios', 'Princípios fundamentais'), ('fundamentais', 'Direitos fundamentais'), ('tratados', 'Tratados: incorporação'), ('hierarquia', 'Tratados: hierarquia e efeitos'), ('dudh', 'Declaração Universal'), ('cadh', 'Convenção Americana')]
+temas = [('teoria', 'Teoria geral'), ('principios', 'Princípios fundamentais'), ('fundamentais', 'Direitos fundamentais'), ('tratados', 'Tratados: incorporação'), ('hierarquia', 'Tratados: hierarquia e efeitos'), ('dudh', 'Declaração Universal'), ('cadh', 'Convenção Americana'), ('orgaos', 'Comissão e Corte')]
 cartoes = [{'id': f'c8{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})

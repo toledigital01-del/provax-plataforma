@@ -28,6 +28,10 @@
   {
    "id": "cadh",
    "nome": "Convenção Americana"
+  },
+  {
+   "id": "orgaos",
+   "nome": "Comissão e Corte"
   }
  ],
  "cartoes": [
@@ -444,6 +448,105 @@
    "aula": "aula-04",
    "bloco": 9,
    "fonte": "Aula 4 · Direitos políticos, igualdade, recurso e direitos sociais"
+  },
+  {
+   "id": "c8047",
+   "tema": "orgaos",
+   "p": "Quando se podem suspender garantias da Convenção?",
+   "r": "Guerra, perigo público ou emergência, na medida e pelo tempo necessários.",
+   "aula": "aula-05",
+   "bloco": 1,
+   "fonte": "Aula 5 · Suspensão de garantias"
+  },
+  {
+   "id": "c8048",
+   "tema": "orgaos",
+   "p": "Cite direitos que nunca se suspendem.",
+   "r": "Vida, integridade, proibição da escravidão, legalidade penal, consciência e religião, direitos políticos.",
+   "aula": "aula-05",
+   "bloco": 1,
+   "fonte": "Aula 5 · Suspensão de garantias"
+  },
+  {
+   "id": "c8049",
+   "tema": "orgaos",
+   "p": "O que é a cláusula federal?",
+   "r": "O governo nacional cumpre o que é seu e toma medidas para que os entes cumpram o resto.",
+   "aula": "aula-05",
+   "bloco": 2,
+   "fonte": "Aula 5 · Cláusula federal e interpretação"
+  },
+  {
+   "id": "c8050",
+   "tema": "orgaos",
+   "p": "Composição e mandato da Comissão?",
+   "r": "7 membros, 4 anos, uma reeleição.",
+   "aula": "aula-05",
+   "bloco": 3,
+   "fonte": "Aula 5 · A Comissão: composição e funções"
+  },
+  {
+   "id": "c8051",
+   "tema": "orgaos",
+   "p": "Quem pode peticionar à Comissão?",
+   "r": "Qualquer pessoa, grupo ou ONG legalmente reconhecida.",
+   "aula": "aula-05",
+   "bloco": 4,
+   "fonte": "Aula 5 · Petições e admissibilidade"
+  },
+  {
+   "id": "c8052",
+   "tema": "orgaos",
+   "p": "Prazo para a petição?",
+   "r": "Seis meses da decisão definitiva interna.",
+   "aula": "aula-05",
+   "bloco": 4,
+   "fonte": "Aula 5 · Petições e admissibilidade"
+  },
+  {
+   "id": "c8053",
+   "tema": "orgaos",
+   "p": "Quando se dispensa o esgotamento dos recursos internos?",
+   "r": "Falta de devido processo, acesso impedido ou demora injustificada.",
+   "aula": "aula-05",
+   "bloco": 4,
+   "fonte": "Aula 5 · Petições e admissibilidade"
+  },
+  {
+   "id": "c8054",
+   "tema": "orgaos",
+   "p": "A solução amistosa precisa de homologação da Corte?",
+   "r": "Não.",
+   "aula": "aula-05",
+   "bloco": 5,
+   "fonte": "Aula 5 · O que a Comissão faz com o caso"
+  },
+  {
+   "id": "c8055",
+   "tema": "orgaos",
+   "p": "Composição, mandato e quórum da Corte?",
+   "r": "7 juízes, 6 anos, quórum de 5.",
+   "aula": "aula-05",
+   "bloco": 6,
+   "fonte": "Aula 5 · A Corte: composição e competência"
+  },
+  {
+   "id": "c8056",
+   "tema": "orgaos",
+   "p": "Quem pode levar um caso à Corte?",
+   "r": "Só os Estados-Partes e a Comissão.",
+   "aula": "aula-05",
+   "bloco": 6,
+   "fonte": "Aula 5 · A Corte: composição e competência"
+  },
+  {
+   "id": "c8057",
+   "tema": "orgaos",
+   "p": "Cabe recurso da sentença da Corte?",
+   "r": "Não: é definitiva e inapelável; cabe pedido de interpretação em 90 dias.",
+   "aula": "aula-05",
+   "bloco": 7,
+   "fonte": "Aula 5 · Sentença, medidas provisórias e denúncia"
   }
  ]
 }

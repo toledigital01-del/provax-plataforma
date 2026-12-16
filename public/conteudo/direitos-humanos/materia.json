@@ -10,7 +10,7 @@
   ]
  },
  "trilhaNota": "Por que nesta ordem: primeiro a Constituição, que é o que o candidato já conhece; depois a porta para os tratados; por fim, os dois documentos internacionais do edital.",
- "orientacao": "Siga as aulas na ordem. As que aparecem “em breve” ainda estão sendo escritas.",
+ "orientacao": "Siga as aulas na ordem.",
  "modulos": [
   {
    "id": "m1",
@@ -57,7 +57,7 @@
      "numero": 5,
      "titulo": "Convenção Americana: Comissão, Corte e suspensão de garantias",
      "peso": 4,
-     "status": "breve"
+     "status": "pronta"
     }
    ]
   }
@@ -86,6 +86,12 @@
    "arquivo": "aula-04.json",
    "numero": 4,
    "titulo": "Convenção Americana: os direitos protegidos"
+  },
+  {
+   "id": "aula-05",
+   "arquivo": "aula-05.json",
+   "numero": 5,
+   "titulo": "Convenção Americana: Comissão, Corte e suspensão de garantias"
   }
  ]
 }

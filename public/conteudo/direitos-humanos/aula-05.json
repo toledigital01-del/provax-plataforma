@@ -1,0 +1,586 @@
+{
+ "id": "aula-05",
+ "numero": 5,
+ "titulo": "Convenção Americana: Comissão, Corte e suspensão de garantias",
+ "resumoAula": "O que se pode suspender em crise, a cláusula federal, como se faz uma denúncia, o papel da Comissão e o da Corte.",
+ "edital": "Edital PRF 2021, Direitos Humanos, item 3: Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992).",
+ "tempoEstimadoMin": 45,
+ "radar": {
+  "baseadoEm": "Item expresso do edital, o texto do Decreto 678/1992 e questões de prova reunidas no material de origem.",
+  "peso": "Alto: a banca troca os papéis da Comissão e da Corte e cobra a suspensão de garantias.",
+  "pegadinhasClassicas": [
+   "Indivíduo indo direto à Corte.",
+   "Suspensão total da Convenção.",
+   "Recurso contra sentença da Corte.",
+   "Mandatos trocados entre Comissão e Corte."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a305-b1",
+   "titulo": "Suspensão de garantias",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CADH, artigo 27",
+    "texto": "Art. 27.1. Em caso de guerra, de perigo público, ou de outra emergência que ameace a independência ou segurança do Estado-Parte, este poderá adotar disposições que, na medida e pelo tempo estritamente limitados às exigências da situação, suspendam as obrigações contraídas em virtude desta Convenção [...].\n27.2. A disposição precedente não autoriza a suspensão dos direitos determinados nos seguintes artigos: 3, 4, 5, 6, 9, 12, 17, 18, 19, 20 e 23, nem das garantias indispensáveis para a proteção de tais direitos."
+   },
+   "explicacao": "**Quando:** **guerra**, **perigo público** ou **emergência** que ameace a independência ou a segurança.\n\n**Como:** só **na medida e pelo tempo** estritamente necessários, **sem discriminação**.\n\n**O que nunca se suspende:**\n- personalidade jurídica, **vida**, **integridade**;\n- proibição de **escravidão**;\n- **legalidade** e retroatividade;\n- **consciência e religião**;\n- família, nome, criança, nacionalidade e **direitos políticos**;\n- as **garantias** indispensáveis para proteger esses direitos.\n\n**Aviso:** o Estado informa **imediatamente** os demais pelo **Secretário-Geral da OEA**.",
+   "resumo": [
+    "Guerra, perigo público ou emergência.",
+    "Tempo e medida estritos.",
+    "Vida e integridade nunca se suspendem.",
+    "Comunicar pelo Secretário-Geral da OEA."
+   ],
+   "macete": "Vida, corpo, escravidão e lei penal: NEM NA GUERRA.",
+   "pegadinhas": [
+    "Dizer que a Convenção pode ser suspensa por inteiro.",
+    "Dizer que a suspensão dispensa comunicação.",
+    "Incluir a liberdade de locomoção entre os direitos que não se suspendem."
+   ],
+   "questoes": [
+    {
+     "id": "a305-q01",
+     "tipo": "ce",
+     "enunciado": "A Convenção Americana admite a sua própria suspensão por inteiro em caso de guerra ou de perigo público.",
+     "gabarito": "E",
+     "comentario": "Há direitos que não se suspendem.",
+     "dispositivo": "CADH, art. 27.2",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2012 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q02",
+     "tipo": "ce",
+     "enunciado": "A suspensão de garantias prevista na Convenção dispensa qualquer comunicação aos demais Estados-Partes.",
+     "gabarito": "E",
+     "comentario": "Deve ser comunicada imediatamente.",
+     "dispositivo": "CADH, art. 27.3",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q03",
+     "tipo": "ce",
+     "enunciado": "A suspensão de garantias não pode atingir normas de direitos humanos consideradas imperativas (jus cogens).",
+     "gabarito": "C",
+     "comentario": "São inderrogáveis; o art. 27.2 protege o núcleo.",
+     "dispositivo": "CADH, art. 27",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q04",
+     "tipo": "me",
+     "enunciado": "Qual direito NÃO pode ser suspenso, segundo o artigo 27?",
+     "gabarito": "C",
+     "comentario": "A integridade (art. 5) está na lista.",
+     "dispositivo": "CADH, art. 27.2",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "Liberdade de reunião.",
+      "Liberdade pessoal.",
+      "Direito à integridade pessoal.",
+      "Liberdade de expressão.",
+      "Direito de circulação."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a305-b2",
+   "titulo": "Cláusula federal e interpretação",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CADH, artigos 28 a 32",
+    "texto": "Art. 28.2. No tocante às disposições relativas às matérias que correspondem à competência das entidades componentes da federação, o governo nacional deve tomar imediatamente as medidas pertinentes, em conformidade com sua constituição e suas leis, a fim de que as autoridades competentes das referidas entidades possam adotar as disposições cabíveis para o cumprimento desta Convenção.\nArt. 29, b) [nenhuma disposição pode ser interpretada no sentido de] limitar o gozo e exercício de qualquer direito ou liberdade que possam ser reconhecidos de acordo com as leis de qualquer dos Estados-Partes ou de acordo com outra convenção em que seja parte um dos referidos Estados."
+   },
+   "explicacao": "**Cláusula federal:** o **governo nacional** cumpre o que é da sua competência e **toma medidas** para que **estados e municípios** cumpram o resto. A divisão interna **não é desculpa**.\n\n**Interpretação (art. 29):** a Convenção **nunca** serve para **reduzir** direitos que a lei interna ou outro tratado já garantem. Vale a norma **mais favorável** à pessoa.\n\n**Restrições (art. 30):** só por **lei** de **interesse geral** e para o fim previsto.\n\n**Deveres (art. 32):** com a família, a comunidade e a humanidade.",
+   "resumo": [
+    "Federação não exime o Estado.",
+    "Vale a norma mais favorável.",
+    "Restrição só por lei.",
+    "Há deveres da pessoa."
+   ],
+   "macete": "A Convenção soma, não SUBTRAI.",
+   "pegadinhas": [
+    "Dizer que o governo central executa diretamente tudo que é dos estados.",
+    "Dizer que os estados federados fazem reservas.",
+    "Usar a Convenção para reduzir direito da lei interna."
+   ],
+   "questoes": [
+    {
+     "id": "a305-q05",
+     "tipo": "ce",
+     "enunciado": "Em um Estado federal, o governo nacional deve cumprir diretamente todas as disposições da Convenção, mesmo as de competência das unidades federadas.",
+     "gabarito": "E",
+     "comentario": "Quanto a essas, toma medidas para que as unidades cumpram.",
+     "dispositivo": "CADH, art. 28",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q06",
+     "tipo": "ce",
+     "enunciado": "Nos Estados federais, as unidades federativas podem formular reservas à Convenção.",
+     "gabarito": "E",
+     "comentario": "Só o Estado, como sujeito internacional.",
+     "dispositivo": "CADH, arts. 28 e 75",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q07",
+     "tipo": "ce",
+     "enunciado": "A Convenção não pode ser interpretada para limitar direito reconhecido pela lei interna de um Estado-Parte.",
+     "gabarito": "C",
+     "comentario": "Artigo 29, b.",
+     "dispositivo": "CADH, art. 29",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a305-q08",
+     "tipo": "ce",
+     "enunciado": "As restrições permitidas pela Convenção podem ser aplicadas sem lei, por simples decisão administrativa.",
+     "gabarito": "E",
+     "comentario": "Só de acordo com leis de interesse geral.",
+     "dispositivo": "CADH, art. 30",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a305-b3",
+   "titulo": "A Comissão: composição e funções",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CADH, artigos 33 a 43",
+    "texto": "Art. 34. A Comissão Interamericana de Direitos Humanos compor-se-á de sete membros, que deverão ser pessoas de alta autoridade moral e de reconhecido saber em matéria de direitos humanos.\nArt. 37.1. Os membros da Comissão serão eleitos por quatro anos e só poderão ser reeleitos uma vez [...]. 37.2. Não pode fazer parte da Comissão mais de um nacional de um mesmo Estado."
+   },
+   "explicacao": "**Dois órgãos:** **Comissão** e **Corte**.\n\n**Comissão:**\n- **7 membros**, eleitos a **título pessoal** pela **Assembleia Geral** da OEA;\n- candidatos propostos pelos **governos**;\n- **4 anos**, uma reeleição;\n- **um só** por nacionalidade;\n- representa **todos os membros da OEA**.\n\n**Função principal:** **promover** a observância e a **defesa** dos direitos humanos: recomenda, estuda, pede informações, assessora, recebe petições e apresenta relatório anual.\n\n**Medidas cautelares:** em caso **grave e urgente**, pode pedi-las ao Estado (regulamento).",
+   "resumo": [
+    "7 membros, 4 anos.",
+    "Um por nacionalidade.",
+    "Representa todos da OEA.",
+    "Promove e defende."
+   ],
+   "macete": "Comissão: 7 por 4. Corte: 7 por 6.",
+   "pegadinhas": [
+    "Dizer que os membros representam seus governos.",
+    "Trocar 4 anos por 6.",
+    "Dizer que a Comissão julga e condena."
+   ],
+   "questoes": [
+    {
+     "id": "a305-q09",
+     "tipo": "ce",
+     "enunciado": "A Comissão Interamericana representa todos os membros da OEA e não pode ter mais de um nacional de um mesmo Estado.",
+     "gabarito": "C",
+     "comentario": "Artigos 35 e 37.2.",
+     "dispositivo": "CADH, arts. 35 e 37",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-AL · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q10",
+     "tipo": "ce",
+     "enunciado": "Os membros da Comissão são eleitos pela Assembleia Geral a partir de nomes propostos pela própria OEA, sem indicação dos Estados.",
+     "gabarito": "E",
+     "comentario": "A lista é proposta pelos governos.",
+     "dispositivo": "CADH, art. 36",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q11",
+     "tipo": "ce",
+     "enunciado": "A Comissão tem, entre suas atribuições, formular recomendações aos governos dos Estados-Membros.",
+     "gabarito": "C",
+     "comentario": "Artigo 41, b.",
+     "dispositivo": "CADH, art. 41",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPU · 2007 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q12",
+     "tipo": "ce",
+     "enunciado": "A Comissão expede seu próprio regulamento.",
+     "gabarito": "C",
+     "comentario": "Artigo 39; o estatuto vai à Assembleia Geral.",
+     "dispositivo": "CADH, art. 39",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-SE · 2012 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q13",
+     "tipo": "ce",
+     "enunciado": "A Comissão não pode solicitar a um Estado medidas cautelares para evitar danos irreparáveis.",
+     "gabarito": "E",
+     "comentario": "Pode, em casos graves e urgentes.",
+     "dispositivo": "Regulamento da Comissão",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-SE · 2012 (adaptada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a305-b4",
+   "titulo": "Petições e admissibilidade",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CADH, artigos 44 a 47",
+    "texto": "Art. 44. Qualquer pessoa ou grupo de pessoas, ou entidade não governamental legalmente reconhecida em um ou mais Estados-Membros da Organização, pode apresentar à Comissão petições que contenham denúncias ou queixas de violação desta Convenção por um Estado-Parte.\nArt. 46.1. [...] a) que hajam sido interpostos e esgotados os recursos da jurisdição interna [...]; b) que seja apresentada dentro do prazo de seis meses [...]; c) que a matéria [...] não esteja pendente de outro processo de solução internacional."
+   },
+   "explicacao": "**Quem peticiona:** **qualquer pessoa**, grupo ou **ONG** reconhecida. Vai para a **Comissão**, **não** para a Corte.\n\n**Estado contra Estado:** só se **os dois** tiverem declarado reconhecer essa competência (art. 45).\n\n**Requisitos:**\n- **esgotar os recursos internos**;\n- apresentar em **6 meses** da decisão definitiva;\n- **não** estar em outro processo internacional.\n\n**Dispensa** do esgotamento e do prazo: **sem devido processo**, **acesso impedido** ou **demora injustificada**.\n\n**Inadmissível:** repetição de caso já examinado ou pedido manifestamente infundado.",
+   "resumo": [
+    "Qualquer pessoa vai à Comissão.",
+    "Esgotar recursos internos.",
+    "Prazo de 6 meses.",
+    "Demora injustificada dispensa."
+   ],
+   "macete": "ESGOTA, 6 meses, sem DUPLICAR.",
+   "pegadinhas": [
+    "Dizer que o indivíduo leva o caso direto à Corte.",
+    "Trocar 6 meses por 1 ano.",
+    "Dizer que o esgotamento nunca é dispensado."
+   ],
+   "questoes": [
+    {
+     "id": "a305-q14",
+     "tipo": "ce",
+     "enunciado": "Qualquer pessoa, grupo ou entidade não governamental legalmente reconhecida pode apresentar petição à Comissão ou diretamente à Corte Interamericana.",
+     "gabarito": "E",
+     "comentario": "Só à Comissão.",
+     "dispositivo": "CADH, arts. 44 e 61",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-AL · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q15",
+     "tipo": "ce",
+     "enunciado": "A Comissão não está autorizada a receber petições individuais.",
+     "gabarito": "E",
+     "comentario": "Recebe, conforme o artigo 44.",
+     "dispositivo": "CADH, art. 44",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q16",
+     "tipo": "ce",
+     "enunciado": "A demora injustificada nos recursos internos permite o exame da denúncia mesmo sem o esgotamento deles.",
+     "gabarito": "C",
+     "comentario": "Artigo 46.2, c.",
+     "dispositivo": "CADH, art. 46",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-AC · 2012 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q17",
+     "tipo": "ce",
+     "enunciado": "Se a denúncia descreve os mesmos fatos já examinados por outro organismo internacional, a Comissão a declarará inadmissível.",
+     "gabarito": "C",
+     "comentario": "Artigo 47, d.",
+     "dispositivo": "CADH, art. 47",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-AL · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q18",
+     "tipo": "ce",
+     "enunciado": "O Estado não pode renunciar à regra do prévio esgotamento dos recursos internos.",
+     "gabarito": "E",
+     "comentario": "A regra existe em favor do Estado, que pode renunciar.",
+     "dispositivo": "CADH, art. 46",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-SE · 2012 (adaptada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a305-b5",
+   "titulo": "O que a Comissão faz com o caso",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CADH, artigos 48 a 51",
+    "texto": "Art. 48.1, f) pôr-se-á à disposição das partes interessadas, a fim de chegar a uma solução amistosa do assunto, fundada no respeito aos direitos humanos reconhecidos nesta Convenção.\nArt. 51.1. Se no prazo de três meses, a partir da remessa aos Estados interessados do relatório da Comissão, o assunto não houver sido solucionado ou submetido à decisão da Corte [...]."
+   },
+   "explicacao": "**Passos:**\n1. **admite** e pede **informações ao Estado**;\n2. examina os fatos e pode **investigar**;\n3. tenta a **solução amistosa** (não precisa de homologação da Corte);\n4. sem acordo, faz **relatório** com **recomendações**, que o Estado **não pode publicar**;\n5. em **3 meses**, o caso se resolve ou vai à **Corte**; senão, a Comissão emite **conclusões** e pode **publicá-las**.",
+   "resumo": [
+    "Informações do Estado.",
+    "Solução amistosa.",
+    "Relatório com recomendações.",
+    "3 meses para resolver ou ir à Corte."
+   ],
+   "macete": "Ouve, concilia, relata e só então aciona.",
+   "pegadinhas": [
+    "Dizer que a Assembleia Geral investiga a denúncia.",
+    "Dizer que o acordo depende da Corte.",
+    "Dizer que o Estado publica o relatório preliminar."
+   ],
+   "questoes": [
+    {
+     "id": "a305-q19",
+     "tipo": "ce",
+     "enunciado": "Admitida a petição, a Comissão a encaminha à Assembleia Geral da OEA, que investigará os fatos.",
+     "gabarito": "E",
+     "comentario": "A própria Comissão pede informações ao Estado.",
+     "dispositivo": "CADH, art. 48",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-AL · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q20",
+     "tipo": "ce",
+     "enunciado": "A solução amistosa obtida perante a Comissão exige homologação da Corte.",
+     "gabarito": "E",
+     "comentario": "A Comissão faz o relatório, sem homologação.",
+     "dispositivo": "CADH, art. 49",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-AC · 2012 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q21",
+     "tipo": "ce",
+     "enunciado": "O relatório preliminar encaminhado aos Estados interessados não pode ser publicado por eles.",
+     "gabarito": "C",
+     "comentario": "Artigo 50.2.",
+     "dispositivo": "CADH, art. 50",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a305-q22",
+     "tipo": "ce",
+     "enunciado": "A Comissão tem, após o relatório, o prazo de um ano para submeter o caso à Corte.",
+     "gabarito": "E",
+     "comentario": "O artigo 51 fala em três meses.",
+     "dispositivo": "CADH, art. 51",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a305-b6",
+   "titulo": "A Corte: composição e competência",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CADH, artigos 52 a 64",
+    "texto": "Art. 52.1. A Corte compor-se-á de sete juízes, nacionais dos Estados-Membros da Organização, eleitos a título pessoal [...]. 52.2. Não deve haver dois juízes da mesma nacionalidade.\nArt. 56. O quorum para as deliberações da Corte é constituído por cinco juízes.\nArt. 61.1. Somente os Estados-Partes e a Comissão têm direito de submeter caso à decisão da Corte."
+   },
+   "explicacao": "**Composição:**\n- **7 juízes**, a título pessoal;\n- **6 anos**, uma reeleição;\n- **sem** dois da mesma nacionalidade;\n- **quórum:** **5**.\n\n**Quem leva o caso:** **só Estados-Partes e a Comissão**. Antes, passa pela Comissão.\n\n**Competência:**\n- **contenciosa:** julga Estados que **reconheceram** a jurisdição (art. 62);\n- **consultiva:** interpreta a Convenção e **outros tratados** de direitos humanos e diz se **lei interna** é compatível (art. 64).",
+   "resumo": [
+    "7 juízes, 6 anos, quórum 5.",
+    "Indivíduo não leva caso à Corte.",
+    "Jurisdição precisa ser reconhecida.",
+    "Há função consultiva."
+   ],
+   "macete": "Na Corte só bate à porta ESTADO ou COMISSÃO.",
+   "pegadinhas": [
+    "Dizer que a vítima ajuíza o caso.",
+    "Trocar o quórum de 5 por 4.",
+    "Dizer que a Corte não dá parecer sobre lei interna."
+   ],
+   "questoes": [
+    {
+     "id": "a305-q23",
+     "tipo": "ce",
+     "enunciado": "Somente os Estados-Partes e a Comissão Interamericana podem submeter caso à decisão da Corte.",
+     "gabarito": "C",
+     "comentario": "Artigo 61.1.",
+     "dispositivo": "CADH, art. 61",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q24",
+     "tipo": "ce",
+     "enunciado": "O quórum para as deliberações da Corte Interamericana é de cinco juízes.",
+     "gabarito": "C",
+     "comentario": "Artigo 56.",
+     "dispositivo": "CADH, art. 56",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Instituto Rio Branco · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q25",
+     "tipo": "ce",
+     "enunciado": "A Corte pode emitir parecer, a pedido de Estado-Membro da OEA, sobre a compatibilidade de suas leis internas com a Convenção.",
+     "gabarito": "C",
+     "comentario": "Artigo 64.2.",
+     "dispositivo": "CADH, art. 64",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Instituto Rio Branco · 2017 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q26",
+     "tipo": "ce",
+     "enunciado": "Na função consultiva, a Corte interpreta apenas a Convenção Americana.",
+     "gabarito": "E",
+     "comentario": "Também outros tratados de direitos humanos nos Estados americanos.",
+     "dispositivo": "CADH, art. 64.1",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-ES · 2012 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q27",
+     "tipo": "me",
+     "enunciado": "Os juízes da Corte Interamericana são:",
+     "gabarito": "B",
+     "comentario": "Artigos 52 e 54.",
+     "dispositivo": "CADH, arts. 52 e 54",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "cinco, com mandato de quatro anos.",
+      "sete, com mandato de seis anos.",
+      "sete, com mandato de quatro anos.",
+      "onze, vitalícios.",
+      "nove, com mandato de seis anos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a305-b7",
+   "titulo": "Sentença, medidas provisórias e denúncia",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CADH, artigos 63, 67, 68 e 78",
+    "texto": "Art. 63.2. Em casos de extrema gravidade e urgência, e quando se fizer necessário evitar danos irreparáveis às pessoas, a Corte, nos assuntos de que estiver conhecendo, poderá tomar as medidas provisórias que considerar pertinentes. Se se tratar de assuntos que ainda não estiverem submetidos ao seu conhecimento, poderá atuar a pedido da Comissão.\nArt. 67. A sentença da Corte será definitiva e inapelável. [...]\nArt. 68.1. Os Estados-Partes na Convenção comprometem-se a cumprir a decisão da Corte em todo caso em que forem partes."
+   },
+   "explicacao": "**Sentença:** fundamentada, **definitiva** e **inapelável**. Cabe só pedido de **interpretação**, em **90 dias**.\n\n**Condenação:** garantir o direito, **reparar** e **indenizar**. A indenização pode ser executada no país pelo processo contra o Estado.\n\n**Medidas provisórias:** extrema gravidade e urgência; em caso **ainda não submetido**, a **pedido da Comissão**.\n\n**Cumprimento:** obrigatório; a Corte informa à Assembleia Geral quem não cumpre.\n\n**Denúncia:** após **5 anos** de vigência, com **aviso prévio de um ano**, sem apagar fatos anteriores.",
+   "resumo": [
+    "Sentença inapelável.",
+    "Interpretação em 90 dias.",
+    "Cumprimento obrigatório.",
+    "Denúncia: aviso de 1 ano."
+   ],
+   "macete": "Da Corte não se APELA, se CUMPRE.",
+   "pegadinhas": [
+    "Dizer que cabe recurso à Assembleia Geral.",
+    "Dizer que medida provisória só existe em caso já submetido.",
+    "Dizer que a denúncia apaga violações anteriores."
+   ],
+   "questoes": [
+    {
+     "id": "a305-q28",
+     "tipo": "ce",
+     "enunciado": "Das decisões da Corte Interamericana cabe recurso à Assembleia Geral da OEA.",
+     "gabarito": "E",
+     "comentario": "A sentença é inapelável.",
+     "dispositivo": "CADH, art. 67",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-AC · 2012 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q29",
+     "tipo": "ce",
+     "enunciado": "A Corte só pode determinar medidas provisórias em casos já submetidos ao seu julgamento.",
+     "gabarito": "E",
+     "comentario": "Pode agir também a pedido da Comissão.",
+     "dispositivo": "CADH, art. 63.2",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q30",
+     "tipo": "ce",
+     "enunciado": "Reconhecida a jurisdição da Corte, o Estado só se desliga dela denunciando a Convenção.",
+     "gabarito": "C",
+     "comentario": "É o entendimento da Corte.",
+     "dispositivo": "CADH, art. 78",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q31",
+     "tipo": "ce",
+     "enunciado": "Não se admite que a Corte determine o alcance da sua própria competência.",
+     "gabarito": "E",
+     "comentario": "Todo tribunal decide sobre a própria competência.",
+     "dispositivo": "CADH, art. 62",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-RR · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a305-q32",
+     "tipo": "ce",
+     "enunciado": "A denúncia da Convenção não desliga o Estado das obrigações quanto a atos anteriores à data em que ela produzir efeito.",
+     "gabarito": "C",
+     "comentario": "Artigo 78.2.",
+     "dispositivo": "CADH, art. 78",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}
