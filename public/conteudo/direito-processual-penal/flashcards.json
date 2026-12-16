@@ -60,6 +60,14 @@
   {
    "id": "inquerito",
    "nome": "Inquérito policial"
+  },
+  {
+   "id": "prazos",
+   "nome": "Prazos e arquivamento"
+  },
+  {
+   "id": "identificacao",
+   "nome": "Identificação criminal"
   }
  ],
  "cartoes": [
@@ -1619,6 +1627,123 @@
    "aula": "aula-11",
    "bloco": 9,
    "fonte": "Aula 11 · Investigação pelo MP e juiz das garantias"
+  },
+  {
+   "id": "c7174",
+   "tema": "prazos",
+   "p": "Prazo do inquérito no CPP: preso e solto?",
+   "r": "10 dias (preso) e 30 dias (solto).",
+   "aula": "aula-12",
+   "bloco": 1,
+   "fonte": "Aula 12 · O prazo do inquérito no CPP"
+  },
+  {
+   "id": "c7175",
+   "tema": "prazos",
+   "p": "De quando se conta o prazo com o indiciado preso?",
+   "r": "Do dia em que se executa a prisão.",
+   "aula": "aula-12",
+   "bloco": 1,
+   "fonte": "Aula 12 · O prazo do inquérito no CPP"
+  },
+  {
+   "id": "c7176",
+   "tema": "prazos",
+   "p": "Prorrogação com preso: lei × STF?",
+   "r": "Lei: uma vez, até 15 dias. STF: cabem novas, fundamentadas, sem soltura automática.",
+   "aula": "aula-12",
+   "bloco": 2,
+   "fonte": "Aula 12 · Prorrogação com investigado preso"
+  },
+  {
+   "id": "c7177",
+   "tema": "prazos",
+   "p": "Prazo do inquérito na Lei de Drogas?",
+   "r": "30 dias (preso) e 90 (solto), duplicáveis pelo juiz.",
+   "aula": "aula-12",
+   "bloco": 3,
+   "fonte": "Aula 12 · Prazos das leis especiais"
+  },
+  {
+   "id": "c7178",
+   "tema": "prazos",
+   "p": "Prazo do inquérito federal com preso?",
+   "r": "15 dias, prorrogáveis por mais 15.",
+   "aula": "aula-12",
+   "bloco": 3,
+   "fonte": "Aula 12 · Prazos das leis especiais"
+  },
+  {
+   "id": "c7179",
+   "tema": "prazos",
+   "p": "Quando o MP pode devolver o inquérito à polícia?",
+   "r": "Só para diligência imprescindível à denúncia (art. 16).",
+   "aula": "aula-12",
+   "bloco": 4,
+   "fonte": "Aula 12 · Relatório e destino dos autos"
+  },
+  {
+   "id": "c7180",
+   "tema": "prazos",
+   "p": "Quem arquiva o inquérito?",
+   "r": "O Ministério Público. O delegado nunca.",
+   "aula": "aula-12",
+   "bloco": 5,
+   "fonte": "Aula 12 · Arquivamento: quem faz e como"
+  },
+  {
+   "id": "c7181",
+   "tema": "prazos",
+   "p": "Prazo da vítima para pedir revisão do arquivamento?",
+   "r": "30 dias da comunicação.",
+   "aula": "aula-12",
+   "bloco": 5,
+   "fonte": "Aula 12 · Arquivamento: quem faz e como"
+  },
+  {
+   "id": "c7182",
+   "tema": "prazos",
+   "p": "Arquivamento por falta de provas permite reabrir?",
+   "r": "Sim, com prova nova (art. 18; Súmula 524).",
+   "aula": "aula-12",
+   "bloco": 6,
+   "fonte": "Aula 12 · Efeitos do arquivamento"
+  },
+  {
+   "id": "c7183",
+   "tema": "prazos",
+   "p": "Arquivamento por atipicidade permite reabrir?",
+   "r": "Não: coisa julgada material.",
+   "aula": "aula-12",
+   "bloco": 6,
+   "fonte": "Aula 12 · Efeitos do arquivamento"
+  },
+  {
+   "id": "c7184",
+   "tema": "identificacao",
+   "p": "Civilmente identificado passa por identificação criminal?",
+   "r": "Em regra não; só nas hipóteses da Lei 12.037.",
+   "aula": "aula-12",
+   "bloco": 7,
+   "fonte": "Aula 12 · Identificação criminal: quando pode"
+  },
+  {
+   "id": "c7185",
+   "tema": "identificacao",
+   "p": "Identificação criminal essencial à investigação exige o quê?",
+   "r": "Decisão do juiz.",
+   "aula": "aula-12",
+   "bloco": 7,
+   "fonte": "Aula 12 · Identificação criminal: quando pode"
+  },
+  {
+   "id": "c7186",
+   "tema": "identificacao",
+   "p": "Quando o perfil genético é excluído do banco?",
+   "r": "Na absolvição ou, na condenação, a pedido, 20 anos após cumprida a pena.",
+   "aula": "aula-12",
+   "bloco": 8,
+   "fonte": "Aula 12 · Identificação criminal: cuidados e perfil genético"
   }
  ]
 }

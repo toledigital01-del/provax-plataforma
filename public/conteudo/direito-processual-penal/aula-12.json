@@ -1,0 +1,745 @@
+{
+ "id": "aula-12",
+ "numero": 12,
+ "titulo": "Prazos, arquivamento do inquérito e identificação criminal",
+ "resumoAula": "Os prazos do inquérito no CPP e nas leis especiais, a prorrogação, o relatório, quem arquiva e com quais efeitos, e quando cabe a identificação criminal.",
+ "edital": "Direito Processual Penal, item 4 (inquérito policial) (edital PRF/Cebraspe 2021).",
+ "tempoEstimadoMin": 110,
+ "radar": {
+  "baseadoEm": "Programa do edital, texto das leis lido no Planalto, decisão do STF e questões do Cebraspe e de outras provas.",
+  "peso": "Prazos e arquivamento estão entre os pontos mais cobrados do inquérito. Avaliação do curso, não estatística oficial.",
+  "pegadinhasClassicas": [
+   "Contar o prazo do preso da portaria.",
+   "Trocar os prazos da Lei de Drogas.",
+   "Dizer que o delegado arquiva.",
+   "Dizer que atipicidade permite reabrir.",
+   "Dizer que todo preso passa por identificação criminal."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a212-b1",
+   "titulo": "O prazo do inquérito no CPP",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, art. 10",
+    "texto": "CPP, art. 10. O inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela.\n§ 3º Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz."
+   },
+   "explicacao": "**A regra:**\n- indiciado **preso** (flagrante ou preventiva): **10 dias**;\n- indiciado **solto** (com ou sem fiança): **30 dias**.\n\n**De quando conta:** Com o indiciado preso, do dia em que se **executa a prisão**, e não da portaria de instauração. A posição que prevalece é a de prazo que **inclui o dia do começo**.\n\n**Solto e fato difícil:** A autoridade pede ao **juiz** a devolução dos autos para novas diligências, no prazo que **o juiz marcar**. Pode se repetir.\n\n**Estourou o prazo:** A investigação **não acaba** por isso. Demora sem justificativa pode ser **constrangimento ilegal**; para o preso, pode levar ao relaxamento da prisão.",
+   "resumo": [
+    "Preso: 10 dias.",
+    "Solto: 30 dias.",
+    "Conta da execução da prisão.",
+    "Prazo vencido não encerra a investigação."
+   ],
+   "macete": "PRESO, DEZ. SOLTO, TRINTA.",
+   "pegadinhas": [
+    "Contar o prazo do preso a partir da portaria.",
+    "Dizer que o prazo do solto nunca pode ser prorrogado.",
+    "Dizer que o prazo vencido extingue a investigação."
+   ],
+   "questoes": [
+    {
+     "id": "a212-q01",
+     "tipo": "me",
+     "enunciado": "Estando o indiciado solto, o inquérito policial:",
+     "gabarito": "A",
+     "comentario": "É o art. 10, caput e § 3º.",
+     "dispositivo": "CPP, art. 10, § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-AC · Defensor · 2024 (adaptada)"
+     },
+     "opcoes": [
+      "deve ser concluído em 30 dias, podendo ser devolvido para novas diligências quando o fato for de difícil elucidação.",
+      "deve ser concluído impreterivelmente em 30 dias.",
+      "não pode ser encerrado sem relatório, o que impede a denúncia.",
+      "não tem limite algum de tempo, nunca havendo constrangimento ilegal.",
+      "deve ser concluído em 10 dias, prorrogáveis pelo juiz."
+     ]
+    },
+    {
+     "id": "a212-q02",
+     "tipo": "me",
+     "enunciado": "Preso em flagrante por furto, o investigado recebeu liberdade provisória na audiência de custódia. O prazo para concluir o inquérito é de:",
+     "gabarito": "E",
+     "comentario": "Solto, aplica-se o prazo de 30 dias.",
+     "dispositivo": "CPP, art. 10 e § 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC · Remoção · 2023 (adaptada)"
+     },
+     "opcoes": [
+      "5 dias improrrogáveis.",
+      "30 dias, prorrogáveis uma única vez.",
+      "10 dias improrrogáveis.",
+      "30 dias improrrogáveis.",
+      "30 dias, prorrogáveis sucessivamente se o fato for de difícil elucidação."
+     ]
+    },
+    {
+     "id": "a212-q03",
+     "tipo": "ce",
+     "enunciado": "O prazo para o delegado terminar o inquérito é de 30 dias, se o indiciado estiver solto, ou de 10 dias, se preso preventivamente, contado, nos dois casos, da data da portaria de instauração.",
+     "gabarito": "E",
+     "comentario": "Com o indiciado preso, conta da execução da prisão.",
+     "dispositivo": "CPP, art. 10",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRE-GO · Analista · 2015 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q04",
+     "tipo": "ce",
+     "enunciado": "O inquérito deve terminar em trinta dias se o indiciado tiver sido preso em flagrante.",
+     "gabarito": "E",
+     "comentario": "Preso em flagrante: 10 dias.",
+     "dispositivo": "CPP, art. 10",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Polícia Científica · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q05",
+     "tipo": "ce",
+     "enunciado": "A superação do prazo encerra a persecução penal na esfera policial, esteja o indiciado preso ou solto.",
+     "gabarito": "E",
+     "comentario": "Não encerra.",
+     "dispositivo": "CPP, art. 10",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-GO · Escrivão · 2016 (adaptada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a212-b2",
+   "titulo": "Prorrogação com investigado preso",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, art. 3º-B, VIII e § 2º; STF, ADIs 6.298 e outras",
+    "texto": "CPP, art. 3º-B, § 2º Se o investigado estiver preso, o juiz das garantias poderá, mediante representação da autoridade policial e ouvido o Ministério Público, prorrogar, uma única vez, a duração do inquérito por até 15 (quinze) dias, após o que, se ainda assim a investigação não for concluída, a prisão será imediatamente relaxada."
+   },
+   "explicacao": "**O texto da lei:** Com o investigado preso, **uma** prorrogação de **até 15 dias**, pelo **juiz das garantias**, a pedido do **delegado**, ouvido o **MP**.\n\n**O que o STF mudou na leitura:**\n- o juiz **pode conceder novas prorrogações**, com fundamento em fatos concretos e na complexidade do caso;\n- passar do prazo **não revoga automaticamente** a prisão preventiva: o juiz precisa **reavaliar** os motivos dela.\n\n**Em prova:** Se a questão pergunta a **letra da lei**, é uma vez, até 15 dias. Se pergunta o **entendimento do STF**, são possíveis novas prorrogações e não há soltura automática.",
+   "resumo": [
+    "Lei: uma vez, até 15 dias.",
+    "Pedido do delegado, ouvido o MP.",
+    "STF: novas prorrogações são possíveis.",
+    "STF: sem soltura automática."
+   ],
+   "macete": "LEI diz UMA; STF admite MAIS, fundamentadas.",
+   "pegadinhas": [
+    "Dizer que o delegado prorroga o prazo sozinho.",
+    "Dizer que, para o STF, vencido o prazo o preso é solto automaticamente."
+   ],
+   "questoes": [
+    {
+     "id": "a212-q06",
+     "tipo": "ce",
+     "enunciado": "Pela literalidade do CPP, estando o investigado preso, o juiz das garantias pode prorrogar a duração do inquérito por até 15 dias, uma única vez.",
+     "gabarito": "C",
+     "comentario": "É o texto do § 2º.",
+     "dispositivo": "CPP, art. 3º-B, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q07",
+     "tipo": "ce",
+     "enunciado": "Segundo o STF, o juiz pode, de forma fundamentada, reconhecer a necessidade de novas prorrogações do inquérito, diante da complexidade da investigação.",
+     "gabarito": "C",
+     "comentario": "Foi a interpretação conforme fixada.",
+     "dispositivo": "STF, ADIs 6.298, 6.299, 6.300 e 6.305",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q08",
+     "tipo": "ce",
+     "enunciado": "Para o STF, a inobservância do prazo do inquérito implica a revogação automática da prisão preventiva.",
+     "gabarito": "E",
+     "comentario": "O juiz deve reavaliar os motivos; não há revogação automática.",
+     "dispositivo": "STF, ADIs 6.298 e outras",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q09",
+     "tipo": "ce",
+     "enunciado": "A prorrogação do inquérito com investigado preso pode ser decidida pela própria autoridade policial, ouvido o Ministério Público.",
+     "gabarito": "E",
+     "comentario": "Quem prorroga é o juiz, mediante representação do delegado.",
+     "dispositivo": "CPP, art. 3º-B, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a212-b3",
+   "titulo": "Prazos das leis especiais",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "Lei 11.343/06, art. 51; Lei 5.010/66, art. 66; Lei 1.521/51, art. 10, § 1º",
+    "texto": "Lei 11.343/06, art. 51. O inquérito policial será concluído no prazo de 30 (trinta) dias, se o indiciado estiver preso, e de 90 (noventa) dias, quando solto.\nParágrafo único. Os prazos a que se refere este artigo podem ser duplicados pelo juiz, ouvido o Ministério Público, mediante pedido justificado da autoridade de polícia judiciária.\n\nLei 5.010/66, art. 66. O prazo para conclusão do inquérito policial será de quinze dias, quando o indiciado estiver preso, podendo ser prorrogado por mais quinze dias [...]."
+   },
+   "explicacao": "**Quadro (preso / solto):**\n- **CPP:** 10 / 30;\n- **Justiça Federal** (Lei 5.010): **15 + 15** / 30;\n- **Drogas** (Lei 11.343): **30 / 90**, podendo o juiz **duplicar**;\n- **Economia popular** (Lei 1.521): **10 / 10**;\n- **Militar** (CPPM, art. 20): **20 / 40**, este prorrogável por mais 20;\n- **Hediondo com prisão temporária:** a temporária é de **30 + 30** dias.\n\n**Na pista:** O flagrante de **tráfico** segue a Lei de Drogas. Flagrante de competência **federal** feito pela PRF vai para a **Polícia Federal**, com o prazo de 15 dias.",
+   "resumo": [
+    "Federal preso: 15 + 15.",
+    "Drogas: 30 preso, 90 solto, dobráveis.",
+    "Economia popular: 10 dias.",
+    "Militar: 20 preso, 40 solto."
+   ],
+   "macete": "DROGAS: 30 e 90 (tudo vezes três).",
+   "pegadinhas": [
+    "Aplicar os 10 dias do CPP ao inquérito federal.",
+    "Trocar 30 e 90 da Lei de Drogas."
+   ],
+   "questoes": [
+    {
+     "id": "a212-q10",
+     "tipo": "ce",
+     "enunciado": "João integra organização que contrabandeia cigarros estrangeiros. Se a competência for federal e João estiver preso, a Polícia Federal deverá concluir o inquérito em até dez dias.",
+     "gabarito": "E",
+     "comentario": "São 15 dias, prorrogáveis por mais 15.",
+     "dispositivo": "Lei 5.010/66, art. 66",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Escrivão · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q11",
+     "tipo": "ce",
+     "enunciado": "Pela Lei de Drogas, estando preso o indiciado por tráfico, o prazo do inquérito é de noventa dias, prorrogável por igual período.",
+     "gabarito": "E",
+     "comentario": "Preso: 30 dias; solto: 90; ambos duplicáveis.",
+     "dispositivo": "Lei 11.343/06, art. 51",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Delegado · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q12",
+     "tipo": "me",
+     "enunciado": "Uma vez instaurado, o inquérito policial regido pelo CPP deve ser concluído no prazo de:",
+     "gabarito": "C",
+     "comentario": "Preso: 10 dias.",
+     "dispositivo": "CPP, art. 10",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · Soldado · 2023 (adaptada)"
+     },
+     "opcoes": [
+      "cinco dias, em caso de prisão em flagrante.",
+      "quinze dias, se o investigado estiver solto.",
+      "dez dias, em caso de prisão preventiva.",
+      "trinta dias, em qualquer crime hediondo.",
+      "dez dias, prorrogáveis por igual período, sem ordem judicial."
+     ]
+    },
+    {
+     "id": "a212-q13",
+     "tipo": "ce",
+     "enunciado": "Na Justiça Federal, estando o indiciado preso, o prazo do inquérito é de quinze dias, prorrogável por mais quinze.",
+     "gabarito": "C",
+     "comentario": "Art. 66 da Lei 5.010.",
+     "dispositivo": "Lei 5.010/66, art. 66",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q14",
+     "tipo": "ce",
+     "enunciado": "Nos inquéritos sobre crime contra a economia popular, o prazo de conclusão é de 10 dias.",
+     "gabarito": "C",
+     "comentario": "Art. 10, § 1º, da Lei 1.521.",
+     "dispositivo": "Lei 1.521/51, art. 10, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a212-b4",
+   "titulo": "Relatório e destino dos autos",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CPP, arts. 10, §§ 1º e 2º, 11, 16 e 19",
+    "texto": "CPP, art. 10, § 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente.\n\nCPP, art. 11. Os instrumentos do crime, bem como os objetos que interessarem à prova, acompanharão os autos do inquérito.\n\nCPP, art. 16. O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia."
+   },
+   "explicacao": "**O fim do inquérito:** O delegado faz um **relatório** e remete os autos ao **juiz** (é o texto da lei; na prática, em muitos lugares vão direto ao MP). No relatório, pode indicar **testemunhas ainda não ouvidas**.\n\n**Junto vão** os instrumentos do crime e os objetos de interesse para a prova.\n\n**Devolução (art. 16):** O MP só pede que os autos voltem à polícia para **diligência imprescindível** à denúncia.\n\n**Sem relatório ou sem indiciamento:** É **mera irregularidade**; não impede a denúncia.\n\n**Ação privada (art. 19):** Os autos vão ao **juízo** e esperam a iniciativa do ofendido, ou são entregues a ele, **se pedir**, por **traslado** (cópia).",
+   "resumo": [
+    "Relatório e remessa ao juiz.",
+    "Instrumentos acompanham os autos.",
+    "Devolução só para diligência imprescindível.",
+    "Ação privada: aguarda o ofendido."
+   ],
+   "macete": "Voltou para a polícia? Só se for IMPRESCINDÍVEL.",
+   "pegadinhas": [
+    "Dizer que a falta de relatório impede a denúncia.",
+    "Dizer que o MP devolve o inquérito para qualquer diligência.",
+    "Dizer que, na ação privada, os autos são entregues de ofício ao ofendido."
+   ],
+   "questoes": [
+    {
+     "id": "a212-q15",
+     "tipo": "ce",
+     "enunciado": "O Ministério Público pode requerer a devolução do inquérito para nova diligência imprescindível ao oferecimento da denúncia, como o laudo do local arrombado.",
+     "gabarito": "C",
+     "comentario": "Art. 16.",
+     "dispositivo": "CPP, art. 16",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRE-GO · Analista · 2015 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q16",
+     "tipo": "ce",
+     "enunciado": "A ausência do relatório final e do indiciamento não prejudica a persecução penal, tratando-se de irregularidade funcional.",
+     "gabarito": "C",
+     "comentario": "Não são diligências indispensáveis.",
+     "dispositivo": "CPP, arts. 10, § 1º, e 16",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PF · Escrivão · 2013 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q17",
+     "tipo": "ce",
+     "enunciado": "Na ação penal privada, concluído o inquérito, os autos são remetidos ao juízo competente, onde aguardam a iniciativa do ofendido.",
+     "gabarito": "C",
+     "comentario": "Art. 19.",
+     "dispositivo": "CPP, art. 19",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-ES · Analista · 2023 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q18",
+     "tipo": "me",
+     "enunciado": "Conforme o CPP, é correto afirmar que:",
+     "gabarito": "A",
+     "comentario": "É o art. 16.",
+     "dispositivo": "CPP, art. 16",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · Oficial · 2023 (adaptada)"
+     },
+     "opcoes": [
+      "o MP não poderá requerer a devolução do inquérito senão para novas diligências imprescindíveis ao oferecimento da denúncia.",
+      "com o indiciado solto, o prazo das diligências é marcado pela própria autoridade policial.",
+      "não cabe recurso do despacho que indefere o requerimento de abertura de inquérito.",
+      "os instrumentos do crime não acompanham os autos.",
+      "a autoridade policial pode, excepcionalmente, arquivar o inquérito."
+     ]
+    },
+    {
+     "id": "a212-q19",
+     "tipo": "ce",
+     "enunciado": "Após o inquérito, a autoridade deverá enviar os autos com o relatório ao Ministério Público, para que este necessariamente ofereça denúncia.",
+     "gabarito": "E",
+     "comentario": "A lei fala em juiz, e denunciar ou não é decisão do MP.",
+     "dispositivo": "CPP, art. 10, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Polícia Científica · 2016 (adaptada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a212-b5",
+   "titulo": "Arquivamento: quem faz e como",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, arts. 17 e 28; STF, ADIs 6.298 e outras",
+    "texto": "CPP, art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito.\n\nCPP, art. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei.\n§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica."
+   },
+   "explicacao": "**O delegado NUNCA arquiva**, nem quando o fato é atípico, nem quando há legítima defesa.\n\n**Quem decide** é o **Ministério Público**.\n\n**Como o STF mandou ler o art. 28:**\n- o MP **submete** a manifestação ao **juiz**;\n- **comunica** vítima, investigado e delegado;\n- **pode** encaminhar ao procurador-geral ou à instância de revisão.\n\n**Quem provoca a revisão:**\n- a **vítima**, em **30 dias** da comunicação;\n- o **juiz**, se houver **ilegalidade patente** ou teratologia (STF);\n- em crime contra União, Estado ou Município, a **chefia** do órgão que o representa (§ 2º).\n\n**Curiosidade cobrada:** Há **recurso de ofício** no arquivamento de inquérito de crime contra a **economia popular** ou a **saúde pública** (Lei 1.521, art. 7º).",
+   "resumo": [
+    "Delegado nunca arquiva.",
+    "MP decide e comunica os interessados.",
+    "Vítima: 30 dias para pedir revisão.",
+    "STF: juiz recebe a manifestação."
+   ],
+   "macete": "DELEGADO relata; MP arquiva.",
+   "pegadinhas": [
+    "Dizer que o delegado arquiva em caso de atipicidade.",
+    "Dizer que a vítima não tem como contestar o arquivamento.",
+    "Trocar o prazo de 30 dias da vítima."
+   ],
+   "questoes": [
+    {
+     "id": "a212-q20",
+     "tipo": "ce",
+     "enunciado": "A autoridade policial não poderá determinar o arquivamento do inquérito, salvo na hipótese de manifesta atipicidade.",
+     "gabarito": "E",
+     "comentario": "A proibição não tem exceção.",
+     "dispositivo": "CPP, art. 17",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SC · Juiz · 2019 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q21",
+     "tipo": "ce",
+     "enunciado": "Comprovada excludente de ilicitude em favor do investigado, o delegado deverá arquivar o inquérito.",
+     "gabarito": "E",
+     "comentario": "Ele apenas relata.",
+     "dispositivo": "CPP, art. 17",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-SE · Analista · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q22",
+     "tipo": "ce",
+     "enunciado": "A autoridade policial pode mandar arquivar o inquérito quando a requisição de instauração não trouxer o mínimo para investigar.",
+     "gabarito": "E",
+     "comentario": "Nunca arquiva.",
+     "dispositivo": "CPP, art. 17",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Escrivão · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q23",
+     "tipo": "ce",
+     "enunciado": "A vítima que não concordar com o arquivamento tem 30 dias, a contar da comunicação, para submeter a matéria à revisão ministerial.",
+     "gabarito": "C",
+     "comentario": "Art. 28, § 1º.",
+     "dispositivo": "CPP, art. 28, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q24",
+     "tipo": "ce",
+     "enunciado": "Para o STF, ao se manifestar pelo arquivamento, o Ministério Público submete sua manifestação ao juiz competente e comunica a vítima, o investigado e a autoridade policial.",
+     "gabarito": "C",
+     "comentario": "É a interpretação conforme do art. 28.",
+     "dispositivo": "STF, ADIs 6.298 e outras",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q25",
+     "tipo": "ce",
+     "enunciado": "Há recurso de ofício quando o juiz determina o arquivamento de inquérito sobre crime contra a economia popular.",
+     "gabarito": "C",
+     "comentario": "Art. 7º da Lei 1.521.",
+     "dispositivo": "Lei 1.521/51, art. 7º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a212-b6",
+   "titulo": "Efeitos do arquivamento",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CPP, art. 18; STF, Súmula 524",
+    "texto": "CPP, art. 18. Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia.\n\nSTF, Súmula 524: Arquivado o inquérito policial, por despacho do juiz, a requerimento do Promotor de Justiça, não pode a ação penal ser iniciada, sem novas provas."
+   },
+   "explicacao": "**Depende do motivo do arquivamento.**\n\n**Falta de provas:** **Coisa julgada formal.** Pode **reabrir** se houver **prova nova**. Para **pesquisar**, basta a **notícia** de outras provas (art. 18); para **denunciar**, é preciso a prova nova (Súmula 524).\n\n**Atipicidade** ou **extinção da punibilidade** (prescrição, por exemplo): **Coisa julgada material.** **Não** reabre, nem com prova nova.\n\n**Excludente de ilicitude:** Há **divergência** entre os tribunais; confira o que o enunciado pede.\n\n**Arquivamento implícito** (o MP silencia sobre um fato ou suspeito): **não é aceito** pelos tribunais.\n\n**Trancamento:** Inquérito sem justa causa (fato claramente atípico, punibilidade extinta) pode ser encerrado por **habeas corpus**.",
+   "resumo": [
+    "Falta de prova: reabre com prova nova.",
+    "Atipicidade: não reabre.",
+    "Extinção da punibilidade: não reabre.",
+    "Trancamento por habeas corpus."
+   ],
+   "macete": "FALTA PROVA, VOLTA. FATO ATÍPICO, MORTO.",
+   "pegadinhas": [
+    "Dizer que todo arquivamento faz coisa julgada material.",
+    "Dizer que atipicidade permite reabrir com prova nova.",
+    "Dizer que basta mudar de opinião para reabrir."
+   ],
+   "questoes": [
+    {
+     "id": "a212-q26",
+     "tipo": "ce",
+     "enunciado": "O arquivamento por atipicidade da conduta faz apenas coisa julgada formal, permitindo reabrir as investigações em certas situações.",
+     "gabarito": "E",
+     "comentario": "Faz coisa julgada material.",
+     "dispositivo": "CPP, art. 18",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · POLC-AL · Papiloscopista · 2023 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q27",
+     "tipo": "ce",
+     "enunciado": "Ordenado o arquivamento por falta de base para a denúncia, a autoridade policial não poderá proceder a novas pesquisas, ainda que tenha notícia de outras provas.",
+     "gabarito": "E",
+     "comentario": "Pode, com notícia de outras provas.",
+     "dispositivo": "CPP, art. 18",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PGE-RN · Procurador · 2024 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q28",
+     "tipo": "me",
+     "enunciado": "O inquérito foi arquivado por falta de indícios de autoria. Dois anos depois, a polícia obtém imagens de câmeras que registraram o crime e nunca tinham sido vistas. Assinale a correta:",
+     "gabarito": "C",
+     "comentario": "Vale a novidade da prova para a investigação, não a data da gravação.",
+     "dispositivo": "CPP, art. 18; STF, Súmula 524",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-SC · Soldado · 2023 (adaptada)"
+     },
+     "opcoes": [
+      "não pode ser reaberto, por haver coisa julgada material.",
+      "pode ser reaberto por simples mudança de opinião.",
+      "havendo notícia de prova nova, é possível o desarquivamento.",
+      "não pode ser reaberto, porque as imagens são anteriores ao arquivamento.",
+      "o próprio delegado poderia ter arquivado o caso desde o início."
+     ]
+    },
+    {
+     "id": "a212-q29",
+     "tipo": "ce",
+     "enunciado": "O arquivamento por atipicidade impede que o agente seja denunciado depois pela mesma conduta, ainda que surjam novos elementos.",
+     "gabarito": "C",
+     "comentario": "Coisa julgada material.",
+     "dispositivo": "CPP, art. 18",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TJ-AM · Analista · 2019 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q30",
+     "tipo": "ce",
+     "enunciado": "Instaurado inquérito sobre crime já prescrito, é possível impetrar habeas corpus para trancá-lo.",
+     "gabarito": "C",
+     "comentario": "Há constrangimento ilegal.",
+     "dispositivo": "CPP, art. 648, VII",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-MA · Delegado · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a212-q31",
+     "tipo": "ce",
+     "enunciado": "O arquivamento por falta de provas impede a reabertura das investigações, pois faz coisa julgada material.",
+     "gabarito": "E",
+     "comentario": "Reabre com prova nova.",
+     "dispositivo": "CPP, art. 18; STF, Súmula 524",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-PE · Delegado · 2016 (adaptada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a212-b7",
+   "titulo": "Identificação criminal: quando pode",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, LVIII; Lei 12.037/2009, arts. 1º a 3º",
+    "texto": "CF, art. 5º, LVIII: o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.\n\nLei 12.037/09, art. 3º Embora apresentado documento de identificação, poderá ocorrer identificação criminal quando:\nI - o documento apresentar rasura ou tiver indício de falsificação;\nII - o documento apresentado for insuficiente para identificar cabalmente o indiciado;\nIII - o indiciado portar documentos de identidade distintos, com informações conflitantes entre si;\nIV - a identificação criminal for essencial às investigações policiais, segundo despacho da autoridade judiciária competente [...]"
+   },
+   "explicacao": "**Identificação criminal** é colher **digitais e fotografia** (e, em alguns casos, **material genético**) da pessoa investigada.\n\n**A regra:** Quem apresenta documento civil **não** é identificado criminalmente. Valem RG, CTPS, carteira profissional, passaporte, funcional, outro documento público e os **militares**.\n\n**As exceções (art. 3º):**\n- documento **rasurado** ou com indício de **falsificação**;\n- documento **insuficiente**;\n- documentos **conflitantes**;\n- **essencial à investigação**, por decisão do **juiz** (de ofício ou a pedido do delegado, do MP ou da defesa);\n- registro policial de **outros nomes**;\n- documento **mal conservado**, antigo ou de lugar distante que impeça conferir;\n- **denúncia recebida** por crime com **grave violência**, crime **sexual**, certos crimes do ECA ou **organização criminosa armada** (incluído em 2025).\n\n**Na abordagem:** As cópias dos documentos apresentados **vão para os autos**, mesmo os insuficientes.",
+   "resumo": [
+    "Com documento civil, a regra é não identificar.",
+    "Documento militar equivale ao civil.",
+    "Essencial à investigação: só com o juiz.",
+    "Rasura ou suspeita de falsidade autoriza."
+   ],
+   "macete": "Documento BOM, sem identificação criminal.",
+   "pegadinhas": [
+    "Dizer que todo preso é identificado criminalmente.",
+    "Dizer que o delegado decide sozinho que é essencial à investigação.",
+    "Dizer que a carteira de trabalho não serve como identificação civil."
+   ],
+   "questoes": [
+    {
+     "id": "a212-q32",
+     "tipo": "ce",
+     "enunciado": "O civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.",
+     "gabarito": "C",
+     "comentario": "É a regra constitucional.",
+     "dispositivo": "CF, art. 5º, LVIII",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q33",
+     "tipo": "ce",
+     "enunciado": "Apresentado documento com indício de falsificação, poderá ocorrer a identificação criminal.",
+     "gabarito": "C",
+     "comentario": "Art. 3º, I.",
+     "dispositivo": "Lei 12.037/09, art. 3º, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q34",
+     "tipo": "ce",
+     "enunciado": "Quando a identificação criminal for essencial às investigações, o delegado pode determiná-la independentemente de decisão judicial.",
+     "gabarito": "E",
+     "comentario": "Exige despacho do juiz.",
+     "dispositivo": "Lei 12.037/09, art. 3º, IV",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q35",
+     "tipo": "ce",
+     "enunciado": "O documento de identificação militar não se equipara ao civil para os fins da Lei 12.037.",
+     "gabarito": "E",
+     "comentario": "Equipara-se.",
+     "dispositivo": "Lei 12.037/09, art. 2º, parágrafo único",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q36",
+     "tipo": "me",
+     "enunciado": "Na abordagem, o indiciado apresenta RG íntegro e legível, sem qualquer suspeita ou registro de outro nome, e não há decisão judicial. A identificação criminal:",
+     "gabarito": "B",
+     "comentario": "Só nas hipóteses da lei; há regra própria para o flagrante dos crimes graves do inciso VII.",
+     "dispositivo": "Lei 12.037/09, arts. 1º e 3º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "é obrigatória em toda prisão em flagrante.",
+      "não deve ser feita, pois ele está civilmente identificado.",
+      "depende apenas da vontade do delegado.",
+      "deve ser feita sempre que o crime for punido com reclusão.",
+      "deve incluir sempre a coleta de material genético."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a212-b8",
+   "titulo": "Identificação criminal: cuidados e perfil genético",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "Lei 12.037/2009, arts. 4º a 7º-B (com a Lei 15.295/2025)",
+    "texto": "Lei 12.037/09, art. 5º A identificação criminal incluirá o processo datiloscópico e o fotográfico [...].\n§ 2º Nos casos de prisão em flagrante em decorrência do cometimento dos crimes referidos no inciso VII do caput do art. 3º desta Lei, também será realizada a identificação criminal que incluirá a coleta de material biológico para a obtenção do perfil genético.\n\nLei 12.037/09, art. 6º É vedado mencionar a identificação criminal do indiciado em atestados de antecedentes ou em informações não destinadas ao juízo criminal, antes do trânsito em julgado da sentença condenatória."
+   },
+   "explicacao": "**Como fazer:** Sem **constrangimento** (art. 4º), com **digitais e foto** juntadas aos autos do flagrante ou do inquérito.\n\n**Perfil genético:** Entra quando o **juiz** considera essencial à investigação e quando há **denúncia recebida** pelos crimes graves do inciso VII. A lei de **2025** acrescentou: também no **flagrante** desses crimes.\n\n**Banco de perfis genéticos:** É **sigiloso**, gerido por unidade oficial de perícia, e **não** pode revelar traços físicos ou de comportamento (salvo o sexo genético).\n\n**Antecedentes:** A identificação criminal **não aparece** em atestado antes da condenação definitiva.\n\n**Saída dos dados:**\n- foto: pode pedir retirada se não houver denúncia, se for rejeitada ou se for absolvido, **provando a identificação civil**;\n- perfil genético: excluído na **absolvição** ou, na condenação, a pedido, **20 anos** após cumprida a pena.",
+   "resumo": [
+    "Digitais e foto, sem constrangimento.",
+    "DNA no flagrante dos crimes graves (2025).",
+    "Não vai para atestado de antecedentes.",
+    "DNA sai na absolvição ou 20 anos após a pena."
+   ],
+   "macete": "DNA: ABSOLVEU, apaga; CONDENOU, 20 anos depois.",
+   "pegadinhas": [
+    "Dizer que a identificação criminal aparece no atestado de antecedentes.",
+    "Dizer que o banco genético pode revelar comportamento.",
+    "Dizer que o perfil genético nunca é excluído."
+   ],
+   "questoes": [
+    {
+     "id": "a212-q37",
+     "tipo": "ce",
+     "enunciado": "A identificação criminal não pode ser mencionada em atestado de antecedentes antes do trânsito em julgado da condenação.",
+     "gabarito": "C",
+     "comentario": "Art. 6º.",
+     "dispositivo": "Lei 12.037/09, art. 6º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q38",
+     "tipo": "ce",
+     "enunciado": "Os bancos de perfis genéticos podem revelar traços comportamentais da pessoa identificada.",
+     "gabarito": "E",
+     "comentario": "É vedado; só a determinação genética de gênero.",
+     "dispositivo": "Lei 12.037/09, art. 5º-A, § 1º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q39",
+     "tipo": "ce",
+     "enunciado": "No caso de absolvição, o perfil genético do acusado será excluído do banco de dados.",
+     "gabarito": "C",
+     "comentario": "Art. 7º-A, I.",
+     "dispositivo": "Lei 12.037/09, art. 7º-A, I",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q40",
+     "tipo": "ce",
+     "enunciado": "No flagrante por crime praticado com grave violência contra a pessoa, a identificação criminal inclui a coleta de material biológico para perfil genético.",
+     "gabarito": "C",
+     "comentario": "Regra incluída pela Lei 15.295/2025.",
+     "dispositivo": "Lei 12.037/09, art. 5º, § 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a212-q41",
+     "tipo": "ce",
+     "enunciado": "Não oferecida a denúncia, a foto da identificação criminal é retirada automaticamente, independentemente de requerimento.",
+     "gabarito": "E",
+     "comentario": "Depende de requerimento, após o arquivamento definitivo, com prova da identificação civil.",
+     "dispositivo": "Lei 12.037/09, art. 7º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

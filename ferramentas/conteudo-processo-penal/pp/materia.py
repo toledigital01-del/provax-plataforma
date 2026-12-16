@@ -26,7 +26,7 @@ plano = [
         (13, 'Prisão: conceito, espécies, mandado e cumprimento', 4),
         (14, 'Prisão em flagrante', 5)]),
 ]
-prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11}
+prontas = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}
 modulos = [{'id': f'm{i}', 'titulo': t, 'objetivo': o, 'aulas': [{'id': f'aula-{n:02d}', 'numero': n, 'titulo': nome, 'peso': p, 'status': 'pronta' if n in prontas else 'breve'} for n, nome, p in aulas]} for i, (t, o, aulas) in enumerate(plano, 1)]
 grava('materia.json', {
     'id': 'direito-processual-penal', 'nome': 'Direito Processual Penal',
@@ -230,8 +230,22 @@ c('inquerito', 11, 8, 'Quem indicia?', 'Só o delegado, por ato fundamentado.')
 c('inquerito', 11, 8, 'O que garante o art. 14-A?', 'Defensor para agente de segurança investigado por uso de força letal; 48 horas para constituir.')
 c('inquerito', 11, 9, 'Até quando atua o juiz das garantias?', 'Até o oferecimento da denúncia; fora Júri e violência doméstica.')
 
+c('prazos', 12, 1, 'Prazo do inquérito no CPP: preso e solto?', '10 dias (preso) e 30 dias (solto).')
+c('prazos', 12, 1, 'De quando se conta o prazo com o indiciado preso?', 'Do dia em que se executa a prisão.')
+c('prazos', 12, 2, 'Prorrogação com preso: lei × STF?', 'Lei: uma vez, até 15 dias. STF: cabem novas, fundamentadas, sem soltura automática.')
+c('prazos', 12, 3, 'Prazo do inquérito na Lei de Drogas?', '30 dias (preso) e 90 (solto), duplicáveis pelo juiz.')
+c('prazos', 12, 3, 'Prazo do inquérito federal com preso?', '15 dias, prorrogáveis por mais 15.')
+c('prazos', 12, 4, 'Quando o MP pode devolver o inquérito à polícia?', 'Só para diligência imprescindível à denúncia (art. 16).')
+c('prazos', 12, 5, 'Quem arquiva o inquérito?', 'O Ministério Público. O delegado nunca.')
+c('prazos', 12, 5, 'Prazo da vítima para pedir revisão do arquivamento?', '30 dias da comunicação.')
+c('prazos', 12, 6, 'Arquivamento por falta de provas permite reabrir?', 'Sim, com prova nova (art. 18; Súmula 524).')
+c('prazos', 12, 6, 'Arquivamento por atipicidade permite reabrir?', 'Não: coisa julgada material.')
+c('identificacao', 12, 7, 'Civilmente identificado passa por identificação criminal?', 'Em regra não; só nas hipóteses da Lei 12.037.')
+c('identificacao', 12, 7, 'Identificação criminal essencial à investigação exige o quê?', 'Decisão do juiz.')
+c('identificacao', 12, 8, 'Quando o perfil genético é excluído do banco?', 'Na absolvição ou, na condenação, a pedido, 20 anos após cumprida a pena.')
+
 aulas = {n: ler(n) for n in prontas}
-temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido'), ('testemunhas', 'Testemunhas e outros meios de prova'), ('busca', 'Busca e apreensão'), ('inquerito', 'Inquérito policial')]
+temas = [('acao', 'Ação penal e condições'), ('especies', 'Espécies e titularidade'), ('principios', 'Princípios da ação pública'), ('arquivamento', 'Arquivamento e ação subsidiária'), ('condicionada', 'Representação e requisição'), ('privada', 'Ação privada e queixa'), ('jecrim', 'TCO e Juizado Especial'), ('anpp', 'Acordo de não persecução penal'), ('prova', 'Teoria da prova'), ('ilicitas', 'Provas ilícitas'), ('pericia', 'Perícia e cadeia de custódia'), ('interrogatorio', 'Interrogatório, confissão e ofendido'), ('testemunhas', 'Testemunhas e outros meios de prova'), ('busca', 'Busca e apreensão'), ('inquerito', 'Inquérito policial'), ('prazos', 'Prazos e arquivamento'), ('identificacao', 'Identificação criminal')]
 cartoes = [{'id': f'c7{i:03d}', 'tema': t, 'p': p, 'r': r, 'aula': f'aula-{a:02d}', 'bloco': b,
             'fonte': f"Aula {a} · {aulas[a]['blocos'][b - 1]['titulo']}"} for i, (t, a, b, p, r) in enumerate(C, 1)]
 grava('flashcards.json', {'versao': 1, 'temas': [{'id': i, 'nome': n} for i, n in temas], 'cartoes': cartoes})

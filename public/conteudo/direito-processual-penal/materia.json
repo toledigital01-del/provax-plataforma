@@ -116,7 +116,7 @@
      "numero": 12,
      "titulo": "Prazos, arquivamento do inquérito e identificação criminal",
      "peso": 4,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-13",
@@ -201,6 +201,12 @@
    "arquivo": "aula-11.json",
    "numero": 11,
    "titulo": "Inquérito policial e diligências investigatórias"
+  },
+  {
+   "id": "aula-12",
+   "arquivo": "aula-12.json",
+   "numero": 12,
+   "titulo": "Prazos, arquivamento do inquérito e identificação criminal"
   }
  ]
 }
