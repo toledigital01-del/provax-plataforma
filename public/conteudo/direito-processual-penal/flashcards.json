@@ -68,6 +68,10 @@
   {
    "id": "identificacao",
    "nome": "Identificação criminal"
+  },
+  {
+   "id": "prisao",
+   "nome": "Prisão: mandado e cumprimento"
   }
  ],
  "cartoes": [
@@ -1744,6 +1748,123 @@
    "aula": "aula-12",
    "bloco": 8,
    "fonte": "Aula 12 · Identificação criminal: cuidados e perfil genético"
+  },
+  {
+   "id": "c7187",
+   "tema": "prisao",
+   "p": "Quais são as prisões cautelares?",
+   "r": "Flagrante, preventiva e temporária.",
+   "aula": "aula-13",
+   "bloco": 1,
+   "fonte": "Aula 13 · Conceito e espécies de prisão"
+  },
+  {
+   "id": "c7188",
+   "tema": "prisao",
+   "p": "Condenação pelo júri pode ser executada de imediato?",
+   "r": "Sim, qualquer que seja a pena (STF, Tema 1.068).",
+   "aula": "aula-13",
+   "bloco": 1,
+   "fonte": "Aula 13 · Conceito e espécies de prisão"
+  },
+  {
+   "id": "c7189",
+   "tema": "prisao",
+   "p": "Cabe cautelar para infração punida só com multa?",
+   "r": "Não.",
+   "aula": "aula-13",
+   "bloco": 2,
+   "fonte": "Aula 13 · Prisão como último recurso: as outras cautelares"
+  },
+  {
+   "id": "c7190",
+   "tema": "prisao",
+   "p": "Qual o prazo da prisão temporária?",
+   "r": "5 + 5 dias; hediondo e equiparado, 30 + 30.",
+   "aula": "aula-13",
+   "bloco": 3,
+   "fonte": "Aula 13 · Preventiva e temporária em linhas gerais"
+  },
+  {
+   "id": "c7191",
+   "tema": "prisao",
+   "p": "Mandado de prisão pode ser cumprido em casa à noite?",
+   "r": "Não, sem consentimento só durante o dia.",
+   "aula": "aula-13",
+   "bloco": 4,
+   "fonte": "Aula 13 · Quando e onde se pode prender"
+  },
+  {
+   "id": "c7192",
+   "tema": "prisao",
+   "p": "Qual o período de proteção do eleitor?",
+   "r": "De 5 dias antes até 48 horas depois da eleição, salvo as exceções.",
+   "aula": "aula-13",
+   "bloco": 4,
+   "fonte": "Aula 13 · Quando e onde se pode prender"
+  },
+  {
+   "id": "c7193",
+   "tema": "prisao",
+   "p": "Sem exibir o mandado, pode prender?",
+   "r": "Sim, se a infração for inafiançável.",
+   "aula": "aula-13",
+   "bloco": 5,
+   "fonte": "Aula 13 · O mandado de prisão"
+  },
+  {
+   "id": "c7194",
+   "tema": "prisao",
+   "p": "O que o executor faz à noite se o morador não entrega o procurado?",
+   "r": "Cerca a casa e entra ao amanhecer.",
+   "aula": "aula-13",
+   "bloco": 6,
+   "fonte": "Aula 13 · Cumprimento: perseguição, outra comarca e casa"
+  },
+  {
+   "id": "c7195",
+   "tema": "prisao",
+   "p": "Réu perseguido passa a outro município: o que fazer?",
+   "r": "Prender onde alcançar e apresentar à autoridade local.",
+   "aula": "aula-13",
+   "bloco": 6,
+   "fonte": "Aula 13 · Cumprimento: perseguição, outra comarca e casa"
+  },
+  {
+   "id": "c7196",
+   "tema": "prisao",
+   "p": "Quando é lícito usar algemas?",
+   "r": "Resistência, receio de fuga ou perigo, justificado por escrito (SV 11).",
+   "aula": "aula-13",
+   "bloco": 7,
+   "fonte": "Aula 13 · Força e algemas"
+  },
+  {
+   "id": "c7197",
+   "tema": "prisao",
+   "p": "Pode atirar em veículo que fura bloqueio?",
+   "r": "Só se houver risco de morte ou lesão.",
+   "aula": "aula-13",
+   "bloco": 7,
+   "fonte": "Aula 13 · Força e algemas"
+  },
+  {
+   "id": "c7198",
+   "tema": "prisao",
+   "p": "Quando um deputado pode ser preso antes da condenação?",
+   "r": "Em flagrante de crime inafiançável.",
+   "aula": "aula-13",
+   "bloco": 8,
+   "fonte": "Aula 13 · Prisão especial e imunidades"
+  },
+  {
+   "id": "c7199",
+   "tema": "prisao",
+   "p": "Diploma superior dá direito a prisão especial?",
+   "r": "Não (STF, ADPF 334).",
+   "aula": "aula-13",
+   "bloco": 8,
+   "fonte": "Aula 13 · Prisão especial e imunidades"
   }
  ]
 }

@@ -123,7 +123,7 @@
      "numero": 13,
      "titulo": "Prisão: conceito, espécies, mandado e cumprimento",
      "peso": 4,
-     "status": "breve"
+     "status": "pronta"
     },
     {
      "id": "aula-14",
@@ -207,6 +207,12 @@
    "arquivo": "aula-12.json",
    "numero": 12,
    "titulo": "Prazos, arquivamento do inquérito e identificação criminal"
+  },
+  {
+   "id": "aula-13",
+   "arquivo": "aula-13.json",
+   "numero": 13,
+   "titulo": "Prisão: conceito, espécies, mandado e cumprimento"
   }
  ]
 }
