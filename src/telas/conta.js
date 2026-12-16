@@ -6,6 +6,54 @@ import { temAcesso, dadosAssinatura, dadosTeste, situacaoTeste } from '../nucleo
 
 const EMAIL_OK = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
+const svg = (d, t = 24) => `<svg viewBox="0 0 24 24" width="${t}" height="${t}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`
+const ICONE_OK = svg('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 20)
+const ICONE_PESSOA = svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/>', 28)
+const ICONE_CHAVE = svg('<circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3"/>', 28)
+const ICONE_CADEADO = svg('<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>', 18)
+
+const passos = (itens) => `<ol class="conta-passos">${itens.map((i) => `<li><span>${i}</span></li>`).join('')}</ol>`
+
+/** Moldura das telas sem login: capa azul de um lado, formulário do outro (no celular, o formulário vem logo abaixo do título). */
+function painel(raiz, { icone = ICONE_PESSOA, olho = 'Prova X', titulo, chamada, extra = '', lado, compra = false }) {
+  document.documentElement.dataset.tela = 'larga'
+  raiz.innerHTML = `
+    <div class="conta-tela${compra ? ' conta-compra' : ''}">
+      <a class="voltar" href="#/">‹ Início</a>
+      <div class="conta-painel">
+        <section class="conta-capa">
+          <span class="conta-selo">${icone}</span>
+          <p class="conta-olho">${olho}</p>
+          <h2>${titulo}</h2>
+          <p class="conta-chamada">${chamada}</p>
+          <div class="conta-extra">${extra}</div>
+        </section>
+        <div class="conta-lado">${lado}</div>
+      </div>
+    </div>`
+}
+
+/** Campo de senha com o botão de mostrar o que foi digitado. */
+const campoSenha = (id, rotulo, completar) => `<div class="campo"><label for="${id}">${rotulo}</label>
+  <div class="senha-caixa">
+    <input id="${id}" class="busca" type="password" autocomplete="${completar}" minlength="8" required />
+    <button type="button" class="ver-senha" data-senha="${id}" aria-pressed="false" aria-label="Mostrar a senha">Mostrar</button>
+  </div>
+</div>`
+
+function ligarVerSenha(raiz) {
+  raiz.querySelectorAll('.ver-senha').forEach((b) =>
+    b.addEventListener('click', () => {
+      const campo = raiz.querySelector(`#${b.dataset.senha}`)
+      const mostrar = campo.type === 'password'
+      campo.type = mostrar ? 'text' : 'password'
+      b.textContent = mostrar ? 'Ocultar' : 'Mostrar'
+      b.setAttribute('aria-pressed', String(mostrar))
+      b.setAttribute('aria-label', mostrar ? 'Ocultar a senha' : 'Mostrar a senha')
+    }),
+  )
+}
+
 function quandoSync(ts) {
   if (!ts) return 'ainda não sincronizou'
   const d = new Date(ts)
@@ -39,24 +87,23 @@ function mensagem(raiz, texto, tipo = 'info') {
 }
 
 function formEntrada(raiz, aviso, compra = false) {
-  raiz.innerHTML = `
-    <a class="voltar" href="#/">‹ Início</a>
-    <h2>${compra ? 'Obrigado pela sua compra!' : 'Sua conta'}</h2>
-    ${
-      compra
-        ? `<div class="card card-obrigado">
-      <p><strong>Falta só liberar o seu acesso.</strong> São três passos, e leva um minuto:</p>
-      <ol>
-        <li>Toque em <strong>Criar conta</strong> logo abaixo e use <strong>o mesmo e-mail da compra</strong>.</li>
-        <li>Abra o e-mail que enviamos e toque no link para <strong>confirmar</strong>.</li>
-        <li>Volte, entre na conta, e as aulas abrem sozinhas.</li>
-      </ol>
-      <p class="mini"><strong>Já tem conta com esse e-mail?</strong> Então toque em <strong>Já tenho conta</strong> e entre: as aulas abrem sozinhas. Se o e-mail de confirmação não chegar em alguns minutos, olhe a caixa de spam.</p>
-    </div>`
-        : ''
-    }
-    <p class="suave">Com uma conta grátis, o seu progresso (respostas, tópicos lidos, flashcards e simulados) fica salvo na nuvem e acompanha você em qualquer aparelho. Sem conta, ele fica só neste aparelho. O app continua funcionando sem internet.</p>
-    <form id="form" class="card conta-form" novalidate>
+  painel(raiz, {
+    compra,
+    icone: compra ? ICONE_OK : ICONE_PESSOA,
+    olho: compra ? 'Compra confirmada' : 'Prova X',
+    titulo: compra ? 'Obrigado pela sua compra!' : 'Sua conta',
+    chamada: compra ? 'Falta só liberar o seu acesso. São três passos, e leva um minuto.' : 'Entre e continue o seu estudo de onde parou.',
+    extra: compra
+      ? `${passos(['Toque em <strong>Criar conta</strong> e use <strong>o mesmo e-mail da compra</strong>.', 'Abra o e-mail que enviamos e toque no link para <strong>confirmar</strong>.', 'Volte, entre na conta, e as aulas abrem sozinhas.'])}
+      <p class="conta-nota"><strong>Já tem conta com esse e-mail?</strong> Toque em <strong>Já tenho conta</strong> e entre: as aulas abrem sozinhas. Se o e-mail de confirmação não chegar em alguns minutos, olhe a caixa de spam.</p>`
+      : `<ul class="conta-vantagens">
+        <li>${ICONE_OK}<span>Respostas, tópicos lidos, flashcards e simulados salvos na nuvem.</span></li>
+        <li>${ICONE_OK}<span>O mesmo progresso no celular e no computador.</span></li>
+        <li>${ICONE_OK}<span>O app continua funcionando sem internet.</span></li>
+      </ul>
+      <p class="conta-nota">A conta é grátis. Sem ela, o progresso fica só neste aparelho.</p>`,
+    lado: `
+    <form id="form" class="conta-form" novalidate>
       <div class="seg" role="radiogroup" aria-label="O que você quer fazer">
         <label><input type="radio" name="modo" value="entrar" checked /><span>Já tenho conta</span></label>
         <label><input type="radio" name="modo" value="criar" /><span>Criar conta</span></label>
@@ -64,9 +111,7 @@ function formEntrada(raiz, aviso, compra = false) {
       <label class="campo">E-mail
         <input id="email" class="busca" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" required />
       </label>
-      <label class="campo">Senha
-        <input id="senha" class="busca" type="password" autocomplete="current-password" minlength="8" required />
-      </label>
+      ${campoSenha('senha', 'Senha', 'current-password')}
       <p class="mini" id="dica" hidden>Use pelo menos 8 caracteres, com letras e números.</p>
       <label class="linha-check" id="aceite-linha" hidden><input type="checkbox" id="aceite" /> <span>Li e aceito os <a href="#/termos" target="_blank" rel="noopener">Termos de uso</a> e a <a href="#/privacidade" target="_blank" rel="noopener">Política de privacidade</a>. Tenho 18 anos ou mais, ou estou acompanhado de um responsável legal.</span></label>
       <p id="msg" class="msg-conta" role="status" aria-live="polite" hidden></p>
@@ -74,7 +119,9 @@ function formEntrada(raiz, aviso, compra = false) {
       <p class="centro"><button id="esqueci" class="link-botao" type="button">Esqueci minha senha</button></p>
       <p class="centro" id="reenviar-linha" hidden><button id="reenviar" class="link-botao" type="button">Não recebi, ou o link deu erro: reenviar o e-mail de confirmação</button></p>
     </form>
-    <p class="mini">Guardamos só o seu e-mail e o seu progresso de estudo. Você pode excluir a conta quando quiser.</p>`
+    <p class="conta-seguro">${ICONE_CADEADO}<span>Guardamos só o seu e-mail e o seu progresso de estudo. Você pode excluir a conta quando quiser.</span></p>`,
+  })
+  ligarVerSenha(raiz)
 
   const form = raiz.querySelector('#form')
   const email = raiz.querySelector('#email')
@@ -163,18 +210,21 @@ function formEntrada(raiz, aviso, compra = false) {
 const ESPERA_REENVIO_S = 60 // o servidor só aceita um pedido de link por minuto
 
 function formRecuperar(raiz, emailInicial = '') {
-  raiz.innerHTML = `
-    <a class="voltar" href="#/">‹ Início</a>
-    <h2>Esqueci minha senha</h2>
-    <p class="suave">Digite o e-mail da sua conta. Vamos enviar um link para você criar uma nova senha.</p>
-    <form id="form" class="card conta-form" novalidate>
+  painel(raiz, {
+    icone: ICONE_CHAVE,
+    titulo: 'Esqueci minha senha',
+    chamada: 'Digite o e-mail da sua conta. Vamos enviar um link para você criar uma senha nova.',
+    extra: passos(['Informe o e-mail da conta.', 'Abra a mensagem e toque no botão.', 'Crie a senha nova e entre.']),
+    lado: `
+    <form id="form" class="conta-form" novalidate>
       <label class="campo">E-mail
         <input id="email" class="busca" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" value="${esc(emailInicial)}" required />
       </label>
       <p id="msg" class="msg-conta" role="status" aria-live="polite" hidden></p>
       <button id="enviar" class="botao botao-largo" type="submit">Enviar link</button>
       <p class="centro"><button id="voltar-entrar" class="link-botao" type="button">‹ Voltar para entrar</button></p>
-    </form>`
+    </form>`,
+  })
 
   const email = raiz.querySelector('#email')
   const botao = raiz.querySelector('#enviar')
@@ -211,6 +261,7 @@ function formRecuperar(raiz, emailInicial = '') {
 }
 
 function telaLogado(raiz, aviso) {
+  document.documentElement.dataset.tela = 'leitura'
   raiz.innerHTML = `
     <a class="voltar" href="#/">‹ Início</a>
     <h2>Sua conta</h2>
@@ -292,20 +343,19 @@ function telaLogado(raiz, aviso) {
 }
 
 function formNovaSenha(raiz) {
-  raiz.innerHTML = `
-    <a class="voltar" href="#/">‹ Início</a>
-    <h2>Criar nova senha</h2>
-    <form id="form" class="card conta-form" novalidate>
-      <label class="campo">Nova senha
-        <input id="senha" class="busca" type="password" autocomplete="new-password" minlength="8" required />
-      </label>
-      <label class="campo">Repita a nova senha
-        <input id="senha2" class="busca" type="password" autocomplete="new-password" minlength="8" required />
-      </label>
-      <p class="mini">Use pelo menos 8 caracteres, com letras e números.</p>
+  painel(raiz, {
+    icone: ICONE_CHAVE,
+    titulo: 'Criar nova senha',
+    chamada: 'Use pelo menos 8 caracteres, com letras e números.',
+    lado: `
+    <form id="form" class="conta-form" novalidate>
+      ${campoSenha('senha', 'Nova senha', 'new-password')}
+      ${campoSenha('senha2', 'Repita a nova senha', 'new-password')}
       <p id="msg" class="msg-conta" role="status" aria-live="polite" hidden></p>
-      <button class="botao botao-largo" type="submit">Salvar nova senha</button>
-    </form>`
+      <button id="enviar" class="botao botao-largo" type="submit">Salvar nova senha</button>
+    </form>`,
+  })
+  ligarVerSenha(raiz)
   raiz.querySelector('#form').addEventListener('submit', async (ev) => {
     ev.preventDefault()
     const s = raiz.querySelector('#senha').value
