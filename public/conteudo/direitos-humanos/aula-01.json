@@ -1,0 +1,588 @@
+{
+ "id": "aula-01",
+ "numero": 1,
+ "titulo": "A Constituição de 1988 e os direitos humanos",
+ "resumoAula": "O que são direitos humanos, os fundamentos, os objetivos e as relações internacionais, os direitos fundamentais, as cláusulas pétreas, o TPI e a federalização.",
+ "edital": "Edital PRF 2021, Direitos Humanos, item 1: direitos humanos na Constituição Federal.",
+ "tempoEstimadoMin": 40,
+ "radar": {
+  "baseadoEm": "Questões de prova sobre o tema reunidas no material de origem e o texto da Constituição.",
+  "peso": "Alto: fundamentos, objetivos e princípios do art. 4º são trocados entre si nas alternativas.",
+  "pegadinhasClassicas": [
+   "Dignidade como objetivo.",
+   "Rol de direitos tratado como fechado.",
+   "Intervenção militar em nome dos direitos humanos.",
+   "Federalização pedida ao STF."
+  ]
+ },
+ "blocos": [
+  {
+   "id": "a301-b1",
+   "titulo": "Direitos humanos e direitos fundamentais",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 1º, III, e art. 5º, § 2º (teoria geral)",
+    "texto": "CF, art. 1º A República Federativa do Brasil [...] constitui-se em Estado Democrático de Direito e tem como fundamentos: [...] III - a dignidade da pessoa humana;\nArt. 5º, § 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte."
+   },
+   "explicacao": "**Direitos humanos:** os direitos que protegem a **dignidade** de toda pessoa, reconhecidos na ordem **internacional**.\n\n**Direitos fundamentais:** os mesmos valores **positivados na ordem interna**, na Constituição de um Estado.\n\n**A diferença** é de **onde** o direito está escrito, não de conteúdo.\n\n**Características que a banca cobra:**\n- **universalidade:** todos são titulares;\n- **historicidade:** conquistados ao longo do tempo;\n- **inalienabilidade e irrenunciabilidade:** não se vendem nem se renunciam;\n- **imprescritibilidade:** não se perdem pela falta de uso;\n- **indivisibilidade e interdependência:** civis, políticos e sociais andam juntos;\n- **vedação do retrocesso:** o que se conquistou não pode ser simplesmente suprimido.",
+   "resumo": [
+    "Humanos: plano internacional. Fundamentais: plano interno.",
+    "Base: dignidade da pessoa humana.",
+    "Não nasceram todos de uma vez.",
+    "Vedação do retrocesso: efeito catraca."
+   ],
+   "macete": "HUMANOS no mundo, FUNDAMENTAIS na casa.",
+   "pegadinhas": [
+    "Dizer que todos os direitos humanos surgiram num único momento.",
+    "Dizer que eles nasceram com a Declaração de 1948.",
+    "Dizer que a soberania limita a proteção ao âmbito de cada país."
+   ],
+   "questoes": [
+    {
+     "id": "a301-q01",
+     "tipo": "ce",
+     "enunciado": "Todos os direitos humanos foram afirmados em um único momento histórico.",
+     "gabarito": "E",
+     "comentario": "A afirmação foi gradual (historicidade).",
+     "dispositivo": "Teoria geral dos direitos humanos",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PRF · Policial Rodoviário Federal · 2019 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q02",
+     "tipo": "ce",
+     "enunciado": "Embora seja objeto de tratados, a proteção dos direitos humanos limita-se ao âmbito de cada nação, em razão da soberania.",
+     "gabarito": "E",
+     "comentario": "Ao assinar tratados, o Estado exerce a soberania e assume compromissos internacionais.",
+     "dispositivo": "CF, art. 4º, II",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PM-AL · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q03",
+     "tipo": "ce",
+     "enunciado": "O princípio da proibição do retrocesso social protege o cidadão contra o legislador que pretenda desconstituir direitos fundamentais já alcançados.",
+     "gabarito": "C",
+     "comentario": "É a vedação do retrocesso.",
+     "dispositivo": "Teoria geral dos direitos humanos",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE · Defensor · 2011 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q04",
+     "tipo": "ce",
+     "enunciado": "A distinção entre direitos humanos e direitos fundamentais está, em regra, no plano de positivação: internacional para os primeiros, interno para os segundos.",
+     "gabarito": "C",
+     "comentario": "O conteúdo é o mesmo; muda o plano.",
+     "dispositivo": "Teoria geral dos direitos humanos",
+     "fonte": {
+      "origem": "prova",
+      "texto": "MPE-SC · 2016 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q05",
+     "tipo": "me",
+     "enunciado": "A eficácia horizontal dos direitos humanos é a que se aplica nas relações entre:",
+     "gabarito": "A",
+     "comentario": "A vertical é Estado e particular; a horizontal, particular e particular.",
+     "dispositivo": "Teoria geral dos direitos humanos",
+     "fonte": {
+      "origem": "prova",
+      "texto": "FEPESE · SAP-SC · 2019 (adaptada)"
+     },
+     "opcoes": [
+      "particulares.",
+      "poderes públicos.",
+      "Estados soberanos.",
+      "organizações internacionais.",
+      "o Estado e o particular."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a301-b2",
+   "titulo": "Fundamentos da República",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 1º",
+    "texto": "CF, art. 1º A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos: I - a soberania; II - a cidadania; III - a dignidade da pessoa humana; IV - os valores sociais do trabalho e da livre iniciativa; V - o pluralismo político.\nParágrafo único. Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos desta Constituição."
+   },
+   "explicacao": "**Os cinco fundamentos (SO-CI-DI-VA-PLU):**\n- **so**berania;\n- **ci**dadania;\n- **di**gnidade da pessoa humana;\n- **va**lores sociais do trabalho e da livre iniciativa;\n- **plu**ralismo político.\n\n**Dignidade** é o centro: é dela que irradiam os direitos.\n\n**Poder do povo:** por **representantes** **ou diretamente** (plebiscito, referendo e iniciativa popular).\n\n**Formas:** de Estado, **Federação**; de governo, **República**. A união dos entes é **indissolúvel**.",
+   "resumo": [
+    "Cinco fundamentos: SO-CI-DI-VA-PLU.",
+    "Dignidade é fundamento.",
+    "Povo exerce poder direta ou indiretamente.",
+    "Federação indissolúvel."
+   ],
+   "macete": "SO-CI-DI-VA-PLU.",
+   "pegadinhas": [
+    "Chamar a dignidade de objetivo.",
+    "Dizer que o poder só se exerce por representantes.",
+    "Trocar pluralismo político por pluripartidarismo."
+   ],
+   "questoes": [
+    {
+     "id": "a301-q06",
+     "tipo": "ce",
+     "enunciado": "A dignidade da pessoa humana é um fundamento da República Federativa do Brasil.",
+     "gabarito": "C",
+     "comentario": "Art. 1º, III.",
+     "dispositivo": "CF, art. 1º, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · PC-CE · 2012 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q07",
+     "tipo": "ce",
+     "enunciado": "A soberania é um dos fundamentos da República Federativa do Brasil.",
+     "gabarito": "C",
+     "comentario": "Art. 1º, I.",
+     "dispositivo": "CF, art. 1º, I",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · CGM de João Pessoa · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q08",
+     "tipo": "ce",
+     "enunciado": "O poder emana do povo e é exercido somente por meio de representantes eleitos.",
+     "gabarito": "E",
+     "comentario": "Também se exerce diretamente.",
+     "dispositivo": "CF, art. 1º, parágrafo único",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · CGM de João Pessoa · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q09",
+     "tipo": "me",
+     "enunciado": "Assinale a opção que traz, nessa ordem, a forma de Estado e a forma de governo do Brasil:",
+     "gabarito": "A",
+     "comentario": "Presidencialismo é o sistema de governo.",
+     "dispositivo": "CF, art. 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-PB · 2018 (adaptada)"
+     },
+     "opcoes": [
+      "Federação e República.",
+      "Federação e presidencialismo.",
+      "presidencialismo e República.",
+      "República e Federação.",
+      "República e presidencialismo."
+     ]
+    },
+    {
+     "id": "a301-q10",
+     "tipo": "ce",
+     "enunciado": "A livre iniciativa é princípio que subordina as normas de regulação do mercado e de defesa do consumidor.",
+     "gabarito": "E",
+     "comentario": "A livre iniciativa não é absoluta: cede à regulação e à defesa do consumidor.",
+     "dispositivo": "CF, arts. 1º, IV, e 170",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · 2015 (adaptada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a301-b3",
+   "titulo": "Poderes e objetivos fundamentais",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CF, arts. 2º e 3º",
+    "texto": "CF, art. 2º São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário.\nArt. 3º Constituem objetivos fundamentais da República Federativa do Brasil: I - construir uma sociedade livre, justa e solidária; II - garantir o desenvolvimento nacional; III - erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+   },
+   "explicacao": "**Poderes:** Legislativo, Executivo e Judiciário, **independentes e harmônicos**.\n\n**Fundamento x objetivo:**\n- **fundamento** é a **base** (o que o Estado já é);\n- **objetivo** é a **meta** (o que quer alcançar) e começa com **verbo**.\n\n**Os quatro objetivos (CON-GA-ERRA-PRO):**\n- **con**struir uma sociedade livre, justa e solidária;\n- **ga**rantir o desenvolvimento nacional;\n- **erra**dicar a pobreza e a marginalização e reduzir desigualdades;\n- **pro**mover o bem de todos, sem preconceitos.",
+   "resumo": [
+    "Objetivo começa com verbo.",
+    "CON-GA-ERRA-PRO.",
+    "Erradicar a pobreza; reduzir desigualdades.",
+    "Poderes independentes e harmônicos."
+   ],
+   "macete": "Se começa com VERBO, é OBJETIVO.",
+   "pegadinhas": [
+    "Dizer que se erradicam as desigualdades (elas se reduzem).",
+    "Misturar fundamento com objetivo.",
+    "Misturar objetivo com princípio de relação internacional."
+   ],
+   "questoes": [
+    {
+     "id": "a301-q11",
+     "tipo": "ce",
+     "enunciado": "Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais são objetivos da República expressos na Constituição.",
+     "gabarito": "C",
+     "comentario": "Art. 3º, III.",
+     "dispositivo": "CF, art. 3º, III",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · CGM de João Pessoa · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q12",
+     "tipo": "ce",
+     "enunciado": "A garantia da dignidade da pessoa humana é um objetivo fundamental da República.",
+     "gabarito": "E",
+     "comentario": "É fundamento, não objetivo.",
+     "dispositivo": "CF, arts. 1º, III, e 3º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TCE-PE · 2017 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q13",
+     "tipo": "ce",
+     "enunciado": "Garantir o desenvolvimento nacional é um dos objetivos fundamentais da República.",
+     "gabarito": "C",
+     "comentario": "Art. 3º, II.",
+     "dispositivo": "CF, art. 3º, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a301-q14",
+     "tipo": "ce",
+     "enunciado": "São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo, o Judiciário e o Ministério Público.",
+     "gabarito": "E",
+     "comentario": "O Ministério Público não é um quarto Poder.",
+     "dispositivo": "CF, art. 2º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a301-b4",
+   "titulo": "Os princípios nas relações internacionais",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 4º",
+    "texto": "CF, art. 4º A República Federativa do Brasil rege-se nas suas relações internacionais pelos seguintes princípios: I - independência nacional; II - prevalência dos direitos humanos; III - autodeterminação dos povos; IV - não-intervenção; V - igualdade entre os Estados; VI - defesa da paz; VII - solução pacífica dos conflitos; VIII - repúdio ao terrorismo e ao racismo; IX - cooperação entre os povos para o progresso da humanidade; X - concessão de asilo político.\nParágrafo único. A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações."
+   },
+   "explicacao": "**O mais importante para a matéria:** a **prevalência dos direitos humanos** (inciso II). Proteger pessoas deixou de ser assunto só interno.\n\n**Os dez princípios** regem as relações **com outros países**: independência, prevalência dos direitos humanos, autodeterminação, não intervenção, igualdade, paz, solução pacífica, repúdio ao terrorismo e ao racismo, cooperação e asilo político.\n\n**Integração latino-americana:** está no **parágrafo único**, como meta.\n\n**Atenção:** defender direitos humanos **não** autoriza intervenção militar em outro país.",
+   "resumo": [
+    "Prevalência dos direitos humanos: art. 4º, II.",
+    "Não intervenção e solução pacífica.",
+    "Asilo político é princípio.",
+    "América Latina: parágrafo único."
+   ],
+   "macete": "Art. 1º é a BASE, art. 3º é a META, art. 4º é o MUNDO.",
+   "pegadinhas": [
+    "Trocar não intervenção por intervenção humanitária.",
+    "Trocar concessão por negativa de asilo.",
+    "Colocar a dignidade entre os princípios do art. 4º."
+   ],
+   "questoes": [
+    {
+     "id": "a301-q15",
+     "tipo": "ce",
+     "enunciado": "Nas relações internacionais, o Brasil rege-se, entre outros, pelo repúdio ao racismo.",
+     "gabarito": "C",
+     "comentario": "Art. 4º, VIII.",
+     "dispositivo": "CF, art. 4º, VIII",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-BA · Defensor · 2010 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q16",
+     "tipo": "ce",
+     "enunciado": "A concessão de asilo político é um dos princípios que regem as relações internacionais do Brasil.",
+     "gabarito": "C",
+     "comentario": "Art. 4º, X.",
+     "dispositivo": "CF, art. 4º, X",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · 2015 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q17",
+     "tipo": "me",
+     "enunciado": "Um professor defendeu que o Brasil fizesse uma intervenção militar humanitária em outro país; outro disse que a Constituição não permite. Com razão:",
+     "gabarito": "B",
+     "comentario": "Art. 4º, IV e VII.",
+     "dispositivo": "CF, art. 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRE-TO · 2017 (adaptada)"
+     },
+     "opcoes": [
+      "o primeiro, pois a intervenção humanitária é princípio constitucional.",
+      "o segundo, pois a não intervenção e a solução pacífica dos conflitos orientam as relações internacionais.",
+      "o primeiro, pois a dignidade autoriza a intervenção.",
+      "o segundo, pois a defesa da paz não é princípio.",
+      "o primeiro, pois basta ato do Presidente."
+     ]
+    },
+    {
+     "id": "a301-q18",
+     "tipo": "ce",
+     "enunciado": "A concessão de asilo político compete aos governadores dos estados.",
+     "gabarito": "E",
+     "comentario": "É ato de soberania do Estado brasileiro, exercido no plano federal.",
+     "dispositivo": "CF, art. 4º, X",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · CGM de João Pessoa · 2018 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q19",
+     "tipo": "ce",
+     "enunciado": "A prevalência dos direitos humanos é princípio que rege o Brasil em suas relações internacionais.",
+     "gabarito": "C",
+     "comentario": "Art. 4º, II.",
+     "dispositivo": "CF, art. 4º, II",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a301-b5",
+   "titulo": "Os direitos fundamentais na Constituição",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, Título II e art. 5º, §§ 1º e 2º",
+    "texto": "CF, art. 5º, § 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.\n§ 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte."
+   },
+   "explicacao": "**O Título II** reúne: direitos **individuais e coletivos** (art. 5º), **sociais**, de **nacionalidade**, **políticos** e **partidos políticos** (arts. 5º a 17).\n\n**As gerações (dimensões), pela doutrina:**\n- **1ª, liberdade:** direitos civis e políticos;\n- **2ª, igualdade:** sociais, econômicos e culturais;\n- **3ª, fraternidade:** meio ambiente, paz, desenvolvimento.\nUma geração **não substitui** a outra.\n\n**Aplicação imediata (§ 1º):** não precisa esperar para valer. Mas **não** quer dizer que toda norma tenha **eficácia plena**.\n\n**Catálogo aberto (§ 2º):** a lista **não é fechada**; há direitos fora do art. 5º, decorrentes dos princípios e dos **tratados**.",
+   "resumo": [
+    "Aplicação imediata.",
+    "Rol aberto, não taxativo.",
+    "1ª liberdade, 2ª igualdade, 3ª fraternidade.",
+    "Há direitos fundamentais fora do art. 5º."
+   ],
+   "macete": "L-I-F: Liberdade, Igualdade, Fraternidade.",
+   "pegadinhas": [
+    "Dizer que o rol do art. 5º é exaustivo.",
+    "Confundir aplicação imediata com eficácia plena.",
+    "Dizer que a segunda geração revogou a primeira."
+   ],
+   "questoes": [
+    {
+     "id": "a301-q20",
+     "tipo": "ce",
+     "enunciado": "A Constituição prevê os direitos fundamentais de forma exaustiva, desconsiderando outros previstos em tratados de que o Brasil seja parte.",
+     "gabarito": "E",
+     "comentario": "O rol é aberto.",
+     "dispositivo": "CF, art. 5º, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRF 1ª Região · 2017 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q21",
+     "tipo": "ce",
+     "enunciado": "O catálogo de direitos fundamentais inclui, além dos expressos, outros decorrentes do regime, dos princípios ou de tratados de que o Brasil seja parte.",
+     "gabarito": "C",
+     "comentario": "Texto do § 2º.",
+     "dispositivo": "CF, art. 5º, § 2º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · Instituto Rio Branco · 2014 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q22",
+     "tipo": "ce",
+     "enunciado": "Em razão da máxima efetividade, todas as normas definidoras de direitos fundamentais têm eficácia plena.",
+     "gabarito": "E",
+     "comentario": "A aplicação é imediata, mas a eficácia nem sempre é plena.",
+     "dispositivo": "CF, art. 5º, § 1º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · TRT 7ª Região · 2017 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q23",
+     "tipo": "ce",
+     "enunciado": "Os direitos sociais integram o Título dos direitos e garantias fundamentais.",
+     "gabarito": "C",
+     "comentario": "Capítulo II do Título II.",
+     "dispositivo": "CF, art. 6º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    },
+    {
+     "id": "a301-q24",
+     "tipo": "ce",
+     "enunciado": "Na classificação em gerações, os direitos civis e políticos são de primeira geração, ligados à liberdade.",
+     "gabarito": "C",
+     "comentario": "É a classificação corrente.",
+     "dispositivo": "Teoria geral dos direitos humanos",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a301-b6",
+   "titulo": "Cláusulas pétreas e restrições",
+   "incidencia": "media",
+   "lei": {
+    "artigo": "CF, art. 60, § 4º, IV",
+    "texto": "CF, art. 60, § 4º Não será objeto de deliberação a proposta de emenda tendente a abolir: [...] IV - os direitos e garantias individuais."
+   },
+   "explicacao": "**Cláusula pétrea:** emenda que tenda a **abolir** direitos e garantias **individuais** nem é votada.\n\n**Pode mudar** o texto, desde que não seja para abolir o direito.\n\n**Alcance:** a letra fala em **individuais**; a doutrina majoritária estende a proteção a **todos** os direitos fundamentais.\n\n**Nenhum direito é absoluto:** pode sofrer limite pela própria **Constituição** ou por **lei** que ela autorize, e os direitos se **equilibram** quando se chocam.",
+   "resumo": [
+    "Emenda não pode abolir direitos individuais.",
+    "Alterar é possível; abolir, não.",
+    "Direitos fundamentais não são absolutos.",
+    "Restrição: pela CF ou lei autorizada."
+   ],
+   "macete": "PÉTREA não é intocável: é INABOLÍVEL.",
+   "pegadinhas": [
+    "Dizer que direitos individuais nunca podem ser alterados.",
+    "Dizer que direitos fundamentais são absolutos.",
+    "Dizer que só a Constituição pode restringir."
+   ],
+   "questoes": [
+    {
+     "id": "a301-q25",
+     "tipo": "ce",
+     "enunciado": "Os direitos fundamentais, restritos pela Constituição aos direitos individuais, são cláusulas pétreas e não podem ser alterados por emenda.",
+     "gabarito": "E",
+     "comentario": "Os fundamentais vão além dos individuais, e a vedação é a de abolir.",
+     "dispositivo": "CF, art. 60, § 4º, IV",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-MA · Defensor · 2011 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q26",
+     "tipo": "ce",
+     "enunciado": "Os direitos fundamentais podem ser restringidos por disposição constitucional ou por norma infraconstitucional com fundamento na Constituição.",
+     "gabarito": "C",
+     "comentario": "Não são absolutos.",
+     "dispositivo": "CF, art. 5º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · DPE-MA · Defensor · 2011 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q27",
+     "tipo": "ce",
+     "enunciado": "Não será objeto de deliberação a proposta de emenda tendente a abolir os direitos e garantias individuais.",
+     "gabarito": "C",
+     "comentario": "Art. 60, § 4º, IV.",
+     "dispositivo": "CF, art. 60, § 4º, IV",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a301-b7",
+   "titulo": "Tribunal Penal Internacional e federalização",
+   "incidencia": "alta",
+   "lei": {
+    "artigo": "CF, art. 5º, § 4º, e art. 109, V-A e § 5º",
+    "texto": "CF, art. 5º, § 4º O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão.\nArt. 109, § 5º Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, com a finalidade de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal."
+   },
+   "explicacao": "**TPI:** o Brasil **se submete** ao tribunal a cuja criação **aderiu**.\n\n**Incidente de deslocamento (federalização):**\n- **quando:** **grave violação** de direitos humanos;\n- **para quê:** cumprir obrigações de **tratados**;\n- **quem pede:** só o **Procurador-Geral da República**;\n- **a quem:** ao **STJ**;\n- **quando no processo:** em **qualquer fase** do inquérito ou do processo;\n- **para onde vai:** **Justiça Federal**.",
+   "resumo": [
+    "Brasil se submete ao TPI.",
+    "PGR pede ao STJ.",
+    "Grave violação de direitos humanos.",
+    "Qualquer fase do inquérito ou processo."
+   ],
+   "macete": "PGR pede ao STJ: o caso vai para a FEDERAL.",
+   "pegadinhas": [
+    "Dizer que o pedido é feito ao STF.",
+    "Dizer que qualquer membro do MP pode pedir.",
+    "Dizer que só cabe depois da denúncia."
+   ],
+   "questoes": [
+    {
+     "id": "a301-q28",
+     "tipo": "ce",
+     "enunciado": "O Brasil não se submete à jurisdição do Tribunal Penal Internacional.",
+     "gabarito": "E",
+     "comentario": "Submete-se ao tribunal a cuja criação aderiu.",
+     "dispositivo": "CF, art. 5º, § 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · 2015 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q29",
+     "tipo": "ce",
+     "enunciado": "A República reconhece a jurisdição de tribunal penal internacional, desde que tenha aderido à sua criação.",
+     "gabarito": "C",
+     "comentario": "Art. 5º, § 4º.",
+     "dispositivo": "CF, art. 5º, § 4º",
+     "fonte": {
+      "origem": "prova",
+      "texto": "CESPE/Cebraspe · MPE-AM · 2007 (adaptada)"
+     }
+    },
+    {
+     "id": "a301-q30",
+     "tipo": "me",
+     "enunciado": "Em caso de grave violação de direitos humanos, o incidente de deslocamento de competência para a Justiça Federal é suscitado:",
+     "gabarito": "C",
+     "comentario": "Art. 109, § 5º.",
+     "dispositivo": "CF, art. 109, § 5º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     },
+     "opcoes": [
+      "pelo Advogado-Geral da União, perante o STF.",
+      "por qualquer promotor, perante o tribunal local.",
+      "pelo Procurador-Geral da República, perante o STJ.",
+      "pelo Ministro da Justiça, perante o STJ.",
+      "pelo Procurador-Geral da República, perante o STF."
+     ]
+    },
+    {
+     "id": "a301-q31",
+     "tipo": "ce",
+     "enunciado": "O deslocamento de competência só pode ser pedido depois do recebimento da denúncia.",
+     "gabarito": "E",
+     "comentario": "Cabe em qualquer fase do inquérito ou processo.",
+     "dispositivo": "CF, art. 109, § 5º",
+     "fonte": {
+      "origem": "inedita",
+      "texto": "Inédita · Prova X"
+     }
+    }
+   ]
+  }
+ ]
+}

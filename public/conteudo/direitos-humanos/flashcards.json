@@ -1,0 +1,136 @@
+{
+ "versao": 1,
+ "temas": [
+  {
+   "id": "teoria",
+   "nome": "Teoria geral"
+  },
+  {
+   "id": "principios",
+   "nome": "Princípios fundamentais"
+  },
+  {
+   "id": "fundamentais",
+   "nome": "Direitos fundamentais"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "c8001",
+   "tema": "teoria",
+   "p": "Qual a diferença entre direitos humanos e direitos fundamentais?",
+   "r": "O plano: internacional para os humanos, interno (Constituição) para os fundamentais.",
+   "aula": "aula-01",
+   "bloco": 1,
+   "fonte": "Aula 1 · Direitos humanos e direitos fundamentais"
+  },
+  {
+   "id": "c8002",
+   "tema": "teoria",
+   "p": "O que é a vedação do retrocesso?",
+   "r": "Não se pode suprimir o nível de proteção já conquistado.",
+   "aula": "aula-01",
+   "bloco": 1,
+   "fonte": "Aula 1 · Direitos humanos e direitos fundamentais"
+  },
+  {
+   "id": "c8003",
+   "tema": "principios",
+   "p": "Quais os cinco fundamentos da República?",
+   "r": "Soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa e pluralismo político.",
+   "aula": "aula-01",
+   "bloco": 2,
+   "fonte": "Aula 1 · Fundamentos da República"
+  },
+  {
+   "id": "c8004",
+   "tema": "principios",
+   "p": "Como o povo exerce o poder?",
+   "r": "Por representantes eleitos ou diretamente.",
+   "aula": "aula-01",
+   "bloco": 2,
+   "fonte": "Aula 1 · Fundamentos da República"
+  },
+  {
+   "id": "c8005",
+   "tema": "principios",
+   "p": "Quais os quatro objetivos fundamentais?",
+   "r": "Construir, garantir, erradicar e reduzir, promover (art. 3º).",
+   "aula": "aula-01",
+   "bloco": 3,
+   "fonte": "Aula 1 · Poderes e objetivos fundamentais"
+  },
+  {
+   "id": "c8006",
+   "tema": "principios",
+   "p": "A dignidade é fundamento ou objetivo?",
+   "r": "Fundamento (art. 1º, III).",
+   "aula": "aula-01",
+   "bloco": 3,
+   "fonte": "Aula 1 · Poderes e objetivos fundamentais"
+  },
+  {
+   "id": "c8007",
+   "tema": "principios",
+   "p": "Onde está a prevalência dos direitos humanos?",
+   "r": "No art. 4º, II: relações internacionais.",
+   "aula": "aula-01",
+   "bloco": 4,
+   "fonte": "Aula 1 · Os princípios nas relações internacionais"
+  },
+  {
+   "id": "c8008",
+   "tema": "fundamentais",
+   "p": "O que diz o art. 5º, § 1º?",
+   "r": "As normas de direitos fundamentais têm aplicação imediata.",
+   "aula": "aula-01",
+   "bloco": 5,
+   "fonte": "Aula 1 · Os direitos fundamentais na Constituição"
+  },
+  {
+   "id": "c8009",
+   "tema": "fundamentais",
+   "p": "O rol de direitos fundamentais é fechado?",
+   "r": "Não; há outros dos princípios e dos tratados (§ 2º).",
+   "aula": "aula-01",
+   "bloco": 5,
+   "fonte": "Aula 1 · Os direitos fundamentais na Constituição"
+  },
+  {
+   "id": "c8010",
+   "tema": "fundamentais",
+   "p": "Quais são as três primeiras gerações?",
+   "r": "Liberdade, igualdade e fraternidade.",
+   "aula": "aula-01",
+   "bloco": 5,
+   "fonte": "Aula 1 · Os direitos fundamentais na Constituição"
+  },
+  {
+   "id": "c8011",
+   "tema": "fundamentais",
+   "p": "Emenda pode abolir direitos individuais?",
+   "r": "Não: é cláusula pétrea.",
+   "aula": "aula-01",
+   "bloco": 6,
+   "fonte": "Aula 1 · Cláusulas pétreas e restrições"
+  },
+  {
+   "id": "c8012",
+   "tema": "fundamentais",
+   "p": "Quem pede a federalização e a quem?",
+   "r": "O Procurador-Geral da República, ao STJ.",
+   "aula": "aula-01",
+   "bloco": 7,
+   "fonte": "Aula 1 · Tribunal Penal Internacional e federalização"
+  },
+  {
+   "id": "c8013",
+   "tema": "fundamentais",
+   "p": "A que tribunal penal internacional o Brasil se submete?",
+   "r": "Àquele a cuja criação tenha manifestado adesão.",
+   "aula": "aula-01",
+   "bloco": 7,
+   "fonte": "Aula 1 · Tribunal Penal Internacional e federalização"
+  }
+ ]
+}

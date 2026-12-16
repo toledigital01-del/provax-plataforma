@@ -97,3 +97,9 @@ Limites: 10 perguntas por dia (assinante), 3 (teste grátis), teto padrão de US
 - Quer clean, minimalista e premium, com degradê nos botões principais, sem cara de site feito por IA. Cores aprovadas.
 
 - **Endereço da página de Legislação (14/12/2026):** `www.provaxai.com.br/transito/` (pasta `public/transito/`). `/legislacao-transito/`, `/ig`, `/vendas` e `app.provaxai.com.br/prf/` redirecionam para lá. A raiz do domínio é a vitrine com todos os cursos.
+
+## Direitos Humanos (16/12/2026)
+
+- Edital 2021, item por item: 1 Direitos humanos na CF (1.1 CF e tratados); 2 Declaração Universal; 3 Convenção Americana (Decreto 678/1992). Trilha de 5 aulas; pronta só a Aula 1.
+- Geradores em `ferramentas/conteudo-direitos-humanos/pp/` (rodar `aulaNN.py` e depois `materia.py`, com `python -I`). Ids: questões a3NN, flashcards c8NNN.
+- Material de origem: `ProvaX transito\3-conteudo-fonte\Curso\Direitos-Humanos` (30 páginas, mais amplo que o edital).

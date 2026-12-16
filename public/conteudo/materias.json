@@ -28,6 +28,14 @@
       "pasta": "direito-processual-penal",
       "cor": "#1b4a96",
       "ativa": true
+    },
+    {
+      "id": "direitos-humanos",
+      "nome": "Direitos Humanos",
+      "descricao": "Constituição, tratados, Declaração Universal e Convenção Americana, como pede o edital.",
+      "pasta": "direitos-humanos",
+      "cor": "#1b4a96",
+      "ativa": true
     }
   ]
 }

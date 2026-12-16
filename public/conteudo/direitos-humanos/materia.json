@@ -1,0 +1,73 @@
+{
+ "id": "direitos-humanos",
+ "nome": "Direitos Humanos",
+ "edital": {
+  "origem": "Edital PRF/Cebraspe nº 1, de 18/01/2021 (último edital publicado).",
+  "itens": [
+   "1 Direitos humanos na Constituição Federal. 1.1 A Constituição Federal e os tratados internacionais de direitos humanos.",
+   "2 Declaração Universal dos Direitos Humanos.",
+   "3 Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992)."
+  ]
+ },
+ "trilhaNota": "Por que nesta ordem: primeiro a Constituição, que é o que o candidato já conhece; depois a porta para os tratados; por fim, os dois documentos internacionais do edital.",
+ "orientacao": "Siga as aulas na ordem. As que aparecem “em breve” ainda estão sendo escritas.",
+ "modulos": [
+  {
+   "id": "m1",
+   "titulo": "Módulo 1 · Constituição",
+   "objetivo": "Como a Constituição de 1988 trata os direitos humanos e os tratados.",
+   "aulas": [
+    {
+     "id": "aula-01",
+     "numero": 1,
+     "titulo": "A Constituição de 1988 e os direitos humanos",
+     "peso": 5,
+     "status": "pronta"
+    },
+    {
+     "id": "aula-02",
+     "numero": 2,
+     "titulo": "A Constituição e os tratados internacionais de direitos humanos",
+     "peso": 5,
+     "status": "breve"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "titulo": "Módulo 2 · Sistemas internacionais",
+   "objetivo": "A Declaração Universal e o sistema interamericano.",
+   "aulas": [
+    {
+     "id": "aula-03",
+     "numero": 3,
+     "titulo": "Declaração Universal dos Direitos Humanos",
+     "peso": 4,
+     "status": "breve"
+    },
+    {
+     "id": "aula-04",
+     "numero": 4,
+     "titulo": "Convenção Americana: os direitos protegidos",
+     "peso": 5,
+     "status": "breve"
+    },
+    {
+     "id": "aula-05",
+     "numero": 5,
+     "titulo": "Convenção Americana: Comissão, Corte e suspensão de garantias",
+     "peso": 4,
+     "status": "breve"
+    }
+   ]
+  }
+ ],
+ "aulas": [
+  {
+   "id": "aula-01",
+   "arquivo": "aula-01.json",
+   "numero": 1,
+   "titulo": "A Constituição de 1988 e os direitos humanos"
+  }
+ ]
+}

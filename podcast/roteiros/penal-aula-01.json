@@ -1,0 +1,202 @@
+{
+ "titulo": "Prova X · Direito Penal · Aula 1 · Princípios",
+ "modelo": "eleven_v4",
+ "vozes": {
+  "ana": "4NRXT5DGqWzIcL6iVqtF",
+  "pedro": "3ULAAai0IVN00DTWA6vF"
+ },
+ "falas": [
+  {
+   "voz": "ana",
+   "texto": "Imagina a cena: você lê no jornal que uma conduta que ontem era permitida amanheceu como crime. Dá para punir quem fez ontem?"
+  },
+  {
+   "voz": "pedro",
+   "texto": "Pela lógica, não. Mas na prova a banca não pergunta pela lógica, né? Ela pergunta pelo princípio."
+  },
+  {
+   "voz": "ana",
+   "texto": "Exatamente. E é disso que trata este episódio: os princípios do Direito Penal. Aqui é o Prova X, aula um."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Então começa pelo mais famoso: legalidade."
+  },
+  {
+   "voz": "ana",
+   "texto": "Não há crime nem pena sem lei anterior. E essa lei tem quatro exigências: anterior, escrita, estrita e certa."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Deixa eu ver se entendi. Anterior ao fato; escrita, porque costume não cria crime; estrita, sem analogia contra o réu; e certa, sem tipo vago."
+  },
+  {
+   "voz": "ana",
+   "texto": "Perfeito. E a lei tem que ser lei de verdade, aprovada pelo Congresso. Decreto, portaria e resolução não criam crime. Medida provisória também não pode tratar de Direito Penal."
+  },
+  {
+   "voz": "pedro",
+   "texto": "E a Lei de Drogas, que depende de uma portaria para listar as substâncias?"
+  },
+  {
+   "voz": "ana",
+   "texto": "É a norma penal em branco. Ela é aceita, porque o crime e a pena continuam na lei. A portaria só completa."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Próximo: a lei pode voltar no tempo?"
+  },
+  {
+   "voz": "ana",
+   "texto": "Para piorar, nunca. Para ajudar, sempre, mesmo que a condenação já tenha transitado em julgado."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Aqui a banca gosta de escrever: a lei penal nunca retroage."
+  },
+  {
+   "voz": "ana",
+   "texto": "E está errado. Guarde assim: para o bem, a lei anda para trás e sobrevive. Para o mal, só anda para a frente."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Agora dois que todo mundo confunde: individualização e intranscendência."
+  },
+  {
+   "voz": "ana",
+   "texto": "Individualizar é medir a pena de cada um. Acontece em três momentos: na lei, no julgamento e na execução. Intranscendência é outra coisa: a pena não passa da pessoa do condenado."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Pergunta rápida para quem está ouvindo. O condenado morreu e deixou uma multa para pagar. Os filhos pagam?",
+   "pausa": 4
+  },
+  {
+   "voz": "ana",
+   "texto": "Não pagam. Multa é pena, e pena não passa para herdeiro. O que pode alcançar a herança é a reparação do dano e o perdimento de bens, sempre até o limite do que foi recebido."
+  },
+  {
+   "voz": "pedro",
+   "texto": "E o princípio da humanidade?"
+  },
+  {
+   "voz": "ana",
+   "texto": "A Constituição proíbe pena perpétua, trabalhos forçados, banimento e penas cruéis. Pena de morte, só em guerra declarada. E o cumprimento tem um teto de quarenta anos."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Cumprimento, repare. A pessoa pode ser condenada a cem anos; o que tem limite é o tempo que ela cumpre."
+  },
+  {
+   "voz": "ana",
+   "texto": "Isso. E os benefícios, como a progressão, são calculados sobre o total da condenação, não sobre o teto."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Presunção de inocência: ninguém é culpado antes do trânsito em julgado."
+  },
+  {
+   "voz": "ana",
+   "texto": "Só que prisão preventiva não viola isso, porque é cautelar. E tem uma exceção que caiu como novidade: o Tribunal do Júri. O Supremo decidiu que a condenação dos jurados pode ser executada de imediato, qualquer que seja a pena."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Material antigo fala em pena de quinze anos ou mais."
+  },
+  {
+   "voz": "ana",
+   "texto": "Esse limite foi afastado. Se aparecer, desconfie."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Vamos para os freios que não têm esse nome na Constituição."
+  },
+  {
+   "voz": "ana",
+   "texto": "Ofensividade: sem lesão ou perigo a um bem, não há crime. Alteridade: o fato tem que atingir outra pessoa, por isso a autolesão não é punida. Adequação social: o costume de aceitar não revoga a lei. Vender D V D pirata continua crime."
+  },
+  {
+   "voz": "pedro",
+   "texto": "E quem se machuca de propósito para receber o seguro?"
+  },
+  {
+   "voz": "ana",
+   "texto": "Aí é fraude, porque o prejudicado é a seguradora. E sobre maconha para consumo próprio, o Supremo decidiu que não é crime, mas continua proibido. Presume-se usuário quem tem até quarenta gramas ou seis plantas fêmeas, e essa presunção admite prova em contrário."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Intervenção mínima. Essa vem com duas palavras difíceis."
+  },
+  {
+   "voz": "ana",
+   "texto": "Fragmentariedade e subsidiariedade. Fragmentário escolhe o que proteger: só os ataques graves aos bens mais importantes. Subsidiário pergunta se outro remédio já resolve, como uma multa de trânsito."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Chegou o favorito da banca: a insignificância."
+  },
+  {
+   "voz": "ana",
+   "texto": "Ela tira a tipicidade material. O fato se encaixa na lei, mas não machuca o bem de forma relevante. O Supremo exige quatro requisitos juntos. O macete é MARI: mínima ofensividade, ausência de periculosidade, reduzida reprovabilidade e inexpressividade da lesão."
+  },
+  {
+   "voz": "pedro",
+   "texto": "E onde não entra?"
+  },
+  {
+   "voz": "ana",
+   "texto": "Em regra, não entra em crime com violência ou grave ameaça, em violência doméstica contra a mulher, em crime contra a administração pública, em moeda falsa, tráfico e contrabando."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Para quem vai trabalhar em rodovia, dois temas são certeiros: descaminho e contrabando."
+  },
+  {
+   "voz": "ana",
+   "texto": "Descaminho é imposto que se deixou de pagar: aplica até vinte mil reais em tributos. Contrabando é mercadoria proibida: em regra não aplica, mas para cigarros o Superior Tribunal de Justiça admite até mil maços. Nos dois, quem repete perde o benefício, salvo exceção no caso concreto."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Último bloco: o que a própria Constituição endurece."
+  },
+  {
+   "voz": "ana",
+   "texto": "Racismo e ação de grupos armados contra o Estado Democrático não prescrevem e não têm fiança. Tortura, tráfico, terrorismo e hediondos não têm fiança, nem graça, nem anistia. Mas atenção: esses quatro prescrevem."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Agora revisão relâmpago. Eu pergunto, você responde antes da gente. Portaria pode criar crime?",
+   "pausa": 3
+  },
+  {
+   "voz": "ana",
+   "texto": "Não. Só lei."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Latrocínio vai para o júri?",
+   "pausa": 3
+  },
+  {
+   "voz": "ana",
+   "texto": "Não vai. É crime contra o patrimônio."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Primariedade é um dos quatro requisitos da insignificância?",
+   "pausa": 3
+  },
+  {
+   "voz": "ana",
+   "texto": "Não é. Os quatro são os do MARI."
+  },
+  {
+   "voz": "pedro",
+   "texto": "Se você acertou as três, está no caminho. Se errou alguma, volte nela hoje mesmo."
+  },
+  {
+   "voz": "ana",
+   "texto": "Agora abra o Prova X e resolva as questões da aula um. Até o próximo episódio."
+  }
+ ]
+}

@@ -3,6 +3,7 @@
 //   node scripts/podcast/gerar.mjs podcast/roteiros/aula-01.json                 -> podcast/saida/aula-01.mp3
 //   node scripts/podcast/gerar.mjs podcast/roteiros/aula-01.json --estimar       -> só conta caracteres/créditos, não gasta nada
 //
+// Versão da plataforma: áudio em 128 kbps, volume padronizado e "pausa" (em segundos) depois de uma fala, para o aluno pensar.
 // Roteiro: { "titulo": "...", "modelo": "eleven_v4", "vozes": { "ana": "<voice_id>", "pedro": "<voice_id>" },
 //            "falas": [ { "voz": "ana", "texto": "..." }, ... ] }
 // O texto das falas já vai escrito como se fala ("artigo primeiro", "sessenta quilômetros por hora").
@@ -35,7 +36,7 @@ for (const f of falas) {
   if (!f.texto?.trim()) throw new Error('Há uma fala vazia no roteiro.')
 }
 
-const chaveCache = (voz, texto) => createHash('sha256').update(`${modelo}|${voz}|${texto}`).digest('hex').slice(0, 24)
+const chaveCache = (voz, texto) => createHash('sha256').update(`${modelo}|128|${voz}|${texto}`).digest('hex').slice(0, 24)
 const caminhoFala = (f) => join(CACHE, `${chaveCache(roteiro.vozes[f.voz], f.texto)}.mp3`)
 
 const total = falas.reduce((n, f) => n + f.texto.length, 0)
@@ -49,7 +50,7 @@ mkdirSync(CACHE, { recursive: true })
 mkdirSync(SAIDA, { recursive: true })
 
 for (const [i, f] of novas.entries()) {
-  const r = await eleven(`/v1/text-to-speech/${encodeURIComponent(roteiro.vozes[f.voz])}?output_format=mp3_44100_64`, {
+  const r = await eleven(`/v1/text-to-speech/${encodeURIComponent(roteiro.vozes[f.voz])}?output_format=mp3_44100_128`, {
     metodo: 'POST',
     corpo: { text: f.texto, model_id: modelo, language_code: 'pt' },
     aceita: 'audio/mpeg',
@@ -70,16 +71,20 @@ for (const [i, f] of novas.entries()) {
 }
 if (novas.length) process.stdout.write('\n')
 
-// junta: fala + pausa + fala..., em mono 48 kbps (voz; arquivo pequeno)
-const silencio = join(CACHE, `_silencio_${PAUSA_MS}.mp3`)
-if (!existsSync(silencio)) {
-  const s = spawnSync('ffmpeg', ['-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', String(PAUSA_MS / 1000), '-c:a', 'libmp3lame', '-b:a', '64k', silencio], { stdio: 'pipe' })
-  if (s.status !== 0) throw new Error('ffmpeg não conseguiu criar a pausa.')
+// junta: fala + respiro + fala...; "pausa" na fala troca o respiro por um silêncio maior (o aluno pensa)
+const silencio = (ms) => {
+  const arq = join(CACHE, `_silencio128_${ms}.mp3`)
+  if (!existsSync(arq)) {
+    const s = spawnSync('ffmpeg', ['-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', String(ms / 1000), '-c:a', 'libmp3lame', '-b:a', '128k', arq], { stdio: 'pipe' })
+    if (s.status !== 0) throw new Error('ffmpeg não conseguiu criar a pausa.')
+  }
+  return arq
 }
-const lista = falas.flatMap((f, i) => (i < falas.length - 1 ? [caminhoFala(f), silencio] : [caminhoFala(f)]))
+const lista = falas.flatMap((f, i) => (i < falas.length - 1 ? [caminhoFala(f), silencio(f.pausa ? Math.round(f.pausa * 1000) : PAUSA_MS)] : [caminhoFala(f)]))
 const arquivoLista = join(CACHE, `_lista_${basename(arquivo, '.json')}.txt`)
 writeFileSync(arquivoLista, lista.map((p) => `file '${p.replace(/\\/g, '/').replace(/'/g, "'\\''")}'`).join('\n'))
 const saida = join(SAIDA, basename(arquivo, '.json') + '.mp3')
-const j = spawnSync('ffmpeg', ['-y', '-f', 'concat', '-safe', '0', '-i', arquivoLista, '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '48k', '-metadata', `title=${roteiro.titulo || basename(arquivo, '.json')}`, saida], { stdio: 'pipe' })
+// limpa o grave que embola e deixa o volume no padrão de podcast (-16 LUFS)
+const j = spawnSync('ffmpeg', ['-y', '-f', 'concat', '-safe', '0', '-i', arquivoLista, '-af', 'highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '128k', '-metadata', `title=${roteiro.titulo || basename(arquivo, '.json')}`, saida], { stdio: 'pipe' })
 if (j.status !== 0) throw new Error('ffmpeg não conseguiu juntar o episódio.')
 console.log(`Pronto: ${saida}`)

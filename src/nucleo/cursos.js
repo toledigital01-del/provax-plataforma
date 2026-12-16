@@ -42,7 +42,7 @@ export const CURSOS = [
           { nome: 'Direito Penal', id: 'direito-penal' },
           { nome: 'Direito Processual Penal', id: 'direito-processual-penal' },
           { nome: 'Legislação Especial' },
-          { nome: 'Direitos Humanos' },
+          { nome: 'Direitos Humanos', id: 'direitos-humanos' },
         ],
       },
     ],
